@@ -131,7 +131,7 @@ class StoryPage(HTMLParser):
 
     def sources(self, section, tag):
         key = "href" if tag == "a" else "src"
-        return {attrs[key] for part, kind, attrs in self.elements if part == section and kind == tag}
+        return {attrs.get("data-"+key, attrs.get(key)) for part, kind, attrs in self.elements if part == section and kind == tag}
 
 
 def test_story_local_assets_and_exhibits(server):
@@ -152,8 +152,8 @@ def test_story_local_assets_and_exhibits(server):
         paths = set()
         for _, tag, attrs in page.elements:
             if tag == "video":
-                assert {"controls", "muted", "playsinline", "poster"} <= attrs.keys()
-            for key in ("href", "src", "poster"):
+                assert {"controls", "muted", "playsinline", "data-poster"} <= attrs.keys()
+            for key in ("href", "src", "poster", "data-src", "data-poster"):
                 if key not in attrs:
                     continue
                 target = urljoin("/web/story/", attrs[key])
@@ -193,3 +193,18 @@ def test_story_local_assets_and_exhibits(server):
         "/web/grow/#scene=fork&compare=1&frame=5&trace=1",
         "/web/grow/#scene=overfold&pair=resolution&compare=1&frame=7",
     }
+
+
+def test_story_deferred_sources_and_observation_labels():
+    page = StoryPage()
+    page.feed((ROOT / "web/story/index.html").read_text())
+    images = [a for _, tag, a in page.elements if tag == "img" and "data-src" in a]
+    assert len(images) == 17
+    assert all("src" not in a and "srcset" not in a for a in images)
+    assert {a["data-src"]: a.get("data-view") for a in images}["media/stage1/wood-ear-backlit.webp"] == "看透光"
+    assert {a["data-src"]: a.get("data-view") for a in images}["media/stage1/wood-ear-hero.webp"] == "看光泽"
+    videos = [a for _, tag, a in page.elements if tag == "video"]
+    assert len(videos) == 4 and all("poster" not in a and a["preload"] == "none" for a in videos)
+    opening = [a for _, tag, a in page.elements if tag == "img" and a.get("fetchpriority") == "high"]
+    assert len(opening) == 2
+    assert {a["src"] for a in opening} == {"media/stage2/walnut-top.webp", "media/stage3/brain-top.webp"}

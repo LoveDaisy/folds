@@ -7,6 +7,7 @@ from pathlib import Path, PurePosixPath
 import shutil
 
 from check_snapshot import ROOT, check
+from story_media import build_media
 
 DIRECTORY_INDEXES = ['experiments/ear/figures/index.html']
 
@@ -47,9 +48,10 @@ def build(out):
         (out/name).write_text('<!doctype html><html lang="zh-CN"><meta charset="utf-8">'
                               '<meta name="viewport" content="width=device-width,initial-scale=1">'
                               '<title>局部附着 · 原图版</title><h1>局部附着 · 原图版</h1><ul>'+body+'</ul></html>')
+    generated = build_media(out)
     (out/'.nojekyll').write_text('')
-    print(json.dumps(dict(status='built', files=len(names)+1+len(DIRECTORY_INDEXES),
-                          bytes=sum((out/name).stat().st_size for name in names))))
+    print(json.dumps(dict(status='built', files=len(names)+1+len(DIRECTORY_INDEXES)+generated,
+                          bytes=sum(p.stat().st_size for p in out.rglob('*') if p.is_file()))))
 
 
 if __name__ == '__main__':

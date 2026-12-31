@@ -9,6 +9,7 @@ import re
 from urllib.parse import unquote, urlsplit
 
 from build_site import DIRECTORY_INDEXES, site_files
+from story_media import MANIFEST, check_media, policy, variants
 
 
 class References(HTMLParser):
@@ -19,9 +20,15 @@ class References(HTMLParser):
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         for key, value in attrs.items():
-            if key in ('href', 'src', 'poster') and value:
+            if key in ('srcset', 'data-srcset', 'data-poster-srcset') and value:
+                for candidate in value.split(','):
+                    parts = candidate.split()
+                    if len(parts) != 2 or not re.fullmatch(r'[1-9][0-9]*w', parts[1]):
+                        raise ValueError('invalid responsive candidate: '+candidate)
+                    self.handle_starttag(tag, [('src', parts[0])])
+            if key in ('href', 'src', 'poster', 'data-src', 'data-poster', 'data-original') and value:
                 url = urlsplit(value)
-                if (key in ('src', 'poster') or tag == 'link' and attrs.get('rel') == 'stylesheet') and (url.scheme in ('http', 'https') or url.netloc):
+                if (key in ('src', 'poster', 'data-src', 'data-poster', 'data-original') or tag == 'link' and attrs.get('rel') == 'stylesheet') and (url.scheme in ('http', 'https') or url.netloc):
                     raise ValueError('external runtime asset: '+value)
                 self.links.append(value)
 
@@ -54,10 +61,11 @@ def local_target(name, ref):
 
 
 def check_site(root):
-    expected = set(site_files()) | {'.nojekyll'} | set(DIRECTORY_INDEXES)
+    expected = set(site_files()) | {'.nojekyll', MANIFEST} | set(DIRECTORY_INDEXES) | set(variants(policy()))
     actual = {p.relative_to(root).as_posix() for p in root.rglob('*') if p.is_file()}
     if actual != expected or any(p.is_symlink() for p in root.rglob('*')):
         raise ValueError('artifact differs from static allowlist')
+    check_media(root)
     checked = 0
     for name in sorted(expected):
         path = root/name

@@ -809,5 +809,85 @@
     "web/toys/runtime.mjs",
     "web/toys/sheet-view.mjs",
     "web/toys/toys.css"
-  ]
+  ],
+  "story_media": {
+    "widths": [
+      360,
+      560,
+      800,
+      1080,
+      1440,
+      1920
+    ],
+    "sources": {
+      "web/story/media/stage1/collision-compare.webp": [
+        1924,
+        840
+      ],
+      "web/story/media/stage1/sparassis-hero.webp": [
+        1600,
+        1200
+      ],
+      "web/story/media/stage1/sparassis-split-wireframe.webp": [
+        1280,
+        960
+      ],
+      "web/story/media/stage1/sparassis-top.webp": [
+        1280,
+        960
+      ],
+      "web/story/media/stage1/wood-ear-backlit.webp": [
+        1280,
+        960
+      ],
+      "web/story/media/stage1/wood-ear-hero.webp": [
+        1600,
+        1200
+      ],
+      "web/story/media/stage2/walnut-cage-compare.webp": [
+        2200,
+        960
+      ],
+      "web/story/media/stage2/walnut-hero.webp": [
+        1600,
+        1200
+      ],
+      "web/story/media/stage2/walnut-in-shell-glass.webp": [
+        1600,
+        1200
+      ],
+      "web/story/media/stage2/walnut-in-shell-wood.webp": [
+        1600,
+        1200
+      ],
+      "web/story/media/stage2/walnut-in-shell.webp": [
+        1600,
+        1200
+      ],
+      "web/story/media/stage2/walnut-thickness-compare.webp": [
+        2200,
+        960
+      ],
+      "web/story/media/stage2/walnut-top.webp": [
+        1280,
+        960
+      ],
+      "web/story/media/stage3/brain-cutaway.webp": [
+        1600,
+        1200
+      ],
+      "web/story/media/stage3/brain-hero.webp": [
+        1600,
+        1200
+      ],
+      "web/story/media/stage3/brain-thickness-matrix.webp": [
+        2100,
+        840
+      ],
+      "web/story/media/stage3/brain-top.webp": [
+        1280,
+        960
+      ]
+    }
+  }
 }

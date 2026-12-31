@@ -4,7 +4,9 @@
 
 ## 打开作品
 
-在线入口：[褶皱的诞生](https://lovedaisy.github.io/folds/)（首发版本 `first-edition`）。根入口进入三幕展览；研究状态直达 `web/` 或 `web/grow/`。自定义域名尚未启用。主站使用 [作品直达](https://lovedaisy.github.io/folds/?from=wonderloom)，来访者可返回 [Wonderloom 项目](https://wonderloom.space/projects/folds/)，各幕和实验问题可继续阅读对应文章原稿。
+在线入口：[褶皱的诞生](https://folds.wonderloom.space/)，已强制 HTTPS，路径不带 `/folds/` 前缀。根入口进入三幕展览；研究状态直达 `web/` 或 `web/grow/`。主站使用 [作品直达](https://folds.wonderloom.space/?from=wonderloom)，来访者可返回 [Wonderloom 项目](https://wonderloom.space/projects/folds/)，各幕和实验问题可继续阅读对应文章原稿。
+
+`first-edition` 保留首发快照；线上展示的是 main 最近一次成功的 Pages Actions 部署，可能晚于首发，也可能落后于 main 最新提交。旧 GitHub Pages 项目地址继续跳转到新域，去掉 `/folds/` 前缀并保留查询参数和 hash；新分享链接请使用以上正式入口，详见[发布与衔接](docs/DEPLOYMENT.md)。
 
 只需 Python 3 和支持 WebGL 的现代浏览器，无 npm、构建、CDN、登录或在线求解：
 
@@ -21,7 +23,7 @@ python3 explore.py --no-open --port 0
 | `/`、`/web/grow/` | 生长、深折、同一材料区的网格挑战、自由卷带相遇 |
 | `/web/` | 首版研究浏览器：圆环、局部附着、集中生长和点名稳定性证据 |
 | `/web/story/` | 三幕展览及最终图像、无声视频 |
-| `/web/toys/growth.html`、`/web/toys/cortex.html` | 两个独立二维实验台 |
+| `/web/toys/growth.html`、`/web/toys/cortex.html` | 三维薄片生长和二维皮层截面实验台 |
 | `/experiments/ruffle/viewer.html` 等 | 各研究实验自身的查看器，见对应 README |
 
 先试 `/web/grow/#scene=overfold&pair=resolution&compare=1&frame=7`，点“看同一处”：旧网格该处最急，细网格该处变圆，别处仍可能急折；它不证明网格收敛。再试 `#scene=fork&compare=1&frame=5&trace=1`，跟踪同一材料段；`#scene=coil&pair=mesh&compare=1&frame=13&contact=1` 查看真实排斥。首版反例入口为 `/web/#view=ring&scenario=seeds&beta=0.00005&seed=19&g=0.18`。
@@ -83,4 +85,4 @@ uv run --locked --extra plot folds plot data/results/v1 --out outputs/figures-ne
 
 [公开材料清单](docs/PUBLIC_SNAPSHOT.md)说明选择、排除、元数据、授权核对、原字节一致性与未验证边界；[机器可读清单](docs/public-snapshot.json)列出逐文件 SHA-256 和来源状态。包字节清单不代表新的科学审计通过，原数值凭据保留自己的版本。
 
-系列文章正文、文章图和文章脚本由 [folds-notes](https://github.com/LoveDaisy/folds-notes)维护，阅读入口为 [Wonderloom · folds](https://wonderloom.space/writing/folds/)。本仓 `docs/series/` 只留指引；[三幕工坊](studio/README.md)提供模型、源码及新目录复算入口；[独立发布与衔接](docs/DEPLOYMENT.md)说明静态白名单、Pages Actions、项目路径和文章状态链接。本快照不授予新的许可证，不含原始大网格、渲染中间帧、机器过程记录或 git 历史。
+系列文章正文、文章图和文章脚本由 [folds-notes](https://github.com/LoveDaisy/folds-notes)维护，阅读入口为 [Wonderloom · folds](https://wonderloom.space/writing/folds/)。本仓 `docs/series/` 只留指引；[三幕工坊](studio/README.md)提供模型、源码及新目录复算入口；[独立发布与衔接](docs/DEPLOYMENT.md)说明静态白名单、Pages Actions、新域路径、旧址兼容和文章状态链接。本快照不授予新的许可证，不含原始大网格、渲染中间帧、机器过程记录或 git 历史。
