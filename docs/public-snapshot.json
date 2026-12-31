@@ -10961,8 +10961,8 @@
       "source_sha256": "67c947426706d1de554b406e32ba74d68cd3d354c2fb9bab72e02112f27c6415"
     },
     "web/story/story.css": {
-      "bytes": 9811,
-      "sha256": "d0683ad1d0f9059cc764ad8277bd0515c899fa0ac8e049ffef6bb9ab94d0ceff",
+      "bytes": 9847,
+      "sha256": "f1f940702d458e226ce5b24e8e2effe4839f24eb9b37dd2a46d2067ea87bc3b8",
       "origin": "modified",
       "source_blob": "a149bf9ea2bc5e07d4f029d0145575bbca10804f",
       "source_sha256": "cb1f3b057ce3d18bd9ffee8b1285826b05b5b01397f372c596d829e842ac899f"

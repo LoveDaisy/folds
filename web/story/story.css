@@ -140,6 +140,7 @@ section > * + * { margin-top: var(--space) }
 figcaption { color: var(--caption); line-height: 1.7 }
 .views { display: grid; grid-template-columns: minmax(0,1fr) }
 .views figcaption { gap: 10px; flex-wrap: wrap; margin: 1rem 4% 0 }
+.views > noscript { display: none }
 .views.ready { grid-template-rows: auto auto }
 .views.ready img { grid-area: 1/1; opacity: 0 }
 .views.ready img.selected { opacity: 1; z-index: 1 }
