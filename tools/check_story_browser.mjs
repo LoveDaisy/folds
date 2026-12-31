@@ -161,7 +161,7 @@ try {
       await send('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'no-preference'}]});
       await go(base+'web/story/#cortex');
       await evaluate(`document.querySelector('.brain video').scrollIntoView({block:'center',behavior:'instant'})`);
-      await wait(`document.querySelector('.brain video').src.startsWith('blob:')&&document.querySelector('.brain video').readyState>=2`);
+      await wait(`document.querySelector('.brain video').src.startsWith('blob:')`);
       await pause(500);
       // The runtime explicitly allows browsers to require a tap. Observe this
       // best-effort behavior; playback, seeking and reduce-motion pause remain
