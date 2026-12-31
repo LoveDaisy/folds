@@ -1,6 +1,8 @@
 # 独立静态发布与站点衔接
 
-本仓是 LoveDaisy/folds 的独立检出。首发版本为 `first-edition`，在线入口为[《褶皱的诞生》](https://lovedaisy.github.io/folds/)，本地研究入口由 `explore.py` 指向 grow。自定义域名尚未启用；发布和域名配置由维护者管理，构建产物不授予新许可。
+本仓是 LoveDaisy/folds 的独立检出。在线入口为[《褶皱的诞生》](https://folds.wonderloom.space/)，自定义域名已启用并强制 HTTPS，站点挂在域名根路径，不带 `/folds/` 前缀。本地研究入口仍由 `explore.py` 指向 grow。发布和域名配置由维护者管理，构建产物不授予新许可。
+
+`first-edition` 是固定的首发标签，不随发布移动。线上版本取决于 main 最近一次成功的 Pages Actions 部署，不由该标签决定，也不保证等于 main 最新提交；构建或部署失败时，线上仍保留上一次成功发布的产物。
 
 ## 构建与 Pages
 
@@ -16,9 +18,11 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory outputs/site
 
 输出目录须不存在或为空，工具不删除旧产物。`tools/site-files.json` 是发布文件的唯一白名单：应用、最终媒体、保存的显示包、页面引用的科学原档与说明。研究页跨层 import、逐帧输入、完整梯度、失败和 grow 原档回链因此可独立读取。Markdown 与求解源码作为原文件供读取/下载，不在发布时求解或改写。为旧 ear 的 `figures/` 目录链接生成图版索引，并从 17 张展览原图自动生成去重的多宽度 WebP 展示图；没有生成或修改科学结果。
 
-不发布整个 checkout：工作流、发布测试、构建工具、环境、过程台账与未被网页引用的研究材料不进入站点。公开包字节清单随材料说明供回读，不代表科学审计。归档查看器逐项核对摘要的原始校验源码作为静态字节保留，不在发布时执行。发布包约 250 MB，主要是保留证据回链所需的科学档案；媒体、网格及档案均取本仓现有字节。没有 CDN、外站资源借用、CNAME、服务工作线程或远程运行依赖。新增资源时须显式更新白名单及公开文件清单，再检查链接；未列文件不会被悄悄上传。
+不发布整个 checkout：工作流、发布测试、构建工具、环境、过程台账与未被网页引用的研究材料不进入站点。公开包字节清单随材料说明供回读，不代表科学审计。归档查看器逐项核对摘要的原始校验源码作为静态字节保留，不在发布时执行。发布包约 250 MB，主要是保留证据回链所需的科学档案；媒体、网格及档案均取本仓现有字节。没有 CDN、外站资源借用、服务工作线程或远程运行依赖。自定义域名由 Pages 设置管理，Actions 构建产物不含 `CNAME` 文件。新增资源时须显式更新白名单及公开文件清单，再检查链接；未列文件不会被悄悄上传。
 
-`.github/workflows/pages.yml` 对 PR 构建并检查相同产物，部署 job 明确排除 PR。只有 main 的 push，或在 main 手动触发，才进入 `github-pages` 环境并使用 Pages/OIDC 写权限；其他 job 只有 contents read。维护者需在仓库 Settings → Pages 将 Source 设为 GitHub Actions，并按需要设置环境保护。正式入口使用 `https://lovedaisy.github.io/folds/`。相对路径产物也能在根路径挂载作本地检查；这不表示另一个域名已经配置。
+Pages Source 使用 GitHub Actions 模式。`.github/workflows/pages.yml` 对 PR 构建并检查相同产物，部署 job 明确排除 PR。只有 main 的 push，或在 main 手动触发，才进入 `github-pages` 环境并使用 Pages/OIDC 写权限；其他 job 只有 contents read。安装步骤固定为 `python3 -m pip install --only-binary=:all: Pillow==13.0.0`，在 YAML 中将完整 `run` 命令加引号，以保留冒号并按原命令执行；随后执行正式构建与产物检查。维护者在仓库 Settings → Pages 管理 Source、自定义域名与 HTTPS，并按需要设置环境保护。
+
+正式基址为 `https://folds.wonderloom.space/`。旧址 `https://lovedaisy.github.io/folds/` 仅作兼容入口：跳转到新域并去掉旧项目路径前缀，保留后续路径、查询参数和 hash。例如旧 `/folds/web/grow/?from=wonderloom#scene=fork&compare=1&frame=5&trace=1` 对应新域的 `/web/grow/?from=wonderloom#scene=fork&compare=1&frame=5&trace=1`；查看器加载后可能将 hash 规范化为完整状态串。新链接直接使用正式基址。相对路径产物仍兼容 `/folds/` 子路径挂载，本地启动规则不变。
 
 根 `index.html` 以相对地址跳转到 `web/story/`，完整保留 query 和 hash，使用 replace 避免“返回”陷入入口循环。禁用 JS 时有明确展览链接；自动携带参数需要 JS。站内链接、模块和 iframe 都从当前目录解析，不使用 `/web/` 根绝对地址。研究 hash 直达 `web/`，第二轮 hash 直达 `web/grow/`，不要把两种状态串误发到展览根。
 
@@ -26,9 +30,9 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory outputs/site
 
 沿用 Cerulea / Umbrelume 的来访约定：`?from=wonderloom` 显示返回 `https://wonderloom.space/projects/folds/` 的链接。标记沿本作品 HTML 导航与内嵌实验台传递，不用 referrer、存储或任意 return URL。独立访问时不显示项目回链；系列阅读与章节回链始终可用。
 
-主站项目入口使用 [作品直达](https://lovedaisy.github.io/folds/?from=wonderloom)。下表保留文章原稿中的实际状态串，统一在 `https://lovedaisy.github.io/folds` 后拼接路径，不改 hash。文章中的 `/web/...` 与 `../../web/story/media/...` 应解析到该项目路径，避免落在主站自己的 `/web/` 下。
+主站项目入口使用 [作品直达](https://folds.wonderloom.space/?from=wonderloom)。主站与作者仓的衔接修改均已合入。下表保留文章原稿中的实际状态串，统一在 `https://folds.wonderloom.space` 后拼接路径，保留 query 与 hash。文章中的 `/web/...` 与 `../../web/story/media/...` 应解析到该作品域名根路径，避免落在主站自己的 `/web/` 下或多加 `/folds/` 前缀。
 
-| 原稿章节 | 本作品直达（项目路径前缀之后） | 返回原稿的章节 |
+| 原稿章节 | 本作品直达（作品域名之后） | 返回原稿的章节 |
 |---|---|---|
 | 第一篇：开场、木耳、核桃、大脑 | `/web/story/?from=wonderloom` | `folds-1/#4-多出来的那一截`、`#2-剥核桃`、`#3-给大脑做个模子` |
 | 第二篇：数波浪，原型平片 | `/web/?from=wonderloom#view=ring&scenario=flat&beta=0.0002&g=0.03` | `folds-2/#3-数波浪` |
@@ -39,7 +43,7 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory outputs/site
 | 第三篇：找同一条折痕 | `/web/grow/?from=wonderloom#scene=overfold&pair=resolution&compare=1&frame=7` | `folds-3/#4-找一条折痕` |
 | 第四篇：一块布有多大、切开大脑 | `/web/story/#lenses`，`/web/story/media/stage3/brain-cutaway.webp` | `folds-4/#3-一块布有多大`、`#4-把大脑切成小方块` |
 
-原稿阅读前缀为 `https://wonderloom.space/writing/articles/`，系列目录为 `https://wonderloom.space/writing/folds/`。章节与状态语义按四篇原稿核对，锚点按主站使用的 heading slug 规则核对。线上文章可达性与主站文章导入后的绝对 URL 改写仍须由主站维护者验收，不能据本地作品检查声称它们已发布。
+四篇文章已在主站发布，阅读前缀为 `https://wonderloom.space/writing/articles/`，系列目录为 `https://wonderloom.space/writing/folds/`。章节与状态语义按四篇原稿核对，锚点按主站使用的 heading slug 规则核对。后续更新仍需分别验收主站文章链接与本作品部署；本地构建检查不能替代线上验收。
 
 三幕中的求解和视觉处理见 [studio](../studio/README.md)；文章正文、配图和文章脚本归 [folds-notes](https://github.com/LoveDaisy/folds-notes)。本仓保留作品与机制来源，不复制文章、外部照片或作者仓过程材料。工坊配方产生新结果，不保证逐帧复现成片。原型 β、补片 κ、coil 与三幕模型的身份和科学边界继续分别报告。
 
