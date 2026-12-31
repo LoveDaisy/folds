@@ -15,7 +15,7 @@ for (const p of ['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
 assert.ok(browser,'Supply an installed Chrome with --browser.');
 const profile=await mkdtemp(join(out,'.chrome-'));
 let chrome,ws,control,contextId,endpoint,server,origin,prefix='',seq=0,slow='';
-const report={scope:'bounded local exhibition checks; no full browser/scientific suite',cases:[],errors:[],responses:[],external:[]};
+const report={excludedToyRequests:[],scope:'bounded local exhibition media checks; toy iframe execution excluded; no full browser/scientific suite',cases:[],errors:[],responses:[],external:[]};
 const pending=new Map();
 const pause=ms=>new Promise(r=>setTimeout(r,ms));
 const send=(method,params={},connection=ws)=>new Promise((ok,fail)=>{const id=++seq;const timer=setTimeout(()=>{pending.delete(id);fail(Error('CDP timeout: '+method));},20000);pending.set(id,{ok:r=>{clearTimeout(timer);ok(r);},fail:e=>{clearTimeout(timer);fail(e);}});connection.send(JSON.stringify({id,method,params}));});
@@ -59,6 +59,7 @@ async function serve() {
   await new Promise(r=>server.listen(0,'127.0.0.1',r));origin=`http://127.0.0.1:${server.address().port}`;
 }
 const receive=event=>{const m=JSON.parse(event.data);if(m.id){const p=pending.get(m.id);pending.delete(m.id);m.error?p?.fail(Error(JSON.stringify(m.error))):p?.ok(m.result);return;}
+    if(m.method==='Network.requestWillBeSent'&&m.params.request.url.includes('/web/toys/'))report.excludedToyRequests.push(m.params.request.url);
     if(m.method==='Runtime.exceptionThrown')report.errors.push(m.params.exceptionDetails.text);
     if(m.method==='Network.responseReceived'&&m.params.response.status>=400&&!m.params.response.url.endsWith('/favicon.ico'))report.responses.push({url:m.params.response.url,status:m.params.response.status});
     if(m.method==='Network.requestWillBeSent'&&/^https?:/.test(m.params.request.url)&&new URL(m.params.request.url).origin!==origin)report.external.push(m.params.request.url);
@@ -78,6 +79,9 @@ async function freshPage() {
   ws.onmessage=receive;
   await send('Page.enable');await send('Runtime.enable');await send('Network.enable');
   await send('Page.bringToFront');
+  // The exhibition probe must not start unrelated live toy solvers. Their
+  // files/links remain covered by the static boundary and startup checks.
+  await send('Network.setBlockedURLs',{urls:['*/web/toys/*']});
   await send('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
 }
 try {
