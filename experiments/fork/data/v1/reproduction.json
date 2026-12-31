@@ -1,0 +1,28 @@
+{
+  "schema": "fork.reproduction/1",
+  "method": "cold generation from flat with current merged solver; no old arrays supplied to generator",
+  "source_archive": "experiments/ruffle/data/v1/runs/refined",
+  "source_npz_sha256": "f0c54451909000407cfd4dcdff1088b72da6adf6db4ad712f7cf8c422065c367",
+  "current_npz_sha256": "f0c54451909000407cfd4dcdff1088b72da6adf6db4ad712f7cf8c422065c367",
+  "npz_byte_identical": true,
+  "array_equality": {
+    "F": true,
+    "P": true,
+    "X": true,
+    "boundary_inner": true,
+    "boundary_outer": true,
+    "face_lambda": true,
+    "fixed": true,
+    "fixed_positions": true,
+    "gradient": true,
+    "initial": true,
+    "iteration_trace_0": true,
+    "iteration_trace_1": true,
+    "iteration_trace_2": true,
+    "iteration_trace_3": true,
+    "iteration_trace_4": true,
+    "iteration_trace_5": true,
+    "material_angles": true
+  },
+  "limitation": "Current configs, lineage and solver-version metadata are separately stored; equal arrays in this environment do not establish backend/platform invariance."
+}

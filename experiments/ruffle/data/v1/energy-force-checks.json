@@ -1,0 +1,202 @@
+{
+  "status": "passed",
+  "scope": "four actual end states and nearby generic numerical force probes; probes are not displayed or claimed as physical loading states",
+  "probe_seed": 20261229,
+  "free_coordinate_probe_std": 0.0002,
+  "method": "dense local scalar polynomial fits, direct residuals and membrane solves; central energy differences, no production sparse operators/force",
+  "source_sha256": {
+    "src/folds/ruffle_check_v1.py": "4f9cc54d41c7b22f30bb22dc992def5c0842db607eeac5953a4596badd7f8503",
+    "src/folds/ruffle_patch_v2.py": "1b678b32f0c88970ce3272cf30089f490f61ddae311a8a029d1bc0758e67605f",
+    "experiments/ruffle/force_check.py": "6c8f464e66901c87bf490c2689b5afc69eae97fc654ccd63d9e4a2537e7c955c"
+  },
+  "runs": [
+    {
+      "run": "resolved-v2",
+      "frame": 5,
+      "archive_sha256": "abb14407cabfe68afde58410d7f0e3cbd4ddcfe7b303dba1722396c613a237c1",
+      "energy_analytic": [
+        0.002512999308925874,
+        0.000361787175307897
+      ],
+      "energy_independent": [
+        0.0025129993089258746,
+        0.0003617871753078922
+      ],
+      "directions": [
+        {
+          "direction": 0,
+          "analytic": -0.0003043315235433038,
+          "samples": [
+            {
+              "step": 1e-06,
+              "finite_difference": -0.0003043315274266212,
+              "absolute_error": 3.883317387272378e-12
+            },
+            {
+              "step": 3e-07,
+              "finite_difference": -0.0003043315201986067,
+              "absolute_error": 3.344697077894282e-12
+            }
+          ]
+        },
+        {
+          "direction": 1,
+          "analytic": -0.00028718838899008945,
+          "samples": [
+            {
+              "step": 1e-06,
+              "finite_difference": -0.0002871883898226957,
+              "absolute_error": 8.326062278865565e-13
+            },
+            {
+              "step": 3e-07,
+              "finite_difference": -0.00028718839661702933,
+              "absolute_error": 7.626939878269123e-12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run": "refined",
+      "frame": 5,
+      "archive_sha256": "f0c54451909000407cfd4dcdff1088b72da6adf6db4ad712f7cf8c422065c367",
+      "energy_analytic": [
+        0.0018675800230093021,
+        0.0004359633281103258
+      ],
+      "energy_independent": [
+        0.0018675800230093004,
+        0.0004359633281103059
+      ],
+      "directions": [
+        {
+          "direction": 0,
+          "analytic": 0.0012448316984035028,
+          "samples": [
+            {
+              "step": 1e-06,
+              "finite_difference": 0.0012448316904188628,
+              "absolute_error": 7.984640075855975e-12
+            },
+            {
+              "step": 3e-07,
+              "finite_difference": 0.0012448316993816009,
+              "absolute_error": 9.780980279178175e-13
+            }
+          ]
+        },
+        {
+          "direction": 1,
+          "analytic": 0.00017350346718476026,
+          "samples": [
+            {
+              "step": 1e-06,
+              "finite_difference": 0.00017350346875368017,
+              "absolute_error": 1.5689199071855509e-12
+            },
+            {
+              "step": 3e-07,
+              "finite_difference": 0.00017350347504205277,
+              "absolute_error": 7.857292507601477e-12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run": "together",
+      "frame": 5,
+      "archive_sha256": "35e6dd263d893701947785cee091681b8599d694d4154ff39da099874b306658",
+      "energy_analytic": [
+        0.0025019108869343614,
+        0.0003720934518005617
+      ],
+      "energy_independent": [
+        0.0025019108869343627,
+        0.00037209345180055675
+      ],
+      "directions": [
+        {
+          "direction": 0,
+          "analytic": -0.00027737124146374017,
+          "samples": [
+            {
+              "step": 1e-06,
+              "finite_difference": -0.0002773712448958521,
+              "absolute_error": 3.4321119080429896e-12
+            },
+            {
+              "step": 3e-07,
+              "finite_difference": -0.00027737123578855383,
+              "absolute_error": 5.675186340835248e-12
+            }
+          ]
+        },
+        {
+          "direction": 1,
+          "analytic": 0.0008355996689304844,
+          "samples": [
+            {
+              "step": 1e-06,
+              "finite_difference": 0.0008355996691019468,
+              "absolute_error": 1.7146245361032708e-13
+            },
+            {
+              "step": 3e-07,
+              "finite_difference": 0.0008355996522606731,
+              "absolute_error": 1.6669811256191103e-11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run": "uniform",
+      "frame": 5,
+      "archive_sha256": "6aacb29a400e78cf7450a56d44d8ed48c83f8541921e1a7102f0f8b05db4383e",
+      "energy_analytic": [
+        0.0033137508988817293,
+        0.0008071530532034514
+      ],
+      "energy_independent": [
+        0.003313750898881732,
+        0.000807153053203446
+      ],
+      "directions": [
+        {
+          "direction": 0,
+          "analytic": 0.0012775077981903222,
+          "samples": [
+            {
+              "step": 1e-06,
+              "finite_difference": 0.0012775077935615886,
+              "absolute_error": 4.628733594330692e-12
+            },
+            {
+              "step": 3e-07,
+              "finite_difference": 0.0012775077913931843,
+              "absolute_error": 6.797137939301701e-12
+            }
+          ]
+        },
+        {
+          "direction": 1,
+          "analytic": 0.0014023139911198013,
+          "samples": [
+            {
+              "step": 1e-06,
+              "finite_difference": 0.0014023139910564197,
+              "absolute_error": 6.33815916417646e-14
+            },
+            {
+              "step": 3e-07,
+              "finite_difference": 0.001402313978190554,
+              "absolute_error": 1.2929247299522939e-11
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

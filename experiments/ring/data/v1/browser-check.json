@@ -1,0 +1,7 @@
+{
+  "schema": "ring.browser-check/1",
+  "frames": 237,
+  "max_rms_error": 1.8996170192409068e-9,
+  "max_power_error": 8.866664277795699e-10,
+  "result": "passed"
+}

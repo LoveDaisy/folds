@@ -1,0 +1,79 @@
+{
+  "sparassis": {
+    "solver": "diff_growth",
+    "args": ["--preset", "sparassis", "--frames", "108"],
+    "renderer": "render_specimen.py",
+    "render_args": ["--preset", "sparassis"],
+    "basis": "Source preset; 108 frames follows surviving production statistics. Other historical overrides are unknown."
+  },
+  "wood-ear": {
+    "solver": "diff_growth",
+    "args": ["--preset", "wood_ear_cluster", "--frames", "108"],
+    "renderer": "render_specimen.py",
+    "render_args": ["--preset", "wood_ear"],
+    "basis": "Production statistics identify wood_ear_cluster, despite the media name wood-ear; 108 frames."
+  },
+  "collision-on": {
+    "solver": "diff_growth",
+    "args": ["--preset", "collision_on"],
+    "renderer": "render_specimen.py",
+    "render_args": ["--preset", "sparassis"],
+    "basis": "Source control preset; frames=1 means final.obj only, no sequence."
+  },
+  "collision-off": {
+    "solver": "diff_growth",
+    "args": ["--preset", "collision_off"],
+    "renderer": "render_specimen.py",
+    "render_args": ["--preset", "sparassis"],
+    "basis": "Source control preset, differing from collision-on in k_rep only."
+  },
+  "walnut": {
+    "solver": "walnut_growth",
+    "args": ["--preset", "walnut_hero"],
+    "renderer": "render_walnut.py",
+    "render_args": [],
+    "basis": "Source preset; surviving production metadata agrees on cage, repulsion radii and 108 frames."
+  },
+  "cage-off": {
+    "solver": "walnut_growth",
+    "args": ["--preset", "cage_off"],
+    "renderer": "render_walnut.py",
+    "render_args": [],
+    "basis": "Source control preset, with cage and shell export disabled; final.obj only."
+  },
+  "thick-from-start": {
+    "solver": "walnut_growth",
+    "args": ["--preset", "thick_from_start"],
+    "renderer": "render_walnut.py",
+    "render_args": [],
+    "basis": "Source control preset changes both bending stiffness and repulsion distance; final.obj only."
+  },
+  "brain": {
+    "solver": "brain_fem",
+    "args": ["--shape", "bilateral_brain", "--thickness", "0.046", "--gmax", "2.18", "--frames", "108", "--cut-plane", "0,1,0,0.05"],
+    "renderer": "render_brain.py",
+    "render_args": [],
+    "basis": "Reported hero thickness/growth; spacing=0.055 and other source defaults retained. 108 frames and cut plane are new recipe choices, not a recovered production command."
+  },
+  "ell-thick": {
+    "solver": "brain_fem",
+    "args": ["--shape", "smooth_ellipsoid", "--thickness", "0.125", "--gmax", "2.08", "--frames", "0"],
+    "renderer": "render_brain.py",
+    "render_args": [],
+    "basis": "Reported matrix thickness/growth; source spacing=0.055 retained, final surface only. Resolution convergence untested."
+  },
+  "ell-med": {
+    "solver": "brain_fem",
+    "args": ["--shape", "smooth_ellipsoid", "--thickness", "0.070", "--gmax", "2.08", "--frames", "0"],
+    "renderer": "render_brain.py",
+    "render_args": [],
+    "basis": "Same new recipe as ell-thick except thickness."
+  },
+  "ell-thin": {
+    "solver": "brain_fem",
+    "args": ["--shape", "smooth_ellipsoid", "--thickness", "0.044", "--gmax", "2.08", "--frames", "0"],
+    "renderer": "render_brain.py",
+    "render_args": [],
+    "basis": "Same new recipe as ell-thick except thickness; thin cortex especially requires a separate resolution study."
+  }
+}

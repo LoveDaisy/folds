@@ -1,0 +1,159 @@
+{
+  "schema": "folds.nonplanar-stability/1",
+  "status": "passed",
+  "cases": 4,
+  "maxima": {
+    "eigenvalue_difference": 1.4988101223253343e-15,
+    "vector_residual": 6.7376681381193115e-15,
+    "binary_error": 5.8850515349817556e-08
+  },
+  "checked": "source hashes/frames, free xyz, two Hessians, complete lowest spectra via evx, directional/energy curvature, perturbations, relaxed scalars, polish replay, controls, display",
+  "audits": [
+    {
+      "case": "map-b200u-s7",
+      "stage": "P_source",
+      "eigenvalue_difference": 9.872354751927225e-16,
+      "vector_residual": 5.781049622663633e-15,
+      "lowest": [
+        -3.485987521118324e-08,
+        6.306641741705526e-06
+      ],
+      "matrix_envelope": 2.1920880285488516e-09,
+      "direction_envelope": 2.3344127565857413e-12,
+      "curvature_status": "resolved_negative_direction",
+      "force_inf": 1.346044792015661e-08
+    },
+    {
+      "case": "map-b200u-s7",
+      "stage": "P_final",
+      "eigenvalue_difference": 1.078781161623077e-15,
+      "vector_residual": 5.946820444457258e-15,
+      "lowest": [
+        1.380406966429094e-07,
+        6.325957054040032e-06
+      ],
+      "matrix_envelope": 2.1816159233439047e-09,
+      "direction_envelope": 2.334052753834826e-12,
+      "curvature_status": "resolved_positive",
+      "force_inf": 2.7094212290412756e-16
+    },
+    {
+      "case": "sensitivity-halfstep",
+      "stage": "P_source",
+      "eigenvalue_difference": 1.0662450740037133e-15,
+      "vector_residual": 6.5588508577578004e-15,
+      "lowest": [
+        -3.875009183352186e-09,
+        1.5021228119095368e-05
+      ],
+      "matrix_envelope": 2.1533012651618513e-09,
+      "direction_envelope": 2.3936404093424643e-12,
+      "curvature_status": "resolved_negative_direction",
+      "force_inf": 1.427832185475666e-08
+    },
+    {
+      "case": "sensitivity-halfstep",
+      "stage": "P_final",
+      "eigenvalue_difference": 1.0773564522057952e-15,
+      "vector_residual": 6.7376681381193115e-15,
+      "lowest": [
+        3.630496483775332e-15,
+        1.5021810399937134e-05
+      ],
+      "matrix_envelope": 2.172054612461488e-09,
+      "direction_envelope": 2.3936251308620276e-12,
+      "curvature_status": "unresolved_soft_direction",
+      "force_inf": 8.40911270737904e-15
+    },
+    {
+      "case": "map-b50u-s7",
+      "stage": "P_source",
+      "eigenvalue_difference": 1.0865806410013945e-15,
+      "vector_residual": 5.735544195646498e-15,
+      "lowest": [
+        5.211805813322343e-07,
+        5.012805422516672e-06
+      ],
+      "matrix_envelope": 2.2301423456672997e-09,
+      "direction_envelope": 2.3527907306312385e-12,
+      "curvature_status": "resolved_positive",
+      "force_inf": 1.4222015677142684e-08
+    },
+    {
+      "case": "map-b50u-s7",
+      "stage": "P_final",
+      "eigenvalue_difference": 9.635982333236481e-16,
+      "vector_residual": 5.968420285395194e-15,
+      "lowest": [
+        5.372124014069126e-07,
+        5.025863244470266e-06
+      ],
+      "matrix_envelope": 2.2451846094785316e-09,
+      "direction_envelope": 2.3530921830174655e-12,
+      "curvature_status": "resolved_positive",
+      "force_inf": 1.5658837074217224e-12
+    },
+    {
+      "case": "map-b50u-s19",
+      "stage": "P_source",
+      "eigenvalue_difference": 1.0596314407515517e-15,
+      "vector_residual": 6.042207921463318e-15,
+      "lowest": [
+        -9.822567045999163e-10,
+        3.33798723108997e-06
+      ],
+      "matrix_envelope": 2.230433801713061e-09,
+      "direction_envelope": 2.4420826446170425e-12,
+      "curvature_status": "resolved_negative_direction",
+      "force_inf": 1.8842132375178507e-08
+    },
+    {
+      "case": "map-b50u-s19",
+      "stage": "P_final",
+      "eigenvalue_difference": 1.4988101223253343e-15,
+      "vector_residual": 5.832334296366506e-15,
+      "lowest": [
+        2.6170972116646633e-13,
+        3.336328095342328e-06
+      ],
+      "matrix_envelope": 2.230857303775837e-09,
+      "direction_envelope": 2.442166896163688e-12,
+      "curvature_status": "unresolved_soft_direction",
+      "force_inf": 1.182612289888675e-13
+    }
+  ],
+  "producer_manifest_sha256": "a9f29f4d5a04af139ed816cad3f48f06f4df292836a5e88a8edcbbe48d2dc44b",
+  "verifier_code_sha256": {
+    "uv.lock": "c2bb6ee96d0cb7a210062729cfde5a09a90efa4abcc2c1c244688fb0b0b486b7",
+    "src/folds/energy.py": "13a9cf35f03fc35a5a1597f49c15d5c84c76de1a2ac5c0d8eea11416468e9483",
+    "src/folds/mesh.py": "8122ab14a0e8c0d39ae61f8c36d4654d1c72a625ac77e88f4b98fc901a9954bd",
+    "src/folds/solver.py": "924a1ab92fd7b48778cd78ad253d4c60a822937c33df324a5471e7f08d7ce836",
+    "src/folds/stability.py": "bcb3756f639335c6e6cb116e9633f67924b3a51c379a118f5a95b39442af933d",
+    "src/folds/geometry.py": "79417a418ff07cc260bcc0dfbc18d2fafda371008263a52803cf5973cbab055f",
+    "src/folds/history.py": "0ac450db954a7b9b0128f6bc1f46b48a6d61acb01f477c2a40dccf368f965807",
+    "experiments/stability/config.json": "17bfeafdaf979d93fda5bcdd09a5c3fa4cd427208f58f1d66be7db75a202f9f7",
+    "experiments/stability/diagnostic.py": "3dbba2dc6c64cd0acbafb6e735a7cb5259a2206b5615171a7df4b436c40c339f",
+    "experiments/stability/study.py": "c06c65059f50e9679e1610062143d2119c74b2b7658ba5a72380dc3a7207cf99"
+  },
+  "software": {
+    "python": "3.12.11",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "machine": "arm64",
+    "numpy_blas": {
+      "name": "accelerate",
+      "found": true,
+      "version": "unknown",
+      "detection method": "system",
+      "include directory": "unknown",
+      "lib directory": "unknown",
+      "openblas configuration": "unknown",
+      "pc file directory": "unknown"
+    },
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    }
+  }
+}

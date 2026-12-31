@@ -1,0 +1,37 @@
+{
+  "schema": "edge.reproduction/1",
+  "run": "area-p16",
+  "status": "passed",
+  "frames": 5,
+  "same_host_all_arrays_identical": true,
+  "metadata_identical": true,
+  "arrays": [
+    "X",
+    "F",
+    "fixed",
+    "fixed_positions",
+    "P",
+    "initial",
+    "face_lambda",
+    "gradient",
+    "material_angles",
+    "boundary_inner",
+    "boundary_outer",
+    "iteration_trace_0",
+    "iteration_trace_1",
+    "iteration_trace_2",
+    "iteration_trace_3",
+    "iteration_trace_4"
+  ],
+  "original_sha256": {
+    "history.npz": "a9892b239ff759c8239e524fc56b4c8b9d3b5b3dad756b581eb375c581a03ddb",
+    "history.json": "f4858bf6a0a817e4a7c397fd498debd6f5502b9da4742040e14443caa328061c",
+    "preflight.npz": "f9ad61763dca4bd78d483b7a1fbf0eb526bdb382ae11e4126a90d1244dc7eae2"
+  },
+  "rerun_sha256": {
+    "history.npz": "a9892b239ff759c8239e524fc56b4c8b9d3b5b3dad756b581eb375c581a03ddb",
+    "history.json": "f4858bf6a0a817e4a7c397fd498debd6f5502b9da4742040e14443caa328061c",
+    "preflight.npz": "f9ad61763dca4bd78d483b7a1fbf0eb526bdb382ae11e4126a90d1244dc7eae2"
+  },
+  "note": "Fresh solve of the selected spec in a new directory. Same-host reproducibility only; no cross-platform branch guarantee."
+}

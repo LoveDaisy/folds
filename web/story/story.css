@@ -1,0 +1,234 @@
+:root {
+  color-scheme: dark;
+  --black: #000;
+  --paper: #f7f2ea;
+  --body: #d3cfc9;
+  --caption: #b4afa9;
+  --gold: #efc490;
+  --panel: #151412;
+  --hover: #26221d;
+  --serif: "Songti SC", STSong, "Noto Serif CJK SC", SimSun, serif;
+  --bar: 76px;
+  --space: clamp(78px, 9vw, 150px);
+  --small: 15px;
+  font: clamp(16px, 1.35vw, 20px)/1.9 "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  color: var(--paper);
+  background: var(--black);
+  scroll-padding-top: var(--bar);
+}
+* { box-sizing: border-box }
+body, h1, h2, h3, p, figure { margin: 0 }
+a { text-decoration: none; color: inherit }
+button, input, summary { font: inherit; color: inherit; cursor: pointer }
+button { border: 0; background: none }
+img, video, iframe { display: block; width: 100%; height: auto }
+video { aspect-ratio: 1; object-fit: contain }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px }
+::selection { background: var(--gold); color: var(--black) }
+.wrap { width: min(87%, 1440px); margin: auto }
+header { position: sticky; top: 0; background: var(--black); z-index: 3 }
+.bar, nav, .brand, footer, .pair figcaption, .views figcaption, .choices {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.bar { height: var(--bar) }
+.brand { gap: 12px; font: 600 23px/1 var(--serif); letter-spacing: .09em }
+.brand img { width: 38px }
+nav { gap: clamp(26px, 3.3vw, 60px); color: var(--body) }
+nav, footer, figcaption, .lab a, .credit, details, .links span { font-size: var(--small) }
+nav a, footer a, .lab a { padding-block: 10px }
+nav a[aria-current], a:hover, summary:hover, .lab a { color: var(--gold) }
+.grid { display: grid; grid-template-columns: repeat(12, minmax(0,1fr)); align-items: center }
+h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.3; text-wrap: balance }
+h1 { font-size: clamp(48px, 6.65vw, 110px); line-height: 1.12 }
+h2 { font-size: clamp(36px, 4.4vw, 72px) }
+h3 { font-size: clamp(27px, 2.65vw, 42px) }
+p { color: var(--body); text-wrap: pretty }
+h1 + p { margin-top: clamp(24px, 2.6vw, 42px); max-width: 22em }
+:is(h2, h3) + p { margin-top: 1.15rem }
+.opening { min-height: calc(95svh - var(--bar)); padding-block: 3vh 7vh }
+.invitation { grid-column: 1 / 6; z-index: 1; padding-left: 1vw }
+.start {
+  display: inline-flex;
+  align-items: center;
+  gap: 25px;
+  background: var(--gold);
+  color: var(--black);
+  padding: 10px 24px;
+  border-radius: 40px;
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 2.2rem;
+}
+.start span { font: 23px/1 system-ui }
+.start:hover { background: var(--paper); color: var(--black) }
+.start:hover span { transform: translateY(3px) }
+.pair { grid-column: 6 / -1; width: min(100%, 85svh); justify-self: center }
+.split { --seam: 50%; position: relative; aspect-ratio: 1.12; overflow: hidden }
+.split img {
+  position: absolute;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+  user-select: none;
+}
+.split img:nth-child(2) { clip-path: inset(0 calc(100% - var(--seam)) 0 0) }
+.split input {
+  position: absolute;
+  inset: 0 -22px;
+  margin: 0;
+  width: calc(100% + 44px);
+  height: 100%;
+  opacity: 0;
+  cursor: ew-resize;
+  touch-action: pan-y;
+  appearance: none;
+}
+.split input::-webkit-slider-thumb { appearance: none; width: 44px; height: 100% }
+.split input::-moz-range-thumb { width: 44px; height: 44px; border: none }
+.seam {
+  position: absolute;
+  left: var(--seam);
+  top: 4%;
+  bottom: 4%;
+  width: 2px;
+  background: var(--paper);
+  pointer-events: none;
+  transform: translateX(-50%);
+}
+.seam span {
+  display: grid;
+  place-items: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--paper);
+  color: var(--black);
+  border-radius: 50%;
+  width: 46px;
+  height: 46px;
+  font: 26px/1 Arial, sans-serif;
+}
+.pair:has(input[hidden]) :is(.seam span, figcaption span) { display: none }
+.split:focus-within .seam span, .split:hover .seam span { background: var(--gold) }
+.split:has(:focus-visible) { outline: 2px solid var(--gold) }
+.pair figcaption { width: 70%; margin: .5rem auto 0; color: var(--body) }
+.pair figcaption span { font-size: 14px; color: var(--caption) }
+
+section { padding-top: var(--space) }
+.lead, .wide p, .wide figcaption, details, .credit {
+  width: min(100%, 680px);
+  margin-inline: auto;
+}
+.lead h2 { margin-bottom: 1.75rem }
+section > * + * { margin-top: var(--space) }
+.specimens { margin-top: calc(.52 * var(--space)) }
+.specimens figure, .brain video, .shell figure { grid-column: 1 / 8 }
+.specimens .copy, .shell .copy, .brain .copy { grid-column: 9 / -1 }
+.ear .copy { grid-column: 2 / 6 }
+.ear figure { grid-column: 7 / -1 }
+.chamber .copy { grid-column: 1 / 7 }
+.chamber p { max-width: 22em }
+.chamber figure, .cut figure { grid-column: 7 / -1 }
+.cut .copy, .filling .copy { grid-column: 2 / 6 }
+.filling video { grid-column: 7 / 12 }
+figcaption { color: var(--caption); line-height: 1.7 }
+.views { display: grid; grid-template-columns: minmax(0,1fr) }
+.views figcaption { gap: 10px; flex-wrap: wrap; margin: 1rem 4% 0 }
+.views.ready img { grid-area: 1/1; opacity: 0 }
+.views.ready img.selected { opacity: 1 }
+.choices { gap: 4px; padding: 4px; background: var(--panel); border-radius: 40px }
+.choices button { padding: 8px 16px; border-radius: inherit }
+.choices button:hover { color: var(--paper); background: var(--hover) }
+.choices [aria-pressed="true"], .choices [aria-pressed="true"]:hover { color: var(--black); background: var(--paper) }
+.wide { max-width: 1120px; margin-inline: auto }
+.wide h3 { max-width: 680px; margin-inline: auto }
+.wide a { display: block; cursor: zoom-in; margin-block: 1.7rem }
+.wide figcaption { text-align: left }
+.films, .links { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)) }
+.films { gap: 6%; width: min(100%, 1100px); margin-inline: auto }
+.films figcaption { margin-top: .8rem }
+.lab { display: grid; grid-template-columns: 1fr auto; align-items: baseline; column-gap: 1.5rem }
+.lab p { max-width: 36em }
+.lab a { grid-area: 1 / 2 }
+.lab a:hover { text-decoration: underline; text-underline-offset: 4px }
+iframe { grid-column: 1 / -1; margin-top: 1.5rem; border: 0; height: 720px }
+details { background: var(--panel); margin-top: 3rem; padding-inline: 1.3rem }
+summary { display: flex; align-items: center; justify-content: space-between; padding-block: .8rem; list-style: none }
+summary::-webkit-details-marker { display: none }
+summary::after { content: "+"; font: 24px/1 system-ui; color: var(--gold) }
+details[open] summary::after { content: "−" }
+details p { padding-bottom: 1rem }
+.links { gap: 12px; margin-top: calc(.55 * var(--space)) }
+.links a { display: flex; flex-direction: column; background: var(--panel); padding: clamp(28px,4vw,68px) }
+.links h3 { font-size: clamp(23px, 2.2vw, 36px) }
+.links p { margin-bottom: 2rem }
+.links span { color: var(--gold); margin-top: auto }
+.links a:hover { background: var(--hover) }
+.credit { margin-block: 4rem; color: var(--caption) }
+footer { padding-block: 2rem 4rem }
+
+@media (max-width: 1050px) {
+  .wrap { width: 91% }
+  .specimens .copy, .brain .copy, .shell .copy { grid-column: 8 / -1; padding-left: 1.5rem }
+  .ear .copy, .cut .copy, .filling .copy { grid-column: 1 / 6 }
+  .filling video { grid-column-end: -1 }
+  .pair figcaption { width: 83% }
+  .choices button { padding: 10px 12px }
+}
+@media (max-width: 800px) {
+  :root { --bar: 62px; --small: 14px }
+  .brand { font-size: 19px; gap: 7px }
+  .brand img { width: 31px }
+  nav { gap: 3vw }
+  nav span { display: none }
+  .grid { display: flex; flex-direction: column; align-items: stretch; gap: 32px }
+  .opening { justify-content: center; min-height: auto; padding-block: 7vh 2vh }
+  .invitation { padding: 0 }
+  h1 { font-size: clamp(48px, 12vw, 80px) }
+  h2 { font-size: clamp(31px, 7.8vw, 48px) }
+  h3 { font-size: clamp(24px, 5.6vw, 32px) }
+  h1 + p { max-width: 30em; margin-top: 1.25rem }
+  .start { margin-top: 1.45rem; font-size: 15px; padding: 8px 21px }
+  .pair { align-self: center; width: min(100%, 540px) }
+  .split { aspect-ratio: 1.18 }
+  .seam span { width: 38px; height: 38px; font-size: 23px }
+  .pair figcaption { margin-top: .75rem; width: 92% }
+  .pair figcaption span { font-size: 13px }
+  .grid .copy { padding: 0 }
+  .specimens, .shell { flex-direction: column-reverse }
+  .chamber p { max-width: none }
+  .grid > :is(figure, img, video):not(.pair) { width: min(100%, 560px); align-self: center }
+  .views figcaption { margin-inline: 0 }
+  .lab { display: block }
+  .lab a { display: inline-block; margin-top: .5rem }
+  iframe { margin-top: .5rem; height: 820px }
+  .links { grid-template-columns: 1fr }
+  .links p { margin-block: .75rem 1rem }
+}
+@media (max-width: 580px) {
+  .films { grid-template-columns: 1fr; gap: 42px }
+  .choices { gap: 0 }
+  .choices button { font-size: 13px; padding: 10px }
+  .views figcaption { justify-content: center }
+  .shell figcaption { flex-direction: column }
+  .wide a { margin-inline: -4vw }
+}
+@media (max-width: 400px) {
+  .brand { font-size: 17px; letter-spacing: 0 }
+  nav { gap: 2.6vw; font-size: 13px }
+  .brand img { width: 27px }
+  .choices button { padding: 9px 7px }
+}
+@media (max-width: 365px) {
+  #free iframe { height: 960px }
+}
+@media (prefers-reduced-motion: no-preference) {
+  :root { scroll-behavior: smooth }
+  .views img { transition: opacity .55s }
+  a, button, .start span, summary, .seam span { transition: color .22s, background-color .22s, transform .22s }
+  .arrive { animation: rise .65s ease-out backwards }
+  @keyframes rise { from { opacity: .35; transform: translateY(16px) } }
+}

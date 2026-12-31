@@ -1,0 +1,54 @@
+{
+  "local": {
+    "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 uv run --locked pytest -q experiments/frond --basetemp NEW_TEMP_DIRECTORY",
+    "passed": 93,
+    "seconds": 72.56
+  },
+  "scope": "input topology, matched intervention, native/reference/independent energy and force, all array and metadata corruption, optimized interpreter, display consumers, initial seal rejection",
+  "regression": {
+    "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 uv run --locked pytest -q tests experiments",
+    "passed": 288,
+    "seconds": 427.32,
+    "note": "Full suite collected the initial 18 frond tests; final directory run separately passed all 26 after eight export/seal rejection cases were added."
+  },
+  "local_source_sha256": {
+    "conftest.py": "d458fbad5738c363aca4932183d39b8ed52d8a811494d59b65c1944c2a737fa7",
+    "plot.py": "3a314a3cdd0607d5468503c8ccb4e5f3eb87feb1247b745243cc2e8294d6dcf2",
+    "audit.py": "445c8c74e343cbfa840b6eff8b538eae46d858c26f767220a3238b7915c288aa",
+    "seal.py": "3eac5c8a465887babeea52700f442c870b8b221327cb9f6ade7769f8b79750f5",
+    "__init__.py": "297cb9286efee7487383571c88d7976761f5a2bb2d760f512097ec76c5afcd79",
+    "test_frond.py": "ce0ee0f619549014282a50478b696d434bf4e33d5a6605da435b94d54949679b",
+    "compare.py": "2af865fbf655179516a361758b194f43bf406d729130425e6e7fc9e4f18e5ab8",
+    "report.py": "76a823481ac242482f96d432dc162b38db8a26f709661551f380f0fc56cca7ec",
+    "study.py": "f56d2ce0bbf6811c23fdc7062ed1ef04d93ac3dc51d52babbcbd782f612d5ebb"
+  },
+  "review01": {
+    "original_history_sha256": {
+      "relinked/history.json": "52c74003a44a82702e907383f0174a25c69bee4245237bb7810d84456315c218",
+      "relinked/history.npz": "a00da20981d99a4205a0ea71bdcc0af2bbfefbceffd724877cd0ea67ba65a75f",
+      "narrow-probe/history.json": "a548722b32ae66599f115119d32bec22213c6e9b4bee070b644824655387d6ce",
+      "narrow-probe/history.npz": "e68923ef540cf1ff85e9b45073c71746991c2f2be87ba5d2d5c2197e3a58126a",
+      "spread/history.json": "67cab64ffd029a4558d32b7444d299abde646ee6d3e0e6f1fc6a7e36818c22c3",
+      "spread/history.npz": "4070ceeaed9985bd3612578c6cff4dbaa81b0f49133bcc92b89933967f4d8f70",
+      "halfstep/history.json": "382e79b6ce1f35d475d19d9cdd22e8b55aff5585007e50c365a777c4b0acb165",
+      "halfstep/history.npz": "19345581a5174527d0172833e53a53fa996bba261e10b444206983935682f078",
+      "coarse/history.json": "04d6af424c257338cb82aefe7212dccf4699dd479615404823fc9425cd955445",
+      "coarse/history.npz": "dcb15ffc306f9be0e3fbb736cafbe424eaa184a5ddec445f301e42c11eb39535",
+      "refined/history.json": "495dc0efd83fc0b9e2f6a59ee8da314ce31e66e8e1ad6b1ac00ab7e6e070d31a",
+      "refined/history.npz": "dbbe9cc25a1bb29b23201508587871b5697529cb8aede0d0bec36fab9f0d4ff3",
+      "main/history.json": "d8d1074d1e0188db2027cd9ab47f4a2f5e52f807d6f354fc988377bcc6c914cc",
+      "main/history.npz": "b51135b658371a8d7e5dc4c4ae92dd67126cb80b561add5adf38dc93feeb4109"
+    },
+    "scope": "audited snapshot plotting; planar/3D exit and finite trace validation; actual material-ray selection; median-spacing index filter and centred RMS documentation",
+    "browser": "two skew domains: exact original rim/base endpoint selection, all 41 frame gates; no external requests"
+  },
+  "review02": {
+    "provenance_rejection_cases": 42,
+    "positive_backends": [
+      "numpy-reference",
+      "serial-c11-v1"
+    ],
+    "checks": "versioned model; complete backend metadata; C source digest binding/compiler/flags; preflight branch; complete orthonormal eigenbasis",
+    "first_seal": "negative tests update display config digest and pass display verification before requiring provenance rejection; no compiler reconstruction on audit machine"
+  }
+}

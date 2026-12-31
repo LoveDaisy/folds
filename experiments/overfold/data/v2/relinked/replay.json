@@ -1,0 +1,39 @@
+{
+  "status": "verified",
+  "files": {
+    "config.json": "7301bbb66c6041531a7bb4dc393ef8ef89bda5b7eb2f0efb9706cafde8128092",
+    "history.json": "cf29e57b70aaf4c99df3201282a4bd6c615d27fa3c906c647a4ca79cbe6b0338",
+    "history.npz": "0fb74190b59a2c13858e294fdc4c444d3141b4de4ab2297d7552caa4e5453bbb",
+    "trials.jsonl": "d8e87b0bf7fb1f2fe1af4dac4aa12fb1114c6cb6d30740ffa3621a5b5c5eaea0",
+    "binding.json": "02c0690e31cec88162e527e95bc60026317a5630f6bd6241e2a66763effe154e"
+  },
+  "sources": {
+    "experiments/frond/study.py": "f56d2ce0bbf6811c23fdc7062ed1ef04d93ac3dc51d52babbcbd782f612d5ebb",
+    "src/folds/ruffle_patch_v2.py": "1b678b32f0c88970ce3272cf30089f490f61ddae311a8a029d1bc0758e67605f",
+    "src/folds/ruffle_native_v1.py": "454b8bd8d27b31940b6099751a59168baecb05e7b969a436477d33754dea9aac",
+    "src/folds/ruffle_native_v1.c": "eb246688e49808b85f1c3a3f45e0cf8e557ceba8e5f3b4b96cbc02bff1be2006",
+    "src/folds/ruffle_solver_v1.py": "68690a7c37dae42a446c78f8bbe18affcd166f487908216c86008d0d69d5bb54",
+    "src/folds/ruffle_precondition_v1.py": "d462dfff0d6ccee8ea737ec52117f6d7cc61df2ac8e2cbfadd3ff29317a2ecdf",
+    "src/folds/mesh.py": "8122ab14a0e8c0d39ae61f8c36d4654d1c72a625ac77e88f4b98fc901a9954bd",
+    "src/folds/energy.py": "13a9cf35f03fc35a5a1597f49c15d5c84c76de1a2ac5c0d8eea11416468e9483",
+    "src/folds/contact.py": "a57c89ccbb1578d878ab7aa5c19d993746765978faca6eac0f83809e65b6dbf3",
+    "src/folds/contact_geometry.py": "1897a3f701736914b3b92c6c24b460361210a4844471561ea749f39fba01e9f1",
+    "uv.lock": "c2bb6ee96d0cb7a210062729cfde5a09a90efa4abcc2c1c244688fb0b0b486b7",
+    "experiments/overfold/study.py": "ed88fc6c26267fd9df8a74025f65785f14e6661b31612bc23dd75350b09edefc",
+    "experiments/overfold/solver.py": "b04295f8a07847e98a40253e145f5b246b14f1145b697978b41fe550db6bf7d3",
+    "experiments/overfold/guard.py": "6b7d3e7f1a7bd6420e20222a1c1e312003adf4e769938e51928fa9fc7340fc0f",
+    "experiments/overfold/guard.c": "439a2d17dd770deedeaac1ec91e5c5ba1a8c85f9f6a5874315fe0d4bd75bbc65",
+    "experiments/overfold/policy.py": "808e31409e4dcc09d8d25502d24fbbea5891a94766efb1626a8c313c3980b113"
+  },
+  "verification_sources": {
+    "src/folds/stability.py": "bcb3756f639335c6e6cb116e9633f67924b3a51c379a118f5a95b39442af933d",
+    "src/folds/solver.py": "924a1ab92fd7b48778cd78ad253d4c60a822937c33df324a5471e7f08d7ce836",
+    "src/folds/geometry.py": "79417a418ff07cc260bcc0dfbc18d2fafda371008263a52803cf5973cbab055f",
+    "src/folds/ruffle_check_v1.py": "4e2a49d926b5413538ef541fc0189557ce35b75b0b8937cc2800fd681cd2a8ef",
+    "experiments/ear/collision.py": "9d411fb282c1a8d5bc8bdac3e8e6ed0e427e29b520f3971c8eab891938e444a1",
+    "experiments/overfold/audit.py": "ed90c96667674f9b86a73584c96b3e2ebbc46f0be2624673f434fae10fa4045a",
+    "experiments/overfold/measure.py": "39a465c915d18c99aa723aa686575ac25cd6c4a583b5864ab279e46dfcc68429"
+  },
+  "events": 14240,
+  "scope": "deterministic replay of every objective trial and accepted motion from flat; no physical dynamics claim"
+}

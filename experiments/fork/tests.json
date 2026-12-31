@@ -1,0 +1,70 @@
+{
+  "schema": "fork.tests/1",
+  "environment": {
+    "python": "3.12.11",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "runs": [
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 uv run --locked pytest -q tests experiments/ruffle experiments/fork",
+      "passed": 160,
+      "seconds": 346.34,
+      "scope": "shared model regression plus fork at that stage"
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 uv run --locked pytest -q experiments/fork",
+      "passed": 8,
+      "seconds": 12.3,
+      "scope": "final fork: explicit archived-spec CLI, full small replay, independent area and all-sector spectrum, four resealed corruption rejections including python -O"
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 uv run --locked pytest -q experiments/fork",
+      "passed": 21,
+      "seconds": 28.23,
+      "scope": "Round01: independent interval and energy sign/step corruption; resealed backend/constraint/evaluation/version/exit corruption; raw/spec/historical post-audit seal rejection; changed reproduction report refusal; exact manifest snapshot versus receipt consistency"
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 uv run --locked pytest -q experiments/fork",
+      "passed": 36,
+      "seconds": 23.33,
+      "scope": "Round02: independent resealed exit/negative-trace corruptions; malformed/nonfinite/negative/nondecreasing traces; actual maxiter final-step and zero-step gtol exits; independent planar coefficient/area/options/projection corruptions with no receipt issued"
+    },
+    {
+      "attempt": "06fb5083e0144d6586e8ec8a005f2ba6",
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 uv run --locked pytest -q experiments/fork",
+      "passed": 93,
+      "seconds": 78.09,
+      "scope": "fresh 12x3 production; both independent gates; all four solver record stages; prior three review regressions; gtol/maxiter/maxfun precedence; fixed historical identity; CLI readback; failure/exclusive binding"
+    },
+    {
+      "attempt": "06fb5083e0144d6586e8ec8a005f2ba6",
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 uv run --locked pytest -q tests experiments --ignore=experiments/fork",
+      "passed": 440,
+      "seconds": 555.02,
+      "scope": "all other research/shared tests; disjoint partition with the 93 fork tests"
+    },
+    {
+      "attempt": "c320a4449d3945f2882ec98e845ff04c",
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 uv run --locked pytest -q experiments/fork",
+      "passed": 100,
+      "seconds": 69.82,
+      "scope": "Review01: cache/fallback-aware evaluation/maxfun bounds; moderate two-gate counterexamples; backend/software/history/threshold regressions"
+    },
+    {
+      "attempt": "c320a4449d3945f2882ec98e845ff04c",
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 uv run --locked pytest -q experiments/fork",
+      "passed": 104,
+      "seconds": 160.85,
+      "scope": "final revision including pre-search budget entries, real solver Armijo accepted/failed tails, invalid-direction no-evaluation tail, moderate corruption and all previous regressions"
+    },
+    {
+      "attempt": "a9c2bbf1883b4d8799529fc292e0f692",
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 uv run --locked pytest -q experiments/fork",
+      "passed": 115,
+      "seconds": 84.0,
+      "scope": "Review02: actual locked SciPy exclusive 17/27 paths, 1622 and four solver-stage boundaries, planar production request sequence; all previous regressions"
+    }
+  ],
+  "historical_runs_note": "The first four runs below were recovered from candidate fe6201c, not executed anew in this attempt."
+}

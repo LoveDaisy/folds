@@ -1,0 +1,110 @@
+{
+  "schema": "folds.comparison/1",
+  "rows": [
+    {
+      "beta": 5e-05,
+      "rms": [
+        {
+          "g": 0.03,
+          "reference": 0.05008,
+          "actual": 0.05008076025585203,
+          "delta": 7.6025585202949e-07,
+          "matches_rounding": true
+        },
+        {
+          "g": 0.06,
+          "reference": 0.0754,
+          "actual": 0.07539754429203482,
+          "delta": -2.455707965171028e-06,
+          "matches_rounding": true
+        },
+        {
+          "g": 0.18,
+          "reference": 0.14085,
+          "actual": 0.14084816681800563,
+          "delta": -1.8331819943706584e-06,
+          "matches_rounding": true
+        }
+      ],
+      "final_k": 4,
+      "reference_k": 4,
+      "k_match": true,
+      "software": {
+        "folds": "0.1.0",
+        "python": "3.12.11",
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      }
+    },
+    {
+      "beta": 0.0002,
+      "rms": [
+        {
+          "g": 0.03,
+          "reference": 2e-05,
+          "actual": 2.480390131947327e-05,
+          "delta": 4.803901319473268e-06,
+          "matches_rounding": true
+        },
+        {
+          "g": 0.06,
+          "reference": 0.09267,
+          "actual": 0.09267234275119438,
+          "delta": 2.342751194372994e-06,
+          "matches_rounding": true
+        },
+        {
+          "g": 0.18,
+          "reference": 0.18607,
+          "actual": 0.18606885307147356,
+          "delta": -1.1469285264575912e-06,
+          "matches_rounding": true
+        }
+      ],
+      "final_k": 3,
+      "reference_k": 3,
+      "k_match": true,
+      "software": {
+        "folds": "0.1.0",
+        "python": "3.12.11",
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      }
+    },
+    {
+      "beta": 0.0008,
+      "rms": [
+        {
+          "g": 0.03,
+          "reference": 1e-05,
+          "actual": 1.3793399403429695e-05,
+          "delta": 3.7933994034296943e-06,
+          "matches_rounding": true
+        },
+        {
+          "g": 0.06,
+          "reference": 2e-05,
+          "actual": 2.430882779904114e-05,
+          "delta": 4.308827799041137e-06,
+          "matches_rounding": true
+        },
+        {
+          "g": 0.18,
+          "reference": 0.16078,
+          "actual": 0.1607792963848915,
+          "delta": -7.036151085104692e-07,
+          "matches_rounding": true
+        }
+      ],
+      "final_k": 3,
+      "reference_k": 3,
+      "k_match": true,
+      "software": {
+        "folds": "0.1.0",
+        "python": "3.12.11",
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      }
+    }
+  ]
+}

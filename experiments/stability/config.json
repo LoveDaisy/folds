@@ -1,0 +1,13 @@
+{
+  "schema": "folds.nonplanar-stability/1",
+  "cases": ["map-b200u-s7", "sensitivity-halfstep", "map-b50u-s7", "map-b50u-s19"],
+  "g": 0.18,
+  "eigenpairs": 12,
+  "matrix_steps": [0.00002, 0.00001, 0.000005],
+  "direction_steps": [0.003, 0.0015, 0.00075, 0.000375],
+  "energy_steps": [0.03, 0.01, 0.003, 0.001, 0.0003, 0.0001],
+  "relax": {"ftol": 0.0, "gtol": 2e-12, "maxiter": 12000, "maxfun": 16000, "maxls": 40, "gradient_accept": 1e-10},
+  "polish": {"tolerance": 2e-12, "maxiter": 30, "soft_cutoff": 1e-9},
+  "perturbation_steps": [0.01, 0.003, 0.001, 0.0003, 0.0001],
+  "random_check_seed": 2931
+}

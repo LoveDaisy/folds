@@ -1,0 +1,163 @@
+{
+  "surfaces": [
+    {
+      "case": "map-b200u-s7",
+      "stage": "source",
+      "source": {
+        "path": "experiments/ring/data/v1/runs/map-b200u-s7",
+        "frame_index": 6,
+        "g": 0.18,
+        "beta": 0.0002,
+        "seed": 7,
+        "files": {
+          "history.json": "496a4451794aaa55d0fcdef6240abf622e72b7592b661d641c64de8ebedbf6dc",
+          "history.npz": "42e0a1a0ed509388c43db16ed7efb56eebbb34a0ded2b3e5792ae22e7bed37ae"
+        }
+      },
+      "coordinates": "map-b200u-s7.npz:P_source"
+    },
+    {
+      "case": "map-b200u-s7",
+      "stage": "final",
+      "source": {
+        "path": "experiments/ring/data/v1/runs/map-b200u-s7",
+        "frame_index": 6,
+        "g": 0.18,
+        "beta": 0.0002,
+        "seed": 7,
+        "files": {
+          "history.json": "496a4451794aaa55d0fcdef6240abf622e72b7592b661d641c64de8ebedbf6dc",
+          "history.npz": "42e0a1a0ed509388c43db16ed7efb56eebbb34a0ded2b3e5792ae22e7bed37ae"
+        }
+      },
+      "coordinates": "map-b200u-s7.npz:P_final"
+    },
+    {
+      "case": "sensitivity-halfstep",
+      "stage": "source",
+      "source": {
+        "path": "experiments/ring/data/v1/runs/sensitivity-halfstep",
+        "frame_index": 12,
+        "g": 0.18,
+        "beta": 0.0002,
+        "seed": 7,
+        "files": {
+          "history.json": "e6cc309f062c3af216b649c81d24aecdcc6631f526ac80f2f43a3b49aa9923dc",
+          "history.npz": "4f945f84e51f44cb81b5fe61881033309dc8e15ea1e421d20475179c59b775bd"
+        }
+      },
+      "coordinates": "sensitivity-halfstep.npz:P_source"
+    },
+    {
+      "case": "sensitivity-halfstep",
+      "stage": "final",
+      "source": {
+        "path": "experiments/ring/data/v1/runs/sensitivity-halfstep",
+        "frame_index": 12,
+        "g": 0.18,
+        "beta": 0.0002,
+        "seed": 7,
+        "files": {
+          "history.json": "e6cc309f062c3af216b649c81d24aecdcc6631f526ac80f2f43a3b49aa9923dc",
+          "history.npz": "4f945f84e51f44cb81b5fe61881033309dc8e15ea1e421d20475179c59b775bd"
+        }
+      },
+      "coordinates": "sensitivity-halfstep.npz:P_final"
+    },
+    {
+      "case": "map-b50u-s7",
+      "stage": "source",
+      "source": {
+        "path": "experiments/ring/data/v1/runs/map-b50u-s7",
+        "frame_index": 6,
+        "g": 0.18,
+        "beta": 5e-05,
+        "seed": 7,
+        "files": {
+          "history.json": "ae0239520fed40f27d6ad7020349da5f21e344c3e2350fee5bef718a7044ce45",
+          "history.npz": "96bb5516fb11f22c00e8a7c1d5c130c00f935dedbe60458d1999052cb8e0bbaa"
+        }
+      },
+      "coordinates": "map-b50u-s7.npz:P_source"
+    },
+    {
+      "case": "map-b50u-s7",
+      "stage": "final",
+      "source": {
+        "path": "experiments/ring/data/v1/runs/map-b50u-s7",
+        "frame_index": 6,
+        "g": 0.18,
+        "beta": 5e-05,
+        "seed": 7,
+        "files": {
+          "history.json": "ae0239520fed40f27d6ad7020349da5f21e344c3e2350fee5bef718a7044ce45",
+          "history.npz": "96bb5516fb11f22c00e8a7c1d5c130c00f935dedbe60458d1999052cb8e0bbaa"
+        }
+      },
+      "coordinates": "map-b50u-s7.npz:P_final"
+    },
+    {
+      "case": "map-b50u-s19",
+      "stage": "source",
+      "source": {
+        "path": "experiments/ring/data/v1/runs/map-b50u-s19",
+        "frame_index": 6,
+        "g": 0.18,
+        "beta": 5e-05,
+        "seed": 19,
+        "files": {
+          "history.json": "91ccddcd27cb3d13de768897c2c9284943283847dad9ea4c447475756ad218f5",
+          "history.npz": "9444cd126319efbe7802872921a47f715317784b83293c9c22ada956f825adb0"
+        }
+      },
+      "coordinates": "map-b50u-s19.npz:P_source"
+    },
+    {
+      "case": "map-b50u-s19",
+      "stage": "final",
+      "source": {
+        "path": "experiments/ring/data/v1/runs/map-b50u-s19",
+        "frame_index": 6,
+        "g": 0.18,
+        "beta": 5e-05,
+        "seed": 19,
+        "files": {
+          "history.json": "91ccddcd27cb3d13de768897c2c9284943283847dad9ea4c447475756ad218f5",
+          "history.npz": "9444cd126319efbe7802872921a47f715317784b83293c9c22ada956f825adb0"
+        }
+      },
+      "coordinates": "map-b50u-s19.npz:P_final"
+    }
+  ],
+  "camera": {
+    "elevation": 30,
+    "azimuth": -60
+  },
+  "limits": [
+    [
+      -1.3,
+      1.3
+    ],
+    [
+      -1.3,
+      1.3
+    ],
+    [
+      -0.4,
+      0.4
+    ]
+  ],
+  "color_z": [
+    -0.35,
+    0.35
+  ],
+  "height_scale": 1,
+  "input_sha256": {
+    "map-b200u-s7.npz": "2001b2de9c4b6b67580b8f0d1706f32d8c11f554358f2539f87ec7531a24ff72",
+    "sensitivity-halfstep.npz": "aff0044247c58881894e8543e318b58c48ad070aba735d6478ea55f15236742d",
+    "map-b50u-s7.npz": "4f897accb8a24123d3f9a6877a37c08732fe8485f6be3006c14cedf997a0d8c6",
+    "map-b50u-s19.npz": "6d4dfde42280c6e47835d50fd2f1b81d88f78978a7229278cf1eb9b08b6932a3"
+  },
+  "code_sha256": "a11a9476feea9b1cc14b2e29b9a2cbed69d70669c83176b2eea33b73dd589c1b",
+  "sha256": "e804f01f336924be630e949b1c52ca6b5e47251571e29600bea86fa52f653184"
+}

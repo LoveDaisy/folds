@@ -1,0 +1,209 @@
+{
+  "runs": [
+    {
+      "name": "F05-G10-alt-cross-old-alt",
+      "frames": 1,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 0,
+      "max_directional_gradient_error": 4.85731444333966e-12,
+      "max_independent_energy_error": 4.336808689942018e-18,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F05-G10-alt-legacy-cross-old-alt",
+      "frames": 1,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 0,
+      "max_directional_gradient_error": 2.8355720292935316e-12,
+      "max_independent_energy_error": 0.0,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F05-G10-alt-cross-old-back",
+      "frames": 1,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 0,
+      "max_directional_gradient_error": 6.2130858542011015e-12,
+      "max_independent_energy_error": 8.673617379884035e-19,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F05-G10-alt-cross-new-alt",
+      "frames": 1,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 0,
+      "max_directional_gradient_error": 4.0417409775337324e-12,
+      "max_independent_energy_error": 6.071532165918825e-18,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F05-G10-alt-cross-new-back",
+      "frames": 1,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 0,
+      "max_directional_gradient_error": 5.1497852112963614e-12,
+      "max_independent_energy_error": 8.673617379884035e-19,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F10-G10-alt-cross-old-alt",
+      "frames": 1,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 0,
+      "max_directional_gradient_error": 6.216604473602605e-12,
+      "max_independent_energy_error": 7.806255641895632e-18,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F10-G10-alt-legacy-cross-old-alt",
+      "frames": 1,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 0,
+      "max_directional_gradient_error": 2.7949987867552626e-12,
+      "max_independent_energy_error": 0.0,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F10-G10-alt-cross-old-back",
+      "frames": 1,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 0,
+      "max_directional_gradient_error": 5.212005827810887e-12,
+      "max_independent_energy_error": 8.673617379884035e-19,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F10-G10-alt-cross-new-alt",
+      "frames": 1,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 0,
+      "max_directional_gradient_error": 7.763086151891368e-12,
+      "max_independent_energy_error": 8.673617379884035e-19,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F10-G10-alt-cross-new-back",
+      "frames": 1,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 0,
+      "max_directional_gradient_error": 6.123107795753686e-12,
+      "max_independent_energy_error": 3.469446951953614e-18,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F05-G10-back-cross-old-alt",
+      "frames": 1,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 0,
+      "max_directional_gradient_error": 3.2970600940004042e-12,
+      "max_independent_energy_error": 6.071532165918825e-18,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F05-G10-back-cross-old-back",
+      "frames": 1,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 0,
+      "max_directional_gradient_error": 1.7852180055016493e-12,
+      "max_independent_energy_error": 8.673617379884035e-19,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F05-G10-back-legacy-cross-old-back",
+      "frames": 1,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 0,
+      "max_directional_gradient_error": 1.5047133378997337e-12,
+      "max_independent_energy_error": 0.0,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F05-G10-back-cross-new-back",
+      "frames": 1,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 0,
+      "max_directional_gradient_error": 1.7827303706301949e-12,
+      "max_independent_energy_error": 3.469446951953614e-18,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F05-G10-back-cross-new-alt",
+      "frames": 1,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 0,
+      "max_directional_gradient_error": 2.7061399229117857e-12,
+      "max_independent_energy_error": 3.469446951953614e-18,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F10-G10-back-cross-old-alt",
+      "frames": 1,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 0,
+      "max_directional_gradient_error": 2.7909453141211335e-12,
+      "max_independent_energy_error": 6.071532165918825e-18,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F10-G10-back-cross-old-back",
+      "frames": 1,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 0,
+      "max_directional_gradient_error": 2.9107342374383335e-12,
+      "max_independent_energy_error": 2.6020852139652106e-18,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F10-G10-back-legacy-cross-old-back",
+      "frames": 1,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 0,
+      "max_directional_gradient_error": 3.4847357458275773e-12,
+      "max_independent_energy_error": 0.0,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F10-G10-back-cross-new-back",
+      "frames": 1,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 0,
+      "max_directional_gradient_error": 2.9664138953278948e-12,
+      "max_independent_energy_error": 3.469446951953614e-18,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F10-G10-back-cross-new-alt",
+      "frames": 1,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 0,
+      "max_directional_gradient_error": 4.5806453966598605e-12,
+      "max_independent_energy_error": 3.469446951953614e-18,
+      "geometry_recomputed": true
+    }
+  ],
+  "frames": 20,
+  "failed_frames": 0,
+  "geometry_recomputed": true,
+  "stability": "not_assessed",
+  "path_contact": "not_checked"
+}

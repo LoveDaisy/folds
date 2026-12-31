@@ -1,0 +1,289 @@
+{
+  "runs": [
+    {
+      "name": "F05-G05-alt",
+      "frames": 6,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 3,
+      "max_directional_gradient_error": 5.0215295233177215e-12,
+      "max_independent_energy_error": 2.6020852139652106e-18,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F05-G10-alt",
+      "frames": 6,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 3,
+      "max_directional_gradient_error": 5.453051494799902e-12,
+      "max_independent_energy_error": 6.071532165918825e-18,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F10-G05-alt",
+      "frames": 6,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 3,
+      "max_directional_gradient_error": 5.300737136748168e-12,
+      "max_independent_energy_error": 5.204170427930421e-18,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F10-G10-alt",
+      "frames": 6,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 3,
+      "max_directional_gradient_error": 5.300737136748168e-12,
+      "max_independent_energy_error": 2.6020852139652106e-18,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F05-G05-back",
+      "frames": 6,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 3,
+      "max_directional_gradient_error": 5.308598452010711e-12,
+      "max_independent_energy_error": 1.734723475976807e-18,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F05-G10-back",
+      "frames": 6,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 3,
+      "max_directional_gradient_error": 6.80394671109063e-12,
+      "max_independent_energy_error": 4.336808689942018e-18,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F10-G05-back",
+      "frames": 6,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 3,
+      "max_directional_gradient_error": 5.728019550860376e-12,
+      "max_independent_energy_error": 1.214306433183765e-17,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F10-G10-back",
+      "frames": 6,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 3,
+      "max_directional_gradient_error": 5.993799264948974e-12,
+      "max_independent_energy_error": 3.469446951953614e-18,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F05-G10-alt-halfstep",
+      "frames": 11,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 5,
+      "max_directional_gradient_error": 7.735642935339152e-12,
+      "max_independent_energy_error": 2.168404344971009e-18,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F05-G10-alt-seed43",
+      "frames": 6,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 3,
+      "max_directional_gradient_error": 5.0215295233177215e-12,
+      "max_independent_energy_error": 5.204170427930421e-18,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F05-G10-alt-refined",
+      "frames": 6,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 1,
+      "max_directional_gradient_error": 9.994243337487491e-11,
+      "max_independent_energy_error": 3.469446951953614e-18,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F10-G10-alt-halfstep",
+      "frames": 11,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 6,
+      "max_directional_gradient_error": 7.193226039428589e-12,
+      "max_independent_energy_error": 2.6020852139652106e-18,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F10-G10-alt-seed43",
+      "frames": 6,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 3,
+      "max_directional_gradient_error": 5.300737136748168e-12,
+      "max_independent_energy_error": 5.204170427930421e-18,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F10-G10-alt-refined",
+      "frames": 6,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 1,
+      "max_directional_gradient_error": 8.475056662449494e-11,
+      "max_independent_energy_error": 4.7704895589362195e-18,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F05-G10-back-halfstep",
+      "frames": 11,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 5,
+      "max_directional_gradient_error": 6.7568789127259305e-12,
+      "max_independent_energy_error": 3.469446951953614e-18,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F05-G10-back-seed43",
+      "frames": 6,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 3,
+      "max_directional_gradient_error": 5.5630215511166154e-12,
+      "max_independent_energy_error": 8.673617379884035e-19,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F05-G10-back-refined",
+      "frames": 6,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 1,
+      "max_directional_gradient_error": 1.0864650936178032e-10,
+      "max_independent_energy_error": 4.336808689942018e-18,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F10-G10-back-halfstep",
+      "frames": 11,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 5,
+      "max_directional_gradient_error": 6.264919645776998e-12,
+      "max_independent_energy_error": 1.734723475976807e-18,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F10-G10-back-seed43",
+      "frames": 6,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 3,
+      "max_directional_gradient_error": 6.012649486662341e-12,
+      "max_independent_energy_error": 2.168404344971009e-18,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F10-G10-back-refined",
+      "frames": 6,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 1,
+      "max_directional_gradient_error": 1.1753145702472563e-10,
+      "max_independent_energy_error": 1.214306433183765e-17,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F05-G10-alt-legacy",
+      "frames": 2,
+      "failed_frames": 1,
+      "q_reached": 0.05,
+      "shallow_candidates": 1,
+      "max_directional_gradient_error": 7.730817248604411e-12,
+      "max_independent_energy_error": 0.0,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F10-G10-alt-legacy",
+      "frames": 2,
+      "failed_frames": 1,
+      "q_reached": 0.05,
+      "shallow_candidates": 1,
+      "max_directional_gradient_error": 8.551382405090375e-12,
+      "max_independent_energy_error": 0.0,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F05-G10-back-legacy",
+      "frames": 2,
+      "failed_frames": 1,
+      "q_reached": 0.05,
+      "shallow_candidates": 1,
+      "max_directional_gradient_error": 4.477433367787175e-12,
+      "max_independent_energy_error": 0.0,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F10-G10-back-legacy",
+      "frames": 2,
+      "failed_frames": 1,
+      "q_reached": 0.05,
+      "shallow_candidates": 1,
+      "max_directional_gradient_error": 4.047164027397197e-12,
+      "max_independent_energy_error": 0.0,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F05-G10-alt-legacy-restart",
+      "frames": 1,
+      "failed_frames": 1,
+      "q_reached": 0.05,
+      "shallow_candidates": 0,
+      "max_directional_gradient_error": 1.0209173704515896e-12,
+      "max_independent_energy_error": 0.0,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F10-G10-alt-legacy-restart",
+      "frames": 1,
+      "failed_frames": 1,
+      "q_reached": 0.05,
+      "shallow_candidates": 0,
+      "max_directional_gradient_error": 3.457069365771552e-12,
+      "max_independent_energy_error": 0.0,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F05-G10-back-legacy-restart",
+      "frames": 5,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 2,
+      "max_directional_gradient_error": 1.1068808185737646e-11,
+      "max_independent_energy_error": 0.0,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F10-G10-back-legacy-restart",
+      "frames": 5,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 2,
+      "max_directional_gradient_error": 4.4169392675831504e-12,
+      "max_independent_energy_error": 0.0,
+      "geometry_recomputed": true
+    }
+  ],
+  "frames": 160,
+  "failed_frames": 6,
+  "geometry_recomputed": true,
+  "stability": "not_assessed",
+  "path_contact": "not_checked"
+}

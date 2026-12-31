@@ -1,0 +1,32 @@
+{
+  "schema": "folds.nonplanar-stability/1",
+  "code_sha256": {
+    "uv.lock": "c2bb6ee96d0cb7a210062729cfde5a09a90efa4abcc2c1c244688fb0b0b486b7",
+    "src/folds/energy.py": "13a9cf35f03fc35a5a1597f49c15d5c84c76de1a2ac5c0d8eea11416468e9483",
+    "src/folds/mesh.py": "8122ab14a0e8c0d39ae61f8c36d4654d1c72a625ac77e88f4b98fc901a9954bd",
+    "src/folds/solver.py": "924a1ab92fd7b48778cd78ad253d4c60a822937c33df324a5471e7f08d7ce836",
+    "src/folds/stability.py": "bcb3756f639335c6e6cb116e9633f67924b3a51c379a118f5a95b39442af933d",
+    "src/folds/geometry.py": "79417a418ff07cc260bcc0dfbc18d2fafda371008263a52803cf5973cbab055f",
+    "src/folds/history.py": "0ac450db954a7b9b0128f6bc1f46b48a6d61acb01f477c2a40dccf368f965807",
+    "experiments/stability/config.json": "17bfeafdaf979d93fda5bcdd09a5c3fa4cd427208f58f1d66be7db75a202f9f7",
+    "experiments/stability/diagnostic.py": "3dbba2dc6c64cd0acbafb6e735a7cb5259a2206b5615171a7df4b436c40c339f",
+    "experiments/stability/study.py": "d9b0195bcf6cf63ff1c3c031a65f216f697a07b21d1ccbae00c8fc7c1bfb330c"
+  },
+  "software": {
+    "python": "3.12.11",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "files": {
+    "map-b200u-s7.npz": "2001b2de9c4b6b67580b8f0d1706f32d8c11f554358f2539f87ec7531a24ff72",
+    "map-b50u-s7.json": "0eb9fa7dab3e7975b0c421d135b5805e16f028ce44c7b1c802b00151f644ebc6",
+    "map-b50u-s19.json": "7610d9fbf1057eb8c1ad88818b0742baea5d9a644e269caacb32f28592304b1c",
+    "controls.json": "0b51a3ffd0826681d55cba083fdb4bcec9956464f09b0fef0365716e2eee8230",
+    "sensitivity-halfstep.npz": "aff0044247c58881894e8543e318b58c48ad070aba735d6478ea55f15236742d",
+    "config.json": "94f59c6f6c65cf318e56666c8f72fb580a282ad89783ac2d1106bd90ff4922c4",
+    "map-b200u-s7.json": "61a4230277e41475d99cf4411fc7bc554b0b087b67a1b3334819ad66f44bd04f",
+    "map-b50u-s19.npz": "6d4dfde42280c6e47835d50fd2f1b81d88f78978a7229278cf1eb9b08b6932a3",
+    "sensitivity-halfstep.json": "624ab3ceb9b2d7ee1a0f4d859e9e399dbd2b9f5d14434b1c618f171acfe6321f",
+    "map-b50u-s7.npz": "4f897accb8a24123d3f9a6877a37c08732fe8485f6be3006c14cedf997a0d8c6"
+  }
+}

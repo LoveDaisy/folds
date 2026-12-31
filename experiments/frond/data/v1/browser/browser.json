@@ -1,0 +1,17 @@
+{
+  "schema": "folds.frond.browser/1",
+  "checks": [
+    "36 candidate frames: actual canvas triangle fill count equals original F; displayed selected XYZ exactly matches exported original vertex. 5 rejected frames: no geometry painted.",
+    "Both skew domains: angular endpoints at 100% radius select exact original rim endpoints; 0% selects fixed base",
+    "Real pointer rotation changes pixels and preserves original XYZ",
+    "390px viewport without horizontal overflow",
+    "No runtime exceptions or external requests"
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "source_sha256": {
+    "experiments/frond/viewer.html": "04e3f0813e993305f4a8eb79951a8419797cfe6d323f231bb247fe5e20bd46c2",
+    "experiments/frond/data/v1/display.json": "453a47b9f2408db1e8113ee816b8265bb3ff7c76f02b001b67547d4c03395ce2",
+    "experiments/frond/check-browser.mjs": "e63a608f2989d1fab627ab61aeb47186b7259429c8aaee3803168a09c4d4b4d0"
+  }
+}

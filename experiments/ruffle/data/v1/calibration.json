@@ -1,0 +1,2850 @@
+{
+  "model": "quadratic-patch-natural-v2",
+  "coefficient": 1.0,
+  "cylinders": [
+    {
+      "geometry": "cylinder-square",
+      "n": 8,
+      "diagonal": "forward",
+      "angle_degrees": 0,
+      "measured": 0.12467142412593615,
+      "continuum": 0.125,
+      "relative_error": -0.0026286069925107736
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 8,
+      "diagonal": "forward",
+      "angle_degrees": 15,
+      "measured": 0.12473206109207154,
+      "continuum": 0.125,
+      "relative_error": -0.002143511263427711
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 8,
+      "diagonal": "forward",
+      "angle_degrees": 30,
+      "measured": 0.12480233610190326,
+      "continuum": 0.125,
+      "relative_error": -0.0015813111847738925
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 8,
+      "diagonal": "forward",
+      "angle_degrees": 45,
+      "measured": 0.12483853735361171,
+      "continuum": 0.125,
+      "relative_error": -0.0012917011711063298
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 8,
+      "diagonal": "forward",
+      "angle_degrees": 60,
+      "measured": 0.1248023361019036,
+      "continuum": 0.125,
+      "relative_error": -0.001581311184771228
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 8,
+      "diagonal": "forward",
+      "angle_degrees": 75,
+      "measured": 0.12473206109207147,
+      "continuum": 0.125,
+      "relative_error": -0.002143511263428266
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 8,
+      "diagonal": "forward",
+      "angle_degrees": 90,
+      "measured": 0.124671424125936,
+      "continuum": 0.125,
+      "relative_error": -0.002628606992511995
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 8,
+      "diagonal": "backward",
+      "angle_degrees": 0,
+      "measured": 0.12467142412593618,
+      "continuum": 0.125,
+      "relative_error": -0.0026286069925105515
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 8,
+      "diagonal": "backward",
+      "angle_degrees": 15,
+      "measured": 0.12460070595378298,
+      "continuum": 0.125,
+      "relative_error": -0.0031943523697361975
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 8,
+      "diagonal": "backward",
+      "angle_degrees": 30,
+      "measured": 0.1245103767819066,
+      "continuum": 0.125,
+      "relative_error": -0.003916985744747192
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 8,
+      "diagonal": "backward",
+      "angle_degrees": 45,
+      "measured": 0.1244642025796993,
+      "continuum": 0.125,
+      "relative_error": -0.004286379362405612
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 8,
+      "diagonal": "backward",
+      "angle_degrees": 60,
+      "measured": 0.12451037678190684,
+      "continuum": 0.125,
+      "relative_error": -0.003916985744745305
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 8,
+      "diagonal": "backward",
+      "angle_degrees": 75,
+      "measured": 0.12460070595378295,
+      "continuum": 0.125,
+      "relative_error": -0.0031943523697364196
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 8,
+      "diagonal": "backward",
+      "angle_degrees": 90,
+      "measured": 0.12467142412593589,
+      "continuum": 0.125,
+      "relative_error": -0.002628606992512883
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 8,
+      "diagonal": "alternating",
+      "angle_degrees": 0,
+      "measured": 0.1246550720584925,
+      "continuum": 0.125,
+      "relative_error": -0.0027594235320600458
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 8,
+      "diagonal": "alternating",
+      "angle_degrees": 15,
+      "measured": 0.12462828178854965,
+      "continuum": 0.125,
+      "relative_error": -0.0029737456916028027
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 8,
+      "diagonal": "alternating",
+      "angle_degrees": 30,
+      "measured": 0.12457472815625269,
+      "continuum": 0.125,
+      "relative_error": -0.0034021747499785038
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 8,
+      "diagonal": "alternating",
+      "angle_degrees": 45,
+      "measured": 0.12454796479588708,
+      "continuum": 0.125,
+      "relative_error": -0.0036162816329033953
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 8,
+      "diagonal": "alternating",
+      "angle_degrees": 60,
+      "measured": 0.12457472815625292,
+      "continuum": 0.125,
+      "relative_error": -0.0034021747499766164
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 8,
+      "diagonal": "alternating",
+      "angle_degrees": 75,
+      "measured": 0.12462828178854962,
+      "continuum": 0.125,
+      "relative_error": -0.0029737456916030247
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 8,
+      "diagonal": "alternating",
+      "angle_degrees": 90,
+      "measured": 0.12465507205849234,
+      "continuum": 0.125,
+      "relative_error": -0.002759423532061267
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 16,
+      "diagonal": "forward",
+      "angle_degrees": 0,
+      "measured": 0.12492053451898406,
+      "continuum": 0.125,
+      "relative_error": -0.0006357238481274896
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 16,
+      "diagonal": "forward",
+      "angle_degrees": 15,
+      "measured": 0.1249342563591727,
+      "continuum": 0.125,
+      "relative_error": -0.000525949126618408
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 16,
+      "diagonal": "forward",
+      "angle_degrees": 30,
+      "measured": 0.12495106788690785,
+      "continuum": 0.125,
+      "relative_error": -0.0003914569047371863
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 16,
+      "diagonal": "forward",
+      "angle_degrees": 45,
+      "measured": 0.12496006658409814,
+      "continuum": 0.125,
+      "relative_error": -0.000319467327214884
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 16,
+      "diagonal": "forward",
+      "angle_degrees": 60,
+      "measured": 0.12495106788690746,
+      "continuum": 0.125,
+      "relative_error": -0.00039145690474029493
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 16,
+      "diagonal": "forward",
+      "angle_degrees": 75,
+      "measured": 0.12493425635917252,
+      "continuum": 0.125,
+      "relative_error": -0.0005259491266198513
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 16,
+      "diagonal": "forward",
+      "angle_degrees": 90,
+      "measured": 0.12492053451898395,
+      "continuum": 0.125,
+      "relative_error": -0.0006357238481283778
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 16,
+      "diagonal": "backward",
+      "angle_degrees": 0,
+      "measured": 0.12492053451898437,
+      "continuum": 0.125,
+      "relative_error": -0.0006357238481250471
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 16,
+      "diagonal": "backward",
+      "angle_degrees": 15,
+      "measured": 0.12490306528401002,
+      "continuum": 0.125,
+      "relative_error": -0.0007754777279198599
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 16,
+      "diagonal": "backward",
+      "angle_degrees": 30,
+      "measured": 0.12487876645792018,
+      "continuum": 0.125,
+      "relative_error": -0.0009698683366385907
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 16,
+      "diagonal": "backward",
+      "angle_degrees": 45,
+      "measured": 0.12486602785720477,
+      "continuum": 0.125,
+      "relative_error": -0.0010717771423618405
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 16,
+      "diagonal": "backward",
+      "angle_degrees": 60,
+      "measured": 0.1248787664579198,
+      "continuum": 0.125,
+      "relative_error": -0.0009698683366415883
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 16,
+      "diagonal": "backward",
+      "angle_degrees": 75,
+      "measured": 0.1249030652840099,
+      "continuum": 0.125,
+      "relative_error": -0.0007754777279207481
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 16,
+      "diagonal": "backward",
+      "angle_degrees": 90,
+      "measured": 0.12492053451898387,
+      "continuum": 0.125,
+      "relative_error": -0.0006357238481290439
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 16,
+      "diagonal": "alternating",
+      "angle_degrees": 0,
+      "measured": 0.12491617620448808,
+      "continuum": 0.125,
+      "relative_error": -0.0006705903640953359
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 16,
+      "diagonal": "alternating",
+      "angle_degrees": 15,
+      "measured": 0.12490899563078094,
+      "continuum": 0.125,
+      "relative_error": -0.0007280349537525099
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 16,
+      "diagonal": "alternating",
+      "angle_degrees": 30,
+      "measured": 0.12489463604292132,
+      "continuum": 0.125,
+      "relative_error": -0.0008429116566294192
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 16,
+      "diagonal": "alternating",
+      "angle_degrees": 45,
+      "measured": 0.12488745702881618,
+      "continuum": 0.125,
+      "relative_error": -0.0009003437694705685
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 16,
+      "diagonal": "alternating",
+      "angle_degrees": 60,
+      "measured": 0.12489463604292085,
+      "continuum": 0.125,
+      "relative_error": -0.000842911656633194
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 16,
+      "diagonal": "alternating",
+      "angle_degrees": 75,
+      "measured": 0.12490899563078087,
+      "continuum": 0.125,
+      "relative_error": -0.000728034953753065
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 16,
+      "diagonal": "alternating",
+      "angle_degrees": 90,
+      "measured": 0.12491617620448792,
+      "continuum": 0.125,
+      "relative_error": -0.0006705903640966682
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 32,
+      "diagonal": "forward",
+      "angle_degrees": 0,
+      "measured": 0.12498047842510057,
+      "continuum": 0.125,
+      "relative_error": -0.00015617259919542548
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 32,
+      "diagonal": "forward",
+      "angle_degrees": 15,
+      "measured": 0.12498372351393681,
+      "continuum": 0.125,
+      "relative_error": -0.0001302118885054826
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 32,
+      "diagonal": "forward",
+      "angle_degrees": 30,
+      "measured": 0.12498782792140285,
+      "continuum": 0.125,
+      "relative_error": -9.737662877717934e-05
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 32,
+      "diagonal": "forward",
+      "angle_degrees": 45,
+      "measured": 0.12499006927003276,
+      "continuum": 0.125,
+      "relative_error": -7.944583973795716e-05
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 32,
+      "diagonal": "forward",
+      "angle_degrees": 60,
+      "measured": 0.1249878279214013,
+      "continuum": 0.125,
+      "relative_error": -9.737662878961384e-05
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 32,
+      "diagonal": "forward",
+      "angle_degrees": 75,
+      "measured": 0.12498372351393613,
+      "continuum": 0.125,
+      "relative_error": -0.0001302118885109227
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 32,
+      "diagonal": "forward",
+      "angle_degrees": 90,
+      "measured": 0.12498047842509906,
+      "continuum": 0.125,
+      "relative_error": -0.0001561725992075269
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 32,
+      "diagonal": "backward",
+      "angle_degrees": 0,
+      "measured": 0.12498047842510009,
+      "continuum": 0.125,
+      "relative_error": -0.00015617259919931126
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 32,
+      "diagonal": "backward",
+      "angle_degrees": 15,
+      "measured": 0.12497615085680464,
+      "continuum": 0.125,
+      "relative_error": -0.0001907931455629175
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 32,
+      "diagonal": "backward",
+      "angle_degrees": 30,
+      "measured": 0.12496988198602839,
+      "continuum": 0.125,
+      "relative_error": -0.00024094411177288944
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 32,
+      "diagonal": "backward",
+      "angle_degrees": 45,
+      "measured": 0.12496655865354273,
+      "continuum": 0.125,
+      "relative_error": -0.0002675307716581976
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 32,
+      "diagonal": "backward",
+      "angle_degrees": 60,
+      "measured": 0.12496988198602718,
+      "continuum": 0.125,
+      "relative_error": -0.00024094411178254838
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 32,
+      "diagonal": "backward",
+      "angle_degrees": 75,
+      "measured": 0.1249761508568044,
+      "continuum": 0.125,
+      "relative_error": -0.00019079314556480487
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 32,
+      "diagonal": "backward",
+      "angle_degrees": 90,
+      "measured": 0.12498047842509957,
+      "continuum": 0.125,
+      "relative_error": -0.00015617259920341908
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 32,
+      "diagonal": "alternating",
+      "angle_degrees": 0,
+      "measured": 0.12497935350060212,
+      "continuum": 0.125,
+      "relative_error": -0.00016517199518306658
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 32,
+      "diagonal": "alternating",
+      "angle_degrees": 15,
+      "measured": 0.1249775042601109,
+      "continuum": 0.125,
+      "relative_error": -0.00017996591911284554
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 32,
+      "diagonal": "alternating",
+      "angle_degrees": 30,
+      "measured": 0.12497380587391245,
+      "continuum": 0.125,
+      "relative_error": -0.00020955300870040272
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 32,
+      "diagonal": "alternating",
+      "angle_degrees": 45,
+      "measured": 0.12497195672820362,
+      "continuum": 0.125,
+      "relative_error": -0.00022434617437105953
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 32,
+      "diagonal": "alternating",
+      "angle_degrees": 60,
+      "measured": 0.12497380587391126,
+      "continuum": 0.125,
+      "relative_error": -0.00020955300870995064
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 32,
+      "diagonal": "alternating",
+      "angle_degrees": 75,
+      "measured": 0.12497750426011062,
+      "continuum": 0.125,
+      "relative_error": -0.000179965919115066
+    },
+    {
+      "geometry": "cylinder-square",
+      "n": 32,
+      "diagonal": "alternating",
+      "angle_degrees": 90,
+      "measured": 0.12497935350060184,
+      "continuum": 0.125,
+      "relative_error": -0.00016517199518528702
+    },
+    {
+      "geometry": "cylinder-graded-annulus",
+      "n": 48,
+      "m": 12,
+      "angle_degrees": 0,
+      "measured": 0.32848347548984347,
+      "continuum": 0.32892600439453,
+      "relative_error": -0.0013453752478498338,
+      "stencil": {
+        "max_stencil_condition": 202.24901565256403,
+        "max_rings": 2
+      }
+    },
+    {
+      "geometry": "cylinder-graded-annulus",
+      "n": 48,
+      "m": 12,
+      "angle_degrees": 22.5,
+      "measured": 0.3284834754898422,
+      "continuum": 0.32892600439453,
+      "relative_error": -0.0013453752478537195,
+      "stencil": {
+        "max_stencil_condition": 202.24901565256403,
+        "max_rings": 2
+      }
+    },
+    {
+      "geometry": "cylinder-graded-annulus",
+      "n": 48,
+      "m": 12,
+      "angle_degrees": 45,
+      "measured": 0.32848347548984236,
+      "continuum": 0.32892600439453,
+      "relative_error": -0.0013453752478531644,
+      "stencil": {
+        "max_stencil_condition": 202.24901565256403,
+        "max_rings": 2
+      }
+    },
+    {
+      "geometry": "cylinder-graded-annulus",
+      "n": 48,
+      "m": 12,
+      "angle_degrees": 67.5,
+      "measured": 0.3284834754898418,
+      "continuum": 0.32892600439453,
+      "relative_error": -0.0013453752478549408,
+      "stencil": {
+        "max_stencil_condition": 202.24901565256403,
+        "max_rings": 2
+      }
+    },
+    {
+      "geometry": "cylinder-graded-annulus",
+      "n": 48,
+      "m": 12,
+      "angle_degrees": 90,
+      "measured": 0.32848347548984264,
+      "continuum": 0.32892600439453,
+      "relative_error": -0.0013453752478523873,
+      "stencil": {
+        "max_stencil_condition": 202.24901565256403,
+        "max_rings": 2
+      }
+    },
+    {
+      "geometry": "cylinder-graded-annulus",
+      "n": 96,
+      "m": 20,
+      "angle_degrees": 0,
+      "measured": 0.32951535391694187,
+      "continuum": 0.32963177131992105,
+      "relative_error": -0.00035317409639556985,
+      "stencil": {
+        "max_stencil_condition": 347.9020456755521,
+        "max_rings": 2
+      }
+    },
+    {
+      "geometry": "cylinder-graded-annulus",
+      "n": 96,
+      "m": 20,
+      "angle_degrees": 22.5,
+      "measured": 0.3295153539169436,
+      "continuum": 0.32963177131992105,
+      "relative_error": -0.0003531740963903518,
+      "stencil": {
+        "max_stencil_condition": 347.9020456755521,
+        "max_rings": 2
+      }
+    },
+    {
+      "geometry": "cylinder-graded-annulus",
+      "n": 96,
+      "m": 20,
+      "angle_degrees": 45,
+      "measured": 0.32951535391694053,
+      "continuum": 0.32963177131992105,
+      "relative_error": -0.00035317409639956665,
+      "stencil": {
+        "max_stencil_condition": 347.9020456755521,
+        "max_rings": 2
+      }
+    },
+    {
+      "geometry": "cylinder-graded-annulus",
+      "n": 96,
+      "m": 20,
+      "angle_degrees": 67.5,
+      "measured": 0.3295153539169417,
+      "continuum": 0.32963177131992105,
+      "relative_error": -0.00035317409639612496,
+      "stencil": {
+        "max_stencil_condition": 347.9020456755521,
+        "max_rings": 2
+      }
+    },
+    {
+      "geometry": "cylinder-graded-annulus",
+      "n": 96,
+      "m": 20,
+      "angle_degrees": 90,
+      "measured": 0.32951535391694137,
+      "continuum": 0.32963177131992105,
+      "relative_error": -0.00035317409639712416,
+      "stencil": {
+        "max_stencil_condition": 347.9020456755521,
+        "max_rings": 2
+      }
+    },
+    {
+      "geometry": "cylinder-graded-annulus",
+      "n": 144,
+      "m": 32,
+      "angle_degrees": 0,
+      "measured": 0.3297140612515576,
+      "continuum": 0.3297625684819402,
+      "relative_error": -0.00014709744227758836,
+      "stencil": {
+        "max_stencil_condition": 650.7389102420443,
+        "max_rings": 2
+      }
+    },
+    {
+      "geometry": "cylinder-graded-annulus",
+      "n": 144,
+      "m": 32,
+      "angle_degrees": 22.5,
+      "measured": 0.3297140612515597,
+      "continuum": 0.3297625684819402,
+      "relative_error": -0.00014709744227114907,
+      "stencil": {
+        "max_stencil_condition": 650.7389102420443,
+        "max_rings": 2
+      }
+    },
+    {
+      "geometry": "cylinder-graded-annulus",
+      "n": 144,
+      "m": 32,
+      "angle_degrees": 45,
+      "measured": 0.3297140612515539,
+      "continuum": 0.3297625684819402,
+      "relative_error": -0.00014709744228880162,
+      "stencil": {
+        "max_stencil_condition": 650.7389102420443,
+        "max_rings": 2
+      }
+    },
+    {
+      "geometry": "cylinder-graded-annulus",
+      "n": 144,
+      "m": 32,
+      "angle_degrees": 67.5,
+      "measured": 0.32971406125156,
+      "continuum": 0.3297625684819402,
+      "relative_error": -0.00014709744227037191,
+      "stencil": {
+        "max_stencil_condition": 650.7389102420443,
+        "max_rings": 2
+      }
+    },
+    {
+      "geometry": "cylinder-graded-annulus",
+      "n": 144,
+      "m": 32,
+      "angle_degrees": 90,
+      "measured": 0.3297140612515559,
+      "continuum": 0.3297625684819402,
+      "relative_error": -0.0001470974422828064,
+      "stencil": {
+        "max_stencil_condition": 650.7389102420443,
+        "max_rings": 2
+      }
+    },
+    {
+      "geometry": "cylinder-graded-annulus",
+      "n": 192,
+      "m": 40,
+      "angle_degrees": 0,
+      "measured": 0.3297801049970085,
+      "continuum": 0.3298083548435035,
+      "relative_error": -8.565533916937706e-05,
+      "stencil": {
+        "max_stencil_condition": 753.5259065389058,
+        "max_rings": 2
+      }
+    },
+    {
+      "geometry": "cylinder-graded-annulus",
+      "n": 192,
+      "m": 40,
+      "angle_degrees": 22.5,
+      "measured": 0.32978010499701216,
+      "continuum": 0.3298083548435035,
+      "relative_error": -8.565533915827483e-05,
+      "stencil": {
+        "max_stencil_condition": 753.5259065389058,
+        "max_rings": 2
+      }
+    },
+    {
+      "geometry": "cylinder-graded-annulus",
+      "n": 192,
+      "m": 40,
+      "angle_degrees": 45,
+      "measured": 0.329780104997006,
+      "continuum": 0.3298083548435035,
+      "relative_error": -8.565533917692658e-05,
+      "stencil": {
+        "max_stencil_condition": 753.5259065389058,
+        "max_rings": 2
+      }
+    },
+    {
+      "geometry": "cylinder-graded-annulus",
+      "n": 192,
+      "m": 40,
+      "angle_degrees": 67.5,
+      "measured": 0.3297801049970061,
+      "continuum": 0.3298083548435035,
+      "relative_error": -8.565533917659351e-05,
+      "stencil": {
+        "max_stencil_condition": 753.5259065389058,
+        "max_rings": 2
+      }
+    },
+    {
+      "geometry": "cylinder-graded-annulus",
+      "n": 192,
+      "m": 40,
+      "angle_degrees": 90,
+      "measured": 0.3297801049970072,
+      "continuum": 0.3298083548435035,
+      "relative_error": -8.565533917326285e-05,
+      "stencil": {
+        "max_stencil_condition": 753.5259065389058,
+        "max_rings": 2
+      }
+    }
+  ],
+  "short_radius_cylinders": [
+    {
+      "n": 4,
+      "diagonal": "forward",
+      "radius": 0.025,
+      "material_step": 0.025,
+      "step_over_radius": 1.0,
+      "angle_degrees": 0,
+      "measured": 4.222487825750044,
+      "continuum": 8.0,
+      "relative_error": -0.47218902178124444
+    },
+    {
+      "n": 4,
+      "diagonal": "forward",
+      "radius": 0.025,
+      "material_step": 0.025,
+      "step_over_radius": 1.0,
+      "angle_degrees": 30,
+      "measured": 5.3252344535093625,
+      "continuum": 8.0,
+      "relative_error": -0.3343456933113297
+    },
+    {
+      "n": 4,
+      "diagonal": "forward",
+      "radius": 0.025,
+      "material_step": 0.025,
+      "step_over_radius": 1.0,
+      "angle_degrees": 45,
+      "measured": 5.696941157375015,
+      "continuum": 8.0,
+      "relative_error": -0.2878823553281231
+    },
+    {
+      "n": 4,
+      "diagonal": "forward",
+      "radius": 0.025,
+      "material_step": 0.025,
+      "step_over_radius": 1.0,
+      "angle_degrees": 60,
+      "measured": 5.325234453509359,
+      "continuum": 8.0,
+      "relative_error": -0.3343456933113301
+    },
+    {
+      "n": 4,
+      "diagonal": "forward",
+      "radius": 0.025,
+      "material_step": 0.025,
+      "step_over_radius": 1.0,
+      "angle_degrees": 90,
+      "measured": 4.222487825750043,
+      "continuum": 8.0,
+      "relative_error": -0.47218902178124467
+    },
+    {
+      "n": 4,
+      "diagonal": "forward",
+      "radius": 0.05,
+      "material_step": 0.025,
+      "step_over_radius": 0.5,
+      "angle_degrees": 0,
+      "measured": 1.6819389470859731,
+      "continuum": 2.0,
+      "relative_error": -0.15903052645701343
+    },
+    {
+      "n": 4,
+      "diagonal": "forward",
+      "radius": 0.05,
+      "material_step": 0.025,
+      "step_over_radius": 0.5,
+      "angle_degrees": 30,
+      "measured": 1.8043629840225277,
+      "continuum": 2.0,
+      "relative_error": -0.09781850798873615
+    },
+    {
+      "n": 4,
+      "diagonal": "forward",
+      "radius": 0.05,
+      "material_step": 0.025,
+      "step_over_radius": 0.5,
+      "angle_degrees": 45,
+      "measured": 1.8374781395929713,
+      "continuum": 2.0,
+      "relative_error": -0.08126093020351433
+    },
+    {
+      "n": 4,
+      "diagonal": "forward",
+      "radius": 0.05,
+      "material_step": 0.025,
+      "step_over_radius": 0.5,
+      "angle_degrees": 60,
+      "measured": 1.8043629840225262,
+      "continuum": 2.0,
+      "relative_error": -0.09781850798873692
+    },
+    {
+      "n": 4,
+      "diagonal": "forward",
+      "radius": 0.05,
+      "material_step": 0.025,
+      "step_over_radius": 0.5,
+      "angle_degrees": 90,
+      "measured": 1.6819389470859722,
+      "continuum": 2.0,
+      "relative_error": -0.15903052645701388
+    },
+    {
+      "n": 4,
+      "diagonal": "forward",
+      "radius": 0.1,
+      "material_step": 0.025,
+      "step_over_radius": 0.25,
+      "angle_degrees": 0,
+      "measured": 0.4782397063545399,
+      "continuum": 0.5,
+      "relative_error": -0.04352058729092023
+    },
+    {
+      "n": 4,
+      "diagonal": "forward",
+      "radius": 0.1,
+      "material_step": 0.025,
+      "step_over_radius": 0.25,
+      "angle_degrees": 30,
+      "measured": 0.48724657156639256,
+      "continuum": 0.5,
+      "relative_error": -0.025506856867214878
+    },
+    {
+      "n": 4,
+      "diagonal": "forward",
+      "radius": 0.1,
+      "material_step": 0.025,
+      "step_over_radius": 0.25,
+      "angle_degrees": 45,
+      "measured": 0.48951842863586104,
+      "continuum": 0.5,
+      "relative_error": -0.020963142728277928
+    },
+    {
+      "n": 4,
+      "diagonal": "forward",
+      "radius": 0.1,
+      "material_step": 0.025,
+      "step_over_radius": 0.25,
+      "angle_degrees": 60,
+      "measured": 0.4872465715663923,
+      "continuum": 0.5,
+      "relative_error": -0.025506856867215433
+    },
+    {
+      "n": 4,
+      "diagonal": "forward",
+      "radius": 0.1,
+      "material_step": 0.025,
+      "step_over_radius": 0.25,
+      "angle_degrees": 90,
+      "measured": 0.47823970635453983,
+      "continuum": 0.5,
+      "relative_error": -0.04352058729092034
+    },
+    {
+      "n": 4,
+      "diagonal": "backward",
+      "radius": 0.025,
+      "material_step": 0.025,
+      "step_over_radius": 1.0,
+      "angle_degrees": 0,
+      "measured": 4.2224878257500436,
+      "continuum": 8.0,
+      "relative_error": -0.47218902178124456
+    },
+    {
+      "n": 4,
+      "diagonal": "backward",
+      "radius": 0.025,
+      "material_step": 0.025,
+      "step_over_radius": 1.0,
+      "angle_degrees": 30,
+      "measured": 3.5796061299426967,
+      "continuum": 8.0,
+      "relative_error": -0.5525492337571629
+    },
+    {
+      "n": 4,
+      "diagonal": "backward",
+      "radius": 0.025,
+      "material_step": 0.025,
+      "step_over_radius": 1.0,
+      "angle_degrees": 45,
+      "measured": 3.4771362848621696,
+      "continuum": 8.0,
+      "relative_error": -0.5653579643922289
+    },
+    {
+      "n": 4,
+      "diagonal": "backward",
+      "radius": 0.025,
+      "material_step": 0.025,
+      "step_over_radius": 1.0,
+      "angle_degrees": 60,
+      "measured": 3.579606129942696,
+      "continuum": 8.0,
+      "relative_error": -0.552549233757163
+    },
+    {
+      "n": 4,
+      "diagonal": "backward",
+      "radius": 0.025,
+      "material_step": 0.025,
+      "step_over_radius": 1.0,
+      "angle_degrees": 90,
+      "measured": 4.2224878257500436,
+      "continuum": 8.0,
+      "relative_error": -0.47218902178124456
+    },
+    {
+      "n": 4,
+      "diagonal": "backward",
+      "radius": 0.05,
+      "material_step": 0.025,
+      "step_over_radius": 0.5,
+      "angle_degrees": 0,
+      "measured": 1.6819389470859727,
+      "continuum": 2.0,
+      "relative_error": -0.15903052645701365
+    },
+    {
+      "n": 4,
+      "diagonal": "backward",
+      "radius": 0.05,
+      "material_step": 0.025,
+      "step_over_radius": 0.5,
+      "angle_degrees": 30,
+      "measured": 1.5745920910267368,
+      "continuum": 2.0,
+      "relative_error": -0.2127039544866316
+    },
+    {
+      "n": 4,
+      "diagonal": "backward",
+      "radius": 0.05,
+      "material_step": 0.025,
+      "step_over_radius": 0.5,
+      "angle_degrees": 45,
+      "measured": 1.5498550869537386,
+      "continuum": 2.0,
+      "relative_error": -0.22507245652313068
+    },
+    {
+      "n": 4,
+      "diagonal": "backward",
+      "radius": 0.05,
+      "material_step": 0.025,
+      "step_over_radius": 0.5,
+      "angle_degrees": 60,
+      "measured": 1.5745920910267366,
+      "continuum": 2.0,
+      "relative_error": -0.2127039544866317
+    },
+    {
+      "n": 4,
+      "diagonal": "backward",
+      "radius": 0.05,
+      "material_step": 0.025,
+      "step_over_radius": 0.5,
+      "angle_degrees": 90,
+      "measured": 1.6819389470859725,
+      "continuum": 2.0,
+      "relative_error": -0.15903052645701377
+    },
+    {
+      "n": 4,
+      "diagonal": "backward",
+      "radius": 0.1,
+      "material_step": 0.025,
+      "step_over_radius": 0.25,
+      "angle_degrees": 0,
+      "measured": 0.47823970635453983,
+      "continuum": 0.5,
+      "relative_error": -0.04352058729092034
+    },
+    {
+      "n": 4,
+      "diagonal": "backward",
+      "radius": 0.1,
+      "material_step": 0.025,
+      "step_over_radius": 0.25,
+      "angle_degrees": 30,
+      "measured": 0.46958657568206746,
+      "continuum": 0.5,
+      "relative_error": -0.06082684863586507
+    },
+    {
+      "n": 4,
+      "diagonal": "backward",
+      "radius": 0.1,
+      "material_step": 0.025,
+      "step_over_radius": 0.25,
+      "angle_degrees": 45,
+      "measured": 0.46749439894117517,
+      "continuum": 0.5,
+      "relative_error": -0.06501120211764966
+    },
+    {
+      "n": 4,
+      "diagonal": "backward",
+      "radius": 0.1,
+      "material_step": 0.025,
+      "step_over_radius": 0.25,
+      "angle_degrees": 60,
+      "measured": 0.4695865756820676,
+      "continuum": 0.5,
+      "relative_error": -0.06082684863586485
+    },
+    {
+      "n": 4,
+      "diagonal": "backward",
+      "radius": 0.1,
+      "material_step": 0.025,
+      "step_over_radius": 0.25,
+      "angle_degrees": 90,
+      "measured": 0.4782397063545401,
+      "continuum": 0.5,
+      "relative_error": -0.04352058729091979
+    },
+    {
+      "n": 4,
+      "diagonal": "alternating",
+      "radius": 0.025,
+      "material_step": 0.025,
+      "step_over_radius": 1.0,
+      "angle_degrees": 0,
+      "measured": 4.089726830402923,
+      "continuum": 8.0,
+      "relative_error": -0.4887841461996346
+    },
+    {
+      "n": 4,
+      "diagonal": "alternating",
+      "radius": 0.025,
+      "material_step": 0.025,
+      "step_over_radius": 1.0,
+      "angle_degrees": 30,
+      "measured": 3.8335721813490986,
+      "continuum": 8.0,
+      "relative_error": -0.5208034773313627
+    },
+    {
+      "n": 4,
+      "diagonal": "alternating",
+      "radius": 0.025,
+      "material_step": 0.025,
+      "step_over_radius": 1.0,
+      "angle_degrees": 45,
+      "measured": 3.7584920872784213,
+      "continuum": 8.0,
+      "relative_error": -0.5301884890901973
+    },
+    {
+      "n": 4,
+      "diagonal": "alternating",
+      "radius": 0.025,
+      "material_step": 0.025,
+      "step_over_radius": 1.0,
+      "angle_degrees": 60,
+      "measured": 3.8335721813490973,
+      "continuum": 8.0,
+      "relative_error": -0.5208034773313628
+    },
+    {
+      "n": 4,
+      "diagonal": "alternating",
+      "radius": 0.025,
+      "material_step": 0.025,
+      "step_over_radius": 1.0,
+      "angle_degrees": 90,
+      "measured": 4.089726830402923,
+      "continuum": 8.0,
+      "relative_error": -0.4887841461996346
+    },
+    {
+      "n": 4,
+      "diagonal": "alternating",
+      "radius": 0.05,
+      "material_step": 0.025,
+      "step_over_radius": 0.5,
+      "angle_degrees": 0,
+      "measured": 1.6689397522088911,
+      "continuum": 2.0,
+      "relative_error": -0.16553012389555444
+    },
+    {
+      "n": 4,
+      "diagonal": "alternating",
+      "radius": 0.05,
+      "material_step": 0.025,
+      "step_over_radius": 0.5,
+      "angle_degrees": 30,
+      "measured": 1.6215078237481508,
+      "continuum": 2.0,
+      "relative_error": -0.18924608812592458
+    },
+    {
+      "n": 4,
+      "diagonal": "alternating",
+      "radius": 0.05,
+      "material_step": 0.025,
+      "step_over_radius": 0.5,
+      "angle_degrees": 45,
+      "measured": 1.6064400749948329,
+      "continuum": 2.0,
+      "relative_error": -0.19677996250258356
+    },
+    {
+      "n": 4,
+      "diagonal": "alternating",
+      "radius": 0.05,
+      "material_step": 0.025,
+      "step_over_radius": 0.5,
+      "angle_degrees": 60,
+      "measured": 1.6215078237481502,
+      "continuum": 2.0,
+      "relative_error": -0.18924608812592492
+    },
+    {
+      "n": 4,
+      "diagonal": "alternating",
+      "radius": 0.05,
+      "material_step": 0.025,
+      "step_over_radius": 0.5,
+      "angle_degrees": 90,
+      "measured": 1.6689397522088911,
+      "continuum": 2.0,
+      "relative_error": -0.16553012389555444
+    },
+    {
+      "n": 4,
+      "diagonal": "alternating",
+      "radius": 0.1,
+      "material_step": 0.025,
+      "step_over_radius": 0.25,
+      "angle_degrees": 0,
+      "measured": 0.4773402720815859,
+      "continuum": 0.5,
+      "relative_error": -0.04531945583682817
+    },
+    {
+      "n": 4,
+      "diagonal": "alternating",
+      "radius": 0.1,
+      "material_step": 0.025,
+      "step_over_radius": 0.25,
+      "angle_degrees": 30,
+      "measured": 0.47341104675516005,
+      "continuum": 0.5,
+      "relative_error": -0.053177906489679905
+    },
+    {
+      "n": 4,
+      "diagonal": "alternating",
+      "radius": 0.1,
+      "material_step": 0.025,
+      "step_over_radius": 0.25,
+      "angle_degrees": 45,
+      "measured": 0.4721206392974448,
+      "continuum": 0.5,
+      "relative_error": -0.0557587214051104
+    },
+    {
+      "n": 4,
+      "diagonal": "alternating",
+      "radius": 0.1,
+      "material_step": 0.025,
+      "step_over_radius": 0.25,
+      "angle_degrees": 60,
+      "measured": 0.4734110467551601,
+      "continuum": 0.5,
+      "relative_error": -0.053177906489679794
+    },
+    {
+      "n": 4,
+      "diagonal": "alternating",
+      "radius": 0.1,
+      "material_step": 0.025,
+      "step_over_radius": 0.25,
+      "angle_degrees": 90,
+      "measured": 0.477340272081586,
+      "continuum": 0.5,
+      "relative_error": -0.04531945583682795
+    },
+    {
+      "n": 8,
+      "diagonal": "forward",
+      "radius": 0.025,
+      "material_step": 0.0125,
+      "step_over_radius": 0.5,
+      "angle_degrees": 0,
+      "measured": 6.787733774562373,
+      "continuum": 8.0,
+      "relative_error": -0.1515332781797034
+    },
+    {
+      "n": 8,
+      "diagonal": "forward",
+      "radius": 0.025,
+      "material_step": 0.0125,
+      "step_over_radius": 0.5,
+      "angle_degrees": 30,
+      "measured": 7.231526665691729,
+      "continuum": 8.0,
+      "relative_error": -0.09605916678853388
+    },
+    {
+      "n": 8,
+      "diagonal": "forward",
+      "radius": 0.025,
+      "material_step": 0.0125,
+      "step_over_radius": 0.5,
+      "angle_degrees": 45,
+      "measured": 7.364265273182499,
+      "continuum": 8.0,
+      "relative_error": -0.07946684085218758
+    },
+    {
+      "n": 8,
+      "diagonal": "forward",
+      "radius": 0.025,
+      "material_step": 0.0125,
+      "step_over_radius": 0.5,
+      "angle_degrees": 60,
+      "measured": 7.231526665691728,
+      "continuum": 8.0,
+      "relative_error": -0.09605916678853399
+    },
+    {
+      "n": 8,
+      "diagonal": "forward",
+      "radius": 0.025,
+      "material_step": 0.0125,
+      "step_over_radius": 0.5,
+      "angle_degrees": 90,
+      "measured": 6.787733774562372,
+      "continuum": 8.0,
+      "relative_error": -0.15153327817970352
+    },
+    {
+      "n": 8,
+      "diagonal": "forward",
+      "radius": 0.05,
+      "material_step": 0.0125,
+      "step_over_radius": 0.25,
+      "angle_degrees": 0,
+      "measured": 1.9180305967406834,
+      "continuum": 2.0,
+      "relative_error": -0.04098470162965828
+    },
+    {
+      "n": 8,
+      "diagonal": "forward",
+      "radius": 0.05,
+      "material_step": 0.0125,
+      "step_over_radius": 0.25,
+      "angle_degrees": 30,
+      "measured": 1.9500286846185246,
+      "continuum": 2.0,
+      "relative_error": -0.024985657690737684
+    },
+    {
+      "n": 8,
+      "diagonal": "forward",
+      "radius": 0.05,
+      "material_step": 0.0125,
+      "step_over_radius": 0.25,
+      "angle_degrees": 45,
+      "measured": 1.9590542362511663,
+      "continuum": 2.0,
+      "relative_error": -0.02047288187441687
+    },
+    {
+      "n": 8,
+      "diagonal": "forward",
+      "radius": 0.05,
+      "material_step": 0.0125,
+      "step_over_radius": 0.25,
+      "angle_degrees": 60,
+      "measured": 1.9500286846185242,
+      "continuum": 2.0,
+      "relative_error": -0.024985657690737906
+    },
+    {
+      "n": 8,
+      "diagonal": "forward",
+      "radius": 0.05,
+      "material_step": 0.0125,
+      "step_over_radius": 0.25,
+      "angle_degrees": 90,
+      "measured": 1.9180305967406825,
+      "continuum": 2.0,
+      "relative_error": -0.040984701629658726
+    },
+    {
+      "n": 8,
+      "diagonal": "forward",
+      "radius": 0.1,
+      "material_step": 0.0125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 0,
+      "measured": 0.49477017845923954,
+      "continuum": 0.5,
+      "relative_error": -0.01045964308152092
+    },
+    {
+      "n": 8,
+      "diagonal": "forward",
+      "radius": 0.1,
+      "material_step": 0.0125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 30,
+      "measured": 0.49684531979853763,
+      "continuum": 0.5,
+      "relative_error": -0.006309360402924735
+    },
+    {
+      "n": 8,
+      "diagonal": "forward",
+      "radius": 0.1,
+      "material_step": 0.0125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 45,
+      "measured": 0.49742147999428654,
+      "continuum": 0.5,
+      "relative_error": -0.005157040011426917
+    },
+    {
+      "n": 8,
+      "diagonal": "forward",
+      "radius": 0.1,
+      "material_step": 0.0125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 60,
+      "measured": 0.4968453197985379,
+      "continuum": 0.5,
+      "relative_error": -0.00630936040292418
+    },
+    {
+      "n": 8,
+      "diagonal": "forward",
+      "radius": 0.1,
+      "material_step": 0.0125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 90,
+      "measured": 0.49477017845923943,
+      "continuum": 0.5,
+      "relative_error": -0.010459643081521142
+    },
+    {
+      "n": 8,
+      "diagonal": "backward",
+      "radius": 0.025,
+      "material_step": 0.0125,
+      "step_over_radius": 0.5,
+      "angle_degrees": 0,
+      "measured": 6.787733774562373,
+      "continuum": 8.0,
+      "relative_error": -0.1515332781797034
+    },
+    {
+      "n": 8,
+      "diagonal": "backward",
+      "radius": 0.025,
+      "material_step": 0.0125,
+      "step_over_radius": 0.5,
+      "angle_degrees": 30,
+      "measured": 6.301030725768339,
+      "continuum": 8.0,
+      "relative_error": -0.21237115927895767
+    },
+    {
+      "n": 8,
+      "diagonal": "backward",
+      "radius": 0.025,
+      "material_step": 0.0125,
+      "step_over_radius": 0.5,
+      "angle_degrees": 45,
+      "measured": 6.170128230803898,
+      "continuum": 8.0,
+      "relative_error": -0.22873397114951277
+    },
+    {
+      "n": 8,
+      "diagonal": "backward",
+      "radius": 0.025,
+      "material_step": 0.0125,
+      "step_over_radius": 0.5,
+      "angle_degrees": 60,
+      "measured": 6.301030725768338,
+      "continuum": 8.0,
+      "relative_error": -0.21237115927895778
+    },
+    {
+      "n": 8,
+      "diagonal": "backward",
+      "radius": 0.025,
+      "material_step": 0.0125,
+      "step_over_radius": 0.5,
+      "angle_degrees": 90,
+      "measured": 6.787733774562372,
+      "continuum": 8.0,
+      "relative_error": -0.15153327817970352
+    },
+    {
+      "n": 8,
+      "diagonal": "backward",
+      "radius": 0.05,
+      "material_step": 0.0125,
+      "step_over_radius": 0.25,
+      "angle_degrees": 0,
+      "measured": 1.9180305967406832,
+      "continuum": 2.0,
+      "relative_error": -0.04098470162965839
+    },
+    {
+      "n": 8,
+      "diagonal": "backward",
+      "radius": 0.05,
+      "material_step": 0.0125,
+      "step_over_radius": 0.25,
+      "angle_degrees": 30,
+      "measured": 1.879685788329093,
+      "continuum": 2.0,
+      "relative_error": -0.06015710583545353
+    },
+    {
+      "n": 8,
+      "diagonal": "backward",
+      "radius": 0.05,
+      "material_step": 0.0125,
+      "step_over_radius": 0.25,
+      "angle_degrees": 45,
+      "measured": 1.8688301194464974,
+      "continuum": 2.0,
+      "relative_error": -0.06558494027675132
+    },
+    {
+      "n": 8,
+      "diagonal": "backward",
+      "radius": 0.05,
+      "material_step": 0.0125,
+      "step_over_radius": 0.25,
+      "angle_degrees": 60,
+      "measured": 1.8796857883290923,
+      "continuum": 2.0,
+      "relative_error": -0.06015710583545386
+    },
+    {
+      "n": 8,
+      "diagonal": "backward",
+      "radius": 0.05,
+      "material_step": 0.0125,
+      "step_over_radius": 0.25,
+      "angle_degrees": 90,
+      "measured": 1.9180305967406825,
+      "continuum": 2.0,
+      "relative_error": -0.040984701629658726
+    },
+    {
+      "n": 8,
+      "diagonal": "backward",
+      "radius": 0.1,
+      "material_step": 0.0125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 0,
+      "measured": 0.4947701784592395,
+      "continuum": 0.5,
+      "relative_error": -0.01045964308152103
+    },
+    {
+      "n": 8,
+      "diagonal": "backward",
+      "radius": 0.1,
+      "material_step": 0.0125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 30,
+      "measured": 0.49223058550608123,
+      "continuum": 0.5,
+      "relative_error": -0.015538828987837539
+    },
+    {
+      "n": 8,
+      "diagonal": "backward",
+      "radius": 0.1,
+      "material_step": 0.0125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 45,
+      "measured": 0.49150419584267624,
+      "continuum": 0.5,
+      "relative_error": -0.01699160831464752
+    },
+    {
+      "n": 8,
+      "diagonal": "backward",
+      "radius": 0.1,
+      "material_step": 0.0125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 60,
+      "measured": 0.49223058550608134,
+      "continuum": 0.5,
+      "relative_error": -0.015538828987837316
+    },
+    {
+      "n": 8,
+      "diagonal": "backward",
+      "radius": 0.1,
+      "material_step": 0.0125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 90,
+      "measured": 0.4947701784592394,
+      "continuum": 0.5,
+      "relative_error": -0.010459643081521253
+    },
+    {
+      "n": 8,
+      "diagonal": "alternating",
+      "radius": 0.025,
+      "material_step": 0.0125,
+      "step_over_radius": 0.5,
+      "angle_degrees": 0,
+      "measured": 6.729849595363824,
+      "continuum": 8.0,
+      "relative_error": -0.15876880057952203
+    },
+    {
+      "n": 8,
+      "diagonal": "alternating",
+      "radius": 0.025,
+      "material_step": 0.0125,
+      "step_over_radius": 0.5,
+      "angle_degrees": 30,
+      "measured": 6.485252044265193,
+      "continuum": 8.0,
+      "relative_error": -0.18934349446685084
+    },
+    {
+      "n": 8,
+      "diagonal": "alternating",
+      "radius": 0.025,
+      "material_step": 0.0125,
+      "step_over_radius": 0.5,
+      "angle_degrees": 45,
+      "measured": 6.406926267046471,
+      "continuum": 8.0,
+      "relative_error": -0.19913421661919117
+    },
+    {
+      "n": 8,
+      "diagonal": "alternating",
+      "radius": 0.025,
+      "material_step": 0.0125,
+      "step_over_radius": 0.5,
+      "angle_degrees": 60,
+      "measured": 6.485252044265198,
+      "continuum": 8.0,
+      "relative_error": -0.18934349446685028
+    },
+    {
+      "n": 8,
+      "diagonal": "alternating",
+      "radius": 0.025,
+      "material_step": 0.0125,
+      "step_over_radius": 0.5,
+      "angle_degrees": 90,
+      "measured": 6.729849595363834,
+      "continuum": 8.0,
+      "relative_error": -0.1587688005795207
+    },
+    {
+      "n": 8,
+      "diagonal": "alternating",
+      "radius": 0.05,
+      "material_step": 0.0125,
+      "step_over_radius": 0.25,
+      "angle_degrees": 0,
+      "measured": 1.9139851624669613,
+      "continuum": 2.0,
+      "relative_error": -0.04300741876651937
+    },
+    {
+      "n": 8,
+      "diagonal": "alternating",
+      "radius": 0.05,
+      "material_step": 0.0125,
+      "step_over_radius": 0.25,
+      "angle_degrees": 30,
+      "measured": 1.894829998064696,
+      "continuum": 2.0,
+      "relative_error": -0.05258500096765195
+    },
+    {
+      "n": 8,
+      "diagonal": "alternating",
+      "radius": 0.05,
+      "material_step": 0.0125,
+      "step_over_radius": 0.25,
+      "angle_degrees": 45,
+      "measured": 1.88851171647782,
+      "continuum": 2.0,
+      "relative_error": -0.055744141761089994
+    },
+    {
+      "n": 8,
+      "diagonal": "alternating",
+      "radius": 0.05,
+      "material_step": 0.0125,
+      "step_over_radius": 0.25,
+      "angle_degrees": 60,
+      "measured": 1.894829998064697,
+      "continuum": 2.0,
+      "relative_error": -0.05258500096765151
+    },
+    {
+      "n": 8,
+      "diagonal": "alternating",
+      "radius": 0.05,
+      "material_step": 0.0125,
+      "step_over_radius": 0.25,
+      "angle_degrees": 90,
+      "measured": 1.9139851624669644,
+      "continuum": 2.0,
+      "relative_error": -0.04300741876651781
+    },
+    {
+      "n": 8,
+      "diagonal": "alternating",
+      "radius": 0.1,
+      "material_step": 0.0125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 0,
+      "measured": 0.4945103211323044,
+      "continuum": 0.5,
+      "relative_error": -0.01097935773539116
+    },
+    {
+      "n": 8,
+      "diagonal": "alternating",
+      "radius": 0.1,
+      "material_step": 0.0125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 30,
+      "measured": 0.4932430479235929,
+      "continuum": 0.5,
+      "relative_error": -0.013513904152814171
+    },
+    {
+      "n": 8,
+      "diagonal": "alternating",
+      "radius": 0.1,
+      "material_step": 0.0125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 45,
+      "measured": 0.49282174961735087,
+      "continuum": 0.5,
+      "relative_error": -0.014356500765298263
+    },
+    {
+      "n": 8,
+      "diagonal": "alternating",
+      "radius": 0.1,
+      "material_step": 0.0125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 60,
+      "measured": 0.49324304792359347,
+      "continuum": 0.5,
+      "relative_error": -0.013513904152813061
+    },
+    {
+      "n": 8,
+      "diagonal": "alternating",
+      "radius": 0.1,
+      "material_step": 0.0125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 90,
+      "measured": 0.4945103211323051,
+      "continuum": 0.5,
+      "relative_error": -0.010979357735389828
+    },
+    {
+      "n": 16,
+      "diagonal": "forward",
+      "radius": 0.025,
+      "material_step": 0.00625,
+      "step_over_radius": 0.25,
+      "angle_degrees": 0,
+      "measured": 7.682390366169662,
+      "continuum": 8.0,
+      "relative_error": -0.0397012042287922
+    },
+    {
+      "n": 16,
+      "diagonal": "forward",
+      "radius": 0.025,
+      "material_step": 0.00625,
+      "step_over_radius": 0.25,
+      "angle_degrees": 30,
+      "measured": 7.802133550555741,
+      "continuum": 8.0,
+      "relative_error": -0.024733306180532377
+    },
+    {
+      "n": 16,
+      "diagonal": "forward",
+      "radius": 0.025,
+      "material_step": 0.00625,
+      "step_over_radius": 0.25,
+      "angle_degrees": 45,
+      "measured": 7.838023912187585,
+      "continuum": 8.0,
+      "relative_error": -0.020247010976551905
+    },
+    {
+      "n": 16,
+      "diagonal": "forward",
+      "radius": 0.025,
+      "material_step": 0.00625,
+      "step_over_radius": 0.25,
+      "angle_degrees": 60,
+      "measured": 7.802133550555737,
+      "continuum": 8.0,
+      "relative_error": -0.02473330618053282
+    },
+    {
+      "n": 16,
+      "diagonal": "forward",
+      "radius": 0.025,
+      "material_step": 0.00625,
+      "step_over_radius": 0.25,
+      "angle_degrees": 90,
+      "measured": 7.682390366169661,
+      "continuum": 8.0,
+      "relative_error": -0.03970120422879242
+    },
+    {
+      "n": 16,
+      "diagonal": "forward",
+      "radius": 0.05,
+      "material_step": 0.00625,
+      "step_over_radius": 0.125,
+      "angle_degrees": 0,
+      "measured": 1.9797760163147586,
+      "continuum": 2.0,
+      "relative_error": -0.010111991842620682
+    },
+    {
+      "n": 16,
+      "diagonal": "forward",
+      "radius": 0.05,
+      "material_step": 0.00625,
+      "step_over_radius": 0.125,
+      "angle_degrees": 30,
+      "measured": 1.9875117190622997,
+      "continuum": 2.0,
+      "relative_error": -0.0062441404688501345
+    },
+    {
+      "n": 16,
+      "diagonal": "forward",
+      "radius": 0.05,
+      "material_step": 0.00625,
+      "step_over_radius": 0.125,
+      "angle_degrees": 45,
+      "measured": 1.9898008324412988,
+      "continuum": 2.0,
+      "relative_error": -0.005099583779350603
+    },
+    {
+      "n": 16,
+      "diagonal": "forward",
+      "radius": 0.05,
+      "material_step": 0.00625,
+      "step_over_radius": 0.125,
+      "angle_degrees": 60,
+      "measured": 1.9875117190622977,
+      "continuum": 2.0,
+      "relative_error": -0.006244140468851134
+    },
+    {
+      "n": 16,
+      "diagonal": "forward",
+      "radius": 0.05,
+      "material_step": 0.00625,
+      "step_over_radius": 0.125,
+      "angle_degrees": 90,
+      "measured": 1.9797760163147582,
+      "continuum": 2.0,
+      "relative_error": -0.010111991842620904
+    },
+    {
+      "n": 16,
+      "diagonal": "forward",
+      "radius": 0.1,
+      "material_step": 0.00625,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 0,
+      "measured": 0.49873004817557287,
+      "continuum": 0.5,
+      "relative_error": -0.002539903648854258
+    },
+    {
+      "n": 16,
+      "diagonal": "forward",
+      "radius": 0.1,
+      "material_step": 0.00625,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 30,
+      "measured": 0.4992175662354434,
+      "continuum": 0.5,
+      "relative_error": -0.001564867529113223
+    },
+    {
+      "n": 16,
+      "diagonal": "forward",
+      "radius": 0.1,
+      "material_step": 0.00625,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 45,
+      "measured": 0.49936136302278156,
+      "continuum": 0.5,
+      "relative_error": -0.001277273954436886
+    },
+    {
+      "n": 16,
+      "diagonal": "forward",
+      "radius": 0.1,
+      "material_step": 0.00625,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 60,
+      "measured": 0.49921756623544317,
+      "continuum": 0.5,
+      "relative_error": -0.0015648675291136671
+    },
+    {
+      "n": 16,
+      "diagonal": "forward",
+      "radius": 0.1,
+      "material_step": 0.00625,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 90,
+      "measured": 0.4987300481755732,
+      "continuum": 0.5,
+      "relative_error": -0.002539903648853592
+    },
+    {
+      "n": 16,
+      "diagonal": "backward",
+      "radius": 0.025,
+      "material_step": 0.00625,
+      "step_over_radius": 0.25,
+      "angle_degrees": 0,
+      "measured": 7.682390366169662,
+      "continuum": 8.0,
+      "relative_error": -0.0397012042287922
+    },
+    {
+      "n": 16,
+      "diagonal": "backward",
+      "radius": 0.025,
+      "material_step": 0.00625,
+      "step_over_radius": 0.25,
+      "angle_degrees": 30,
+      "measured": 7.523489278799179,
+      "continuum": 8.0,
+      "relative_error": -0.05956384015010263
+    },
+    {
+      "n": 16,
+      "diagonal": "backward",
+      "radius": 0.025,
+      "material_step": 0.00625,
+      "step_over_radius": 0.25,
+      "angle_degrees": 45,
+      "measured": 7.475804749193441,
+      "continuum": 8.0,
+      "relative_error": -0.06552440635081991
+    },
+    {
+      "n": 16,
+      "diagonal": "backward",
+      "radius": 0.025,
+      "material_step": 0.00625,
+      "step_over_radius": 0.25,
+      "angle_degrees": 60,
+      "measured": 7.523489278799177,
+      "continuum": 8.0,
+      "relative_error": -0.059563840150102854
+    },
+    {
+      "n": 16,
+      "diagonal": "backward",
+      "radius": 0.025,
+      "material_step": 0.00625,
+      "step_over_radius": 0.25,
+      "angle_degrees": 90,
+      "measured": 7.682390366169661,
+      "continuum": 8.0,
+      "relative_error": -0.03970120422879242
+    },
+    {
+      "n": 16,
+      "diagonal": "backward",
+      "radius": 0.05,
+      "material_step": 0.00625,
+      "step_over_radius": 0.125,
+      "angle_degrees": 0,
+      "measured": 1.9797760163147584,
+      "continuum": 2.0,
+      "relative_error": -0.010111991842620793
+    },
+    {
+      "n": 16,
+      "diagonal": "backward",
+      "radius": 0.05,
+      "material_step": 0.00625,
+      "step_over_radius": 0.125,
+      "angle_degrees": 30,
+      "measured": 1.9692693456427162,
+      "continuum": 2.0,
+      "relative_error": -0.015365327178641919
+    },
+    {
+      "n": 16,
+      "diagonal": "backward",
+      "radius": 0.05,
+      "material_step": 0.00625,
+      "step_over_radius": 0.125,
+      "angle_degrees": 45,
+      "measured": 1.966076844314627,
+      "continuum": 2.0,
+      "relative_error": -0.01696157784268648
+    },
+    {
+      "n": 16,
+      "diagonal": "backward",
+      "radius": 0.05,
+      "material_step": 0.00625,
+      "step_over_radius": 0.125,
+      "angle_degrees": 60,
+      "measured": 1.9692693456427142,
+      "continuum": 2.0,
+      "relative_error": -0.015365327178642918
+    },
+    {
+      "n": 16,
+      "diagonal": "backward",
+      "radius": 0.05,
+      "material_step": 0.00625,
+      "step_over_radius": 0.125,
+      "angle_degrees": 90,
+      "measured": 1.9797760163147586,
+      "continuum": 2.0,
+      "relative_error": -0.010111991842620682
+    },
+    {
+      "n": 16,
+      "diagonal": "backward",
+      "radius": 0.1,
+      "material_step": 0.00625,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 0,
+      "measured": 0.4987300481755731,
+      "continuum": 0.5,
+      "relative_error": -0.002539903648853814
+    },
+    {
+      "n": 16,
+      "diagonal": "backward",
+      "radius": 0.1,
+      "material_step": 0.00625,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 30,
+      "measured": 0.49806409868451,
+      "continuum": 0.5,
+      "relative_error": -0.0038718026309799702
+    },
+    {
+      "n": 16,
+      "diagonal": "backward",
+      "radius": 0.1,
+      "material_step": 0.00625,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 45,
+      "measured": 0.4978611437940967,
+      "continuum": 0.5,
+      "relative_error": -0.004277712411806633
+    },
+    {
+      "n": 16,
+      "diagonal": "backward",
+      "radius": 0.1,
+      "material_step": 0.00625,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 60,
+      "measured": 0.4980640986845099,
+      "continuum": 0.5,
+      "relative_error": -0.0038718026309801923
+    },
+    {
+      "n": 16,
+      "diagonal": "backward",
+      "radius": 0.1,
+      "material_step": 0.00625,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 90,
+      "measured": 0.4987300481755731,
+      "continuum": 0.5,
+      "relative_error": -0.002539903648853814
+    },
+    {
+      "n": 16,
+      "diagonal": "alternating",
+      "radius": 0.025,
+      "material_step": 0.00625,
+      "step_over_radius": 0.25,
+      "angle_degrees": 0,
+      "measured": 7.665196018667124,
+      "continuum": 8.0,
+      "relative_error": -0.04185049766660953
+    },
+    {
+      "n": 16,
+      "diagonal": "alternating",
+      "radius": 0.025,
+      "material_step": 0.00625,
+      "step_over_radius": 0.25,
+      "angle_degrees": 30,
+      "measured": 7.582921923014601,
+      "continuum": 8.0,
+      "relative_error": -0.05213475962317482
+    },
+    {
+      "n": 16,
+      "diagonal": "alternating",
+      "radius": 0.025,
+      "material_step": 0.00625,
+      "step_over_radius": 0.25,
+      "angle_degrees": 45,
+      "measured": 7.555749971270579,
+      "continuum": 8.0,
+      "relative_error": -0.05553125359117761
+    },
+    {
+      "n": 16,
+      "diagonal": "alternating",
+      "radius": 0.025,
+      "material_step": 0.00625,
+      "step_over_radius": 0.25,
+      "angle_degrees": 60,
+      "measured": 7.582921923014604,
+      "continuum": 8.0,
+      "relative_error": -0.05213475962317449
+    },
+    {
+      "n": 16,
+      "diagonal": "alternating",
+      "radius": 0.025,
+      "material_step": 0.00625,
+      "step_over_radius": 0.25,
+      "angle_degrees": 90,
+      "measured": 7.665196018667128,
+      "continuum": 8.0,
+      "relative_error": -0.04185049766660898
+    },
+    {
+      "n": 16,
+      "diagonal": "alternating",
+      "radius": 0.05,
+      "material_step": 0.00625,
+      "step_over_radius": 0.125,
+      "angle_degrees": 0,
+      "measured": 1.9786701738072083,
+      "continuum": 2.0,
+      "relative_error": -0.010664913096395834
+    },
+    {
+      "n": 16,
+      "diagonal": "alternating",
+      "radius": 0.05,
+      "material_step": 0.00625,
+      "step_over_radius": 0.125,
+      "angle_degrees": 30,
+      "measured": 1.9732467759032604,
+      "continuum": 2.0,
+      "relative_error": -0.013376612048369818
+    },
+    {
+      "n": 16,
+      "diagonal": "alternating",
+      "radius": 0.05,
+      "material_step": 0.00625,
+      "step_over_radius": 0.125,
+      "angle_degrees": 45,
+      "measured": 1.971443159360873,
+      "continuum": 2.0,
+      "relative_error": -0.0142784203195635
+    },
+    {
+      "n": 16,
+      "diagonal": "alternating",
+      "radius": 0.05,
+      "material_step": 0.00625,
+      "step_over_radius": 0.125,
+      "angle_degrees": 60,
+      "measured": 1.9732467759032597,
+      "continuum": 2.0,
+      "relative_error": -0.013376612048370151
+    },
+    {
+      "n": 16,
+      "diagonal": "alternating",
+      "radius": 0.05,
+      "material_step": 0.00625,
+      "step_over_radius": 0.125,
+      "angle_degrees": 90,
+      "measured": 1.9786701738072099,
+      "continuum": 2.0,
+      "relative_error": -0.010664913096395057
+    },
+    {
+      "n": 16,
+      "diagonal": "alternating",
+      "radius": 0.1,
+      "material_step": 0.00625,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 0,
+      "measured": 0.49866043904765994,
+      "continuum": 0.5,
+      "relative_error": -0.002679121904680115
+    },
+    {
+      "n": 16,
+      "diagonal": "alternating",
+      "radius": 0.1,
+      "material_step": 0.00625,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 30,
+      "measured": 0.4983169398236719,
+      "continuum": 0.5,
+      "relative_error": -0.0033661203526561545
+    },
+    {
+      "n": 16,
+      "diagonal": "alternating",
+      "radius": 0.1,
+      "material_step": 0.00625,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 45,
+      "measured": 0.4982025063867468,
+      "continuum": 0.5,
+      "relative_error": -0.0035949872265064187
+    },
+    {
+      "n": 16,
+      "diagonal": "alternating",
+      "radius": 0.1,
+      "material_step": 0.00625,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 60,
+      "measured": 0.498316939823672,
+      "continuum": 0.5,
+      "relative_error": -0.0033661203526560435
+    },
+    {
+      "n": 16,
+      "diagonal": "alternating",
+      "radius": 0.1,
+      "material_step": 0.00625,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 90,
+      "measured": 0.4986604390476605,
+      "continuum": 0.5,
+      "relative_error": -0.002679121904679005
+    },
+    {
+      "n": 32,
+      "diagonal": "forward",
+      "radius": 0.025,
+      "material_step": 0.003125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 0,
+      "measured": 7.920502520313746,
+      "continuum": 8.0,
+      "relative_error": -0.009937184960781775
+    },
+    {
+      "n": 32,
+      "diagonal": "forward",
+      "radius": 0.025,
+      "material_step": 0.003125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 30,
+      "measured": 7.950301892412699,
+      "continuum": 8.0,
+      "relative_error": -0.006212263448412636
+    },
+    {
+      "n": 32,
+      "diagonal": "forward",
+      "radius": 0.025,
+      "material_step": 0.003125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 45,
+      "measured": 7.959422621288612,
+      "continuum": 8.0,
+      "relative_error": -0.005072172338923542
+    },
+    {
+      "n": 32,
+      "diagonal": "forward",
+      "radius": 0.025,
+      "material_step": 0.003125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 60,
+      "measured": 7.9503018924127,
+      "continuum": 8.0,
+      "relative_error": -0.006212263448412525
+    },
+    {
+      "n": 32,
+      "diagonal": "forward",
+      "radius": 0.025,
+      "material_step": 0.003125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 90,
+      "measured": 7.920502520313747,
+      "continuum": 8.0,
+      "relative_error": -0.009937184960781664
+    },
+    {
+      "n": 32,
+      "diagonal": "forward",
+      "radius": 0.05,
+      "material_step": 0.003125,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 0,
+      "measured": 1.9950093879973305,
+      "continuum": 2.0,
+      "relative_error": -0.0024953060013347406
+    },
+    {
+      "n": 32,
+      "diagonal": "forward",
+      "radius": 0.05,
+      "material_step": 0.003125,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 30,
+      "measured": 1.9968863135910244,
+      "continuum": 2.0,
+      "relative_error": -0.00155684320448779
+    },
+    {
+      "n": 32,
+      "diagonal": "forward",
+      "radius": 0.05,
+      "material_step": 0.003125,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 45,
+      "measured": 1.9974592063711074,
+      "continuum": 2.0,
+      "relative_error": -0.0012703968144462952
+    },
+    {
+      "n": 32,
+      "diagonal": "forward",
+      "radius": 0.05,
+      "material_step": 0.003125,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 60,
+      "measured": 1.9968863135910224,
+      "continuum": 2.0,
+      "relative_error": -0.0015568432044887892
+    },
+    {
+      "n": 32,
+      "diagonal": "forward",
+      "radius": 0.05,
+      "material_step": 0.003125,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 90,
+      "measured": 1.99500938799733,
+      "continuum": 2.0,
+      "relative_error": -0.0024953060013349626
+    },
+    {
+      "n": 32,
+      "diagonal": "forward",
+      "radius": 0.1,
+      "material_step": 0.003125,
+      "step_over_radius": 0.03125,
+      "angle_degrees": 0,
+      "measured": 0.49968774126322885,
+      "continuum": 0.5,
+      "relative_error": -0.0006245174735423076
+    },
+    {
+      "n": 32,
+      "diagonal": "forward",
+      "radius": 0.1,
+      "material_step": 0.003125,
+      "step_over_radius": 0.03125,
+      "angle_degrees": 30,
+      "measured": 0.49980527632545846,
+      "continuum": 0.5,
+      "relative_error": -0.000389447349083083
+    },
+    {
+      "n": 32,
+      "diagonal": "forward",
+      "radius": 0.1,
+      "material_step": 0.003125,
+      "step_over_radius": 0.03125,
+      "angle_degrees": 45,
+      "measured": 0.4998411267412122,
+      "continuum": 0.5,
+      "relative_error": -0.0003177465175755456
+    },
+    {
+      "n": 32,
+      "diagonal": "forward",
+      "radius": 0.1,
+      "material_step": 0.003125,
+      "step_over_radius": 0.03125,
+      "angle_degrees": 60,
+      "measured": 0.49980527632545996,
+      "continuum": 0.5,
+      "relative_error": -0.0003894473490800854
+    },
+    {
+      "n": 32,
+      "diagonal": "forward",
+      "radius": 0.1,
+      "material_step": 0.003125,
+      "step_over_radius": 0.03125,
+      "angle_degrees": 90,
+      "measured": 0.4996877412632289,
+      "continuum": 0.5,
+      "relative_error": -0.0006245174735421966
+    },
+    {
+      "n": 32,
+      "diagonal": "backward",
+      "radius": 0.025,
+      "material_step": 0.003125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 0,
+      "measured": 7.920502520313746,
+      "continuum": 8.0,
+      "relative_error": -0.009937184960781775
+    },
+    {
+      "n": 32,
+      "diagonal": "backward",
+      "radius": 0.025,
+      "material_step": 0.003125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 30,
+      "measured": 7.8778859624404864,
+      "continuum": 8.0,
+      "relative_error": -0.015264254694939194
+    },
+    {
+      "n": 32,
+      "diagonal": "backward",
+      "radius": 0.025,
+      "material_step": 0.003125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 45,
+      "measured": 7.864578532463645,
+      "continuum": 8.0,
+      "relative_error": -0.016927683442044428
+    },
+    {
+      "n": 32,
+      "diagonal": "backward",
+      "radius": 0.025,
+      "material_step": 0.003125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 60,
+      "measured": 7.877885962440489,
+      "continuum": 8.0,
+      "relative_error": -0.015264254694938861
+    },
+    {
+      "n": 32,
+      "diagonal": "backward",
+      "radius": 0.025,
+      "material_step": 0.003125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 90,
+      "measured": 7.920502520313748,
+      "continuum": 8.0,
+      "relative_error": -0.009937184960781553
+    },
+    {
+      "n": 32,
+      "diagonal": "backward",
+      "radius": 0.05,
+      "material_step": 0.003125,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 0,
+      "measured": 1.9950093879973303,
+      "continuum": 2.0,
+      "relative_error": -0.0024953060013348516
+    },
+    {
+      "n": 32,
+      "diagonal": "backward",
+      "radius": 0.05,
+      "material_step": 0.003125,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 30,
+      "measured": 1.9923084726346032,
+      "continuum": 2.0,
+      "relative_error": -0.0038457636826984
+    },
+    {
+      "n": 32,
+      "diagonal": "backward",
+      "radius": 0.05,
+      "material_step": 0.003125,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 45,
+      "measured": 1.9914622664968458,
+      "continuum": 2.0,
+      "relative_error": -0.004268866751577116
+    },
+    {
+      "n": 32,
+      "diagonal": "backward",
+      "radius": 0.05,
+      "material_step": 0.003125,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 60,
+      "measured": 1.992308472634603,
+      "continuum": 2.0,
+      "relative_error": -0.003845763682698511
+    },
+    {
+      "n": 32,
+      "diagonal": "backward",
+      "radius": 0.05,
+      "material_step": 0.003125,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 90,
+      "measured": 1.9950093879973312,
+      "continuum": 2.0,
+      "relative_error": -0.0024953060013344075
+    },
+    {
+      "n": 32,
+      "diagonal": "backward",
+      "radius": 0.1,
+      "material_step": 0.003125,
+      "step_over_radius": 0.03125,
+      "angle_degrees": 0,
+      "measured": 0.49968774126322885,
+      "continuum": 0.5,
+      "relative_error": -0.0006245174735423076
+    },
+    {
+      "n": 32,
+      "diagonal": "backward",
+      "radius": 0.1,
+      "material_step": 0.003125,
+      "step_over_radius": 0.03125,
+      "angle_degrees": 30,
+      "measured": 0.4995183456204735,
+      "continuum": 0.5,
+      "relative_error": -0.0009633087590530387
+    },
+    {
+      "n": 32,
+      "diagonal": "backward",
+      "radius": 0.1,
+      "material_step": 0.003125,
+      "step_over_radius": 0.03125,
+      "angle_degrees": 45,
+      "measured": 0.49946522947947775,
+      "continuum": 0.5,
+      "relative_error": -0.0010695410410445083
+    },
+    {
+      "n": 32,
+      "diagonal": "backward",
+      "radius": 0.1,
+      "material_step": 0.003125,
+      "step_over_radius": 0.03125,
+      "angle_degrees": 60,
+      "measured": 0.49951834562047515,
+      "continuum": 0.5,
+      "relative_error": -0.000963308759049708
+    },
+    {
+      "n": 32,
+      "diagonal": "backward",
+      "radius": 0.1,
+      "material_step": 0.003125,
+      "step_over_radius": 0.03125,
+      "angle_degrees": 90,
+      "measured": 0.49968774126322874,
+      "continuum": 0.5,
+      "relative_error": -0.0006245174735425296
+    },
+    {
+      "n": 32,
+      "diagonal": "alternating",
+      "radius": 0.025,
+      "material_step": 0.003125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 0,
+      "measured": 7.915938598745698,
+      "continuum": 8.0,
+      "relative_error": -0.010507675156787744
+    },
+    {
+      "n": 32,
+      "diagonal": "alternating",
+      "radius": 0.025,
+      "material_step": 0.003125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 30,
+      "measured": 7.893600969113927,
+      "continuum": 8.0,
+      "relative_error": -0.013299878860759118
+    },
+    {
+      "n": 32,
+      "diagonal": "alternating",
+      "radius": 0.025,
+      "material_step": 0.003125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 45,
+      "measured": 7.886171376054436,
+      "continuum": 8.0,
+      "relative_error": -0.014228577993195546
+    },
+    {
+      "n": 32,
+      "diagonal": "alternating",
+      "radius": 0.025,
+      "material_step": 0.003125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 60,
+      "measured": 7.89360096911393,
+      "continuum": 8.0,
+      "relative_error": -0.013299878860758785
+    },
+    {
+      "n": 32,
+      "diagonal": "alternating",
+      "radius": 0.025,
+      "material_step": 0.003125,
+      "step_over_radius": 0.125,
+      "angle_degrees": 90,
+      "measured": 7.915938598745704,
+      "continuum": 8.0,
+      "relative_error": -0.010507675156786966
+    },
+    {
+      "n": 32,
+      "diagonal": "alternating",
+      "radius": 0.05,
+      "material_step": 0.003125,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 0,
+      "measured": 1.9947220604670144,
+      "continuum": 2.0,
+      "relative_error": -0.0026389697664928047
+    },
+    {
+      "n": 32,
+      "diagonal": "alternating",
+      "radius": 0.05,
+      "material_step": 0.003125,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 30,
+      "measured": 1.9933076375240617,
+      "continuum": 2.0,
+      "relative_error": -0.003346181237969148
+    },
+    {
+      "n": 32,
+      "diagonal": "alternating",
+      "radius": 0.05,
+      "material_step": 0.003125,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 45,
+      "measured": 1.9928364209762548,
+      "continuum": 2.0,
+      "relative_error": -0.0035817895118726018
+    },
+    {
+      "n": 32,
+      "diagonal": "alternating",
+      "radius": 0.05,
+      "material_step": 0.003125,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 60,
+      "measured": 1.9933076375240626,
+      "continuum": 2.0,
+      "relative_error": -0.003346181237968704
+    },
+    {
+      "n": 32,
+      "diagonal": "alternating",
+      "radius": 0.05,
+      "material_step": 0.003125,
+      "step_over_radius": 0.0625,
+      "angle_degrees": 90,
+      "measured": 1.9947220604670153,
+      "continuum": 2.0,
+      "relative_error": -0.0026389697664923606
+    },
+    {
+      "n": 32,
+      "diagonal": "alternating",
+      "radius": 0.1,
+      "material_step": 0.003125,
+      "step_over_radius": 0.03125,
+      "angle_degrees": 0,
+      "measured": 0.49966975064121033,
+      "continuum": 0.5,
+      "relative_error": -0.0006604987175793386
+    },
+    {
+      "n": 32,
+      "diagonal": "alternating",
+      "radius": 0.1,
+      "material_step": 0.003125,
+      "step_over_radius": 0.03125,
+      "angle_degrees": 30,
+      "measured": 0.4995810608385,
+      "continuum": 0.5,
+      "relative_error": -0.0008378783229999742
+    },
+    {
+      "n": 32,
+      "diagonal": "alternating",
+      "radius": 0.1,
+      "material_step": 0.003125,
+      "step_over_radius": 0.03125,
+      "angle_degrees": 45,
+      "measured": 0.499551501611662,
+      "continuum": 0.5,
+      "relative_error": -0.0008969967766759845
+    },
+    {
+      "n": 32,
+      "diagonal": "alternating",
+      "radius": 0.1,
+      "material_step": 0.003125,
+      "step_over_radius": 0.03125,
+      "angle_degrees": 60,
+      "measured": 0.4995810608385013,
+      "continuum": 0.5,
+      "relative_error": -0.0008378783229974207
+    },
+    {
+      "n": 32,
+      "diagonal": "alternating",
+      "radius": 0.1,
+      "material_step": 0.003125,
+      "step_over_radius": 0.03125,
+      "angle_degrees": 90,
+      "measured": 0.4996697506412105,
+      "continuum": 0.5,
+      "relative_error": -0.0006604987175790056
+    }
+  ],
+  "spheres": [
+    {
+      "n": 48,
+      "m": 12,
+      "measured": 0.7690087033111739,
+      "continuum": 0.7880161572754395,
+      "relative_error": -0.024120639899039342,
+      "domain_note": "continuum circular annulus versus inscribed polygon"
+    },
+    {
+      "n": 96,
+      "m": 20,
+      "measured": 0.7833048626242018,
+      "continuum": 0.7880161572754395,
+      "relative_error": -0.005978677731084736,
+      "domain_note": "continuum circular annulus versus inscribed polygon"
+    },
+    {
+      "n": 144,
+      "m": 32,
+      "measured": 0.7857124548506229,
+      "continuum": 0.7880161572754395,
+      "relative_error": -0.002923420292271217,
+      "domain_note": "continuum circular annulus versus inscribed polygon"
+    },
+    {
+      "n": 192,
+      "m": 40,
+      "measured": 0.7868682686852199,
+      "continuum": 0.7880161572754395,
+      "relative_error": -0.0014566815408816325,
+      "domain_note": "continuum circular annulus versus inscribed polygon"
+    }
+  ],
+  "interpretation": "Reference Frobenius second-form energy; kappa is not calibrated thickness. Boundary stencils one-sided. Cylinder integral A/(2R^2), sphere graph integral analytical; no fitting of kappa."
+}

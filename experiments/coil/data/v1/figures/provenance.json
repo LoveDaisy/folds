@@ -1,0 +1,602 @@
+[
+  {
+    "figure": "aligned-sequence.png",
+    "run": "aligned",
+    "frames": [
+      {
+        "curvature": 0.0,
+        "state": 0
+      },
+      {
+        "curvature": 1.0,
+        "state": 201
+      },
+      {
+        "curvature": 3.0,
+        "state": 335
+      },
+      {
+        "curvature": 5.0,
+        "state": 482
+      },
+      {
+        "curvature": 7.0,
+        "state": 623
+      },
+      {
+        "curvature": 9.0,
+        "state": 805
+      }
+    ],
+    "camera": {
+      "elev": 24,
+      "azim": -65
+    },
+    "limits": [
+      [
+        -0.4,
+        1.05
+      ],
+      [
+        -0.55,
+        0.55
+      ],
+      [
+        -0.12,
+        0.9
+      ]
+    ]
+  },
+  {
+    "figure": "backward-sequence.png",
+    "run": "backward",
+    "frames": [
+      {
+        "curvature": 0.0,
+        "state": 0
+      },
+      {
+        "curvature": 1.0,
+        "state": 206
+      },
+      {
+        "curvature": 3.0,
+        "state": 354
+      },
+      {
+        "curvature": 5.0,
+        "state": 501
+      },
+      {
+        "curvature": 7.0,
+        "state": 648
+      },
+      {
+        "curvature": 9.0,
+        "state": 862
+      }
+    ],
+    "camera": {
+      "elev": 24,
+      "azim": -65
+    },
+    "limits": [
+      [
+        -0.4,
+        1.05
+      ],
+      [
+        -0.55,
+        0.55
+      ],
+      [
+        -0.12,
+        0.9
+      ]
+    ]
+  },
+  {
+    "figure": "half_step-sequence.png",
+    "run": "half_step",
+    "frames": [
+      {
+        "curvature": 0.0,
+        "state": 0
+      },
+      {
+        "curvature": 1.5,
+        "state": 262
+      },
+      {
+        "curvature": 3.5,
+        "state": 427
+      },
+      {
+        "curvature": 5.0,
+        "state": 554
+      },
+      {
+        "curvature": 7.0,
+        "state": 726
+      },
+      {
+        "curvature": 9.0,
+        "state": 1043
+      }
+    ],
+    "camera": {
+      "elev": 24,
+      "azim": -65
+    },
+    "limits": [
+      [
+        -0.4,
+        1.05
+      ],
+      [
+        -0.55,
+        0.55
+      ],
+      [
+        -0.12,
+        0.9
+      ]
+    ]
+  },
+  {
+    "figure": "skew-sequence.png",
+    "run": "skew",
+    "frames": [
+      {
+        "curvature": 0.0,
+        "state": 0
+      },
+      {
+        "curvature": 2.0,
+        "state": 281
+      },
+      {
+        "curvature": 5.0,
+        "state": 488
+      },
+      {
+        "curvature": 7.0,
+        "state": 639
+      },
+      {
+        "curvature": 10.0,
+        "state": 858
+      },
+      {
+        "curvature": 13.0,
+        "state": 1297
+      }
+    ],
+    "camera": {
+      "elev": 24,
+      "azim": -65
+    },
+    "limits": [
+      [
+        -0.4,
+        1.05
+      ],
+      [
+        -0.55,
+        0.55
+      ],
+      [
+        -0.12,
+        0.9
+      ]
+    ]
+  },
+  {
+    "figure": "skew_backward-sequence.png",
+    "run": "skew_backward",
+    "frames": [
+      {
+        "curvature": 0.0,
+        "state": 0
+      },
+      {
+        "curvature": 2.0,
+        "state": 255
+      },
+      {
+        "curvature": 5.0,
+        "state": 434
+      },
+      {
+        "curvature": 7.0,
+        "state": 555
+      },
+      {
+        "curvature": 10.0,
+        "state": 841
+      },
+      {
+        "curvature": 13.0,
+        "state": 1210
+      }
+    ],
+    "camera": {
+      "elev": 24,
+      "azim": -65
+    },
+    "limits": [
+      [
+        -0.4,
+        1.05
+      ],
+      [
+        -0.55,
+        0.55
+      ],
+      [
+        -0.12,
+        0.9
+      ]
+    ]
+  },
+  {
+    "figure": "tilted-sequence.png",
+    "run": "tilted",
+    "frames": [
+      {
+        "curvature": 0.0,
+        "state": 0
+      },
+      {
+        "curvature": 1.0,
+        "state": 189
+      },
+      {
+        "curvature": 3.0,
+        "state": 290
+      },
+      {
+        "curvature": 5.0,
+        "state": 393
+      },
+      {
+        "curvature": 7.0,
+        "state": 491
+      },
+      {
+        "curvature": 9.0,
+        "state": 597
+      }
+    ],
+    "camera": {
+      "elev": 24,
+      "azim": -65
+    },
+    "limits": [
+      [
+        -0.4,
+        1.05
+      ],
+      [
+        -0.55,
+        0.55
+      ],
+      [
+        -0.12,
+        0.9
+      ]
+    ]
+  },
+  {
+    "figure": "tilted_deep-sequence.png",
+    "run": "tilted_deep",
+    "frames": [
+      {
+        "curvature": 0.0,
+        "state": 0
+      },
+      {
+        "curvature": 2.0,
+        "state": 239
+      },
+      {
+        "curvature": 5.0,
+        "state": 393
+      },
+      {
+        "curvature": 7.0,
+        "state": 491
+      },
+      {
+        "curvature": 10.0,
+        "state": 643
+      },
+      {
+        "curvature": 13.0,
+        "state": 903
+      }
+    ],
+    "camera": {
+      "elev": 24,
+      "azim": -65
+    },
+    "limits": [
+      [
+        -0.4,
+        1.05
+      ],
+      [
+        -0.55,
+        0.55
+      ],
+      [
+        -0.12,
+        0.9
+      ]
+    ]
+  },
+  {
+    "figure": "comparison.png",
+    "frames": [
+      {
+        "name": "aligned",
+        "curvature": 9,
+        "state": 805
+      },
+      {
+        "name": "guard_only",
+        "curvature": 9,
+        "state": null,
+        "reason": "line_search_failed"
+      },
+      {
+        "name": "skew",
+        "curvature": 9,
+        "state": 782
+      }
+    ],
+    "limits": [
+      [
+        -0.2,
+        0.8
+      ],
+      [
+        -0.35,
+        0.65
+      ],
+      [
+        -0.12,
+        0.65
+      ]
+    ],
+    "camera": {
+      "elev": 24,
+      "azim": -65
+    }
+  },
+  {
+    "figure": "switch-k8.png",
+    "frames": [
+      {
+        "name": "aligned",
+        "curvature": 8,
+        "state": 708
+      },
+      {
+        "name": "guard_only",
+        "curvature": 8,
+        "state": 692
+      }
+    ],
+    "limits": [
+      [
+        -0.1,
+        0.35
+      ],
+      [
+        -0.12,
+        0.33
+      ],
+      [
+        -0.06,
+        0.39
+      ]
+    ],
+    "camera": {
+      "elev": 24,
+      "azim": -65
+    }
+  },
+  {
+    "figure": "sensitivity.png",
+    "frames": [
+      {
+        "name": "aligned",
+        "curvature": 9,
+        "state": 805
+      },
+      {
+        "name": "backward",
+        "curvature": 9,
+        "state": 862
+      },
+      {
+        "name": "half_step",
+        "curvature": 9,
+        "state": 1043
+      }
+    ],
+    "limits": [
+      [
+        -0.25,
+        0.4
+      ],
+      [
+        -0.3,
+        0.4
+      ],
+      [
+        -0.08,
+        0.42
+      ]
+    ],
+    "camera": {
+      "elev": 24,
+      "azim": -65
+    }
+  },
+  {
+    "figure": "directions-k9.png",
+    "frames": [
+      {
+        "name": "aligned",
+        "curvature": 9,
+        "state": 805
+      },
+      {
+        "name": "tilted",
+        "curvature": 9,
+        "state": 597
+      },
+      {
+        "name": "skew",
+        "curvature": 9,
+        "state": 782
+      }
+    ],
+    "limits": [
+      [
+        -0.25,
+        0.7
+      ],
+      [
+        -0.2,
+        0.65
+      ],
+      [
+        -0.12,
+        0.65
+      ]
+    ],
+    "camera": {
+      "elev": 24,
+      "azim": -65
+    }
+  },
+  {
+    "figure": "directions-k13.png",
+    "frames": [
+      {
+        "name": "tilted_deep",
+        "curvature": 13,
+        "state": 903
+      },
+      {
+        "name": "skew",
+        "curvature": 13,
+        "state": 1297
+      }
+    ],
+    "limits": [
+      [
+        -0.2,
+        0.55
+      ],
+      [
+        -0.25,
+        0.5
+      ],
+      [
+        -0.1,
+        0.5
+      ]
+    ],
+    "camera": {
+      "elev": 24,
+      "azim": -65
+    }
+  },
+  {
+    "figure": "skew-switch-k11.png",
+    "frames": [
+      {
+        "name": "skew",
+        "curvature": 11,
+        "state": 990
+      },
+      {
+        "name": "skew_guard_only",
+        "curvature": 11,
+        "state": null,
+        "reason": "line_search_failed"
+      },
+      {
+        "name": "skew_backward",
+        "curvature": 11,
+        "state": 963
+      }
+    ],
+    "limits": [
+      [
+        -0.2,
+        0.5
+      ],
+      [
+        -0.2,
+        0.5
+      ],
+      [
+        -0.1,
+        0.5
+      ]
+    ],
+    "camera": {
+      "elev": 24,
+      "azim": -65
+    }
+  },
+  {
+    "figure": "skew-detail-k13.png",
+    "frames": [
+      {
+        "name": "skew",
+        "curvature": 13,
+        "state": 1297
+      },
+      {
+        "name": "skew_backward",
+        "curvature": 13,
+        "state": 1210
+      }
+    ],
+    "limits": [
+      [
+        -0.15,
+        0.35
+      ],
+      [
+        -0.05,
+        0.5
+      ],
+      [
+        -0.08,
+        0.35
+      ]
+    ],
+    "camera": {
+      "elev": 24,
+      "azim": -65
+    }
+  },
+  {
+    "figure": "diagnostics.png",
+    "cases": [
+      "aligned",
+      "guard_only",
+      "skew",
+      "skew_guard_only",
+      "skew_backward"
+    ],
+    "frames": "all audited loading frames; stopped points are numerical diagnostics"
+  }
+]

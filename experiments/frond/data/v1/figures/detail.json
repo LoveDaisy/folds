@@ -1,0 +1,81 @@
+{
+  "selections": [
+    {
+      "run": "main",
+      "frame": 3,
+      "label": "main",
+      "archive_sha256": "b51135b658371a8d7e5dc4c4ae92dd67126cb80b561add5adf38dc93feeb4109",
+      "metadata_sha256": "d8d1074d1e0188db2027cd9ab47f4a2f5e52f807d6f354fc988377bcc6c914cc",
+      "candidate": true
+    },
+    {
+      "run": "spread",
+      "frame": 3,
+      "label": "spread",
+      "archive_sha256": "4070ceeaed9985bd3612578c6cff4dbaa81b0f49133bcc92b89933967f4d8f70",
+      "metadata_sha256": "67cab64ffd029a4558d32b7444d299abde646ee6d3e0e6f1fc6a7e36818c22c3",
+      "candidate": true
+    },
+    {
+      "run": "refined",
+      "frame": 3,
+      "label": "refined",
+      "archive_sha256": "dbbe9cc25a1bb29b23201508587871b5697529cb8aede0d0bec36fab9f0d4ff3",
+      "metadata_sha256": "495dc0efd83fc0b9e2f6a59ee8da314ce31e66e8e1ad6b1ac00ab7e6e070d31a",
+      "candidate": true
+    },
+    {
+      "run": "relinked",
+      "frame": 3,
+      "label": "relinked",
+      "archive_sha256": "a00da20981d99a4205a0ea71bdcc0af2bbfefbceffd724877cd0ea67ba65a75f",
+      "metadata_sha256": "52c74003a44a82702e907383f0174a25c69bee4245237bb7810d84456315c218",
+      "candidate": true
+    },
+    {
+      "run": "halfstep",
+      "frame": 5,
+      "label": "halfstep",
+      "archive_sha256": "19345581a5174527d0172833e53a53fa996bba261e10b444206983935682f078",
+      "metadata_sha256": "382e79b6ce1f35d475d19d9cdd22e8b55aff5585007e50c365a777c4b0acb165",
+      "candidate": true
+    },
+    {
+      "run": "coarse",
+      "frame": 3,
+      "label": "coarse",
+      "archive_sha256": "dcb15ffc306f9be0e3fbb736cafbe424eaa184a5ddec445f301e42c11eb39535",
+      "metadata_sha256": "04d6af424c257338cb82aefe7212dccf4699dd479615404823fc9425cd955445",
+      "candidate": true
+    },
+    {
+      "run": "narrow-probe",
+      "frame": 3,
+      "label": "narrow-probe",
+      "archive_sha256": "e68923ef540cf1ff85e9b45073c71746991c2f2be87ba5d2d5c2197e3a58126a",
+      "metadata_sha256": "a548722b32ae66599f115119d32bec22213c6e9b4bee070b644824655387d6ce",
+      "candidate": true
+    }
+  ],
+  "camera": [
+    32,
+    -63
+  ],
+  "limits": [
+    [
+      0.1,
+      1.35
+    ],
+    [
+      -0.65,
+      0.65
+    ],
+    [
+      -0.55,
+      0.55
+    ]
+  ],
+  "equal_xyz": true,
+  "detail": true,
+  "processing": "raw triangles; no interpolation/smoothing/displacement"
+}

@@ -1,0 +1,552 @@
+{
+  "schema": "ring.study/1",
+  "rationale": "Original three beta groups: three independent seeds. Four extra beta scales: one seed, not population estimates. Sensitivity at beta=.0002 separates path-selected 3/5-wave explanations. g=.24,.30 explores beyond the original range. Adaptive follow-up: nominal .01/.02/.04 perturbations all backtracked to actual RMS .01; add .005 to test genuinely changed accepted amplitude.",
+  "runs": [
+    {
+      "id": "map-b20u-s7",
+      "group": "map",
+      "beta": 2e-05,
+      "seed": 7,
+      "mesh": {
+        "n": 80,
+        "m": 9,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      },
+      "growth": [
+        0.0,
+        0.03,
+        0.06,
+        0.09,
+        0.12,
+        0.15,
+        0.18,
+        0.24,
+        0.3
+      ],
+      "perturb_free_rms": 0.02
+    },
+    {
+      "id": "map-b50u-s7",
+      "group": "map",
+      "beta": 5e-05,
+      "seed": 7,
+      "mesh": {
+        "n": 80,
+        "m": 9,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      },
+      "growth": [
+        0.0,
+        0.03,
+        0.06,
+        0.09,
+        0.12,
+        0.15,
+        0.18,
+        0.24,
+        0.3
+      ],
+      "perturb_free_rms": 0.02
+    },
+    {
+      "id": "map-b50u-s19",
+      "group": "map",
+      "beta": 5e-05,
+      "seed": 19,
+      "mesh": {
+        "n": 80,
+        "m": 9,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      },
+      "growth": [
+        0.0,
+        0.03,
+        0.06,
+        0.09,
+        0.12,
+        0.15,
+        0.18,
+        0.24,
+        0.3
+      ],
+      "perturb_free_rms": 0.02
+    },
+    {
+      "id": "map-b50u-s41",
+      "group": "map",
+      "beta": 5e-05,
+      "seed": 41,
+      "mesh": {
+        "n": 80,
+        "m": 9,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      },
+      "growth": [
+        0.0,
+        0.03,
+        0.06,
+        0.09,
+        0.12,
+        0.15,
+        0.18,
+        0.24,
+        0.3
+      ],
+      "perturb_free_rms": 0.02
+    },
+    {
+      "id": "map-b100u-s7",
+      "group": "map",
+      "beta": 0.0001,
+      "seed": 7,
+      "mesh": {
+        "n": 80,
+        "m": 9,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      },
+      "growth": [
+        0.0,
+        0.03,
+        0.06,
+        0.09,
+        0.12,
+        0.15,
+        0.18,
+        0.24,
+        0.3
+      ],
+      "perturb_free_rms": 0.02
+    },
+    {
+      "id": "map-b200u-s7",
+      "group": "map",
+      "beta": 0.0002,
+      "seed": 7,
+      "mesh": {
+        "n": 80,
+        "m": 9,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      },
+      "growth": [
+        0.0,
+        0.03,
+        0.06,
+        0.09,
+        0.12,
+        0.15,
+        0.18,
+        0.24,
+        0.3
+      ],
+      "perturb_free_rms": 0.02
+    },
+    {
+      "id": "map-b200u-s19",
+      "group": "map",
+      "beta": 0.0002,
+      "seed": 19,
+      "mesh": {
+        "n": 80,
+        "m": 9,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      },
+      "growth": [
+        0.0,
+        0.03,
+        0.06,
+        0.09,
+        0.12,
+        0.15,
+        0.18,
+        0.24,
+        0.3
+      ],
+      "perturb_free_rms": 0.02
+    },
+    {
+      "id": "map-b200u-s41",
+      "group": "map",
+      "beta": 0.0002,
+      "seed": 41,
+      "mesh": {
+        "n": 80,
+        "m": 9,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      },
+      "growth": [
+        0.0,
+        0.03,
+        0.06,
+        0.09,
+        0.12,
+        0.15,
+        0.18,
+        0.24,
+        0.3
+      ],
+      "perturb_free_rms": 0.02
+    },
+    {
+      "id": "map-b400u-s7",
+      "group": "map",
+      "beta": 0.0004,
+      "seed": 7,
+      "mesh": {
+        "n": 80,
+        "m": 9,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      },
+      "growth": [
+        0.0,
+        0.03,
+        0.06,
+        0.09,
+        0.12,
+        0.15,
+        0.18,
+        0.24,
+        0.3
+      ],
+      "perturb_free_rms": 0.02
+    },
+    {
+      "id": "map-b800u-s7",
+      "group": "map",
+      "beta": 0.0008,
+      "seed": 7,
+      "mesh": {
+        "n": 80,
+        "m": 9,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      },
+      "growth": [
+        0.0,
+        0.03,
+        0.06,
+        0.09,
+        0.12,
+        0.15,
+        0.18,
+        0.24,
+        0.3
+      ],
+      "perturb_free_rms": 0.02
+    },
+    {
+      "id": "map-b800u-s19",
+      "group": "map",
+      "beta": 0.0008,
+      "seed": 19,
+      "mesh": {
+        "n": 80,
+        "m": 9,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      },
+      "growth": [
+        0.0,
+        0.03,
+        0.06,
+        0.09,
+        0.12,
+        0.15,
+        0.18,
+        0.24,
+        0.3
+      ],
+      "perturb_free_rms": 0.02
+    },
+    {
+      "id": "map-b800u-s41",
+      "group": "map",
+      "beta": 0.0008,
+      "seed": 41,
+      "mesh": {
+        "n": 80,
+        "m": 9,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      },
+      "growth": [
+        0.0,
+        0.03,
+        0.06,
+        0.09,
+        0.12,
+        0.15,
+        0.18,
+        0.24,
+        0.3
+      ],
+      "perturb_free_rms": 0.02
+    },
+    {
+      "id": "map-b1600u-s7",
+      "group": "map",
+      "beta": 0.0016,
+      "seed": 7,
+      "mesh": {
+        "n": 80,
+        "m": 9,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      },
+      "growth": [
+        0.0,
+        0.03,
+        0.06,
+        0.09,
+        0.12,
+        0.15,
+        0.18,
+        0.24,
+        0.3
+      ],
+      "perturb_free_rms": 0.02
+    },
+    {
+      "id": "sensitivity-coarse",
+      "group": "sensitivity",
+      "beta": 0.0002,
+      "seed": 7,
+      "mesh": {
+        "n": 60,
+        "m": 7,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      },
+      "growth": [
+        0.0,
+        0.03,
+        0.06,
+        0.09,
+        0.12,
+        0.15,
+        0.18,
+        0.24,
+        0.3
+      ],
+      "perturb_free_rms": 0.02
+    },
+    {
+      "id": "sensitivity-fine",
+      "group": "sensitivity",
+      "beta": 0.0002,
+      "seed": 7,
+      "mesh": {
+        "n": 100,
+        "m": 11,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      },
+      "growth": [
+        0.0,
+        0.03,
+        0.06,
+        0.09,
+        0.12,
+        0.15,
+        0.18,
+        0.24,
+        0.3
+      ],
+      "perturb_free_rms": 0.02
+    },
+    {
+      "id": "sensitivity-forward",
+      "group": "sensitivity",
+      "beta": 0.0002,
+      "seed": 7,
+      "mesh": {
+        "n": 80,
+        "m": 9,
+        "r0": 0.4,
+        "diagonal": "forward"
+      },
+      "growth": [
+        0.0,
+        0.03,
+        0.06,
+        0.09,
+        0.12,
+        0.15,
+        0.18,
+        0.24,
+        0.3
+      ],
+      "perturb_free_rms": 0.02
+    },
+    {
+      "id": "sensitivity-backward",
+      "group": "sensitivity",
+      "beta": 0.0002,
+      "seed": 7,
+      "mesh": {
+        "n": 80,
+        "m": 9,
+        "r0": 0.4,
+        "diagonal": "backward"
+      },
+      "growth": [
+        0.0,
+        0.03,
+        0.06,
+        0.09,
+        0.12,
+        0.15,
+        0.18,
+        0.24,
+        0.3
+      ],
+      "perturb_free_rms": 0.02
+    },
+    {
+      "id": "sensitivity-halfstep",
+      "group": "sensitivity",
+      "beta": 0.0002,
+      "seed": 7,
+      "mesh": {
+        "n": 80,
+        "m": 9,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      },
+      "growth": [
+        0.0,
+        0.015,
+        0.03,
+        0.045,
+        0.06,
+        0.075,
+        0.09,
+        0.105,
+        0.12,
+        0.135,
+        0.15,
+        0.16499999999999998,
+        0.18,
+        0.195,
+        0.21,
+        0.22499999999999998,
+        0.24,
+        0.255,
+        0.27,
+        0.285,
+        0.3
+      ],
+      "perturb_free_rms": 0.02
+    },
+    {
+      "id": "sensitivity-halfperturb",
+      "group": "sensitivity",
+      "beta": 0.0002,
+      "seed": 7,
+      "mesh": {
+        "n": 80,
+        "m": 9,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      },
+      "growth": [
+        0.0,
+        0.03,
+        0.06,
+        0.09,
+        0.12,
+        0.15,
+        0.18,
+        0.24,
+        0.3
+      ],
+      "perturb_free_rms": 0.01
+    },
+    {
+      "id": "sensitivity-doubleperturb",
+      "group": "sensitivity",
+      "beta": 0.0002,
+      "seed": 7,
+      "mesh": {
+        "n": 80,
+        "m": 9,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      },
+      "growth": [
+        0.0,
+        0.03,
+        0.06,
+        0.09,
+        0.12,
+        0.15,
+        0.18,
+        0.24,
+        0.3
+      ],
+      "perturb_free_rms": 0.04
+    },
+    {
+      "id": "sensitivity-quarterperturb",
+      "group": "sensitivity",
+      "beta": 0.0002,
+      "seed": 7,
+      "mesh": {
+        "n": 80,
+        "m": 9,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      },
+      "growth": [
+        0.0,
+        0.03,
+        0.06,
+        0.09,
+        0.12,
+        0.15,
+        0.18,
+        0.24,
+        0.3
+      ],
+      "perturb_free_rms": 0.005
+    },
+    {
+      "id": "legacy-b50u-s7",
+      "group": "legacy",
+      "source": "data/results/v1/legacy/beta-5e-05"
+    },
+    {
+      "id": "legacy-b200u-s7",
+      "group": "legacy",
+      "source": "data/results/v1/legacy/beta-0.0002"
+    },
+    {
+      "id": "legacy-b800u-s7",
+      "group": "legacy",
+      "source": "data/results/v1/legacy/beta-0.0008"
+    },
+    {
+      "id": "improved-b50u-s7",
+      "group": "reference-guided",
+      "source": "data/results/v1/improved/beta-5e-05"
+    },
+    {
+      "id": "improved-b200u-s7",
+      "group": "reference-guided",
+      "source": "data/results/v1/improved/beta-0.0002"
+    },
+    {
+      "id": "improved-b800u-s7",
+      "group": "reference-guided",
+      "source": "data/results/v1/improved/beta-0.0008"
+    }
+  ]
+}

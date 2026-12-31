@@ -1,0 +1,29 @@
+{
+  "schema": "fork.browser/1",
+  "checks": [
+    "paired actual frame 0, q=0: both material circles / shared scale-camera",
+    "paired actual frame 1, q=0.01: both material circles / shared scale-camera",
+    "paired actual frame 2, q=0.02: both material circles / shared scale-camera",
+    "paired actual frame 3, q=0.03: both material circles / shared scale-camera",
+    "paired actual frame 4, q=0.04: both material circles / shared scale-camera",
+    "paired actual frame 5, q=0.05: both material circles / shared scale-camera",
+    "paired actual frame 6, q=0.06: both material circles / shared scale-camera",
+    "paired actual frame 7, q=0.07: both material circles / shared scale-camera",
+    "paired actual frame 8, q=0.08: both material circles / shared scale-camera",
+    "paired actual frame 9, q=0.09: both material circles / shared scale-camera",
+    "paired actual frame 10, q=0.1: both material circles / shared scale-camera",
+    "paired actual frame 11, q=0.11: both material circles / shared scale-camera",
+    "paired actual frame 12, q=0.12: both material circles / shared scale-camera",
+    "single-surface arm switching",
+    "desktop/mobile layout and screenshots"
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "status": "passed",
+  "source_sha256": {
+    "viewer.html": "2ce596ee407cc1cad3d3073a2673c204110fcbe446fca57470333a2753bd64a7",
+    "check-browser.mjs": "364a0f7fb9bca3c78624534bcf096e6f180cff8b6790cff0e1281592282f1f5e",
+    "data/dense-step/index.json": "91e32aa26b19bf8697119194907c0fde2672f93535af4e7c46f01593b3fccf5b",
+    "data/dense-step/geometry.bin": "8bb295c30d4f31ff3ce83f6d1ba363022514a969a7d8bd3c6b1da47d3c8f987b"
+  }
+}

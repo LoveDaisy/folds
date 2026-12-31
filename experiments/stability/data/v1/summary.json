@@ -1,0 +1,139 @@
+{
+  "schema": "folds.nonplanar-stability/1",
+  "cases": [
+    {
+      "id": "map-b200u-s7",
+      "source": {
+        "path": "experiments/ring/data/v1/runs/map-b200u-s7",
+        "frame_index": 6,
+        "g": 0.18,
+        "beta": 0.0002,
+        "seed": 7,
+        "files": {
+          "history.json": "496a4451794aaa55d0fcdef6240abf622e72b7592b661d641c64de8ebedbf6dc",
+          "history.npz": "42e0a1a0ed509388c43db16ed7efb56eebbb34a0ded2b3e5792ae22e7bed37ae"
+        }
+      },
+      "source_lowest": [
+        -3.485987495562185e-08,
+        6.306641741117841e-06
+      ],
+      "final_lowest": [
+        1.3804069710924343e-07,
+        6.325957054573652e-06
+      ],
+      "final_matrix_envelope": 2.1816159233439047e-09,
+      "final_status": "resolved_positive",
+      "final_force": 2.7094212290412756e-16,
+      "change": {
+        "displacement_l2": 0.3834446433398548,
+        "max_vertex_displacement": 0.03642461066642371,
+        "energy_delta": -7.328406359616985e-09,
+        "hessian_change_inf": 1.2011972557531294,
+        "lowest_eigenvalue_shift": 1.7290057206486528e-07,
+        "energy_decreased": true
+      }
+    },
+    {
+      "id": "sensitivity-halfstep",
+      "source": {
+        "path": "experiments/ring/data/v1/runs/sensitivity-halfstep",
+        "frame_index": 12,
+        "g": 0.18,
+        "beta": 0.0002,
+        "seed": 7,
+        "files": {
+          "history.json": "e6cc309f062c3af216b649c81d24aecdcc6631f526ac80f2f43a3b49aa9923dc",
+          "history.npz": "4f945f84e51f44cb81b5fe61881033309dc8e15ea1e421d20475179c59b775bd"
+        }
+      },
+      "source_lowest": [
+        -3.8750088018593625e-09,
+        1.502122811975088e-05
+      ],
+      "final_lowest": [
+        4.1331084456184095e-15,
+        1.502181039970982e-05
+      ],
+      "final_matrix_envelope": 2.172054612461488e-09,
+      "final_status": "unresolved_soft_direction",
+      "final_force": 8.40911270737904e-15,
+      "change": {
+        "displacement_l2": 0.0010000397043786497,
+        "max_vertex_displacement": 8.957385214959644e-05,
+        "energy_delta": -1.5690313631688824e-13,
+        "hessian_change_inf": 0.0019416098908964523,
+        "lowest_eigenvalue_shift": 3.875012934967808e-09,
+        "energy_decreased": true
+      }
+    },
+    {
+      "id": "map-b50u-s7",
+      "source": {
+        "path": "experiments/ring/data/v1/runs/map-b50u-s7",
+        "frame_index": 6,
+        "g": 0.18,
+        "beta": 5e-05,
+        "seed": 7,
+        "files": {
+          "history.json": "ae0239520fed40f27d6ad7020349da5f21e344c3e2350fee5bef718a7044ce45",
+          "history.npz": "96bb5516fb11f22c00e8a7c1d5c130c00f935dedbe60458d1999052cb8e0bbaa"
+        }
+      },
+      "source_lowest": [
+        5.211805812161074e-07,
+        5.012805423228613e-06
+      ],
+      "final_lowest": [
+        5.372124020161838e-07,
+        5.025863244773541e-06
+      ],
+      "final_matrix_envelope": 2.2451846094785316e-09,
+      "final_status": "resolved_positive",
+      "final_force": 1.5658837074217224e-12,
+      "change": {
+        "displacement_l2": 0.011129731308724113,
+        "max_vertex_displacement": 0.0014385847606818377,
+        "energy_delta": -6.831055892383281e-11,
+        "hessian_change_inf": 0.04523853931625079,
+        "lowest_eigenvalue_shift": 1.603182080007646e-08,
+        "energy_decreased": true
+      }
+    },
+    {
+      "id": "map-b50u-s19",
+      "source": {
+        "path": "experiments/ring/data/v1/runs/map-b50u-s19",
+        "frame_index": 6,
+        "g": 0.18,
+        "beta": 5e-05,
+        "seed": 19,
+        "files": {
+          "history.json": "91ccddcd27cb3d13de768897c2c9284943283847dad9ea4c447475756ad218f5",
+          "history.npz": "9444cd126319efbe7802872921a47f715317784b83293c9c22ada956f825adb0"
+        }
+      },
+      "source_lowest": [
+        -9.822567367346332e-10,
+        3.337987231053725e-06
+      ],
+      "final_lowest": [
+        2.616713791534115e-13,
+        3.3363280947641256e-06
+      ],
+      "final_matrix_envelope": 2.230857303775837e-09,
+      "final_status": "unresolved_soft_direction",
+      "final_force": 1.182612289888675e-13,
+      "change": {
+        "displacement_l2": 0.0022275006842790383,
+        "max_vertex_displacement": 0.00025346952818073497,
+        "energy_delta": -1.3077554013654624e-11,
+        "hessian_change_inf": 0.006140552735132282,
+        "lowest_eigenvalue_shift": 9.825184081137867e-10,
+        "energy_decreased": true
+      }
+    }
+  ],
+  "scope": "fixed inner positions; all free xyz; discrete Euclidean nodal norm; local only; no contact",
+  "display": "display.json"
+}

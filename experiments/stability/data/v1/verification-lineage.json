@@ -1,0 +1,19 @@
+{
+  "schema": "folds.nonplanar-stability-verifier/1",
+  "producer_manifest_sha256": "a9f29f4d5a04af139ed816cad3f48f06f4df292836a5e88a8edcbbe48d2dc44b",
+  "verifier_code_sha256": {
+    "uv.lock": "c2bb6ee96d0cb7a210062729cfde5a09a90efa4abcc2c1c244688fb0b0b486b7",
+    "src/folds/energy.py": "13a9cf35f03fc35a5a1597f49c15d5c84c76de1a2ac5c0d8eea11416468e9483",
+    "src/folds/mesh.py": "8122ab14a0e8c0d39ae61f8c36d4654d1c72a625ac77e88f4b98fc901a9954bd",
+    "src/folds/solver.py": "924a1ab92fd7b48778cd78ad253d4c60a822937c33df324a5471e7f08d7ce836",
+    "src/folds/stability.py": "bcb3756f639335c6e6cb116e9633f67924b3a51c379a118f5a95b39442af933d",
+    "src/folds/geometry.py": "79417a418ff07cc260bcc0dfbc18d2fafda371008263a52803cf5973cbab055f",
+    "src/folds/history.py": "0ac450db954a7b9b0128f6bc1f46b48a6d61acb01f477c2a40dccf368f965807",
+    "experiments/stability/config.json": "17bfeafdaf979d93fda5bcdd09a5c3fa4cd427208f58f1d66be7db75a202f9f7",
+    "experiments/stability/diagnostic.py": "3dbba2dc6c64cd0acbafb6e735a7cb5259a2206b5615171a7df4b436c40c339f",
+    "experiments/stability/study.py": "c06c65059f50e9679e1610062143d2119c74b2b7658ba5a72380dc3a7207cf99"
+  },
+  "source_evolution": {
+    "experiments/stability/study.py": "producer-v1/study.py"
+  }
+}

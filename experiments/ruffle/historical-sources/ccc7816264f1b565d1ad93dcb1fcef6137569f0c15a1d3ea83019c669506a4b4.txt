@@ -1,0 +1,68 @@
+"""Sparse-metric L-BFGS v1: exact objective, eliminated fixed positions."""
+from dataclasses import asdict
+import warnings
+import numpy as np
+from scipy.optimize import line_search
+from .energy import DegenerateFace
+from .ruffle_precondition_v1 import metric
+
+
+def relax(sheet,initial,lam,options,planar=False,retain_history=False):
+    mesh=sheet.mesh;dims=2 if planar else 3
+    P=np.array(initial,dtype=float,copy=True);P[mesh.fixed]=mesh.fixed_positions
+    if planar:
+        if np.any(mesh.fixed_positions[:,2]!=0):raise ValueError('nonplanar fixed points')
+        P[:,2]=0
+    def unpack(x):
+        q=P.copy();q[mesh.free,:dims]=x.reshape(-1,dims);return q
+    evaluations=0;cached_x=None;cached=None;last=P.copy()
+    def evaluate(x):
+        nonlocal cached_x,cached,evaluations,last
+        if cached_x is None or not np.array_equal(x,cached_x):
+            q=unpack(x);es,eb,g=sheet.evaluate(q,lam);last=q;evaluations+=1
+            cached=(es+eb,g[mesh.free,:dims].ravel(),es,eb,g)
+            cached_x=x.copy()
+        return cached
+    x=P[mesh.free,:dims].ravel().copy();trace=[];pairs=[];metric_records=[]
+    status=1;message='iteration limit';success=False;search_failures=0
+    try:
+        E,g,*_=evaluate(x)
+        for iteration in range(options.maxiter):
+            if np.max(np.abs(g))<=options.gtol:
+                status=0;message='physical free gradient reached gtol';success=True;break
+            if evaluations>=options.maxfun:
+                message='evaluation limit';break
+            if iteration%100==0:
+                solve,info=metric(sheet,unpack(x),lam,planar);metric_records.append(dict(iteration=iteration,**info))
+                if not retain_history:pairs=[]
+            q=g.copy();alphas=[]
+            for s,y,rho in reversed(pairs):
+                a=rho*np.dot(s,q);alphas.append(a);q-=a*y
+            direction=solve(q)
+            for (s,y,rho),a in zip(pairs,reversed(alphas)):
+                direction+=s*(a-rho*np.dot(y,direction))
+            direction=-direction
+            if np.dot(direction,g)>=0 or not np.isfinite(direction).all():
+                direction=-solve(g);pairs=[]
+            with warnings.catch_warnings():
+                warnings.simplefilter('ignore')
+                alpha=line_search(lambda z:evaluate(z)[0],lambda z:evaluate(z)[1],x,direction,g,E,c1=1e-4,c2=.9,maxiter=16)[0]
+            if alpha is None:
+                search_failures+=1;alpha=1.
+                while alpha>2**-30 and evaluate(x+alpha*direction)[0]>E+1e-4*alpha*np.dot(g,direction):alpha/=2
+                if alpha<=2**-30:status=2;message='line search unresolved';break
+            xn=x+alpha*direction;En,gn,*_=evaluate(xn);s=xn-x;y=gn-g;sy=np.dot(s,y)
+            if sy>1e-12*np.linalg.norm(s)*np.linalg.norm(y):
+                pairs.append((s,y,1/sy));pairs=pairs[-20:]
+            x,E,g=xn,En,gn
+            es,eb=evaluate(x)[2:4];trace.append([es,eb,float(np.max(np.abs(g)))])
+            if len(trace)%500==0:print(f'  relax iter={len(trace)} force={np.max(np.abs(g)):.3g} energy={E:.7g}',flush=True)
+        final=unpack(x)
+    except DegenerateFace as exc:
+        final=last;status=-2;message=str(exc)
+    es,eb,full=sheet.evaluate(final,lam);force=float(np.max(np.abs(full[mesh.free])))
+    stop=dict(success=success,status=status,message=message,iterations=len(trace),evaluations=evaluations,
+              energy_stretch=es,energy_bend=eb,free_gradient_inf=force,force_converged=force<=options.gradient_accept,
+              equilibrium_claim='first_order_only' if force<=options.gradient_accept else 'unverified',planar_constraint=planar,
+              options=asdict(options),solver_version='coordinate-block-gn-lbfgs-v2' if retain_history else 'coordinate-block-gn-lbfgs-v1',metric_updates=metric_records,armijo_fallbacks=search_failures)
+    return final,full,stop,np.asarray(trace).reshape(-1,3)

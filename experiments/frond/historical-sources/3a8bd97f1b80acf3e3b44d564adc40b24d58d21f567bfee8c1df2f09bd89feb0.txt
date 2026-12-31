@@ -1,0 +1,182 @@
+{
+  "schema": "frond.study/1",
+  "runs": [
+    {
+      "id": "main",
+      "mesh": {
+        "n": 96,
+        "m": 28,
+        "skew": 0.35
+      },
+      "kappa": 3e-05,
+      "fields": {
+        "broad_width": 0.28,
+        "edge_width": 0.045,
+        "edge_ratio": 0.015,
+        "soft_width": 0.18
+      },
+      "seed": 7,
+      "perturb_rms": 0.00125,
+      "loads": [
+        0,
+        0.04,
+        0.06,
+        0.09,
+        0.12
+      ]
+    },
+    {
+      "id": "spread",
+      "mesh": {
+        "n": 96,
+        "m": 28,
+        "skew": 0.35
+      },
+      "kappa": 3e-05,
+      "fields": {
+        "broad_width": 0.28,
+        "edge_width": 0.045,
+        "edge_ratio": 0.015,
+        "soft_width": 0.18
+      },
+      "seed": 7,
+      "perturb_rms": 0.00125,
+      "loads": [
+        0,
+        0.04,
+        0.06,
+        0.09,
+        0.12
+      ],
+      "growth": {
+        "spread": true
+      }
+    },
+    {
+      "id": "refined",
+      "mesh": {
+        "n": 144,
+        "m": 42,
+        "skew": 0.35
+      },
+      "kappa": 3e-05,
+      "fields": {
+        "broad_width": 0.28,
+        "edge_width": 0.045,
+        "edge_ratio": 0.015,
+        "soft_width": 0.18
+      },
+      "seed": 7,
+      "perturb_rms": 0.00125,
+      "loads": [
+        0,
+        0.04,
+        0.06,
+        0.09,
+        0.12
+      ]
+    },
+    {
+      "id": "relinked",
+      "mesh": {
+        "n": 96,
+        "m": 28,
+        "skew": 0.35,
+        "diagonal": "backward"
+      },
+      "kappa": 3e-05,
+      "fields": {
+        "broad_width": 0.28,
+        "edge_width": 0.045,
+        "edge_ratio": 0.015,
+        "soft_width": 0.18
+      },
+      "seed": 7,
+      "perturb_rms": 0.00125,
+      "loads": [
+        0,
+        0.04,
+        0.06,
+        0.09,
+        0.12
+      ]
+    },
+    {
+      "id": "halfstep",
+      "mesh": {
+        "n": 96,
+        "m": 28,
+        "skew": 0.35
+      },
+      "kappa": 3e-05,
+      "fields": {
+        "broad_width": 0.28,
+        "edge_width": 0.045,
+        "edge_ratio": 0.015,
+        "soft_width": 0.18
+      },
+      "seed": 7,
+      "perturb_rms": 0.00125,
+      "loads": [
+        0,
+        0.04,
+        0.05,
+        0.06,
+        0.075,
+        0.09,
+        0.105,
+        0.12
+      ]
+    },
+    {
+      "id": "coarse",
+      "mesh": {
+        "n": 64,
+        "m": 20,
+        "skew": 0.35
+      },
+      "kappa": 3e-05,
+      "fields": {
+        "broad_width": 0.28,
+        "edge_width": 0.045,
+        "edge_ratio": 0.015,
+        "soft_width": 0.18
+      },
+      "seed": 7,
+      "perturb_rms": 0.00125,
+      "loads": [
+        0,
+        0.04,
+        0.06,
+        0.09,
+        0.12
+      ]
+    },
+    {
+      "id": "narrow-probe",
+      "mesh": {
+        "n": 96,
+        "m": 28
+      },
+      "kappa": 3e-05,
+      "fields": {
+        "broad_width": 0.28,
+        "edge_width": 0.035,
+        "edge_ratio": 0.008,
+        "soft_width": 0.18
+      },
+      "seed": 7,
+      "perturb_rms": 0.00125,
+      "loads": [
+        0,
+        0.04,
+        0.06,
+        0.09,
+        0.12,
+        0.16,
+        0.2,
+        0.24
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "schema": "fork.production/1",
+  "mode": "production-time",
+  "kind": "fork",
+  "outcome": "returned",
+  "raw_sha256": {
+    "spec.json": "9930f789ccdf142250ed6c05c63d6454e7e1b544aa053c3e741ea703f453e5f0",
+    "sources.json": "1d841480279dedc87895595acb51a252477d0ecc1f2f4732fd13c5bc7a26f260",
+    "runs/broad/bending.npz": "cc44e79842f03d8ce21b071679de2a721fa4ec5056e3d6b6b460563c88f6132f",
+    "runs/broad/history.json": "6cddf2455bcf38af77ef4e3e6a50f157fed9001e42251d42d6acfe79ad1b2c95",
+    "runs/broad/history.npz": "0459c2f0ca9a694bffbea042444a2b10e68a631e9cd6d6c80eb3f0bb31dd0978",
+    "runs/broad/preflight.npz": "090f424ba1112eba5dac3d688519f5321e9fc9fdd7548cb9df3af7d6e2d2aaf4",
+    "runs/common/bending.npz": "cc44e79842f03d8ce21b071679de2a721fa4ec5056e3d6b6b460563c88f6132f",
+    "runs/common/history.json": "9e2041d2945ed881d37eaf337390d1ec5e1876eae67b384c0a2d9533440e292e",
+    "runs/common/history.npz": "9e8dfb7731034833e1ef0f1b37f34371e723063922f5b3bcbbbc692b550222c2",
+    "runs/common/preflight.npz": "090f424ba1112eba5dac3d688519f5321e9fc9fdd7548cb9df3af7d6e2d2aaf4",
+    "runs/edge/bending.npz": "cc44e79842f03d8ce21b071679de2a721fa4ec5056e3d6b6b460563c88f6132f",
+    "runs/edge/history.json": "c56f825e23f0e6a2299cd03288919ef57723ca9eb1762b9cb633609db7801387",
+    "runs/edge/history.npz": "3858f1c3e21efdce43c448d53293551c12bfb1501a7aa4b8529dc233d37892d7",
+    "runs/edge/preflight.npz": "090f424ba1112eba5dac3d688519f5321e9fc9fdd7548cb9df3af7d6e2d2aaf4"
+  },
+  "request": {
+    "spec": {
+      "schema": "fork.study/1",
+      "fork_q": 0.06,
+      "common": {
+        "id": "common",
+        "mesh": {
+          "n": 12,
+          "m": 3,
+          "r0": 0.4,
+          "diagonal": "alternating",
+          "grading": 1.5
+        },
+        "model": "quadratic-patch-natural-v2",
+        "coefficient": 3e-05,
+        "seed": 7,
+        "perturb_rms": 0.005,
+        "growth": {
+          "broad_q": 0.06,
+          "broad_p": 3,
+          "edge_p": 32
+        },
+        "loads": [
+          0,
+          0.04,
+          0.06
+        ],
+        "bending_field": {
+          "edge_ratio": 0.02,
+          "width": 0.2
+        },
+        "retain_history": true
+      },
+      "branch_loads": [
+        0.08,
+        0.12
+      ],
+      "arms": {
+        "edge": {
+          "broad_q": 0.06,
+          "broad_p": 3,
+          "edge_p": 32
+        },
+        "broad": {
+          "broad_q": 0.12,
+          "broad_p": 3,
+          "edge_p": 32
+        }
+      }
+    },
+    "backend": "numpy"
+  },
+  "producer_sha256": {
+    "experiments/fork/production.py": "737c77050a34d44fbb6a63716814492131a99333d7e3005064a59d30b2ce0665",
+    "experiments/fork/run.py": "18b043fc814e965c4d5cd91b1d66427292f63ff8f8eb5a0f48a0f53746cb09a9",
+    "experiments/fork/planar.py": "8e2ac78419442073229a8fe317940499228a40d1b03fcc30b7fbcef8c3986fc3"
+  },
+  "software": {
+    "python": "3.12.11",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "scope": "Captured after raw producer returns, before derived reports. No exact replay of unsaved line searches."
+}

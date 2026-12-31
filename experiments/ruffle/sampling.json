@@ -1,0 +1,418 @@
+{
+  "schema": "ruffle.study/1",
+  "runs": [
+    {
+      "id": "resolved-v2",
+      "mesh": {
+        "n": 144,
+        "m": 32,
+        "r0": 0.4,
+        "diagonal": "alternating",
+        "grading": 1.5
+      },
+      "model": "quadratic-patch-natural-v2",
+      "coefficient": 3e-05,
+      "seed": 7,
+      "perturb_rms": 0.005,
+      "growth": {
+        "broad_q": 0.06,
+        "broad_p": 3,
+        "edge_p": 32
+      },
+      "loads": [
+        0,
+        0.04,
+        0.06,
+        0.08,
+        0.1,
+        0.12
+      ],
+      "bending_field": {
+        "edge_ratio": 0.02,
+        "width": 0.2
+      }
+    },
+    {
+      "id": "single",
+      "mesh": {
+        "n": 144,
+        "m": 32,
+        "r0": 0.4,
+        "diagonal": "alternating",
+        "grading": 1.5
+      },
+      "model": "quadratic-patch-natural-v2",
+      "coefficient": 3e-05,
+      "seed": 7,
+      "perturb_rms": 0.005,
+      "growth": {
+        "broad_q": 0.06,
+        "broad_p": 3,
+        "edge_p": 32,
+        "single": true
+      },
+      "loads": [
+        0,
+        0.04,
+        0.06,
+        0.08,
+        0.1,
+        0.12
+      ],
+      "bending_field": {
+        "edge_ratio": 0.02,
+        "width": 0.2
+      }
+    },
+    {
+      "id": "forward",
+      "mesh": {
+        "n": 144,
+        "m": 32,
+        "r0": 0.4,
+        "diagonal": "forward",
+        "grading": 1.5
+      },
+      "model": "quadratic-patch-natural-v2",
+      "coefficient": 3e-05,
+      "seed": 7,
+      "perturb_rms": 0.005,
+      "growth": {
+        "broad_q": 0.06,
+        "broad_p": 3,
+        "edge_p": 32
+      },
+      "loads": [
+        0,
+        0.04,
+        0.06,
+        0.08,
+        0.1,
+        0.12
+      ],
+      "bending_field": {
+        "edge_ratio": 0.02,
+        "width": 0.2
+      }
+    },
+    {
+      "id": "refined",
+      "mesh": {
+        "n": 192,
+        "m": 40,
+        "r0": 0.4,
+        "diagonal": "alternating",
+        "grading": 1.5
+      },
+      "model": "quadratic-patch-natural-v2",
+      "coefficient": 3e-05,
+      "seed": 7,
+      "perturb_rms": 0.005,
+      "growth": {
+        "broad_q": 0.06,
+        "broad_p": 3,
+        "edge_p": 32
+      },
+      "loads": [
+        0,
+        0.04,
+        0.06,
+        0.08,
+        0.1,
+        0.12
+      ],
+      "bending_field": {
+        "edge_ratio": 0.02,
+        "width": 0.2
+      },
+      "retain_history": true
+    },
+    {
+      "id": "halfstep",
+      "mesh": {
+        "n": 144,
+        "m": 32,
+        "r0": 0.4,
+        "diagonal": "alternating",
+        "grading": 1.5
+      },
+      "model": "quadratic-patch-natural-v2",
+      "coefficient": 3e-05,
+      "seed": 7,
+      "perturb_rms": 0.005,
+      "growth": {
+        "broad_q": 0.06,
+        "broad_p": 3,
+        "edge_p": 32
+      },
+      "loads": [
+        0,
+        0.02,
+        0.04,
+        0.05,
+        0.06,
+        0.07,
+        0.08,
+        0.09,
+        0.1,
+        0.11,
+        0.12
+      ],
+      "bending_field": {
+        "edge_ratio": 0.02,
+        "width": 0.2
+      },
+      "retain_history": true
+    },
+    {
+      "id": "seed19",
+      "mesh": {
+        "n": 144,
+        "m": 32,
+        "r0": 0.4,
+        "diagonal": "alternating",
+        "grading": 1.5
+      },
+      "model": "quadratic-patch-natural-v2",
+      "coefficient": 3e-05,
+      "seed": 19,
+      "perturb_rms": 0.005,
+      "growth": {
+        "broad_q": 0.06,
+        "broad_p": 3,
+        "edge_p": 32
+      },
+      "loads": [
+        0,
+        0.04,
+        0.06,
+        0.08,
+        0.1,
+        0.12
+      ],
+      "bending_field": {
+        "edge_ratio": 0.02,
+        "width": 0.2
+      },
+      "retain_history": true
+    },
+    {
+      "id": "together",
+      "mesh": {
+        "n": 144,
+        "m": 32,
+        "r0": 0.4,
+        "diagonal": "alternating",
+        "grading": 1.5
+      },
+      "model": "quadratic-patch-natural-v2",
+      "coefficient": 3e-05,
+      "seed": 7,
+      "perturb_rms": 0.005,
+      "growth": {
+        "broad_q": 0.06,
+        "broad_p": 3,
+        "edge_p": 32,
+        "simultaneous_final_q": 0.12
+      },
+      "loads": [
+        0,
+        0.04,
+        0.06,
+        0.08,
+        0.1,
+        0.12
+      ],
+      "bending_field": {
+        "edge_ratio": 0.02,
+        "width": 0.2
+      },
+      "retain_history": true
+    },
+    {
+      "id": "uniform",
+      "mesh": {
+        "n": 144,
+        "m": 32,
+        "r0": 0.4,
+        "diagonal": "alternating",
+        "grading": 1.5
+      },
+      "model": "quadratic-patch-natural-v2",
+      "coefficient": 3e-05,
+      "seed": 7,
+      "perturb_rms": 0.005,
+      "growth": {
+        "broad_q": 0.06,
+        "broad_p": 3,
+        "edge_p": 32
+      },
+      "loads": [
+        0,
+        0.04,
+        0.06,
+        0.08,
+        0.1,
+        0.12
+      ],
+      "retain_history": true
+    },
+    {
+      "id": "history-retained",
+      "mesh": {
+        "n": 144,
+        "m": 32,
+        "r0": 0.4,
+        "diagonal": "alternating",
+        "grading": 1.5
+      },
+      "model": "quadratic-patch-natural-v2",
+      "coefficient": 3e-05,
+      "seed": 7,
+      "perturb_rms": 0.005,
+      "growth": {
+        "broad_q": 0.06,
+        "broad_p": 3,
+        "edge_p": 32
+      },
+      "loads": [
+        0,
+        0.04,
+        0.06,
+        0.08,
+        0.1,
+        0.12
+      ],
+      "bending_field": {
+        "edge_ratio": 0.02,
+        "width": 0.2
+      },
+      "retain_history": true
+    },
+    {
+      "id": "softer",
+      "mesh": {
+        "n": 144,
+        "m": 32,
+        "r0": 0.4,
+        "diagonal": "alternating",
+        "grading": 1.5
+      },
+      "model": "quadratic-patch-natural-v2",
+      "coefficient": 3e-05,
+      "seed": 7,
+      "perturb_rms": 0.005,
+      "growth": {
+        "broad_q": 0.06,
+        "broad_p": 3,
+        "edge_p": 32
+      },
+      "loads": [
+        0,
+        0.04,
+        0.06,
+        0.08,
+        0.1,
+        0.12
+      ],
+      "bending_field": {
+        "edge_ratio": 0.002,
+        "width": 0.2
+      }
+    },
+    {
+      "id": "coarse",
+      "mesh": {
+        "n": 96,
+        "m": 20,
+        "r0": 0.4,
+        "diagonal": "alternating",
+        "grading": 1.5
+      },
+      "model": "quadratic-patch-natural-v2",
+      "coefficient": 3e-05,
+      "seed": 7,
+      "perturb_rms": 0.005,
+      "growth": {
+        "broad_q": 0.06,
+        "broad_p": 3,
+        "edge_p": 32
+      },
+      "loads": [
+        0,
+        0.04,
+        0.06,
+        0.08,
+        0.1,
+        0.12
+      ],
+      "bending_field": {
+        "edge_ratio": 0.02,
+        "width": 0.2
+      }
+    },
+    {
+      "id": "matched-forward-base",
+      "mesh": {
+        "n": 144,
+        "m": 32,
+        "r0": 0.4,
+        "diagonal": "alternating",
+        "grading": 1.5
+      },
+      "model": "quadratic-patch-natural-v2",
+      "coefficient": 3e-05,
+      "seed": 7,
+      "perturb_rms": 0.00125,
+      "growth": {
+        "broad_q": 0.06,
+        "broad_p": 3,
+        "edge_p": 32
+      },
+      "loads": [
+        0,
+        0.04,
+        0.06,
+        0.08,
+        0.1,
+        0.12
+      ],
+      "bending_field": {
+        "edge_ratio": 0.02,
+        "width": 0.2
+      }
+    },
+    {
+      "id": "matched-history-base",
+      "mesh": {
+        "n": 144,
+        "m": 32,
+        "r0": 0.4,
+        "diagonal": "alternating",
+        "grading": 1.5
+      },
+      "model": "quadratic-patch-natural-v2",
+      "coefficient": 3e-05,
+      "seed": 7,
+      "perturb_rms": 0.00125,
+      "growth": {
+        "broad_q": 0.06,
+        "broad_p": 3,
+        "edge_p": 32
+      },
+      "loads": [
+        0,
+        0.04,
+        0.06,
+        0.08,
+        0.1,
+        0.12
+      ],
+      "bending_field": {
+        "edge_ratio": 0.02,
+        "width": 0.2
+      },
+      "retain_history": true
+    }
+  ]
+}

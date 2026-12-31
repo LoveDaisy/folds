@@ -1,0 +1,29 @@
+{
+  "src/folds/ruffle_solver_v1.py": [
+    "ccc7816264f1b565d1ad93dcb1fcef6137569f0c15a1d3ea83019c669506a4b4"
+  ],
+  "src/folds/ruffle_native_v1.py": [
+    "e7db45c2be0a2a141983bc7cfd27c2b3835a8c7f80a47c9a22e9df154b9f9ef9"
+  ],
+  "experiments/ruffle/MODEL.md": [
+    "1bb7cf54ba902c2b03ebcbec6a1864f84cf4d2d277d63acf6c87584879b65ffd"
+  ],
+  "experiments/ruffle/audit.py": [
+    "16ead9e49ab552e901518d16fc4fad47e421577a7f5fe13c77dac8102ae20966"
+  ],
+  "experiments/ruffle/instability.py": [
+    "228d795e772160eafc9e2866856fe3f90fa8d0a8cc9fabd9962313dd12bb8740"
+  ],
+  "experiments/ruffle/test_study.py": [
+    "95c325976f171590df01e52a28a2a1afa278854a2568c1f59c168d43ed8cb607"
+  ],
+  "experiments/ruffle/README.md": [
+    "768747cfa4e5cd3d7c832ca53e0b80381c82cc8df372252e73d1b17b08d860df"
+  ],
+  "src/folds/ruffle_check_v1.py": [
+    "4f9cc54d41c7b22f30bb22dc992def5c0842db607eeac5953a4596badd7f8503"
+  ],
+  "tests/test_ruffle_model.py": [
+    "f16036834433286977d27f574c55e6495b565d7e311b87fd6ec65d1444e10cb8"
+  ]
+}

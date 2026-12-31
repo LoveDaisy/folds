@@ -1,0 +1,142 @@
+{
+  "schema": "folds.verification/1",
+  "archives": [
+    {
+      "path": "data/results/v1/diagnosis/beta-0.0002",
+      "frames": 14,
+      "max_energy_curvature_error": 2.3529843837244435e-09,
+      "max_low_spectrum_error": 1.1511685972954294e-15,
+      "known_limitations": []
+    },
+    {
+      "path": "data/results/v1/diagnosis/beta-0.0008",
+      "frames": 14,
+      "max_energy_curvature_error": 1.328247963006124e-10,
+      "max_low_spectrum_error": 4.601367572555637e-15,
+      "known_limitations": []
+    },
+    {
+      "path": "data/results/v1/diagnosis/beta-5e-05",
+      "frames": 14,
+      "max_energy_curvature_error": 1.787354905746774e-08,
+      "max_low_spectrum_error": 2.8940066489069327e-16,
+      "known_limitations": []
+    },
+    {
+      "path": "data/results/v1/diagnosis/refinement-beta-0.0002",
+      "frames": 10,
+      "max_energy_curvature_error": 1.2685087909854107e-11,
+      "max_low_spectrum_error": 1.1511601269659569e-15,
+      "known_limitations": []
+    },
+    {
+      "path": "data/results/v1/diagnosis/refinement-beta-0.0008",
+      "frames": 10,
+      "max_energy_curvature_error": 2.0491237890795256e-11,
+      "max_low_spectrum_error": 4.5886027860405146e-15,
+      "known_limitations": []
+    },
+    {
+      "path": "data/results/v1/diagnosis/refinement-beta-5e-05",
+      "frames": 10,
+      "max_energy_curvature_error": 7.385587980733334e-12,
+      "max_low_spectrum_error": 2.374486402246796e-16,
+      "known_limitations": []
+    },
+    {
+      "path": "data/results/v1/diagnosis/restart-0.0002-0.03",
+      "frames": 3,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": []
+    },
+    {
+      "path": "data/results/v1/diagnosis/restart-0.0008-0.005",
+      "frames": 2,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": []
+    },
+    {
+      "path": "data/results/v1/diagnosis/restart-0.0008-0.06",
+      "frames": 3,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": []
+    },
+    {
+      "path": "data/results/v1/improved/beta-0.0002",
+      "frames": 6,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": []
+    },
+    {
+      "path": "data/results/v1/improved/beta-0.0008",
+      "frames": 6,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": []
+    },
+    {
+      "path": "data/results/v1/improved/beta-5e-05",
+      "frames": 6,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": []
+    },
+    {
+      "path": "data/results/v1/legacy/beta-0.0002",
+      "frames": 6,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": []
+    },
+    {
+      "path": "data/results/v1/legacy/beta-0.0008",
+      "frames": 6,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [
+        {
+          "frame": 1,
+          "g": 0.06,
+          "kind": "force_not_converged"
+        },
+        {
+          "frame": 2,
+          "g": 0.09,
+          "kind": "force_not_converged"
+        },
+        {
+          "frame": 4,
+          "g": 0.15,
+          "kind": "force_not_converged"
+        }
+      ]
+    },
+    {
+      "path": "data/results/v1/legacy/beta-5e-05",
+      "frames": 6,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": []
+    }
+  ],
+  "owner_probes": [
+    {
+      "beta": 0.0002,
+      "g": 0.03,
+      "recomputed_delta_energy": -2.679658362596867e-08,
+      "energy_decreased": true
+    },
+    {
+      "beta": 0.0008,
+      "g": 0.06,
+      "recomputed_delta_energy": -1.6051040900816153e-08,
+      "energy_decreased": true
+    }
+  ],
+  "total_frames": 116,
+  "numerical_audit": "passed"
+}

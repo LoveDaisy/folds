@@ -1,0 +1,10 @@
+{
+  "map-b200u-s7/source": "1fd0c3125e5618865f864b646d56e1c946925605b4feea88c7a70cab0dba8d2b",
+  "map-b200u-s7/final": "33f0dafcedc2b821982b1e7cf1231800b24579e7d482e6c45abd25060e243591",
+  "sensitivity-halfstep/source": "b95d28f885ed431b52409238aa1ed2ef1015c352435948d5eba746abc4d7a12e",
+  "sensitivity-halfstep/final": "de12f5ed7b416aa66df27fababefc6f872dd7df538a0faec0ebaf44c8eb9979b",
+  "map-b50u-s7/source": "05a726c54f2af90582253b7005153e13ac7e291b413bbb3ab5eaac348318e4d2",
+  "map-b50u-s7/final": "523d645f047ddfdbb5332bdc111d4f90aa9020b8c83d339357efbe06201fb5e7",
+  "map-b50u-s19/source": "fa17a23e360d8f048b1280b3e7ed719025e79ab0639b1d200b9e034adf994f52",
+  "map-b50u-s19/final": "ce80a11101735d0e836a604797e414a8b5e8a2bdfe3071a3620baa96284a9fed"
+}

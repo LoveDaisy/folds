@@ -1,0 +1,7 @@
+.site-context { box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 8px 22px; max-width: 1200px; margin: 16px auto; padding: 0 24px; color: #b4b4b4; font: 13px/1.8 system-ui, sans-serif; }
+.site-context a { color: inherit; text-underline-offset: 4px; }
+.site-context a:hover { color: #fff; }
+.site-context [hidden] { display: none !important; }
+.embed .site-context { display: none; }
+.article-return { font-size: 14px; line-height: 1.8; color: #b4b4b4; }
+@media(max-width:540px) { .site-context { padding: 0 16px; gap: 8px 16px; } }

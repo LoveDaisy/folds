@@ -1,0 +1,502 @@
+{
+  "schema": "ruffle.manifest/1",
+  "files": {
+    "experiments/ruffle/data/v1/spec.json": {
+      "bytes": 7795,
+      "sha256": "57fd89066b1e16ea5278982a30ae782997c45c7a398be0288aa83e3c44b69d7e"
+    },
+    "experiments/ruffle/data/v1/reproduction.json": {
+      "bytes": 2097,
+      "sha256": "2fa333d416557d8a3766ecb6dbe1c2ea8e23c38a98028c7cf2b242856ed1fb34"
+    },
+    "experiments/ruffle/data/v1/tests.json": {
+      "bytes": 2788,
+      "sha256": "0884a69746669f658d7c3b1fd4e96f961fd244e854f4cf25051005c2a27082da"
+    },
+    "experiments/ruffle/data/v1/calibration.json": {
+      "bytes": 73042,
+      "sha256": "c7053659390cafac1212d3bad4537f4590f6991a50d4baef42f486c720255e14"
+    },
+    "experiments/ruffle/data/v1/curvature-resolution.json": {
+      "bytes": 2946,
+      "sha256": "caec41ccf0a64efc1783401cbfbc28e50e6de5a18b82079329b17316e4f9a7a8"
+    },
+    "experiments/ruffle/data/v1/energy-force-checks.json": {
+      "bytes": 5986,
+      "sha256": "58ecbc6358bed2f1b6fb589362cce89cacf0866d4be28d5fbfd196fc4d40f650"
+    },
+    "experiments/ruffle/data/v1/geometry.bin": {
+      "bytes": 11013120,
+      "sha256": "194595d20c979eb231db21e690e21728f952b34eee51c0e1a82dce83f87aa794"
+    },
+    "experiments/ruffle/data/v1/verification.json": {
+      "bytes": 26005,
+      "sha256": "606f6845125d326bda6c79bb767cd58898015314e543db8e09795de1791f5319"
+    },
+    "experiments/ruffle/data/v1/index.json": {
+      "bytes": 27500175,
+      "sha256": "e400039370c61643416e1301e48ecc1c63506fe7318c9a01b6bc12b5c2ee840d"
+    },
+    "experiments/ruffle/data/v1/nonplanar-witness/witness.json": {
+      "bytes": 3767,
+      "sha256": "f465f6ac0b2c9c0b771d914cbd20f5df2e1b71f31d2b4056077cdcbaa725c534"
+    },
+    "experiments/ruffle/data/v1/nonplanar-witness/witness.npz": {
+      "bytes": 425058,
+      "sha256": "d8189e412cb7b2d4b2d0b9a9dfbf9178b4eb455df30412bf5f4f6ddbeede08ac"
+    },
+    "experiments/ruffle/data/v1/verification-parts/part2.json": {
+      "bytes": 9076,
+      "sha256": "5361314ad8ea7477b1c94b5956d65d2dfcbdddd60252120f09859433473a6a3e"
+    },
+    "experiments/ruffle/data/v1/verification-parts/part0.json": {
+      "bytes": 8227,
+      "sha256": "1db82bf1e58e0219de936629b7c594766caad934863c91348dfac7a705f439db"
+    },
+    "experiments/ruffle/data/v1/verification-parts/part1.json": {
+      "bytes": 10372,
+      "sha256": "d48221c924e774715fc16e2df91b0a68791a36e1631402d096904378cd572c28"
+    },
+    "experiments/ruffle/data/v1/browser/desktop.png": {
+      "bytes": 224279,
+      "sha256": "b6e9e62b6379f438ecdc1e1e0a459c9e4c00e13797b9c9d55925fa59f0fcc5d7"
+    },
+    "experiments/ruffle/data/v1/browser/report.json": {
+      "bytes": 1894,
+      "sha256": "7104eff330c8a2bf894bf69d7db94fae55ea6e3aedf83265d52bf8cf72a96225"
+    },
+    "experiments/ruffle/data/v1/browser/projection-fit.json": {
+      "bytes": 1548,
+      "sha256": "347a3447153e8b0bde70d4f11e1b5cc21338ae0c26048e02f1d21902d302c839"
+    },
+    "experiments/ruffle/data/v1/browser/mobile.png": {
+      "bytes": 179962,
+      "sha256": "239bcdc6b55bac1ea89ed71b3ced9fde3d418e2b46710c10ae75bd7cb75cd932"
+    },
+    "experiments/ruffle/data/v1/browser/matrix-samples.json": {
+      "bytes": 3145,
+      "sha256": "6b77d5301950047f3d118a823354c730936b5c5f26fc8fd354b4127e4172e7f4"
+    },
+    "experiments/ruffle/data/v1/figures/candidates.json": {
+      "bytes": 4634,
+      "sha256": "be8b94c12f9f0a5981754bf75a8ac4a199cd2031e35af99f6cdaab8a262ea55a"
+    },
+    "experiments/ruffle/data/v1/figures/paths.png": {
+      "bytes": 172097,
+      "sha256": "7934462f1a1bc8ebcc697e4a3edd39ccdeffe6867e72d5a7b724dec486802c5e"
+    },
+    "experiments/ruffle/data/v1/figures/controls.json": {
+      "bytes": 6523,
+      "sha256": "34a4f8ddf7528f32e30b2b4bda663e82348e56dc44636e07deb8ab6c354239b9"
+    },
+    "experiments/ruffle/data/v1/figures/counterexamples.png": {
+      "bytes": 309688,
+      "sha256": "15d42e578c931586b9a8d337f1a2b949c10d2c1ef8d3bede3e861789ef62f97d"
+    },
+    "experiments/ruffle/data/v1/figures/provenance.json": {
+      "bytes": 2031,
+      "sha256": "b78302bed3736b6a40fef224207e33b41e8de40f53f603ee8a68067d3f3b7718"
+    },
+    "experiments/ruffle/data/v1/figures/detail.json": {
+      "bytes": 4912,
+      "sha256": "8c7886d0148e48f4807b90a8cccad34b4603a49817c62c52ac4152b36bbd4cd3"
+    },
+    "experiments/ruffle/data/v1/figures/candidates.png": {
+      "bytes": 687830,
+      "sha256": "1225a67b436183a34952711fcb9c06fdc7849a10d7ae9b3ce9e8aa2e1fb0531e"
+    },
+    "experiments/ruffle/data/v1/figures/sections.png": {
+      "bytes": 107861,
+      "sha256": "ca2da9bf6db17744b9f6926863e8a8f65997bfbb577a551cfee77f2966332a17"
+    },
+    "experiments/ruffle/data/v1/figures/growth.json": {
+      "bytes": 5134,
+      "sha256": "2383b06dfd3b117fc07202fca238cce978c01121e9a51633689b1ab2a5cf673a"
+    },
+    "experiments/ruffle/data/v1/figures/comparison.png": {
+      "bytes": 632150,
+      "sha256": "fe98e4ca50b57cb3c5db8389e9fda1a8f4eccc0fff17051cbb46294228e2b3a2"
+    },
+    "experiments/ruffle/data/v1/figures/counterexamples.json": {
+      "bytes": 2296,
+      "sha256": "cef9e5bf1b8d39792f499a03eee6008a81ed47af1301631510ec7ba07bfbd786"
+    },
+    "experiments/ruffle/data/v1/figures/comparison.json": {
+      "bytes": 4644,
+      "sha256": "e1d71d2ddc9399d230eecc74019c80c8b603478b8f102400b490f3f8bd38a970"
+    },
+    "experiments/ruffle/data/v1/figures/growth.png": {
+      "bytes": 622840,
+      "sha256": "af2ac1d0f2ba41951da3f6622398cbd344f206cf0877515189621cdba967b5b1"
+    },
+    "experiments/ruffle/data/v1/figures/radial.png": {
+      "bytes": 341164,
+      "sha256": "029f694f760d5d0a7a557a6a5c13e008eff98d65dfd267b680be9edc7d12e03a"
+    },
+    "experiments/ruffle/data/v1/figures/controls.png": {
+      "bytes": 966124,
+      "sha256": "a154ab45864254961ef48190438f5a0ca6551f3bc4c10116a7b11136fda97cef"
+    },
+    "experiments/ruffle/data/v1/figures/detail.png": {
+      "bytes": 628566,
+      "sha256": "78f62ac41d38235238270236b2c00b03f4b7e1b2dbe53a82a4e86e56309e7cf2"
+    },
+    "experiments/ruffle/data/v1/sources/b06d894fe39fbffac317646c5fd62b2f70b5464ee61df1a1789f6c6a2efa45b7.txt": {
+      "bytes": 6168,
+      "sha256": "b06d894fe39fbffac317646c5fd62b2f70b5464ee61df1a1789f6c6a2efa45b7"
+    },
+    "experiments/ruffle/data/v1/sources/9c0262ac9e6b9cb19b5565e0cb21036f1349bd575f21977ced53a40709828123.txt": {
+      "bytes": 3762,
+      "sha256": "9c0262ac9e6b9cb19b5565e0cb21036f1349bd575f21977ced53a40709828123"
+    },
+    "experiments/ruffle/data/v1/sources/5bdb06f1ead855b8c8aae03bdb442593fad2f93174f5e3ce77185c8ebd46792b.txt": {
+      "bytes": 10053,
+      "sha256": "5bdb06f1ead855b8c8aae03bdb442593fad2f93174f5e3ce77185c8ebd46792b"
+    },
+    "experiments/ruffle/data/v1/sources/54c7891851a38cbb71aa20093189a19bc0f3430f99730a6f34b04f74ad36d079.txt": {
+      "bytes": 6284,
+      "sha256": "54c7891851a38cbb71aa20093189a19bc0f3430f99730a6f34b04f74ad36d079"
+    },
+    "experiments/ruffle/data/v1/runs/together/history.json": {
+      "bytes": 29950,
+      "sha256": "dadcc80f9dd6269d00f0671a42f38c8dbdab865349c7c8ecd95919badae7ac17"
+    },
+    "experiments/ruffle/data/v1/runs/together/history.npz": {
+      "bytes": 1885929,
+      "sha256": "35e6dd263d893701947785cee091681b8599d694d4154ff39da099874b306658"
+    },
+    "experiments/ruffle/data/v1/runs/together/bending.npz": {
+      "bytes": 1045,
+      "sha256": "acca0623587cfe8176fabe9e90c04c6beef9f7a82a2c88ecd71dafe130663ab6"
+    },
+    "experiments/ruffle/data/v1/runs/together/preflight.npz": {
+      "bytes": 969261,
+      "sha256": "c004d33d54cbc1fe9b62981040865ffa5b079c2d62ceef81a391ee52e1a327d8"
+    },
+    "experiments/ruffle/data/v1/runs/resolved-v2/history.json": {
+      "bytes": 27343,
+      "sha256": "3a02c77081909f48f49ec103daca579b3f0d2d5d88466a622f9a82ac603a1371"
+    },
+    "experiments/ruffle/data/v1/runs/resolved-v2/history.npz": {
+      "bytes": 1848652,
+      "sha256": "abb14407cabfe68afde58410d7f0e3cbd4ddcfe7b303dba1722396c613a237c1"
+    },
+    "experiments/ruffle/data/v1/runs/resolved-v2/bending.npz": {
+      "bytes": 1045,
+      "sha256": "acca0623587cfe8176fabe9e90c04c6beef9f7a82a2c88ecd71dafe130663ab6"
+    },
+    "experiments/ruffle/data/v1/runs/resolved-v2/preflight.npz": {
+      "bytes": 525061,
+      "sha256": "b03a15afb3a683930ba4d5aef87fe3d632d51a305189e50fdc85ed319111941c"
+    },
+    "experiments/ruffle/data/v1/runs/uniform/history.json": {
+      "bytes": 23243,
+      "sha256": "50a66f68eab57051aff500cfdad61e3f4968653b975930c361ddcf88167a7044"
+    },
+    "experiments/ruffle/data/v1/runs/uniform/history.npz": {
+      "bytes": 1780390,
+      "sha256": "6aacb29a400e78cf7450a56d44d8ed48c83f8541921e1a7102f0f8b05db4383e"
+    },
+    "experiments/ruffle/data/v1/runs/uniform/bending.npz": {
+      "bytes": 301,
+      "sha256": "41b53a47112ae2702e3ee6a91fec7440247399b73148f04aa11f48eda4b3af5a"
+    },
+    "experiments/ruffle/data/v1/runs/uniform/preflight.npz": {
+      "bytes": 527694,
+      "sha256": "62e459e5b3c85409d5353bd3b0ab652e9f5d9a877f5491cb033f83245353432e"
+    },
+    "experiments/ruffle/data/v1/runs/single/history.json": {
+      "bytes": 28887,
+      "sha256": "16f4b336e69cf52b2a03c8b13929f9467f36304cb0c777967ad2192ff8ac0d7e"
+    },
+    "experiments/ruffle/data/v1/runs/single/history.npz": {
+      "bytes": 1863025,
+      "sha256": "330b8449716622590985cdc4579100b3b3ff38a5de1e0a88315d24758162ece4"
+    },
+    "experiments/ruffle/data/v1/runs/single/bending.npz": {
+      "bytes": 1045,
+      "sha256": "acca0623587cfe8176fabe9e90c04c6beef9f7a82a2c88ecd71dafe130663ab6"
+    },
+    "experiments/ruffle/data/v1/runs/single/preflight.npz": {
+      "bytes": 1006656,
+      "sha256": "066d908edbb04ab104c73bd392530141e24b1d570232cd82de63a43b11f4d2da"
+    },
+    "experiments/ruffle/data/v1/runs/seed19/history.json": {
+      "bytes": 30137,
+      "sha256": "18661b5ae7b08b523c101cfb9ac0288bd5e28c3ec6892e9a95a440f6cc7f6f10"
+    },
+    "experiments/ruffle/data/v1/runs/seed19/history.npz": {
+      "bytes": 1886468,
+      "sha256": "c58f1e7d151f9a187d1e63df25e1b1c6dfe89cfb91563bb9f08ea19d98915aa0"
+    },
+    "experiments/ruffle/data/v1/runs/seed19/bending.npz": {
+      "bytes": 1045,
+      "sha256": "acca0623587cfe8176fabe9e90c04c6beef9f7a82a2c88ecd71dafe130663ab6"
+    },
+    "experiments/ruffle/data/v1/runs/seed19/preflight.npz": {
+      "bytes": 525061,
+      "sha256": "b03a15afb3a683930ba4d5aef87fe3d632d51a305189e50fdc85ed319111941c"
+    },
+    "experiments/ruffle/data/v1/runs/halfstep/history.json": {
+      "bytes": 43351,
+      "sha256": "c0f02ef4ef405acc29941571fe401180afc61414918f00634abc91014395f84f"
+    },
+    "experiments/ruffle/data/v1/runs/halfstep/history.npz": {
+      "bytes": 3466037,
+      "sha256": "49a04c60524a911d5f42e3ff0f50e0920c70f7b638a418398f49b293f1bfd4f5"
+    },
+    "experiments/ruffle/data/v1/runs/halfstep/bending.npz": {
+      "bytes": 1045,
+      "sha256": "acca0623587cfe8176fabe9e90c04c6beef9f7a82a2c88ecd71dafe130663ab6"
+    },
+    "experiments/ruffle/data/v1/runs/halfstep/preflight.npz": {
+      "bytes": 518594,
+      "sha256": "775aca57eb09eb4c36348c6f1bd57c82410ca8ba936383ac90a3728c92c133a9"
+    },
+    "experiments/ruffle/data/v1/runs/coarse/history.json": {
+      "bytes": 25964,
+      "sha256": "378f59ec251ebbad2fc4a76e7c42914d4690dd981b3baa1e398ef309c93ea646"
+    },
+    "experiments/ruffle/data/v1/runs/coarse/history.npz": {
+      "bytes": 819345,
+      "sha256": "abfa0f23ba5ccb330a2f4fc064221b28be0391ac74a0f3e8ee2202188e22d1fd"
+    },
+    "experiments/ruffle/data/v1/runs/coarse/bending.npz": {
+      "bytes": 630,
+      "sha256": "85d8d28a1d8d4086891b7e46cfc02e3ad6eb8a55b8b567cb0004534a192d08a4"
+    },
+    "experiments/ruffle/data/v1/runs/coarse/preflight.npz": {
+      "bytes": 200625,
+      "sha256": "e1107a7234b162dd3e732f8c26a440644ec3daa7b3b03bf40f7e9a713090c232"
+    },
+    "experiments/ruffle/data/v1/runs/softer/history.json": {
+      "bytes": 28670,
+      "sha256": "5912e6fd68fdac3425443a2a79ce46ebd23103ffee0a16e5d69f26a23fc47f4b"
+    },
+    "experiments/ruffle/data/v1/runs/softer/history.npz": {
+      "bytes": 1854618,
+      "sha256": "0dbbd2563e6c0db7c8d1f1fa30ce92e9340b2d647f4ba7ebc38f1edf564e6243"
+    },
+    "experiments/ruffle/data/v1/runs/softer/bending.npz": {
+      "bytes": 1027,
+      "sha256": "92e7ac616af5050927dc1174770e6532b5a82403dfc050e75ce41e5abd9d9632"
+    },
+    "experiments/ruffle/data/v1/runs/softer/preflight.npz": {
+      "bytes": 1034767,
+      "sha256": "544ce1824daa0f1a5f9b2d14bf68c9ab64aacf80ac7543ef9b4aea64671f7aa8"
+    },
+    "experiments/ruffle/data/v1/runs/history-retained/history.json": {
+      "bytes": 25774,
+      "sha256": "867e4db6d64e76d0830214c48f2919ae61c4b5278dca91c9bc8430728354df74"
+    },
+    "experiments/ruffle/data/v1/runs/history-retained/history.npz": {
+      "bytes": 1847534,
+      "sha256": "fa1f6cd6aad03f528170fbf06806489dbe6258fc64d3d8823197ef90557a8570"
+    },
+    "experiments/ruffle/data/v1/runs/history-retained/bending.npz": {
+      "bytes": 1045,
+      "sha256": "acca0623587cfe8176fabe9e90c04c6beef9f7a82a2c88ecd71dafe130663ab6"
+    },
+    "experiments/ruffle/data/v1/runs/history-retained/preflight.npz": {
+      "bytes": 525061,
+      "sha256": "b03a15afb3a683930ba4d5aef87fe3d632d51a305189e50fdc85ed319111941c"
+    },
+    "experiments/ruffle/data/v1/runs/refined/history.json": {
+      "bytes": 29172,
+      "sha256": "d3c0bdd049634a32d07672312113e063faa499801dbb38d5659a298f6ea83be7"
+    },
+    "experiments/ruffle/data/v1/runs/refined/history.npz": {
+      "bytes": 3016551,
+      "sha256": "f0c54451909000407cfd4dcdff1088b72da6adf6db4ad712f7cf8c422065c367"
+    },
+    "experiments/ruffle/data/v1/runs/refined/bending.npz": {
+      "bytes": 1519,
+      "sha256": "30a1b18e5eed574427d06a7f4746e2d3f454d27f4559ac0724d5050bffaa76f8"
+    },
+    "experiments/ruffle/data/v1/runs/refined/preflight.npz": {
+      "bytes": 1620192,
+      "sha256": "eed2716f145783157a8108ad0d605d5a120090fea478779e856d7f1711a6703b"
+    },
+    "experiments/ruffle/data/v1/runs/matched-forward-base/history.json": {
+      "bytes": 35132,
+      "sha256": "83d3a0d7022798972979e8a7c749a6c32fabd55822bc3f92b09b1f310f434e6a"
+    },
+    "experiments/ruffle/data/v1/runs/matched-forward-base/history.npz": {
+      "bytes": 1909038,
+      "sha256": "b7d1087fd6e3cf34a9f07314f4490511c288e9a54e8858ba1a852d1773a1a9cb"
+    },
+    "experiments/ruffle/data/v1/runs/matched-forward-base/bending.npz": {
+      "bytes": 1045,
+      "sha256": "acca0623587cfe8176fabe9e90c04c6beef9f7a82a2c88ecd71dafe130663ab6"
+    },
+    "experiments/ruffle/data/v1/runs/matched-forward-base/preflight.npz": {
+      "bytes": 525061,
+      "sha256": "b03a15afb3a683930ba4d5aef87fe3d632d51a305189e50fdc85ed319111941c"
+    },
+    "experiments/ruffle/data/v1/runs/matched-history-base/history.json": {
+      "bytes": 30568,
+      "sha256": "7901657f923d5a8e3fc7bf13a1c99841233eb6d0c3645ebf9e8d2f8394753e8c"
+    },
+    "experiments/ruffle/data/v1/runs/matched-history-base/history.npz": {
+      "bytes": 1889957,
+      "sha256": "eef8f199af43820ad4e9d809b1a2b5466a4de39c52566bbb5733c32a4a52afb6"
+    },
+    "experiments/ruffle/data/v1/runs/matched-history-base/bending.npz": {
+      "bytes": 1045,
+      "sha256": "acca0623587cfe8176fabe9e90c04c6beef9f7a82a2c88ecd71dafe130663ab6"
+    },
+    "experiments/ruffle/data/v1/runs/matched-history-base/preflight.npz": {
+      "bytes": 525061,
+      "sha256": "b03a15afb3a683930ba4d5aef87fe3d632d51a305189e50fdc85ed319111941c"
+    },
+    "experiments/ruffle/data/v1/runs/forward/history.json": {
+      "bytes": 34069,
+      "sha256": "800b5b29ab12364c9a0e3251c7462e7838f8e3552e98286ac0f4414eb3999a68"
+    },
+    "experiments/ruffle/data/v1/runs/forward/history.npz": {
+      "bytes": 1911385,
+      "sha256": "8cb98ff44344614cbf2e226357a9d0f309083eec706d8803a62e459fcec2f850"
+    },
+    "experiments/ruffle/data/v1/runs/forward/bending.npz": {
+      "bytes": 1045,
+      "sha256": "acca0623587cfe8176fabe9e90c04c6beef9f7a82a2c88ecd71dafe130663ab6"
+    },
+    "experiments/ruffle/data/v1/runs/forward/preflight.npz": {
+      "bytes": 528415,
+      "sha256": "16f2d613e35c2e36d545d81e2230678526b675cae4c8d718892f09397f16460c"
+    },
+    "experiments/ruffle/conftest.py": {
+      "bytes": 180,
+      "sha256": "7fa0ddc8570600a81958033d61b82610dcbdafc541634e75d14b93a1a81af7a1"
+    },
+    "experiments/ruffle/MODEL.md": {
+      "bytes": 5184,
+      "sha256": "1bb7cf54ba902c2b03ebcbec6a1864f84cf4d2d277d63acf6c87584879b65ffd"
+    },
+    "experiments/ruffle/audit.py": {
+      "bytes": 13976,
+      "sha256": "16ead9e49ab552e901518d16fc4fad47e421577a7f5fe13c77dac8102ae20966"
+    },
+    "experiments/ruffle/force_check.py": {
+      "bytes": 2853,
+      "sha256": "6c8f464e66901c87bf490c2689b5afc69eae97fc654ccd63d9e4a2537e7c955c"
+    },
+    "experiments/ruffle/__init__.py": {
+      "bytes": 72,
+      "sha256": "d16ef3ad77ff037ff074918e5b12109798c0162c3289a7a944df6e2ea301f041"
+    },
+    "experiments/ruffle/instability.py": {
+      "bytes": 4611,
+      "sha256": "228d795e772160eafc9e2866856fe3f90fa8d0a8cc9fabd9962313dd12bb8740"
+    },
+    "experiments/ruffle/test_study.py": {
+      "bytes": 3375,
+      "sha256": "95c325976f171590df01e52a28a2a1afa278854a2568c1f59c168d43ed8cb607"
+    },
+    "experiments/ruffle/README.md": {
+      "bytes": 4713,
+      "sha256": "768747cfa4e5cd3d7c832ca53e0b80381c82cc8df372252e73d1b17b08d860df"
+    },
+    "experiments/ruffle/RESULTS.md": {
+      "bytes": 13409,
+      "sha256": "4dd9a9729b98bdc7946cee9931a9d38109b518eec25676bbb494f2dbbf069834"
+    },
+    "experiments/ruffle/browser_audit.py": {
+      "bytes": 3435,
+      "sha256": "35f6f70f6e3db9281755cc9e437e64cd2b7fe013a3de7fc76f1996681d8b1935"
+    },
+    "experiments/ruffle/figures.py": {
+      "bytes": 8767,
+      "sha256": "85cf2bdde782c5cd94ed7846ef5fe26a1cbc394e2a08cbe91ec676e9301161aa"
+    },
+    "experiments/ruffle/viewer.html": {
+      "bytes": 6361,
+      "sha256": "3adccb51082166df2e40502a24ac23381f7d2bd28a0087cc3922c837101c9411"
+    },
+    "experiments/ruffle/sampling.json": {
+      "bytes": 7795,
+      "sha256": "57fd89066b1e16ea5278982a30ae782997c45c7a398be0288aa83e3c44b69d7e"
+    },
+    "experiments/ruffle/resolution.py": {
+      "bytes": 2235,
+      "sha256": "37d08d28350b4058cd2e4fce1df1137e9656d89b785823d058ef1c02a1b58437"
+    },
+    "experiments/ruffle/report.py": {
+      "bytes": 5258,
+      "sha256": "f4cd61cb34f2a4f83bafe905e05f5397323cd4866b8365e0ba0b6daaaf223ee2"
+    },
+    "experiments/ruffle/calibration.py": {
+      "bytes": 3416,
+      "sha256": "bbe72431eedc2bde5b347ea61499d483d6d32994bd688bcbdb7210489f3d7717"
+    },
+    "experiments/ruffle/study.py": {
+      "bytes": 10149,
+      "sha256": "277bd1b620c557fe07de2dafe02e00685beae04534280e961b671af0ba35d702"
+    },
+    "src/folds/ruffle_native_v1.c": {
+      "bytes": 3718,
+      "sha256": "eb246688e49808b85f1c3a3f45e0cf8e557ceba8e5f3b4b96cbc02bff1be2006"
+    },
+    "src/folds/ruffle_patch_v2.py": {
+      "bytes": 6528,
+      "sha256": "1b678b32f0c88970ce3272cf30089f490f61ddae311a8a029d1bc0758e67605f"
+    },
+    "src/folds/ruffle_solver_v1.py": {
+      "bytes": 3875,
+      "sha256": "ccc7816264f1b565d1ad93dcb1fcef6137569f0c15a1d3ea83019c669506a4b4"
+    },
+    "src/folds/ruffle_native_v1.py": {
+      "bytes": 3552,
+      "sha256": "e7db45c2be0a2a141983bc7cfd27c2b3835a8c7f80a47c9a22e9df154b9f9ef9"
+    },
+    "src/folds/ruffle_check_v1.py": {
+      "bytes": 1565,
+      "sha256": "4f9cc54d41c7b22f30bb22dc992def5c0842db607eeac5953a4596badd7f8503"
+    },
+    "src/folds/ruffle_precondition_v1.py": {
+      "bytes": 3287,
+      "sha256": "d462dfff0d6ccee8ea737ec52117f6d7cc61df2ac8e2cbfadd3ff29317a2ecdf"
+    },
+    "tests/test_ruffle_model.py": {
+      "bytes": 5841,
+      "sha256": "f16036834433286977d27f574c55e6495b565d7e311b87fd6ec65d1444e10cb8"
+    },
+    "uv.lock": {
+      "bytes": 36960,
+      "sha256": "c2bb6ee96d0cb7a210062729cfde5a09a90efa4abcc2c1c244688fb0b0b486b7"
+    },
+    "pyproject.toml": {
+      "bytes": 498,
+      "sha256": "7faa9323c9304759d8a6faffc0147f9722ce047e570f736684dcd81f69199518"
+    },
+    "src/folds/energy.py": {
+      "bytes": 2280,
+      "sha256": "13a9cf35f03fc35a5a1597f49c15d5c84c76de1a2ac5c0d8eea11416468e9483"
+    },
+    "src/folds/mesh.py": {
+      "bytes": 4446,
+      "sha256": "8122ab14a0e8c0d39ae61f8c36d4654d1c72a625ac77e88f4b98fc901a9954bd"
+    },
+    "src/folds/solver.py": {
+      "bytes": 2664,
+      "sha256": "924a1ab92fd7b48778cd78ad253d4c60a822937c33df324a5471e7f08d7ce836"
+    },
+    "src/folds/stability.py": {
+      "bytes": 4414,
+      "sha256": "bcb3756f639335c6e6cb116e9633f67924b3a51c379a118f5a95b39442af933d"
+    },
+    "src/folds/history.py": {
+      "bytes": 3721,
+      "sha256": "0ac450db954a7b9b0128f6bc1f46b48a6d61acb01f477c2a40dccf368f965807"
+    },
+    "src/folds/geometry.py": {
+      "bytes": 5543,
+      "sha256": "79417a418ff07cc260bcc0dfbc18d2fafda371008263a52803cf5973cbab055f"
+    },
+    "experiments/ear/collision.py": {
+      "bytes": 5371,
+      "sha256": "9d411fb282c1a8d5bc8bdac3e8e6ed0e427e29b520f3971c8eab891938e444a1"
+    }
+  },
+  "excludes": "this manifest itself; generated bytecode; no scratchpad or parent repo dependency"
+}

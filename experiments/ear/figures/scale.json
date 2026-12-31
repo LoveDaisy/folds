@@ -1,0 +1,24 @@
+{
+  "alignment": "proper Kabsch on fixed material core",
+  "limits": [
+    [
+      -1.2780319025183435,
+      1.276250331906414
+    ],
+    [
+      -0.8205963160363328,
+      1.7336859183884248
+    ],
+    [
+      -1.2771402093187485,
+      1.277142025106009
+    ]
+  ],
+  "camera": {
+    "elevation": 28,
+    "azimuth": -62,
+    "projection": "orthographic"
+  },
+  "thickness": 0,
+  "deformation": null
+}

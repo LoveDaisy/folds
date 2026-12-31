@@ -1,0 +1,2175 @@
+[
+  {
+    "run": "coarse",
+    "history_sha256": "dcb15ffc306f9be0e3fbb736cafbe424eaa184a5ddec445f301e42c11eb39535",
+    "config_sha256": "fa08b19eb2383c6e83c24299028979a97185db14fcc0b1fc688d92353a12ac98",
+    "metadata_sha256": "04d6af424c257338cb82aefe7212dccf4699dd479615404823fc9425cd955445",
+    "frames": [
+      {
+        "frame": 0,
+        "q": 0,
+        "force": 5.0692984537823716e-17,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.027094823048482,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 6.364315554787902e-05,
+          "non_edge_pairs_checked": 15082,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.0,
+          "rim_z_span": 0.0,
+          "rim_broad_rms": 0.0,
+          "rim_residual_rms": 0.0,
+          "residual_peak_ids": [],
+          "residual_valley_ids": [],
+          "peak_prominences": [],
+          "peak_spacing_material": [],
+          "rim_segment_max": 0.0909778109020154,
+          "adjacent_normal_angle_deg_q95_max": [
+            0.0,
+            0.0
+          ],
+          "min_face_double_area": 0.00026151694465667346,
+          "min_normal_z": 1.0
+        }
+      },
+      {
+        "frame": 1,
+        "q": 0.04,
+        "force": 1.7980006819207688e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0420153799878564,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 6.643811154016799e-05,
+          "non_edge_pairs_checked": 15093,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.626671765914848,
+          "rim_z_span": 0.626671765914848,
+          "rim_broad_rms": 0.13595220726746018,
+          "rim_residual_rms": 0.01327826806451472,
+          "residual_peak_ids": [
+            1329
+          ],
+          "residual_valley_ids": [
+            1311,
+            1349
+          ],
+          "peak_prominences": [
+            0.031184379361710368
+          ],
+          "peak_spacing_material": [],
+          "rim_segment_max": 0.0909778109020154,
+          "adjacent_normal_angle_deg_q95_max": [
+            2.5825968178945757,
+            10.363668063326157
+          ],
+          "min_face_double_area": 0.00028125440494048543,
+          "min_normal_z": 0.7902638245874222
+        }
+      },
+      {
+        "frame": 2,
+        "q": 0.06,
+        "force": 1.8942185764983693e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0548225104919613,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 6.660760664478998e-05,
+          "non_edge_pairs_checked": 15065,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.7396247904569615,
+          "rim_z_span": 0.7396247904569615,
+          "rim_broad_rms": 0.15504082730600116,
+          "rim_residual_rms": 0.016708187992250406,
+          "residual_peak_ids": [
+            1330
+          ],
+          "residual_valley_ids": [
+            1314,
+            1350
+          ],
+          "peak_prominences": [
+            0.0439199234881979
+          ],
+          "peak_spacing_material": [],
+          "rim_segment_max": 0.0909778109020154,
+          "adjacent_normal_angle_deg_q95_max": [
+            3.4360479562428083,
+            14.457091119107577
+          ],
+          "min_face_double_area": 0.00029126193234133246,
+          "min_normal_z": 0.6801858950765812
+        }
+      },
+      {
+        "frame": 3,
+        "q": 0.09,
+        "force": 1.8678108699484094e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0587411280237884,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 6.935931536478626e-05,
+          "non_edge_pairs_checked": 15216,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.6045668429453823,
+          "rim_z_span": 0.6045668429453823,
+          "rim_broad_rms": 0.14085118945460673,
+          "rim_residual_rms": 0.03537582225327035,
+          "residual_peak_ids": [
+            1304,
+            1319,
+            1332,
+            1341,
+            1346,
+            1360
+          ],
+          "residual_valley_ids": [
+            1312,
+            1324,
+            1337,
+            1344,
+            1352
+          ],
+          "peak_prominences": [
+            0.05660358543670212,
+            0.09064179448401401,
+            0.10485615339469889,
+            0.08668350373211345,
+            0.06054502571246101,
+            0.06601319698064809
+          ],
+          "peak_spacing_material": [
+            0.7987673869448159,
+            0.823565513033003,
+            0.6419194553661975,
+            0.3820515651644629,
+            1.1665521252272684
+          ],
+          "rim_segment_max": 0.0909778109020154,
+          "adjacent_normal_angle_deg_q95_max": [
+            13.010751917403274,
+            47.18030703928361
+          ],
+          "min_face_double_area": 0.00031593281307144426,
+          "min_normal_z": 0.36937821566740847
+        }
+      },
+      {
+        "frame": 4,
+        "q": 0.12,
+        "force": 1.8580503936310772e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0717797115306915,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 4.386332880975382e-05,
+          "non_edge_pairs_checked": 15379,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.6697678387086168,
+          "rim_z_span": 0.6697678387086168,
+          "rim_broad_rms": 0.12841668234406878,
+          "rim_residual_rms": 0.048579504675163414,
+          "residual_peak_ids": [
+            1304,
+            1319,
+            1331,
+            1341,
+            1347,
+            1360
+          ],
+          "residual_valley_ids": [
+            1312,
+            1324,
+            1337,
+            1344,
+            1352
+          ],
+          "peak_prominences": [
+            0.08936104113985543,
+            0.1291403296035523,
+            0.14058611364917972,
+            0.14646303747749995,
+            0.11362125452822217,
+            0.11035903494434783
+          ],
+          "peak_spacing_material": [
+            0.7987673869448159,
+            0.7558696038135891,
+            0.7096153645856114,
+            0.46064386888153264,
+            1.0879598215101987
+          ],
+          "rim_segment_max": 0.0909778109020154,
+          "adjacent_normal_angle_deg_q95_max": [
+            19.771038020486927,
+            64.47668784705866
+          ],
+          "min_face_double_area": 0.00031709501669125443,
+          "min_normal_z": 0.06060130835810163
+        }
+      }
+    ]
+  },
+  {
+    "run": "halfstep",
+    "history_sha256": "19345581a5174527d0172833e53a53fa996bba261e10b444206983935682f078",
+    "config_sha256": "8af4dae2852a24fa98486a0287c2c423aa9d0dda656b4bde94c9286df803d150",
+    "metadata_sha256": "382e79b6ce1f35d475d19d9cdd22e8b55aff5585007e50c365a777c4b0acb165",
+    "frames": [
+      {
+        "frame": 0,
+        "q": 0,
+        "force": 4.072450062829007e-17,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0272926745407913,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 2.5539291108726454e-05,
+          "non_edge_pairs_checked": 32445,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.0,
+          "rim_z_span": 0.0,
+          "rim_broad_rms": 0.0,
+          "rim_residual_rms": 0.0,
+          "residual_peak_ids": [],
+          "residual_valley_ids": [],
+          "peak_prominences": [],
+          "peak_spacing_material": [],
+          "rim_segment_max": 0.06073944922365637,
+          "adjacent_normal_angle_deg_q95_max": [
+            0.0,
+            0.0
+          ],
+          "min_face_double_area": 0.00010496433064052666,
+          "min_normal_z": 1.0
+        }
+      },
+      {
+        "frame": 1,
+        "q": 0.04,
+        "force": 1.955493633419428e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0413070459702043,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 2.6731677507490186e-05,
+          "non_edge_pairs_checked": 32426,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.62205255162214,
+          "rim_z_span": 0.62205255162214,
+          "rim_broad_rms": 0.13359733854338487,
+          "rim_residual_rms": 0.01319243023251342,
+          "residual_peak_ids": [
+            2760
+          ],
+          "residual_valley_ids": [
+            2733,
+            2789
+          ],
+          "peak_prominences": [
+            0.032115358157445206
+          ],
+          "peak_spacing_material": [],
+          "rim_segment_max": 0.06073944922365637,
+          "adjacent_normal_angle_deg_q95_max": [
+            1.8177049093020776,
+            6.835153735435593
+          ],
+          "min_face_double_area": 0.00011289899639669179,
+          "min_normal_z": 0.7795085309551637
+        }
+      },
+      {
+        "frame": 2,
+        "q": 0.05,
+        "force": 1.923552933929453e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0474735252385203,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 2.6864044532180453e-05,
+          "non_edge_pairs_checked": 32410,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.6802501580984609,
+          "rim_z_span": 0.6802501580984609,
+          "rim_broad_rms": 0.1426720178342524,
+          "rim_residual_rms": 0.015036945769328798,
+          "residual_peak_ids": [
+            2761
+          ],
+          "residual_valley_ids": [
+            2736,
+            2790
+          ],
+          "peak_prominences": [
+            0.038963415656600345
+          ],
+          "peak_spacing_material": [],
+          "rim_segment_max": 0.06073944922365637,
+          "adjacent_normal_angle_deg_q95_max": [
+            2.1051224362304835,
+            8.568908917712312
+          ],
+          "min_face_double_area": 0.00011490502688215076,
+          "min_normal_z": 0.7173723979276675
+        }
+      },
+      {
+        "frame": 3,
+        "q": 0.06,
+        "force": 1.7799904883254336e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0559996683081048,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 2.6675608230800982e-05,
+          "non_edge_pairs_checked": 32384,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.7337124317326168,
+          "rim_z_span": 0.7337124317326168,
+          "rim_broad_rms": 0.1518433824577575,
+          "rim_residual_rms": 0.016618766638670866,
+          "residual_peak_ids": [
+            2762
+          ],
+          "residual_valley_ids": [
+            2738,
+            2790
+          ],
+          "peak_prominences": [
+            0.0451678721345975
+          ],
+          "peak_spacing_material": [],
+          "rim_segment_max": 0.06073944922365637,
+          "adjacent_normal_angle_deg_q95_max": [
+            2.363457178293145,
+            10.184331454172508
+          ],
+          "min_face_double_area": 0.00011692126311963177,
+          "min_normal_z": 0.6564717647083669
+        }
+      },
+      {
+        "frame": 4,
+        "q": 0.075,
+        "force": 1.9897927495814505e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.067516272597806,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 2.2869408397818778e-05,
+          "non_edge_pairs_checked": 32705,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.756280329689216,
+          "rim_z_span": 0.756280329689216,
+          "rim_broad_rms": 0.1625404892709087,
+          "rim_residual_rms": 0.02693854354977882,
+          "residual_peak_ids": [
+            2727,
+            2748,
+            2763,
+            2776,
+            2786,
+            2794,
+            2809
+          ],
+          "residual_valley_ids": [
+            2720,
+            2739,
+            2753,
+            2771,
+            2782,
+            2790,
+            2798
+          ],
+          "peak_prominences": [
+            0.05030681379092122,
+            0.05500842425734751,
+            0.07882009538319198,
+            0.05190021111160835,
+            0.04525307521500144,
+            0.047154136081218004,
+            0.019270758702421842
+          ],
+          "peak_spacing_material": [
+            0.7741375158082291,
+            0.6396068496485621,
+            0.6129684424573383,
+            0.5086502843473206,
+            0.4302036912805698,
+            0.8624832574267227
+          ],
+          "rim_segment_max": 0.06073944922365637,
+          "adjacent_normal_angle_deg_q95_max": [
+            6.824456684445453,
+            43.010698651432776
+          ],
+          "min_face_double_area": 0.00013206549013225477,
+          "min_normal_z": 0.40698119054553034
+        }
+      },
+      {
+        "frame": 5,
+        "q": 0.09,
+        "force": 1.78878588912627e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0695763490482344,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 1.6035089110096456e-05,
+          "non_edge_pairs_checked": 32653,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.749273280815901,
+          "rim_z_span": 0.749273280815901,
+          "rim_broad_rms": 0.16002348846919368,
+          "rim_residual_rms": 0.036805049257116404,
+          "residual_peak_ids": [
+            2729,
+            2748,
+            2762,
+            2776,
+            2786,
+            2794,
+            2809
+          ],
+          "residual_valley_ids": [
+            2721,
+            2739,
+            2754,
+            2770,
+            2782,
+            2790,
+            2799
+          ],
+          "peak_prominences": [
+            0.07745919673914142,
+            0.09321682810110338,
+            0.11484913706281927,
+            0.09168835187625776,
+            0.08324770947795723,
+            0.09152905504005869,
+            0.04158986162592376
+          ],
+          "peak_spacing_material": [
+            0.7064855811366506,
+            0.5947129818081853,
+            0.657862310297715,
+            0.5086502843473206,
+            0.4302036912805698,
+            0.8624832574267227
+          ],
+          "rim_segment_max": 0.06073944922365637,
+          "adjacent_normal_angle_deg_q95_max": [
+            10.283676498263151,
+            59.66877258347605
+          ],
+          "min_face_double_area": 0.0001477026671870956,
+          "min_normal_z": 0.19340163416611691
+        }
+      },
+      {
+        "frame": 6,
+        "q": 0.105,
+        "force": 1.981275119922985e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0624294482405707,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 6.4371738421041975e-06,
+          "non_edge_pairs_checked": 32724,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.7809060381033598,
+          "rim_z_span": 0.7809060381033598,
+          "rim_broad_rms": 0.16232825853330632,
+          "rim_residual_rms": 0.044193712056943044,
+          "residual_peak_ids": [
+            2730,
+            2748,
+            2762,
+            2776,
+            2786,
+            2794,
+            2808
+          ],
+          "residual_valley_ids": [
+            2721,
+            2739,
+            2754,
+            2770,
+            2782,
+            2790,
+            2799
+          ],
+          "peak_prominences": [
+            0.09604016311000912,
+            0.11890799532357818,
+            0.13953191922182465,
+            0.11998857241833569,
+            0.10521868892364719,
+            0.12299797299873932,
+            0.06318588361355848
+          ],
+          "peak_spacing_material": [
+            0.6721811128779748,
+            0.5947129818081853,
+            0.657862310297715,
+            0.5086502843473206,
+            0.4302036912805698,
+            0.8027163465047753
+          ],
+          "rim_segment_max": 0.06073944922365637,
+          "adjacent_normal_angle_deg_q95_max": [
+            12.804436335004866,
+            70.96371525123614
+          ],
+          "min_face_double_area": 0.00015103068449568626,
+          "min_normal_z": 0.022823647488530174
+        }
+      },
+      {
+        "frame": 7,
+        "q": 0.12,
+        "force": 1.9545637787074703e-08,
+        "candidate": false,
+        "geometry": {
+          "status": "unknown",
+          "reason": "projected_face_not_strictly_positive",
+          "min_normalized_projected_double_area": -3.318359661476096e-05
+        },
+        "measurement": {
+          "z_span": 0.8222696496013775,
+          "rim_z_span": 0.8222696496013775,
+          "rim_broad_rms": 0.16785478291407968,
+          "rim_residual_rms": 0.05029232079723327,
+          "residual_peak_ids": [
+            2730,
+            2748,
+            2762,
+            2776,
+            2786,
+            2794,
+            2808
+          ],
+          "residual_valley_ids": [
+            2721,
+            2740,
+            2754,
+            2770,
+            2781,
+            2790,
+            2800
+          ],
+          "peak_prominences": [
+            0.11073006393093629,
+            0.1376923522727668,
+            0.16056192731615637,
+            0.14125281655628366,
+            0.12459720974046029,
+            0.14562511624334623,
+            0.084162089806189
+          ],
+          "peak_spacing_material": [
+            0.6721811128779748,
+            0.5947129818081853,
+            0.657862310297715,
+            0.5086502843473206,
+            0.4302036912805698,
+            0.8027163465047753
+          ],
+          "rim_segment_max": 0.06073944922365637,
+          "adjacent_normal_angle_deg_q95_max": [
+            15.42162782258925,
+            79.4926845006743
+          ],
+          "min_face_double_area": 0.00015129974444787325,
+          "min_normal_z": -0.10786228196951211
+        }
+      }
+    ]
+  },
+  {
+    "run": "main",
+    "history_sha256": "b51135b658371a8d7e5dc4c4ae92dd67126cb80b561add5adf38dc93feeb4109",
+    "config_sha256": "138fc8e205efce999c58036479c90f0f3f093ec72e50734eca16b37652137c21",
+    "metadata_sha256": "d8d1074d1e0188db2027cd9ab47f4a2f5e52f807d6f354fc988377bcc6c914cc",
+    "frames": [
+      {
+        "frame": 0,
+        "q": 0,
+        "force": 4.072450062829007e-17,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0272926745407913,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 2.5539291108726454e-05,
+          "non_edge_pairs_checked": 32445,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.0,
+          "rim_z_span": 0.0,
+          "rim_broad_rms": 0.0,
+          "rim_residual_rms": 0.0,
+          "residual_peak_ids": [],
+          "residual_valley_ids": [],
+          "peak_prominences": [],
+          "peak_spacing_material": [],
+          "rim_segment_max": 0.06073944922365637,
+          "adjacent_normal_angle_deg_q95_max": [
+            0.0,
+            0.0
+          ],
+          "min_face_double_area": 0.00010496433064052666,
+          "min_normal_z": 1.0
+        }
+      },
+      {
+        "frame": 1,
+        "q": 0.04,
+        "force": 1.955493633419428e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0413070459702043,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 2.6731677507490186e-05,
+          "non_edge_pairs_checked": 32426,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.62205255162214,
+          "rim_z_span": 0.62205255162214,
+          "rim_broad_rms": 0.13359733854338487,
+          "rim_residual_rms": 0.01319243023251342,
+          "residual_peak_ids": [
+            2760
+          ],
+          "residual_valley_ids": [
+            2733,
+            2789
+          ],
+          "peak_prominences": [
+            0.032115358157445206
+          ],
+          "peak_spacing_material": [],
+          "rim_segment_max": 0.06073944922365637,
+          "adjacent_normal_angle_deg_q95_max": [
+            1.8177049093020776,
+            6.835153735435593
+          ],
+          "min_face_double_area": 0.00011289899639669179,
+          "min_normal_z": 0.7795085309551637
+        }
+      },
+      {
+        "frame": 2,
+        "q": 0.06,
+        "force": 1.8803608365454822e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0558835153492603,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 2.6675098283828583e-05,
+          "non_edge_pairs_checked": 32384,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.7339273897975891,
+          "rim_z_span": 0.7339273897975891,
+          "rim_broad_rms": 0.15195194742926654,
+          "rim_residual_rms": 0.016615538038346218,
+          "residual_peak_ids": [
+            2762
+          ],
+          "residual_valley_ids": [
+            2738,
+            2790
+          ],
+          "peak_prominences": [
+            0.045166097615286616
+          ],
+          "peak_spacing_material": [],
+          "rim_segment_max": 0.06073944922365637,
+          "adjacent_normal_angle_deg_q95_max": [
+            2.364346460173326,
+            10.179287829261263
+          ],
+          "min_face_double_area": 0.00011692128906756096,
+          "min_normal_z": 0.656533254525952
+        }
+      },
+      {
+        "frame": 3,
+        "q": 0.09,
+        "force": 1.9371712810977783e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.066630365412063,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 2.273704555999135e-05,
+          "non_edge_pairs_checked": 32724,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.7963816068498238,
+          "rim_z_span": 0.7963816068498238,
+          "rim_broad_rms": 0.16683718801374017,
+          "rim_residual_rms": 0.033277537547262814,
+          "residual_peak_ids": [
+            2719,
+            2732,
+            2746,
+            2754,
+            2762,
+            2770,
+            2777,
+            2786,
+            2798,
+            2810
+          ],
+          "residual_valley_ids": [
+            2726,
+            2738,
+            2750,
+            2757,
+            2768,
+            2774,
+            2782,
+            2792,
+            2802
+          ],
+          "peak_prominences": [
+            0.019074163904600344,
+            0.07601986932353075,
+            0.07125228808109589,
+            0.05218974225058276,
+            0.11322367715697665,
+            0.041695195718434525,
+            0.06645609691412326,
+            0.09230379168844306,
+            0.08732014691231291,
+            0.012221721338063096
+          ],
+          "peak_spacing_material": [
+            0.42939338010127703,
+            0.5227993588014695,
+            0.3269712549049102,
+            0.34755684042537305,
+            0.36817800109546517,
+            0.3390951762034473,
+            0.45923941734612317,
+            0.6530733037397503,
+            0.6997047093415478
+          ],
+          "rim_segment_max": 0.06073944922365637,
+          "adjacent_normal_angle_deg_q95_max": [
+            11.540355589294261,
+            46.702681886391005
+          ],
+          "min_face_double_area": 0.00014775356374468936,
+          "min_normal_z": 0.19996382037219387
+        }
+      },
+      {
+        "frame": 4,
+        "q": 0.12,
+        "force": 1.8826064919794804e-08,
+        "candidate": false,
+        "geometry": {
+          "status": "unknown",
+          "reason": "projected_face_not_strictly_positive",
+          "min_normalized_projected_double_area": -6.647529385183085e-06
+        },
+        "measurement": {
+          "z_span": 0.8302249421248928,
+          "rim_z_span": 0.8302249421248928,
+          "rim_broad_rms": 0.17154544173904532,
+          "rim_residual_rms": 0.044249444332671306,
+          "residual_peak_ids": [
+            2719,
+            2732,
+            2746,
+            2754,
+            2762,
+            2770,
+            2778,
+            2786,
+            2798,
+            2809
+          ],
+          "residual_valley_ids": [
+            2726,
+            2738,
+            2750,
+            2757,
+            2767,
+            2774,
+            2782,
+            2792,
+            2802
+          ],
+          "peak_prominences": [
+            0.03927926602326191,
+            0.11132316116776783,
+            0.10721582928785856,
+            0.08256335985983881,
+            0.1520725191868532,
+            0.06858190103430849,
+            0.11108135808186828,
+            0.13985908360921873,
+            0.1317712043462812,
+            0.03634258020563841
+          ],
+          "peak_spacing_material": [
+            0.42939338010127703,
+            0.5227993588014695,
+            0.3269712549049102,
+            0.34755684042537305,
+            0.36817800109546517,
+            0.38882907133528644,
+            0.40950552221428405,
+            0.6530733037397503,
+            0.6396136449675422
+          ],
+          "rim_segment_max": 0.06073944922365637,
+          "adjacent_normal_angle_deg_q95_max": [
+            16.924530754141546,
+            64.33402384047496
+          ],
+          "min_face_double_area": 0.0001512800011025905,
+          "min_normal_z": -0.01670607726421638
+        }
+      }
+    ]
+  },
+  {
+    "run": "narrow-probe",
+    "history_sha256": "e68923ef540cf1ff85e9b45073c71746991c2f2be87ba5d2d5c2197e3a58126a",
+    "config_sha256": "02dcb7a5ae22e9749d8690556900840b22e1d50b2b6ff08d3b08b11350f44c6a",
+    "metadata_sha256": "a548722b32ae66599f115119d32bec22213c6e9b4bee070b644824655387d6ce",
+    "frames": [
+      {
+        "frame": 0,
+        "q": 0,
+        "force": 3.977466947196989e-17,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0030036744009063,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 5.0249884206776386e-05,
+          "non_edge_pairs_checked": 32124,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.0,
+          "rim_z_span": 0.0,
+          "rim_broad_rms": 0.0,
+          "rim_residual_rms": 0.0,
+          "residual_peak_ids": [],
+          "residual_valley_ids": [],
+          "peak_prominences": [],
+          "peak_spacing_material": [],
+          "rim_segment_max": 0.050168785327668886,
+          "adjacent_normal_angle_deg_q95_max": [
+            0.0,
+            0.0
+          ],
+          "min_face_double_area": 0.0002016037273479326,
+          "min_normal_z": 1.0
+        }
+      },
+      {
+        "frame": 1,
+        "q": 0.04,
+        "force": 1.979249351986387e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0307519679389894,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 4.926045872375164e-05,
+          "non_edge_pairs_checked": 32034,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.42579626150602823,
+          "rim_z_span": 0.42579626150602823,
+          "rim_broad_rms": 0.09913047158033765,
+          "rim_residual_rms": 0.012683096734541991,
+          "residual_peak_ids": [
+            2737,
+            2790
+          ],
+          "residual_valley_ids": [
+            2763
+          ],
+          "peak_prominences": [
+            0.03631387987210172,
+            0.04163281933113608
+          ],
+          "peak_spacing_material": [
+            2.37449597196194
+          ],
+          "rim_segment_max": 0.050168785327668886,
+          "adjacent_normal_angle_deg_q95_max": [
+            1.7980593347743254,
+            8.318618214977375
+          ],
+          "min_face_double_area": 0.00021605437606524134,
+          "min_normal_z": 0.8612557021839201
+        }
+      },
+      {
+        "frame": 2,
+        "q": 0.06,
+        "force": 1.7405843904392645e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.045279308612686,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 4.6190844597915365e-05,
+          "non_edge_pairs_checked": 32044,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.5428712910898678,
+          "rim_z_span": 0.5428712910898678,
+          "rim_broad_rms": 0.12351814612923143,
+          "rim_residual_rms": 0.015682969419869196,
+          "residual_peak_ids": [
+            2739,
+            2790
+          ],
+          "residual_valley_ids": [
+            2764
+          ],
+          "peak_prominences": [
+            0.04752411497201531,
+            0.05308192446953457
+          ],
+          "peak_spacing_material": [
+            2.290593516662917
+          ],
+          "rim_segment_max": 0.050168785327668886,
+          "adjacent_normal_angle_deg_q95_max": [
+            2.3246577393070793,
+            11.536562811972187
+          ],
+          "min_face_double_area": 0.0002162942474053539,
+          "min_normal_z": 0.7553869503082384
+        }
+      },
+      {
+        "frame": 3,
+        "q": 0.09,
+        "force": 1.5556472261807516e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.056062007912857,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 3.1664143501988016e-05,
+          "non_edge_pairs_checked": 32196,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.535849175676456,
+          "rim_z_span": 0.535849175676456,
+          "rim_broad_rms": 0.13009756018318758,
+          "rim_residual_rms": 0.033508871518424896,
+          "residual_peak_ids": [
+            2726,
+            2736,
+            2744,
+            2752,
+            2758,
+            2769,
+            2776,
+            2784,
+            2792,
+            2802
+          ],
+          "residual_valley_ids": [
+            2720,
+            2731,
+            2740,
+            2748,
+            2755,
+            2764,
+            2772,
+            2779,
+            2788,
+            2799,
+            2808
+          ],
+          "peak_prominences": [
+            0.0756755867957013,
+            0.10726153281019646,
+            0.06603100109085352,
+            0.06628174558445843,
+            0.055596724859456145,
+            0.06518635096276718,
+            0.06893492818583408,
+            0.0833844228564131,
+            0.12808604673500532,
+            0.07384632197470505
+          ],
+          "peak_spacing_material": [
+            0.41168862272687934,
+            0.3373981934763267,
+            0.34455192669119916,
+            0.2631088857273485,
+            0.4928188427907614,
+            0.3206553254714093,
+            0.3731715931302211,
+            0.3803275595426716,
+            0.48547309407308514
+          ],
+          "rim_segment_max": 0.050168785327668886,
+          "adjacent_normal_angle_deg_q95_max": [
+            14.505989853223893,
+            56.80013239488071
+          ],
+          "min_face_double_area": 0.00021592492555646802,
+          "min_normal_z": 0.36148615684977653
+        }
+      },
+      {
+        "frame": 4,
+        "q": 0.12,
+        "force": 1.829825800227802e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.061770484533716,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 1.720546863773864e-05,
+          "non_edge_pairs_checked": 32519,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.5572903706260914,
+          "rim_z_span": 0.5572903706260914,
+          "rim_broad_rms": 0.12550494801655585,
+          "rim_residual_rms": 0.04442395003067906,
+          "residual_peak_ids": [
+            2726,
+            2736,
+            2744,
+            2752,
+            2758,
+            2768,
+            2776,
+            2784,
+            2792,
+            2802
+          ],
+          "residual_valley_ids": [
+            2720,
+            2730,
+            2740,
+            2748,
+            2755,
+            2763,
+            2772,
+            2779,
+            2788,
+            2798,
+            2808
+          ],
+          "peak_prominences": [
+            0.11405440334020062,
+            0.14192068577850855,
+            0.09835121718194774,
+            0.08450855656285229,
+            0.10060676983286954,
+            0.10123226111557951,
+            0.10373258936123166,
+            0.12211433538824494,
+            0.16244150403829827,
+            0.11140113854864385
+          ],
+          "peak_spacing_material": [
+            0.41168862272687934,
+            0.3373981934763267,
+            0.34455192669119916,
+            0.2631088857273485,
+            0.4474581462538243,
+            0.3660160220083464,
+            0.3731715931302211,
+            0.3803275595426716,
+            0.48547309407308514
+          ],
+          "rim_segment_max": 0.050168785327668886,
+          "adjacent_normal_angle_deg_q95_max": [
+            21.115554012379736,
+            75.73231174677338
+          ],
+          "min_face_double_area": 0.00021653149307256716,
+          "min_normal_z": 0.1437470644780815
+        }
+      },
+      {
+        "frame": 5,
+        "q": 0.16,
+        "force": 1.7640820784001574e-08,
+        "candidate": false,
+        "geometry": {
+          "status": "unknown",
+          "reason": "projected_face_not_strictly_positive",
+          "min_normalized_projected_double_area": -0.00015837228401104807
+        },
+        "measurement": {
+          "z_span": 0.5895680957090769,
+          "rim_z_span": 0.5895680957090769,
+          "rim_broad_rms": 0.12385891010758382,
+          "rim_residual_rms": 0.05450757417064688,
+          "residual_peak_ids": [
+            2726,
+            2736,
+            2744,
+            2752,
+            2758,
+            2768,
+            2776,
+            2784,
+            2792,
+            2802
+          ],
+          "residual_valley_ids": [
+            2720,
+            2730,
+            2740,
+            2748,
+            2755,
+            2763,
+            2772,
+            2780,
+            2788,
+            2798,
+            2808
+          ],
+          "peak_prominences": [
+            0.15178663690548178,
+            0.1703786042370113,
+            0.13077278257634817,
+            0.10985189857908723,
+            0.1383119559993164,
+            0.13793928593334562,
+            0.14068500451669308,
+            0.15672806365194863,
+            0.1877008709417493,
+            0.14657740697769112
+          ],
+          "peak_spacing_material": [
+            0.41168862272687934,
+            0.3373981934763267,
+            0.34455192669119916,
+            0.2631088857273485,
+            0.4474581462538243,
+            0.3660160220083464,
+            0.3731715931302211,
+            0.3803275595426716,
+            0.48547309407308514
+          ],
+          "rim_segment_max": 0.050168785327668886,
+          "adjacent_normal_angle_deg_q95_max": [
+            26.62966944786133,
+            87.97388978016812
+          ],
+          "min_face_double_area": 0.0002172347506800308,
+          "min_normal_z": -0.48900904676291895
+        }
+      },
+      {
+        "frame": 6,
+        "q": 0.2,
+        "force": 1.9129669888089802e-08,
+        "candidate": false,
+        "geometry": {
+          "status": "unknown",
+          "reason": "projected_face_not_strictly_positive",
+          "min_normalized_projected_double_area": -0.00035123926323308874
+        },
+        "measurement": {
+          "z_span": 0.6573613570920424,
+          "rim_z_span": 0.6573613570920424,
+          "rim_broad_rms": 0.13087210935189875,
+          "rim_residual_rms": 0.06147088623906373,
+          "residual_peak_ids": [
+            2725,
+            2736,
+            2744,
+            2752,
+            2758,
+            2768,
+            2776,
+            2784,
+            2793,
+            2803
+          ],
+          "residual_valley_ids": [
+            2719,
+            2730,
+            2740,
+            2748,
+            2755,
+            2763,
+            2772,
+            2780,
+            2788,
+            2798,
+            2809
+          ],
+          "peak_prominences": [
+            0.16705377267666613,
+            0.18994659201507413,
+            0.1434170496258847,
+            0.13007855367091906,
+            0.16697173736491755,
+            0.1661154338908578,
+            0.16974412571295125,
+            0.183039698076934,
+            0.19236648747655766,
+            0.17637707477307824
+          ],
+          "peak_spacing_material": [
+            0.4522427996195277,
+            0.3373981934763267,
+            0.34455192669119916,
+            0.2631088857273485,
+            0.4474581462538243,
+            0.3660160220083464,
+            0.3731715931302211,
+            0.4283716771978372,
+            0.48659131047447657
+          ],
+          "rim_segment_max": 0.050168785327668886,
+          "adjacent_normal_angle_deg_q95_max": [
+            30.471050498614826,
+            116.42850566119287
+          ],
+          "min_face_double_area": 0.00021769001264651931,
+          "min_normal_z": -0.8170603176129396
+        }
+      },
+      {
+        "frame": 7,
+        "q": 0.24,
+        "force": 1.8369261732057427e-08,
+        "candidate": false,
+        "geometry": {
+          "status": "unknown",
+          "reason": "projected_face_not_strictly_positive",
+          "min_normalized_projected_double_area": -0.00047058194154575323
+        },
+        "measurement": {
+          "z_span": 0.6744218730488141,
+          "rim_z_span": 0.6744218730488141,
+          "rim_broad_rms": 0.13118641612580015,
+          "rim_residual_rms": 0.06748190728080936,
+          "residual_peak_ids": [
+            2725,
+            2736,
+            2744,
+            2752,
+            2758,
+            2768,
+            2776,
+            2784,
+            2793,
+            2803
+          ],
+          "residual_valley_ids": [
+            2719,
+            2730,
+            2740,
+            2748,
+            2755,
+            2763,
+            2772,
+            2780,
+            2788,
+            2798,
+            2809
+          ],
+          "peak_prominences": [
+            0.18272660968384902,
+            0.20741354849018706,
+            0.16125331715851687,
+            0.14745703440194208,
+            0.18961703965235077,
+            0.18806178685322972,
+            0.19291022927403403,
+            0.215064598896702,
+            0.19848539259371842,
+            0.19403806776296362
+          ],
+          "peak_spacing_material": [
+            0.4522427996195277,
+            0.3373981934763267,
+            0.34455192669119916,
+            0.2631088857273485,
+            0.4474581462538243,
+            0.3660160220083464,
+            0.3731715931302211,
+            0.4283716771978372,
+            0.48659131047447657
+          ],
+          "rim_segment_max": 0.050168785327668886,
+          "adjacent_normal_angle_deg_q95_max": [
+            33.965756933051274,
+            135.66455184614088
+          ],
+          "min_face_double_area": 0.00021809377402198663,
+          "min_normal_z": -0.9275598826988725
+        }
+      }
+    ]
+  },
+  {
+    "run": "refined",
+    "history_sha256": "dbbe9cc25a1bb29b23201508587871b5697529cb8aede0d0bec36fab9f0d4ff3",
+    "config_sha256": "b85636a223692f5693188f13c03a7ad3093ab1e7c4d7c55ec492fb225a56a77a",
+    "metadata_sha256": "495dc0efd83fc0b9e2f6a59ee8da314ce31e66e8e1ad6b1ac00ab7e6e070d31a",
+    "frames": [
+      {
+        "frame": 0,
+        "q": 0,
+        "force": 4.594244225528116e-17,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0274370031028903,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 9.249626278059725e-06,
+          "non_edge_pairs_checked": 74220,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.0,
+          "rim_z_span": 0.0,
+          "rim_broad_rms": 0.0,
+          "rim_residual_rms": 0.0,
+          "residual_peak_ids": [],
+          "residual_valley_ids": [],
+          "peak_prominences": [],
+          "peak_spacing_material": [],
+          "rim_segment_max": 0.04053092708531647,
+          "adjacent_normal_angle_deg_q95_max": [
+            0.0,
+            0.0
+          ],
+          "min_face_double_area": 3.802059623001061e-05,
+          "min_normal_z": 1.0
+        }
+      },
+      {
+        "frame": 1,
+        "q": 0.04,
+        "force": 1.8510891672808568e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0412387813664674,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 9.691914497875442e-06,
+          "non_edge_pairs_checked": 74162,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.6162197458849198,
+          "rim_z_span": 0.6162197458849198,
+          "rim_broad_rms": 0.13116226110209564,
+          "rim_residual_rms": 0.01312479778633328,
+          "residual_peak_ids": [
+            6156
+          ],
+          "residual_valley_ids": [
+            6116,
+            6199
+          ],
+          "peak_prominences": [
+            0.03259563317168862
+          ],
+          "peak_spacing_material": [],
+          "rim_segment_max": 0.04053092708531647,
+          "adjacent_normal_angle_deg_q95_max": [
+            1.2253082489991696,
+            4.373344316412942
+          ],
+          "min_face_double_area": 4.089736647644861e-05,
+          "min_normal_z": 0.7797906270614068
+        }
+      },
+      {
+        "frame": 2,
+        "q": 0.06,
+        "force": 1.8309630632916092e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.056994285389612,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 9.660142206315556e-06,
+          "non_edge_pairs_checked": 74053,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.7285944391019755,
+          "rim_z_span": 0.7285944391019755,
+          "rim_broad_rms": 0.14947732368627548,
+          "rim_residual_rms": 0.01651849380105519,
+          "residual_peak_ids": [
+            6160
+          ],
+          "residual_valley_ids": [
+            6123,
+            6201
+          ],
+          "peak_prominences": [
+            0.04577762402358544
+          ],
+          "peak_spacing_material": [],
+          "rim_segment_max": 0.04053092708531647,
+          "adjacent_normal_angle_deg_q95_max": [
+            1.5917755587991398,
+            6.834419249862697
+          ],
+          "min_face_double_area": 4.23558396128711e-05,
+          "min_normal_z": 0.6451707143071179
+        }
+      },
+      {
+        "frame": 3,
+        "q": 0.09,
+        "force": 1.759416788660322e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0712730120421847,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 8.132659596152158e-06,
+          "non_edge_pairs_checked": 74630,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.7677855754886217,
+          "rim_z_span": 0.7677855754886217,
+          "rim_broad_rms": 0.16131410285531883,
+          "rim_residual_rms": 0.03284222732718765,
+          "residual_peak_ids": [
+            6095,
+            6114,
+            6132,
+            6146,
+            6158,
+            6171,
+            6183,
+            6194,
+            6206,
+            6216,
+            6230
+          ],
+          "residual_valley_ids": [
+            6106,
+            6123,
+            6138,
+            6151,
+            6166,
+            6178,
+            6189,
+            6200,
+            6210,
+            6220
+          ],
+          "peak_prominences": [
+            0.033890594433182125,
+            0.07566989420085585,
+            0.0722727103500801,
+            0.06693206413003709,
+            0.1142854460184542,
+            0.07186659190437963,
+            0.06867248753315558,
+            0.06928941346117576,
+            0.06591386824375614,
+            0.06012107919842073,
+            0.04531996190256882
+          ],
+          "peak_spacing_material": [
+            0.4190763872299743,
+            0.4442904834973712,
+            0.3774877645411251,
+            0.34585691765934645,
+            0.39794766075964216,
+            0.38884795222777546,
+            0.37460789882624823,
+            0.42849873597756405,
+            0.3729065526868127,
+            0.5462564534015248
+          ],
+          "rim_segment_max": 0.04053092708531647,
+          "adjacent_normal_angle_deg_q95_max": [
+            8.604660739531791,
+            43.62980331135848
+          ],
+          "min_face_double_area": 5.368060669634289e-05,
+          "min_normal_z": 0.25903338379785196
+        }
+      },
+      {
+        "frame": 4,
+        "q": 0.12,
+        "force": 1.8416515732271404e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.07811891685786,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 8.960939457507178e-07,
+          "non_edge_pairs_checked": 74984,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.778817029331258,
+          "rim_z_span": 0.778817029331258,
+          "rim_broad_rms": 0.15645841007417427,
+          "rim_residual_rms": 0.043697663888750043,
+          "residual_peak_ids": [
+            6095,
+            6114,
+            6132,
+            6146,
+            6158,
+            6172,
+            6183,
+            6195,
+            6206,
+            6216,
+            6229
+          ],
+          "residual_valley_ids": [
+            6106,
+            6123,
+            6138,
+            6151,
+            6166,
+            6178,
+            6190,
+            6200,
+            6210,
+            6220
+          ],
+          "peak_prominences": [
+            0.05491133005589482,
+            0.11380883673630847,
+            0.10999457749355512,
+            0.1016867785515675,
+            0.15221288633157243,
+            0.11173264488657683,
+            0.10952889459843801,
+            0.10218751610337096,
+            0.09968865933573465,
+            0.0943275591796299,
+            0.08205709896021995
+          ],
+          "peak_spacing_material": [
+            0.4190763872299743,
+            0.4442904834973712,
+            0.3774877645411251,
+            0.34585691765934645,
+            0.4295624884097211,
+            0.3572331245776965,
+            0.4095253210273877,
+            0.3935813137764246,
+            0.3729065526868127,
+            0.5063018866692364
+          ],
+          "rim_segment_max": 0.04053092708531647,
+          "adjacent_normal_angle_deg_q95_max": [
+            12.20106128908325,
+            71.23341121724486
+          ],
+          "min_face_double_area": 6.569079943324277e-05,
+          "min_normal_z": 0.0062857070822820325
+        }
+      }
+    ]
+  },
+  {
+    "run": "relinked",
+    "history_sha256": "a00da20981d99a4205a0ea71bdcc0af2bbfefbceffd724877cd0ea67ba65a75f",
+    "config_sha256": "ea255cfdadb151b4301bd82b3102cf2e00667be72a7f88522526d15e0abe1ecd",
+    "metadata_sha256": "52c74003a44a82702e907383f0174a25c69bee4245237bb7810d84456315c218",
+    "frames": [
+      {
+        "frame": 0,
+        "q": 0,
+        "force": 4.3738174818914463e-17,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0272926745407913,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 2.5539291108726454e-05,
+          "non_edge_pairs_checked": 30057,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.0,
+          "rim_z_span": 0.0,
+          "rim_broad_rms": 0.0,
+          "rim_residual_rms": 0.0,
+          "residual_peak_ids": [],
+          "residual_valley_ids": [],
+          "peak_prominences": [],
+          "peak_spacing_material": [],
+          "rim_segment_max": 0.06073944922365637,
+          "adjacent_normal_angle_deg_q95_max": [
+            0.0,
+            0.0
+          ],
+          "min_face_double_area": 0.00010496433064052666,
+          "min_normal_z": 1.0
+        }
+      },
+      {
+        "frame": 1,
+        "q": 0.04,
+        "force": 1.9971569880696472e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0420084649206505,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 2.67460817807584e-05,
+          "non_edge_pairs_checked": 30055,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.615954884034273,
+          "rim_z_span": 0.615954884034273,
+          "rim_broad_rms": 0.13202373434982276,
+          "rim_residual_rms": 0.013153981709394401,
+          "residual_peak_ids": [
+            2760
+          ],
+          "residual_valley_ids": [
+            2733,
+            2789
+          ],
+          "peak_prominences": [
+            0.032185111275525397
+          ],
+          "peak_spacing_material": [],
+          "rim_segment_max": 0.06073944922365637,
+          "adjacent_normal_angle_deg_q95_max": [
+            2.177210674405566,
+            8.187862040147333
+          ],
+          "min_face_double_area": 0.00011289518728847932,
+          "min_normal_z": 0.792729808398318
+        }
+      },
+      {
+        "frame": 2,
+        "q": 0.06,
+        "force": 1.4392818344563709e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.056713237986898,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 2.6640284056138748e-05,
+          "non_edge_pairs_checked": 29930,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.7277458739474761,
+          "rim_z_span": 0.7277458739474761,
+          "rim_broad_rms": 0.15060717856265132,
+          "rim_residual_rms": 0.016541809380269605,
+          "residual_peak_ids": [
+            2762
+          ],
+          "residual_valley_ids": [
+            2738,
+            2790
+          ],
+          "peak_prominences": [
+            0.04521544468546304
+          ],
+          "peak_spacing_material": [],
+          "rim_segment_max": 0.06073944922365637,
+          "adjacent_normal_angle_deg_q95_max": [
+            2.8974683257839744,
+            11.896886186685661
+          ],
+          "min_face_double_area": 0.0001169165459758786,
+          "min_normal_z": 0.6823035472846198
+        }
+      },
+      {
+        "frame": 3,
+        "q": 0.09,
+        "force": 1.8067847760760895e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0721647758402293,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 2.2501577459512662e-05,
+          "non_edge_pairs_checked": 30146,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.8103974898870863,
+          "rim_z_span": 0.8103974898870863,
+          "rim_broad_rms": 0.1651703041293365,
+          "rim_residual_rms": 0.03126478382177608,
+          "residual_peak_ids": [
+            2719,
+            2731,
+            2745,
+            2754,
+            2762,
+            2771,
+            2778,
+            2786,
+            2794,
+            2801,
+            2810
+          ],
+          "residual_valley_ids": [
+            2726,
+            2738,
+            2749,
+            2757,
+            2768,
+            2775,
+            2782,
+            2789,
+            2796,
+            2803
+          ],
+          "peak_prominences": [
+            0.02137826796479529,
+            0.0745009801993442,
+            0.06930096833854682,
+            0.051320230489217605,
+            0.1138393981353949,
+            0.060424704757712666,
+            0.05584163390164526,
+            0.06299876035526047,
+            0.05406891449375177,
+            0.051209794267748104,
+            0.01927633105247739
+          ],
+          "peak_spacing_material": [
+            0.3944503969640005,
+            0.5183163204663487,
+            0.36639727637730757,
+            0.34755684042537305,
+            0.4156517195639251,
+            0.3413553528668265,
+            0.40950552221428405,
+            0.4302036912805698,
+            0.39342198037556697,
+            0.5291523414251613
+          ],
+          "rim_segment_max": 0.06073944922365637,
+          "adjacent_normal_angle_deg_q95_max": [
+            14.375001060501454,
+            45.5702228586139
+          ],
+          "min_face_double_area": 0.0001475918561761308,
+          "min_normal_z": 0.27735610778875286
+        }
+      },
+      {
+        "frame": 4,
+        "q": 0.12,
+        "force": 1.920528373955344e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0797732318826174,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 5.286637939355354e-06,
+          "non_edge_pairs_checked": 30413,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.8504191986754667,
+          "rim_z_span": 0.8504191986754667,
+          "rim_broad_rms": 0.16629944553579618,
+          "rim_residual_rms": 0.04099832770336292,
+          "residual_peak_ids": [
+            2719,
+            2732,
+            2745,
+            2754,
+            2762,
+            2771,
+            2778,
+            2786,
+            2794,
+            2801,
+            2810
+          ],
+          "residual_valley_ids": [
+            2726,
+            2739,
+            2749,
+            2758,
+            2768,
+            2775,
+            2782,
+            2789,
+            2796,
+            2804
+          ],
+          "peak_prominences": [
+            0.04329521241640802,
+            0.10813798051916759,
+            0.10474962476700997,
+            0.08344662629059837,
+            0.14835933343107333,
+            0.09294723982348849,
+            0.09086610986644633,
+            0.09357343857819655,
+            0.08056693332263787,
+            0.08161648372322167,
+            0.030370159590997203
+          ],
+          "peak_spacing_material": [
+            0.42939338010127703,
+            0.4833733373290722,
+            0.36639727637730757,
+            0.34755684042537305,
+            0.4156517195639251,
+            0.3413553528668265,
+            0.40950552221428405,
+            0.4302036912805698,
+            0.39342198037556697,
+            0.5291523414251613
+          ],
+          "rim_segment_max": 0.06073944922365637,
+          "adjacent_normal_angle_deg_q95_max": [
+            20.45484452596998,
+            62.374153943992326
+          ],
+          "min_face_double_area": 0.00015357583463631032,
+          "min_normal_z": 0.029240303630016107
+        }
+      }
+    ]
+  },
+  {
+    "run": "spread",
+    "history_sha256": "4070ceeaed9985bd3612578c6cff4dbaa81b0f49133bcc92b89933967f4d8f70",
+    "config_sha256": "68f44e0af695b8031957b0ae720fac99f39701368cc286f82efb53663defb8cd",
+    "metadata_sha256": "67cab64ffd029a4558d32b7444d299abde646ee6d3e0e6f1fc6a7e36818c22c3",
+    "frames": [
+      {
+        "frame": 0,
+        "q": 0,
+        "force": 4.072450062829007e-17,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0272926745407913,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 2.5539291108726454e-05,
+          "non_edge_pairs_checked": 32445,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.0,
+          "rim_z_span": 0.0,
+          "rim_broad_rms": 0.0,
+          "rim_residual_rms": 0.0,
+          "residual_peak_ids": [],
+          "residual_valley_ids": [],
+          "peak_prominences": [],
+          "peak_spacing_material": [],
+          "rim_segment_max": 0.06073944922365637,
+          "adjacent_normal_angle_deg_q95_max": [
+            0.0,
+            0.0
+          ],
+          "min_face_double_area": 0.00010496433064052666,
+          "min_normal_z": 1.0
+        }
+      },
+      {
+        "frame": 1,
+        "q": 0.04,
+        "force": 1.955493633419428e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0413070459702043,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 2.6731677507490186e-05,
+          "non_edge_pairs_checked": 32426,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.62205255162214,
+          "rim_z_span": 0.62205255162214,
+          "rim_broad_rms": 0.13359733854338487,
+          "rim_residual_rms": 0.01319243023251342,
+          "residual_peak_ids": [
+            2760
+          ],
+          "residual_valley_ids": [
+            2733,
+            2789
+          ],
+          "peak_prominences": [
+            0.032115358157445206
+          ],
+          "peak_spacing_material": [],
+          "rim_segment_max": 0.06073944922365637,
+          "adjacent_normal_angle_deg_q95_max": [
+            1.8177049093020776,
+            6.835153735435593
+          ],
+          "min_face_double_area": 0.00011289899639669179,
+          "min_normal_z": 0.7795085309551637
+        }
+      },
+      {
+        "frame": 2,
+        "q": 0.06,
+        "force": 1.8803608365454822e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0558835153492603,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 2.6675098283828583e-05,
+          "non_edge_pairs_checked": 32384,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.7339273897975891,
+          "rim_z_span": 0.7339273897975891,
+          "rim_broad_rms": 0.15195194742926654,
+          "rim_residual_rms": 0.016615538038346218,
+          "residual_peak_ids": [
+            2762
+          ],
+          "residual_valley_ids": [
+            2738,
+            2790
+          ],
+          "peak_prominences": [
+            0.045166097615286616
+          ],
+          "peak_spacing_material": [],
+          "rim_segment_max": 0.06073944922365637,
+          "adjacent_normal_angle_deg_q95_max": [
+            2.364346460173326,
+            10.179287829261263
+          ],
+          "min_face_double_area": 0.00011692128906756096,
+          "min_normal_z": 0.656533254525952
+        }
+      },
+      {
+        "frame": 3,
+        "q": 0.09,
+        "force": 1.691433078778807e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0751942228563327,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 2.558836673218371e-05,
+          "non_edge_pairs_checked": 32429,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.8828096129872647,
+          "rim_z_span": 0.8828096129872647,
+          "rim_broad_rms": 0.18035364486388547,
+          "rim_residual_rms": 0.020349144719780273,
+          "residual_peak_ids": [
+            2763
+          ],
+          "residual_valley_ids": [
+            2740,
+            2790
+          ],
+          "peak_prominences": [
+            0.05968524004651121
+          ],
+          "peak_spacing_material": [],
+          "rim_segment_max": 0.06073944922365637,
+          "adjacent_normal_angle_deg_q95_max": [
+            3.0315776806638226,
+            14.396014930352484
+          ],
+          "min_face_double_area": 0.0001230286028883403,
+          "min_normal_z": 0.4709013330700339
+        }
+      },
+      {
+        "frame": 4,
+        "q": 0.12,
+        "force": 1.9442335762742204e-08,
+        "candidate": true,
+        "geometry": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.091681510884576,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 2.4652110338039934e-05,
+          "non_edge_pairs_checked": 32960,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "measurement": {
+          "z_span": 0.9977999368071078,
+          "rim_z_span": 0.9977999368071078,
+          "rim_broad_rms": 0.20307970700273,
+          "rim_residual_rms": 0.02325207128028536,
+          "residual_peak_ids": [
+            2764
+          ],
+          "residual_valley_ids": [
+            2741,
+            2790
+          ],
+          "peak_prominences": [
+            0.07132265442126298
+          ],
+          "peak_spacing_material": [],
+          "rim_segment_max": 0.06073944922365637,
+          "adjacent_normal_angle_deg_q95_max": [
+            3.564344157581737,
+            17.748317323753536
+          ],
+          "min_face_double_area": 0.00012921060729547632,
+          "min_normal_z": 0.28859924054987257
+        }
+      }
+    ]
+  }
+]

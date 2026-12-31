@@ -1,0 +1,438 @@
+{
+  "index_sha256": "c6e8dc37502cfd29990b3c903e4de1d9fbda08170998711a8e8e51cf4d5df938",
+  "selections": [
+    {
+      "run": "area-p3",
+      "frame": 2,
+      "archive": "runs/area-p3",
+      "archive_sha256": {
+        "history.json": "e9847a15f0e4309f7df1842f6f7f418d7b62c8f052eb5874cc3b80d4939d26a6",
+        "history.npz": "9c06b3fb99504a774214d5e354e433b89ef9d6925afa64f4c3bfbc6e72154e75",
+        "preflight.npz": "216055b27bf85c29cf299e572d1925c27d4135728e9e0bb5ab64b8b5ec7ec8b3"
+      },
+      "g": 0.0909697070680421,
+      "area_excess": 0.06000000000000043
+    },
+    {
+      "run": "area-p8",
+      "frame": 2,
+      "archive": "runs/area-p8",
+      "archive_sha256": {
+        "history.json": "b9f85dc3276c7575e654d2fd36a8d5060b698f9925112e7000448c482c646b98",
+        "history.npz": "7d9651bf44f314a1031be18fbec8d44f0917c073376e4215e43c98b92934812c",
+        "preflight.npz": "84348bf7ca782fa674d060a42d607608382bcf6d70dceb26b31849485087ebcb"
+      },
+      "g": 0.18666660116511774,
+      "area_excess": 0.059999999999999984
+    },
+    {
+      "run": "area-p16",
+      "frame": 2,
+      "archive": "runs/area-p16",
+      "archive_sha256": {
+        "history.json": "f4858bf6a0a817e4a7c397fd498debd6f5502b9da4742040e14443caa328061c",
+        "history.npz": "a9892b239ff759c8239e524fc56b4c8b9d3b5b3dad756b581eb375c581a03ddb",
+        "preflight.npz": "f9ad61763dca4bd78d483b7a1fbf0eb526bdb382ae11e4126a90d1244dc7eae2"
+      },
+      "g": 0.33982882133209835,
+      "area_excess": 0.06
+    },
+    {
+      "run": "area-p3-b10",
+      "frame": 2,
+      "archive": "runs/area-p3-b10",
+      "archive_sha256": {
+        "history.json": "0ddd126bff87cb076eca609966c0112acd4972e9bf9d57ca85e60a93cd831359",
+        "history.npz": "f21c6c9604b8239260eba7ca5039791b198271fa0e46fdd595fb6aed36e874c2",
+        "preflight.npz": "417da1dbed04994078b7fa955fec6cc87926acee7594088f1f15e79b0ba694fa"
+      },
+      "g": 0.0909697070680421,
+      "area_excess": 0.06000000000000043
+    },
+    {
+      "run": "area-p16-b10",
+      "frame": 1,
+      "archive": "runs/area-p16-b10",
+      "archive_sha256": {
+        "history.json": "101ae5cdf73d1051ec11da38feaabc75bd68591720f8af4c9707cb42c5782761",
+        "history.npz": "22f8f2de3d1540144dfa476d7e01cbee464c7cef8eecd8b9a1cbd9ebf1ae0a47",
+        "preflight.npz": "51cd7e50a4ba81583daeee6ec5528fef427e1656604d3c4733fdcc6091c98a0b"
+      },
+      "g": 0.12537322116273908,
+      "area_excess": 0.020000000000000014
+    },
+    {
+      "run": "area-p16-b10",
+      "frame": 2,
+      "archive": "runs/area-p16-b10",
+      "archive_sha256": {
+        "history.json": "101ae5cdf73d1051ec11da38feaabc75bd68591720f8af4c9707cb42c5782761",
+        "history.npz": "22f8f2de3d1540144dfa476d7e01cbee464c7cef8eecd8b9a1cbd9ebf1ae0a47",
+        "preflight.npz": "51cd7e50a4ba81583daeee6ec5528fef427e1656604d3c4733fdcc6091c98a0b"
+      },
+      "g": 0.33982882133209835,
+      "area_excess": 0.06
+    },
+    {
+      "run": "low-refined",
+      "frame": 2,
+      "archive": "runs/low-refined",
+      "archive_sha256": {
+        "history.json": "e2fbedfd8db6c40c4d39070d4305a2c6de5d8a0f7be2d38d05da341069185b94",
+        "history.npz": "554b064b75f3eb296e352b986637070b66837e857000ed67c5730ff7237bd646",
+        "preflight.npz": "411724b23c0263bd98276e0f06917e34fa6b69d006d225aa30c4ae25d164aaa8"
+      },
+      "g": 0.32026398544255025,
+      "area_excess": 0.06
+    },
+    {
+      "run": "low-seed19",
+      "frame": 2,
+      "archive": "runs/low-seed19",
+      "archive_sha256": {
+        "history.json": "4a272842bd79dd32038ad63504f0f612407c29d0f80a25d9475865d80782bce7",
+        "history.npz": "b281b6385c96ed1c08a3109e5cc99445d71f952da581d3db7885a48e416b73a4",
+        "preflight.npz": "51cd7e50a4ba81583daeee6ec5528fef427e1656604d3c4733fdcc6091c98a0b"
+      },
+      "g": 0.33982882133209835,
+      "area_excess": 0.06
+    },
+    {
+      "run": "low-smallperturb",
+      "frame": 2,
+      "archive": "runs/low-smallperturb",
+      "archive_sha256": {
+        "history.json": "77494673b071431131c82f4217942b1bed891139ff230a6646bdbe510a72cc49",
+        "history.npz": "18b68dad85c943793efab20dddfd109752c79a57507b36e29e4587c9a6185988",
+        "preflight.npz": "51cd7e50a4ba81583daeee6ec5528fef427e1656604d3c4733fdcc6091c98a0b"
+      },
+      "g": 0.33982882133209835,
+      "area_excess": 0.06
+    },
+    {
+      "run": "p16-refined",
+      "frame": 2,
+      "archive": "runs/p16-refined",
+      "archive_sha256": {
+        "history.json": "bb1f66663c7aa244da760d388916fa3dd8c556c0da153a1777ac66f4645f845d",
+        "history.npz": "580923360fe2b213fd7c97598244f96105e8b2727f84471a656c3be5ce3847e6",
+        "preflight.npz": "c4e3abb8c5c27c96ff634ec67603d5d03ddeb30bde681bc31de7c801b9be3062"
+      },
+      "g": 0.32026398544255025,
+      "area_excess": 0.06
+    },
+    {
+      "run": "p16-forward",
+      "frame": 2,
+      "archive": "runs/p16-forward",
+      "archive_sha256": {
+        "history.json": "4a4f9d5f5f51106b68a91ca35bd2a5ce4d98802a05923b789cb1ed83505923bd",
+        "history.npz": "fb5875cd3d6a4adc1a2d2c2c285bea5adc66369b3e8fb8264b24a51f5a9a459b",
+        "preflight.npz": "82319345bf094ef94cb6a60e3de86734e8a8bd36e6fd4fa4e8a6c17b2a62a814"
+      },
+      "g": 0.3398288213320983,
+      "area_excess": 0.059999999999999984
+    },
+    {
+      "run": "g-p16",
+      "frame": 6,
+      "archive": "runs/g-p16",
+      "archive_sha256": {
+        "history.json": "d8142c23cfc28edd5d93edfa005afb1c9009bbc9fd52e8148aa2ade6b9d1f322",
+        "history.npz": "067f7876b41c3037d7054de4e07d812d9bf4b4ce2376de50db78fadb49a74a43",
+        "preflight.npz": "bf50035a26e80ad5c22b118ea3383a27151cd2ed2f0b9e3da989bae23537d029"
+      },
+      "g": 0.65,
+      "area_excess": 0.1343066336919611
+    }
+  ],
+  "radial_source": {
+    "run": "area-p16-b10",
+    "frame": 2,
+    "bands": [
+      {
+        "radial_index": 6,
+        "vertex_ids": [
+          432,
+          433,
+          434,
+          435,
+          436,
+          437,
+          438,
+          439,
+          440,
+          441,
+          442,
+          443,
+          444,
+          445,
+          446,
+          447,
+          448,
+          449,
+          450,
+          451,
+          452,
+          453,
+          454,
+          455,
+          456,
+          457,
+          458,
+          459,
+          460,
+          461,
+          462,
+          463,
+          464,
+          465,
+          466,
+          467,
+          468,
+          469,
+          470,
+          471,
+          472,
+          473,
+          474,
+          475,
+          476,
+          477,
+          478,
+          479,
+          480,
+          481,
+          482,
+          483,
+          484,
+          485,
+          486,
+          487,
+          488,
+          489,
+          490,
+          491,
+          492,
+          493,
+          494,
+          495,
+          496,
+          497,
+          498,
+          499,
+          500,
+          501,
+          502,
+          503
+        ]
+      },
+      {
+        "radial_index": 9,
+        "vertex_ids": [
+          648,
+          649,
+          650,
+          651,
+          652,
+          653,
+          654,
+          655,
+          656,
+          657,
+          658,
+          659,
+          660,
+          661,
+          662,
+          663,
+          664,
+          665,
+          666,
+          667,
+          668,
+          669,
+          670,
+          671,
+          672,
+          673,
+          674,
+          675,
+          676,
+          677,
+          678,
+          679,
+          680,
+          681,
+          682,
+          683,
+          684,
+          685,
+          686,
+          687,
+          688,
+          689,
+          690,
+          691,
+          692,
+          693,
+          694,
+          695,
+          696,
+          697,
+          698,
+          699,
+          700,
+          701,
+          702,
+          703,
+          704,
+          705,
+          706,
+          707,
+          708,
+          709,
+          710,
+          711,
+          712,
+          713,
+          714,
+          715,
+          716,
+          717,
+          718,
+          719
+        ]
+      },
+      {
+        "radial_index": 12,
+        "vertex_ids": [
+          864,
+          865,
+          866,
+          867,
+          868,
+          869,
+          870,
+          871,
+          872,
+          873,
+          874,
+          875,
+          876,
+          877,
+          878,
+          879,
+          880,
+          881,
+          882,
+          883,
+          884,
+          885,
+          886,
+          887,
+          888,
+          889,
+          890,
+          891,
+          892,
+          893,
+          894,
+          895,
+          896,
+          897,
+          898,
+          899,
+          900,
+          901,
+          902,
+          903,
+          904,
+          905,
+          906,
+          907,
+          908,
+          909,
+          910,
+          911,
+          912,
+          913,
+          914,
+          915,
+          916,
+          917,
+          918,
+          919,
+          920,
+          921,
+          922,
+          923,
+          924,
+          925,
+          926,
+          927,
+          928,
+          929,
+          930,
+          931,
+          932,
+          933,
+          934,
+          935
+        ]
+      }
+    ]
+  },
+  "rim_selection": [
+    {
+      "run": "area-p3-b10",
+      "frame": 2
+    },
+    {
+      "run": "area-p16-b10",
+      "frame": 2
+    },
+    {
+      "run": "low-refined",
+      "frame": 2
+    },
+    {
+      "run": "low-halfstep",
+      "frame": 2
+    }
+  ],
+  "camera": {
+    "elev": 31,
+    "azim": -64
+  },
+  "xyz_limits": [
+    [
+      -1.6,
+      1.6
+    ],
+    [
+      -1.6,
+      1.6
+    ],
+    [
+      -0.65,
+      0.65
+    ]
+  ],
+  "box_aspect": [
+    3.2,
+    3.2,
+    1.3
+  ],
+  "z_color_range": [
+    -0.5,
+    0.5
+  ],
+  "processing": "original triangle vertices, no smoothing, no height gain",
+  "files": {
+    "surfaces.png": "dde96d870a8d1fa624e9426d028faa4b1c9d392c2bae112bee444aa159e7941f",
+    "paths.png": "b1045839b4f15b14ade138a0ec85aaee034b7d321725ab0b9c6dec36c88203a5",
+    "rims.png": "b98fd7c334e289751b9f2bf65aa4469ecc784d3d6f4ebea98607de6a5f22f69a",
+    "radial.png": "2ead6ad2533fb0598081faf2b3a1b3be4236aec4d61bdd1c4611dec79c9f0879"
+  }
+}

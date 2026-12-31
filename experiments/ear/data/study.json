@@ -1,0 +1,13 @@
+{
+  "schema": "folds.ear.study/1",
+  "matrices": [
+    {"directory": "v1", "role": "Fixed primary comparison: two widths, mirrors, seeds, attachment and discretization; original failures retained"},
+    {"directory": "continuations-v1", "role": "One bounded same-load restart from each primary force failure, no new noise"},
+    {"directory": "intervention-v1", "role": "Follow up the wide-attachment bowl candidate with mirror7 and independent seed43"},
+    {"directory": "intervention-continuations-v1", "role": "One bounded same-load restart from follow-up failures, no new noise"}
+  ],
+  "coordinates": "Raw laboratory XYZ in trajectory.json, immutable material vertex IDs",
+  "time": "Quasistatic loading progress, no physical time calibration",
+  "stability": "not_assessed",
+  "contact": "not_modeled"
+}

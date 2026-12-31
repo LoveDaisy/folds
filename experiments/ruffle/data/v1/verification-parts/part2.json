@@ -1,0 +1,288 @@
+{
+  "schema": "ruffle.audit/1",
+  "status": "passed",
+  "scope": "selected_runs",
+  "index_sha256": "e400039370c61643416e1301e48ecc1c63506fe7318c9a01b6bc12b5c2ee840d",
+  "geometry_sha256": "194595d20c979eb231db21e690e21728f952b34eee51c0e1a82dce83f87aa794",
+  "checker_sha256": "16ead9e49ab552e901518d16fc4fad47e421577a7f5fe13c77dac8102ae20966",
+  "selected_run_ids": [
+    "halfstep",
+    "seed19",
+    "together",
+    "uniform"
+  ],
+  "runs": [
+    {
+      "id": "halfstep",
+      "archive_sha256": {
+        "history.json": "c0f02ef4ef405acc29941571fe401180afc61414918f00634abc91014395f84f",
+        "history.npz": "49a04c60524a911d5f42e3ff0f50e0920c70f7b638a418398f49b293f1bfd4f5",
+        "preflight.npz": "775aca57eb09eb4c36348c6f1bd57c82410ca8ba936383ac90a3728c92c133a9",
+        "bending.npz": "acca0623587cfe8176fabe9e90c04c6beef9f7a82a2c88ecd71dafe130663ab6"
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "force": 5.564873343616212e-17,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 1,
+          "force": 1.847536679510586e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": -0.00146586893858338
+        },
+        {
+          "frame": 2,
+          "force": 1.902260657293061e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 3,
+          "force": 1.7560602678444452e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 4,
+          "force": 1.6880617490263376e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 5,
+          "force": 1.7921521262805157e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 6,
+          "force": 1.9887493927979717e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 7,
+          "force": 1.991051003310154e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 8,
+          "force": 1.8939426489757857e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 9,
+          "force": 1.9368306167496732e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 10,
+          "force": 1.5862323953128847e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        }
+      ],
+      "historical_sources": [
+        "src/folds/ruffle_patch_v2.py"
+      ],
+      "stencil": {
+        "max_stencil_condition": 650.7389102420443,
+        "max_rings": 2
+      }
+    },
+    {
+      "id": "seed19",
+      "archive_sha256": {
+        "history.json": "18661b5ae7b08b523c101cfb9ac0288bd5e28c3ec6892e9a95a440f6cc7f6f10",
+        "history.npz": "c58f1e7d151f9a187d1e63df25e1b1c6dfe89cfb91563bb9f08ea19d98915aa0",
+        "preflight.npz": "b03a15afb3a683930ba4d5aef87fe3d632d51a305189e50fdc85ed319111941c",
+        "bending.npz": "acca0623587cfe8176fabe9e90c04c6beef9f7a82a2c88ecd71dafe130663ab6"
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "force": 5.564873343616212e-17,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 1,
+          "force": 1.772703713711101e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": -0.005473205064023823
+        },
+        {
+          "frame": 2,
+          "force": 1.9889797027830915e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 3,
+          "force": 1.8441112315928144e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 4,
+          "force": 1.832178581058104e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 5,
+          "force": 1.781969584583698e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        }
+      ],
+      "historical_sources": [],
+      "stencil": {
+        "max_stencil_condition": 650.7389102420443,
+        "max_rings": 2
+      }
+    },
+    {
+      "id": "together",
+      "archive_sha256": {
+        "history.json": "dadcc80f9dd6269d00f0671a42f38c8dbdab865349c7c8ecd95919badae7ac17",
+        "history.npz": "35e6dd263d893701947785cee091681b8599d694d4154ff39da099874b306658",
+        "preflight.npz": "c004d33d54cbc1fe9b62981040865ffa5b079c2d62ceef81a391ee52e1a327d8",
+        "bending.npz": "acca0623587cfe8176fabe9e90c04c6beef9f7a82a2c88ecd71dafe130663ab6"
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "force": 5.564873343616212e-17,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 1,
+          "force": 1.7927923214240082e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": -0.017236460892675623
+        },
+        {
+          "frame": 2,
+          "force": 1.9636663974261003e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 3,
+          "force": 1.7639094639146803e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 4,
+          "force": 1.9316881837377002e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 5,
+          "force": 1.8990598450360257e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        }
+      ],
+      "historical_sources": [],
+      "stencil": {
+        "max_stencil_condition": 650.7389102420443,
+        "max_rings": 2
+      }
+    },
+    {
+      "id": "uniform",
+      "archive_sha256": {
+        "history.json": "50a66f68eab57051aff500cfdad61e3f4968653b975930c361ddcf88167a7044",
+        "history.npz": "6aacb29a400e78cf7450a56d44d8ed48c83f8541921e1a7102f0f8b05db4383e",
+        "preflight.npz": "62e459e5b3c85409d5353bd3b0ab652e9f5d9a877f5491cb033f83245353432e",
+        "bending.npz": "41b53a47112ae2702e3ee6a91fec7440247399b73148f04aa11f48eda4b3af5a"
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "force": 5.564873343616212e-17,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 1,
+          "force": 1.7678755991509683e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": -0.001794317032992631
+        },
+        {
+          "frame": 2,
+          "force": 1.4539789894616557e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 3,
+          "force": 1.874329541053099e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 4,
+          "force": 1.7610572851014843e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 5,
+          "force": 1.8879697650836698e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        }
+      ],
+      "historical_sources": [],
+      "stencil": {
+        "max_stencil_condition": 650.7389102420443,
+        "max_rings": 2
+      }
+    }
+  ],
+  "total_frames": 29,
+  "criterion": "record consistency; no required wave number, sign of energy change, or geometry result",
+  "limitations": "Nonplanar complete spectrum not computed; separate witness probes do not assess stability. Static certificate only. Historical source snapshots are hash checked; physics is recomputed by the current implementation."
+}

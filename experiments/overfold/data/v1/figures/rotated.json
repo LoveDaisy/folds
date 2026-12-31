@@ -1,0 +1,70 @@
+{
+  "selections": [
+    {
+      "run": "narrow",
+      "frame": 7,
+      "q": 0.24,
+      "label": "narrow",
+      "files": {
+        "config.json": "efac6c681bd9355f7b4b6e0cbf44d67348c634092614ce6610a4c236d9186100",
+        "history.json": "276971c059c23026c6458a882e8f672f801f15dee563ede341c3e3af46563e6a",
+        "history.npz": "4b1cc852f855b7a97a9ae401d0d56ce8063a4cd8b9ae759cfce1433d309272db",
+        "trials.jsonl": "2a76f59ea931d589231c688cc39086d4cbe232b50942e3e06da05c046f32fa28",
+        "binding.json": "86e8ce9244915025250b4e4dc1010e8b857cf6a91e54bba1610142b0976ecbde"
+      },
+      "replay_sha256": "b132464ada020ed1313acee6b41f34202c0c9a8058f1c457b13b31357231638e",
+      "faces": "all"
+    },
+    {
+      "run": "spread",
+      "frame": 7,
+      "q": 0.24,
+      "label": "spread",
+      "files": {
+        "config.json": "79951356ef7a9ab9dbfba57f04bd89df372fc0fdbd44421711605ff13a4e2548",
+        "history.json": "79ec50e0b8492f736b5f59bfbee025af00f76a60525f5f67b871f4776a8bcdac",
+        "history.npz": "042c9b04b11a21007a910c7f883178a0e8d991fe17199c7dd9e32f77e0ba3db4",
+        "trials.jsonl": "743fd81b6bb5fd0f0ec563d63a46e40290497219ffa845675f4ae0d7e0ee847f",
+        "binding.json": "a97b735c56b5c5a803aee7583048212e2954019982f8455dadf4803aac5fde52"
+      },
+      "replay_sha256": "4d24d5fabf72638f973cb568d9ce9ac8723870cd12fcf4b69c8ac1d633684b17",
+      "faces": "all"
+    },
+    {
+      "run": "relinked",
+      "frame": 7,
+      "q": 0.24,
+      "label": "relinked",
+      "files": {
+        "config.json": "22cd60a5f44b140c022eadd7586c43d962eb6cfa59bfbec54472dc5e6e9118a6",
+        "history.json": "cf29e57b70aaf4c99df3201282a4bd6c615d27fa3c906c647a4ca79cbe6b0338",
+        "history.npz": "0fb74190b59a2c13858e294fdc4c444d3141b4de4ab2297d7552caa4e5453bbb",
+        "trials.jsonl": "d8e87b0bf7fb1f2fe1af4dac4aa12fb1114c6cb6d30740ffa3621a5b5c5eaea0",
+        "binding.json": "5588cb2b7fbf6611e9dd0db287e085eca2a33c42c5caa289419760ff110381af"
+      },
+      "replay_sha256": "4e68faac40f27df201964db25e1997e7fc8e9bbcacb484d215a224edf2ce9971",
+      "faces": "all"
+    }
+  ],
+  "camera": [
+    14,
+    35
+  ],
+  "limits": [
+    [
+      -0.9416044303870235,
+      1.3512866955688658
+    ],
+    [
+      -1.0600694507531592,
+      1.2328216752027301
+    ],
+    [
+      -1.4236368590473936,
+      0.8692542669084957
+    ]
+  ],
+  "equal_xyz": true,
+  "coloring": "coral = actual face normal z < 0; other faces = actual z",
+  "geometry": "raw vertices/triangles; local view selects whole actual faces"
+}

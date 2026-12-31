@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#000"><link rel="icon" href="data:,">
+  <title>长在哪里 · 万物成形</title><link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../site.css"><script type="module" src="../site.mjs"></script>
+</head>
+<body class="grow-page">
+<header class="shell">
+  <a class="brand" href="./" aria-label="万物成形 · 褶皱"><svg viewBox="0 0 28 24" aria-hidden="true"><path d="M2 18 8 5 14 19 21 7 26 15M2 18l12 3 12-6"/></svg><span>万物成形<span class="series"> · 褶皱</span></span></a>
+  <nav aria-label="作品场景"><button id="overfold-nav" aria-current="page">薄片</button><button id="fork-nav">圆环</button><button id="coil-nav">卷带</button><a id="research-entry" href="../" title="首版圆环、木耳、附着与证据">研究</a></nav>
+</header>
+<aside class="site-context" aria-label="作品与阅读"><a data-wonderloom-return href="https://wonderloom.space/projects/folds/" hidden>← Wonderloom 项目</a><a href="../story/">三幕展览</a><a data-article-context href="https://wonderloom.space/writing/articles/folds-3/#4-找一条折痕">读这一问的原稿 ↗</a></aside>
+<main>
+  <section aria-labelledby="question">
+    <div class="intro"><h1 id="question">长在窄边，薄片会折回去吗？</h1><p id="premise">先长出大起伏，再把生长给窄边。转一转，看它如何折回。</p></div>
+    <div class="conditions">
+      <label id="pair-label" hidden><span>挑战</span><select id="pair"><option value="direction">改变弯曲方向</option><option value="mesh">改变三角连边</option><option value="resolution" hidden>加密网格</option></select></label>
+      <label><span id="condition-label">后段长在</span><select id="condition"><option value="a">窄自由边</option><option value="b">仍在宽带</option></select></label>
+      <button id="compare" aria-pressed="false">并排对照</button>
+    </div>
+    <div id="stage" class="stage" aria-busy="true">
+      <canvas id="surface" tabindex="0" aria-label="真实薄片。拖动旋转，滚轮或双指缩放，方向键旋转，Home复位"></canvas>
+      <div id="stage-labels" aria-live="polite"><div id="label-a"></div><div id="label-b" hidden></div></div>
+      <div id="loading" role="status">正在读取这一步…</div>
+      <div id="failure" hidden role="alert"><p id="error-text"></p><button id="retry">重新读取</button></div>
+      <div id="missing-a" class="missing" hidden></div><div id="missing-b" class="missing" hidden></div>
+      <div class="gesture" aria-hidden="true">拖动旋转 · 双指或滚轮放大</div>
+    </div>
+    <div class="view-tools">
+      <label><span class="sr-only">观看方式</span><select id="input"><option value="shape">看形态</option><option value="field">叠看生长场</option><option value="material">平片上的生长场</option></select></label>
+      <label id="contact-label" hidden><input id="contact" type="checkbox" checked>标出相遇</label>
+      <label id="trace-label" hidden><input id="trace" type="checkbox">追踪这段边</label>
+      <button id="detail-view" hidden disabled>近看急折</button>
+      <button id="frame-view" disabled title="只在点击时取景；换帧保持这个范围，复位返回全程">取景这一步</button>
+      <button id="zoom-in" aria-label="放大">＋</button><button id="zoom-out" aria-label="缩小">−</button><button id="reset">复位视角</button>
+    </div>
+    <div class="playback">
+      <button id="play" class="primary">从平片重放</button>
+      <button id="restart" aria-label="从平片重放" title="从平片重放">↺</button>
+      <button id="previous" aria-label="上一实际帧">‹</button><button id="next" aria-label="下一实际帧">›</button>
+      <output id="load-label" for="load">目标面积 +24%</output>
+      <input id="load" type="range" min="0" max="7" value="7" step="1" aria-label="实际加载帧">
+    </div>
+    <div class="reading"><p id="finding" aria-live="polite"></p><p id="legend" class="legend"></p><button id="meet-view" hidden>近看最近处</button></div>
+    <p class="discrete">预计算的离散加载帧，逐帧停留；加载量不是物理时间。</p>
+  </section>
+  <aside id="where" hidden><h2 id="where-title"></h2><div class="where-pictures" aria-hidden="true"><div class="where-wide"><svg viewBox="0 0 90 70"><path class="fan-base" d="M5 30 Q60 -5 83 35 Q60 75 5 40Z"/><path class="fan-band" d="M60 11 Q90 35 60 59"/><circle class="ring-base" cx="45" cy="35" r="23"/><circle class="ring-band" cx="45" cy="35" r="28"/></svg><span>先给宽带</span></div><b>→</b><div class="where-narrow"><svg viewBox="0 0 90 70"><path class="fan-base" d="M5 30 Q60 -5 83 35 Q60 75 5 40Z"/><path class="fan-band" d="M60 11 Q90 35 60 59"/><circle class="ring-base" cx="45" cy="35" r="23"/><circle class="ring-band" cx="45" cy="35" r="28"/></svg><span>再给窄边</span></div><span>或</span><div class="where-wide"><svg viewBox="0 0 90 70"><path class="fan-base" d="M5 30 Q60 -5 83 35 Q60 75 5 40Z"/><path class="fan-band" d="M60 11 Q90 35 60 59"/><circle class="ring-base" cx="45" cy="35" r="23"/><circle class="ring-band" cx="45" cy="35" r="28"/></svg><span>继续给宽带</span></div></div><p id="where-copy"></p></aside>
+  <div class="history-entry"><button id="frond-nav">浅扇叶 · 独立历史</button><a href="../#view=ring">研究入口 ↗</a></div>
+  <details id="evidence"><summary>翻到这一步的证据 <span>实际帧、输入、边界与复算</span></summary>
+    <div id="frame-evidence"></div>
+    <article id="assumptions"></article>
+    <article><h2>从档案回到画面</h2><p>画面使用档案的原始顶点与三角连边，XYZ 等比例。并排共享相机、中心与尺度。光照和法向只改变明暗；放大不会增加网格细节。</p>
+      <p>本页数据包按实际帧分开。下载、资格与帧身份都核对后才绘制；缺帧留白，读取出错可重试。</p>
+      <div class="links"><a href="README.md">设计、限制与检查记录</a><a href="data/index.json">本页数据索引</a><a href="../../experiments/overfold/data/v3/narrow/replay.json">深折路径回放凭据</a><a href="../../experiments/fork/README.md">圆环模型与原档案</a><a href="../../experiments/frond/README.md">扇叶模型与原档案</a><a href="../../experiments/coil/README.md">卷带模型与原档案</a></div>
+      <h2>重建本页数据包</h2><pre>uv sync --locked
+uv run --locked python web/grow/export.py --out /tmp/folds-grow-data
+uv run --locked python web/grow/check_data.py --data /tmp/folds-grow-data
+node web/grow/check-browser.mjs --out /tmp/folds-grow-browser</pre>
+      <h2>重新求解实验</h2><pre id="recompute"></pre>
+    </article>
+  </details>
+</main>
+<footer><span>万物成形 · 第二轮 / 本地作品</span><a href="../#view=ring">回到圆环与研究入口 ↗</a></footer>
+<noscript>需要启用 JavaScript 才能旋转原始薄片。原始档案与模型说明见 experiments/overfold、fork、frond 和 coil。</noscript>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>

@@ -1,0 +1,4263 @@
+{
+  "sources": [
+    {
+      "path": "experiments/attachment/data/v1/F05-G05",
+      "sha256": {
+        "history.npz": "1205813b63d8bede45880ce09cc4ba9ea6ef7aa58cf079a5517a256dbaa41b4b",
+        "history.json": "ccf3a016975e47a6e157857e9de09fd2f077095a765412c7017f819d3dbf9257",
+        "inputs.npz": "fe2bcf24e4d114e4f9d1e1d067d7cdc6da9c1c75ee3d7638d485dfae4a790f35"
+      },
+      "config": {
+        "schema": "folds.attachment.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.25,
+        "diagonal": "alternating",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.25,
+        "noise_policy": "all_material_vertices_then_mask/1"
+      },
+      "source": {},
+      "frame_count": 6,
+      "failed": []
+    },
+    {
+      "path": "experiments/attachment/data/v1/F05-G10",
+      "sha256": {
+        "history.npz": "a66813738260e70b7506390ce611186861e0b4e58aaa4f0d33b278b09540d560",
+        "history.json": "621a04789000596c86575138b17958814fde86a93de4e535e450df13ce636395",
+        "inputs.npz": "bfb3c8d8b9f9128316be8f348484930a2c93563a172535cb758d7c266ad809f1"
+      },
+      "config": {
+        "schema": "folds.attachment.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.25,
+        "diagonal": "alternating",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1"
+      },
+      "source": {},
+      "frame_count": 6,
+      "failed": []
+    },
+    {
+      "path": "experiments/attachment/data/v1/F10-G05",
+      "sha256": {
+        "history.npz": "16f3919ac2d4f9d8fa3709552b8b7e9da2781244bc8ef739ca6fa96ba0c7f12f",
+        "history.json": "5df360c9f99aebdd9996f5a789f68892e18898e8ec62a58acd1a4698576de06a",
+        "inputs.npz": "81d04238c4fb25cb7b03cc55ee002641cb81ccbd97b8d10c3cc23c91f7aee403"
+      },
+      "config": {
+        "schema": "folds.attachment.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.5,
+        "diagonal": "alternating",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.25,
+        "noise_policy": "all_material_vertices_then_mask/1"
+      },
+      "source": {},
+      "frame_count": 2,
+      "failed": [
+        1
+      ]
+    },
+    {
+      "path": "experiments/attachment/data/v1/F10-G10",
+      "sha256": {
+        "history.npz": "acab5b29d301c89e5bf1c0f2ae581b2a7cb65e5e1fcc01bd23e386be4ef76875",
+        "history.json": "321fa9c1e0b636558309e9ae195b3441aad56d53c940400b9ac47a7ab19ca692",
+        "inputs.npz": "ada7505ef252f6a8dfe381a65375fe15d4d0eb2f1e46333510f734ce2e58e657"
+      },
+      "config": {
+        "schema": "folds.attachment.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.5,
+        "diagonal": "alternating",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1"
+      },
+      "source": {},
+      "frame_count": 6,
+      "failed": []
+    },
+    {
+      "path": "experiments/attachment/data/restarts-v1/F10-G05",
+      "sha256": {
+        "history.npz": "3d0d6790471de8241b0bb88c25b335efa3a6b74266e7185d6e23ccc1c1bbc05d",
+        "history.json": "a31b5498b6db319d4bdd71955e3c7ab0173e87517e4242d13991873c2021e2e2",
+        "inputs.npz": "81d04238c4fb25cb7b03cc55ee002641cb81ccbd97b8d10c3cc23c91f7aee403"
+      },
+      "config": {
+        "schema": "folds.attachment.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.5,
+        "diagonal": "alternating",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.25,
+        "noise_policy": "all_material_vertices_then_mask/1"
+      },
+      "source": {
+        "source_matrix": "v1",
+        "source_case": "F10-G05",
+        "source_frame": 1,
+        "source_load_index": 1,
+        "source_sha256": {
+          "history.npz": "16f3919ac2d4f9d8fa3709552b8b7e9da2781244bc8ef739ca6fa96ba0c7f12f",
+          "history.json": "5df360c9f99aebdd9996f5a789f68892e18898e8ec62a58acd1a4698576de06a"
+        }
+      },
+      "frame_count": 5,
+      "failed": []
+    },
+    {
+      "path": "experiments/attachment/data/controls-v1/F05-G05-mirror",
+      "sha256": {
+        "history.npz": "06c83a087553a64ec5996d230d0da31d779caeaed281549a06f13fde4a035a44",
+        "history.json": "b0b94f457553fddd8383db423873aa8839ceef4c159c188e0dc8aea155e81a5b",
+        "inputs.npz": "1d81ded675510dd168345f853d96422251c29395b68332e8cdd8cdef23fb1b48"
+      },
+      "config": {
+        "schema": "folds.attachment.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.25,
+        "diagonal": "alternating",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": -1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.25,
+        "noise_policy": "all_material_vertices_then_mask/1"
+      },
+      "source": {},
+      "frame_count": 6,
+      "failed": []
+    },
+    {
+      "path": "experiments/attachment/data/controls-v1/F05-G05-seed43",
+      "sha256": {
+        "history.npz": "a0b0564a383d6a7cfa359d7aeb584f2f428de168adfd93944ef7b7c52b4f65e1",
+        "history.json": "10399c20f31146d1934643e0374261131c62dd88369251d35668d3968089fca4",
+        "inputs.npz": "1269c8645f6e3deccead92a4d49a86244566e214297004dc13b9c0e28eae750a"
+      },
+      "config": {
+        "schema": "folds.attachment.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.25,
+        "diagonal": "alternating",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 43,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.25,
+        "noise_policy": "all_material_vertices_then_mask/1"
+      },
+      "source": {},
+      "frame_count": 6,
+      "failed": []
+    },
+    {
+      "path": "experiments/attachment/data/controls-v1/F05-G10-mirror",
+      "sha256": {
+        "history.npz": "511cc17e8195beb8e7511ed1394044977b98a420d2fc53c24eab4d93faf1bbe1",
+        "history.json": "44ba08f1054196e160497638a117293c3c1b9622e7072ad0bc4abec52667242f",
+        "inputs.npz": "fedc8fbc8f7b6c5df4d727b566d4f5c8231e35c97e7dc62320bf4e056129f6d2"
+      },
+      "config": {
+        "schema": "folds.attachment.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.25,
+        "diagonal": "alternating",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": -1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1"
+      },
+      "source": {},
+      "frame_count": 6,
+      "failed": []
+    },
+    {
+      "path": "experiments/attachment/data/controls-v1/F05-G10-seed43",
+      "sha256": {
+        "history.npz": "933eb358a857cf24ff17ead7cff137d1b02daef877151006bcb318755f2449c0",
+        "history.json": "8e11dae88df09aeb48ce02be428aa750ce6a3098d757adc89aa8443e6d443679",
+        "inputs.npz": "a63ba9a8ecab7f1ca1375200570013df2e0232f3df069d2894f0f4afaa759d0b"
+      },
+      "config": {
+        "schema": "folds.attachment.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.25,
+        "diagonal": "alternating",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 43,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1"
+      },
+      "source": {},
+      "frame_count": 6,
+      "failed": []
+    },
+    {
+      "path": "experiments/attachment/data/controls-v1/F10-G05-mirror",
+      "sha256": {
+        "history.npz": "4fbfcc8a151ffbaf812faa2317911b7462ed47fde8eb804d6cb0b3bdafccadb9",
+        "history.json": "bb4be7b8ecbda9fb25f98eab7d06220ea1aeb0d2c799b88a04e828dfc1e88264",
+        "inputs.npz": "c53c0413f879b4430cf659444224e266e55545d0a4ed5448bfc69545f1749360"
+      },
+      "config": {
+        "schema": "folds.attachment.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.5,
+        "diagonal": "alternating",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": -1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.25,
+        "noise_policy": "all_material_vertices_then_mask/1"
+      },
+      "source": {},
+      "frame_count": 2,
+      "failed": [
+        1
+      ]
+    },
+    {
+      "path": "experiments/attachment/data/controls-v1/F10-G05-seed43",
+      "sha256": {
+        "history.npz": "b906d0d803a551241aa1447586c4d5564d4fa5420b58caf5af9b34e8d47e3830",
+        "history.json": "921669e7baf68b4e0870b85c0110670b70a9040a899b8e2595073f0bd2113e58",
+        "inputs.npz": "484e5e60fe08794a8f2ee3f34e6977de4178f65ce22a30edcea8cf3a9c4fcc0a"
+      },
+      "config": {
+        "schema": "folds.attachment.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.5,
+        "diagonal": "alternating",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 43,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.25,
+        "noise_policy": "all_material_vertices_then_mask/1"
+      },
+      "source": {},
+      "frame_count": 6,
+      "failed": []
+    },
+    {
+      "path": "experiments/attachment/data/controls-v1/F10-G10-mirror",
+      "sha256": {
+        "history.npz": "9148e950f6dd9e1f3e9f925df04992dd0f4a8c4164ab053d5009aaf0dab22b89",
+        "history.json": "573a9e774f7f86dd437f3d8c72bd34520bb7eee775606d443f125301a8c5ea76",
+        "inputs.npz": "05030cebf2f90c64c39498a4f43090c84b7977f690f2ef75bd33fa97dcf044b5"
+      },
+      "config": {
+        "schema": "folds.attachment.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.5,
+        "diagonal": "alternating",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": -1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1"
+      },
+      "source": {},
+      "frame_count": 6,
+      "failed": []
+    },
+    {
+      "path": "experiments/attachment/data/controls-v1/F10-G10-seed43",
+      "sha256": {
+        "history.npz": "daa1f97ba796546431b884f43c36a4e7219513eb11e23663101e5e6621f2698a",
+        "history.json": "67124ac9e4cdc6f8c6e26dc436eec8f4501381ba19f295e9fb556e265037798f",
+        "inputs.npz": "2f59463f6534ba9958bb8b9c37a6938ec9b964a4d1cc896507776750395c11b5"
+      },
+      "config": {
+        "schema": "folds.attachment.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.5,
+        "diagonal": "alternating",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 43,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1"
+      },
+      "source": {},
+      "frame_count": 6,
+      "failed": []
+    },
+    {
+      "path": "experiments/attachment/data/control-restarts-v1/F10-G05-mirror",
+      "sha256": {
+        "history.npz": "38deea4062341b075e22204e5007107992c643fa9839c3aeed617384d4cd8022",
+        "history.json": "701da9506e780818509156302728dd13d4d7036d982b3548af651a40ad2db5ee",
+        "inputs.npz": "c53c0413f879b4430cf659444224e266e55545d0a4ed5448bfc69545f1749360"
+      },
+      "config": {
+        "schema": "folds.attachment.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.5,
+        "diagonal": "alternating",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": -1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.25,
+        "noise_policy": "all_material_vertices_then_mask/1"
+      },
+      "source": {
+        "source_matrix": "controls-v1",
+        "source_case": "F10-G05-mirror",
+        "source_frame": 1,
+        "source_load_index": 1,
+        "source_sha256": {
+          "history.npz": "4fbfcc8a151ffbaf812faa2317911b7462ed47fde8eb804d6cb0b3bdafccadb9",
+          "history.json": "bb4be7b8ecbda9fb25f98eab7d06220ea1aeb0d2c799b88a04e828dfc1e88264"
+        }
+      },
+      "frame_count": 5,
+      "failed": []
+    },
+    {
+      "path": "experiments/attachment/data/diagonal-v1/F05-G05-diagonal",
+      "sha256": {
+        "history.npz": "2782c2899488cf7cfdac83ba457199162381e4ce4a2adb769ebbc6004ea81bd9",
+        "history.json": "0440552d7dfbd9634791de9a47d1417458680262b0e682e5b90b057c77cc336c",
+        "inputs.npz": "7a49a7138c88b6bac8a417ac7d55a44b911d2300d887bbb3c52859c05be90175"
+      },
+      "config": {
+        "schema": "folds.attachment.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.25,
+        "diagonal": "backward",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.25,
+        "noise_policy": "all_material_vertices_then_mask/1"
+      },
+      "source": {},
+      "frame_count": 6,
+      "failed": []
+    },
+    {
+      "path": "experiments/attachment/data/diagonal-v1/F05-G10-diagonal",
+      "sha256": {
+        "history.npz": "ba2c722484dbb3aae122bffb58e01e3b9ecadd90cee8353c02b422219fed7162",
+        "history.json": "2d91e8204edeb8c9ef1ea9bc5192f9c267fa67f73064460c053ac8186f7a3b62",
+        "inputs.npz": "f6581d9ebd0620b23de12c7bc2eb77fc8f40dd2eb95052155cf1bba7b1f4cf67"
+      },
+      "config": {
+        "schema": "folds.attachment.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.25,
+        "diagonal": "backward",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1"
+      },
+      "source": {},
+      "frame_count": 6,
+      "failed": []
+    },
+    {
+      "path": "experiments/attachment/data/diagonal-v1/F10-G05-diagonal",
+      "sha256": {
+        "history.npz": "fa192103077c2c1007b6ab3cb38287180a234be601b497db51d939f3cc8e9279",
+        "history.json": "7fb046c3bf7810a7b2ac5dab9b652d03968d973ff62d543a23de81a72129487a",
+        "inputs.npz": "0ec585b1158aa385258f94e856a1800ba2ca607c8a1f8082ebbd04b32bfa8506"
+      },
+      "config": {
+        "schema": "folds.attachment.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.5,
+        "diagonal": "backward",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.25,
+        "noise_policy": "all_material_vertices_then_mask/1"
+      },
+      "source": {},
+      "frame_count": 6,
+      "failed": []
+    },
+    {
+      "path": "experiments/attachment/data/diagonal-v1/F10-G10-diagonal",
+      "sha256": {
+        "history.npz": "2a244185808cfcac11b4d72f4efe20c625f5bed6cf41be5caa1575d70a8cc705",
+        "history.json": "3888dd9c412dd9ccc04cdc9ee2ef017efaff5a68a733c8729537973ad24b3f30",
+        "inputs.npz": "649833380c57ef5c061c5c19fa35dd0cd71b929e8190247f54d66db1d53d82c9"
+      },
+      "config": {
+        "schema": "folds.attachment.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.5,
+        "diagonal": "backward",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1"
+      },
+      "source": {},
+      "frame_count": 6,
+      "failed": []
+    }
+  ],
+  "matched_inputs": [
+    {
+      "case": "F05-G05",
+      "material_equal": true,
+      "triangles_equal": true,
+      "fixed_equal": true,
+      "input_max_errors": {
+        "face_area0": 0.0,
+        "face_distance": 0.0,
+        "growth_profile": 0.0,
+        "fixed_mask": 0.0,
+        "growth_reference_fixed_mask": 0.0,
+        "free_edges": 0.0,
+        "fixed_edges": 0.0,
+        "growth_reference_edges": 0.0,
+        "growth_excluded_edges": 0.0,
+        "noise_full_z": 0.0,
+        "noise_applied_z": 0.0,
+        "face_lambda_schedule": 0.0,
+        "growth_amplitudes": 0.0,
+        "target_area_schedule": 0.0
+      },
+      "solver_options": {
+        "ftol": 0.0,
+        "gtol": 2e-08,
+        "maxiter": 24000,
+        "maxfun": 32000,
+        "maxls": 40,
+        "gradient_accept": 1e-07
+      }
+    },
+    {
+      "case": "F05-G10",
+      "material_equal": true,
+      "triangles_equal": true,
+      "fixed_equal": true,
+      "input_max_errors": {
+        "face_area0": 0.0,
+        "face_distance": 0.0,
+        "growth_profile": 0.0,
+        "fixed_mask": 0.0,
+        "growth_reference_fixed_mask": 0.0,
+        "free_edges": 0.0,
+        "fixed_edges": 0.0,
+        "growth_reference_edges": 0.0,
+        "growth_excluded_edges": 0.0,
+        "noise_full_z": 0.0,
+        "noise_applied_z": 0.0,
+        "face_lambda_schedule": 0.0,
+        "growth_amplitudes": 0.0,
+        "target_area_schedule": 0.0
+      },
+      "solver_options": {
+        "ftol": 0.0,
+        "gtol": 2e-08,
+        "maxiter": 24000,
+        "maxfun": 32000,
+        "maxls": 40,
+        "gradient_accept": 1e-07
+      }
+    },
+    {
+      "case": "F10-G05",
+      "material_equal": true,
+      "triangles_equal": true,
+      "fixed_equal": true,
+      "input_max_errors": {
+        "face_area0": 0.0,
+        "face_distance": 0.0,
+        "growth_profile": 0.0,
+        "fixed_mask": 0.0,
+        "growth_reference_fixed_mask": 0.0,
+        "free_edges": 0.0,
+        "fixed_edges": 0.0,
+        "growth_reference_edges": 0.0,
+        "growth_excluded_edges": 0.0,
+        "noise_full_z": 0.0,
+        "noise_applied_z": 0.0,
+        "face_lambda_schedule": 0.0,
+        "growth_amplitudes": 0.0,
+        "target_area_schedule": 0.0
+      },
+      "solver_options": {
+        "ftol": 0.0,
+        "gtol": 2e-08,
+        "maxiter": 24000,
+        "maxfun": 32000,
+        "maxls": 40,
+        "gradient_accept": 1e-07
+      }
+    },
+    {
+      "case": "F10-G10",
+      "material_equal": true,
+      "triangles_equal": true,
+      "fixed_equal": true,
+      "input_max_errors": {
+        "face_area0": 0.0,
+        "face_distance": 0.0,
+        "growth_profile": 0.0,
+        "fixed_mask": 0.0,
+        "growth_reference_fixed_mask": 0.0,
+        "free_edges": 0.0,
+        "fixed_edges": 0.0,
+        "growth_reference_edges": 0.0,
+        "growth_excluded_edges": 0.0,
+        "noise_full_z": 0.0,
+        "noise_applied_z": 0.0,
+        "face_lambda_schedule": 0.0,
+        "growth_amplitudes": 0.0,
+        "target_area_schedule": 0.0
+      },
+      "solver_options": {
+        "ftol": 0.0,
+        "gtol": 2e-08,
+        "maxiter": 24000,
+        "maxfun": 32000,
+        "maxls": 40,
+        "gradient_accept": 1e-07
+      }
+    },
+    {
+      "case": "F05-G05-diagonal",
+      "material_equal": true,
+      "triangles_equal": true,
+      "fixed_equal": true,
+      "input_max_errors": {
+        "face_area0": 0.0,
+        "face_distance": 0.0,
+        "growth_profile": 0.0,
+        "fixed_mask": 0.0,
+        "growth_reference_fixed_mask": 0.0,
+        "free_edges": 0.0,
+        "fixed_edges": 0.0,
+        "growth_reference_edges": 0.0,
+        "growth_excluded_edges": 0.0,
+        "noise_full_z": 0.0,
+        "noise_applied_z": 0.0,
+        "face_lambda_schedule": 0.0,
+        "growth_amplitudes": 0.0,
+        "target_area_schedule": 0.0
+      },
+      "solver_options": {
+        "ftol": 0.0,
+        "gtol": 2e-08,
+        "maxiter": 24000,
+        "maxfun": 32000,
+        "maxls": 40,
+        "gradient_accept": 1e-07
+      }
+    },
+    {
+      "case": "F05-G10-diagonal",
+      "material_equal": true,
+      "triangles_equal": true,
+      "fixed_equal": true,
+      "input_max_errors": {
+        "face_area0": 0.0,
+        "face_distance": 0.0,
+        "growth_profile": 0.0,
+        "fixed_mask": 0.0,
+        "growth_reference_fixed_mask": 0.0,
+        "free_edges": 0.0,
+        "fixed_edges": 0.0,
+        "growth_reference_edges": 0.0,
+        "growth_excluded_edges": 0.0,
+        "noise_full_z": 0.0,
+        "noise_applied_z": 0.0,
+        "face_lambda_schedule": 0.0,
+        "growth_amplitudes": 0.0,
+        "target_area_schedule": 0.0
+      },
+      "solver_options": {
+        "ftol": 0.0,
+        "gtol": 2e-08,
+        "maxiter": 24000,
+        "maxfun": 32000,
+        "maxls": 40,
+        "gradient_accept": 1e-07
+      }
+    },
+    {
+      "case": "F10-G05-diagonal",
+      "material_equal": true,
+      "triangles_equal": true,
+      "fixed_equal": true,
+      "input_max_errors": {
+        "face_area0": 0.0,
+        "face_distance": 0.0,
+        "growth_profile": 0.0,
+        "fixed_mask": 0.0,
+        "growth_reference_fixed_mask": 0.0,
+        "free_edges": 0.0,
+        "fixed_edges": 0.0,
+        "growth_reference_edges": 0.0,
+        "growth_excluded_edges": 0.0,
+        "noise_full_z": 0.0,
+        "noise_applied_z": 0.0,
+        "face_lambda_schedule": 0.0,
+        "growth_amplitudes": 0.0,
+        "target_area_schedule": 0.0
+      },
+      "solver_options": {
+        "ftol": 0.0,
+        "gtol": 2e-08,
+        "maxiter": 24000,
+        "maxfun": 32000,
+        "maxls": 40,
+        "gradient_accept": 1e-07
+      }
+    },
+    {
+      "case": "F10-G10-diagonal",
+      "material_equal": true,
+      "triangles_equal": true,
+      "fixed_equal": true,
+      "input_max_errors": {
+        "face_area0": 0.0,
+        "face_distance": 0.0,
+        "growth_profile": 0.0,
+        "fixed_mask": 0.0,
+        "growth_reference_fixed_mask": 0.0,
+        "free_edges": 0.0,
+        "fixed_edges": 0.0,
+        "growth_reference_edges": 0.0,
+        "growth_excluded_edges": 0.0,
+        "noise_full_z": 0.0,
+        "noise_applied_z": 0.0,
+        "face_lambda_schedule": 0.0,
+        "growth_amplitudes": 0.0,
+        "target_area_schedule": 0.0
+      },
+      "solver_options": {
+        "ftol": 0.0,
+        "gtol": 2e-08,
+        "maxiter": 24000,
+        "maxfun": 32000,
+        "maxls": 40,
+        "gradient_accept": 1e-07
+      }
+    }
+  ],
+  "all_legacy_rows": [
+    {
+      "case": "F05-G05",
+      "area_excess": 0.0,
+      "source": "original",
+      "frame": 0,
+      "directory": "v1",
+      "display_valid": true,
+      "cup_depth": 0.0,
+      "quadratic_eigenvalues": [
+        0.0,
+        0.0
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.0,
+      "rim_dihedral_rms_deg": 0.0,
+      "interior_dihedral_rms_deg": 0.0,
+      "common_band_dihedral_rms_deg": 0.0,
+      "common_interior_dihedral_rms_deg": 0.0,
+      "rigid_fit_rotation_deg": 0.0,
+      "actual_area": 1.3338046273733641,
+      "force_inf": 1.5375974770278604e-16,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G05",
+      "area_excess": 0.05,
+      "source": "original",
+      "frame": 1,
+      "directory": "v1",
+      "display_valid": true,
+      "cup_depth": 0.06484635992373396,
+      "quadratic_eigenvalues": [
+        -1.104099592244649,
+        0.3337563818231102
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.04905615850412606,
+      "rim_dihedral_rms_deg": 1.7524733051629948,
+      "interior_dihedral_rms_deg": 2.0487194343443793,
+      "common_band_dihedral_rms_deg": 1.7524733051629948,
+      "common_interior_dihedral_rms_deg": 2.0487194343443793,
+      "rigid_fit_rotation_deg": 9.765551373543909,
+      "actual_area": 1.3990615480813988,
+      "force_inf": 1.8688269055927082e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G05",
+      "area_excess": 0.1,
+      "source": "original",
+      "frame": 2,
+      "directory": "v1",
+      "display_valid": true,
+      "cup_depth": 0.10818271797537558,
+      "quadratic_eigenvalues": [
+        -1.7212219749007955,
+        0.5575762426039685
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.07299647448225839,
+      "rim_dihedral_rms_deg": 3.2606585822583685,
+      "interior_dihedral_rms_deg": 3.4990810769046297,
+      "common_band_dihedral_rms_deg": 3.2606585822583685,
+      "common_interior_dihedral_rms_deg": 3.4990810769046297,
+      "rigid_fit_rotation_deg": 14.909123275943411,
+      "actual_area": 1.4630726890162744,
+      "force_inf": 1.895247442039211e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G05",
+      "area_excess": 0.2,
+      "source": "original",
+      "frame": 3,
+      "directory": "v1",
+      "display_valid": true,
+      "cup_depth": 0.17001906461507107,
+      "quadratic_eigenvalues": [
+        -2.247830371774377,
+        0.859798659694547
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.0906172151225177,
+      "rim_dihedral_rms_deg": 5.322279625712069,
+      "interior_dihedral_rms_deg": 5.29595697216856,
+      "common_band_dihedral_rms_deg": 5.322279625712069,
+      "common_interior_dihedral_rms_deg": 5.29595697216856,
+      "rigid_fit_rotation_deg": 20.528530552879836,
+      "actual_area": 1.5883967218167556,
+      "force_inf": 1.8681475554005456e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G05",
+      "area_excess": 0.3,
+      "source": "original",
+      "frame": 4,
+      "directory": "v1",
+      "display_valid": true,
+      "cup_depth": 0.22030211316947004,
+      "quadratic_eigenvalues": [
+        -2.431559604023474,
+        1.085417380334192
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.09759478045202477,
+      "rim_dihedral_rms_deg": 6.812866172488985,
+      "interior_dihedral_rms_deg": 6.492248941561932,
+      "common_band_dihedral_rms_deg": 6.812866172488985,
+      "common_interior_dihedral_rms_deg": 6.492248941561932,
+      "rigid_fit_rotation_deg": 24.250176238839426,
+      "actual_area": 1.7103057414842322,
+      "force_inf": 1.9717128791843118e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G05",
+      "area_excess": 0.4,
+      "source": "original",
+      "frame": 5,
+      "directory": "v1",
+      "display_valid": true,
+      "cup_depth": 0.26292614382276386,
+      "quadratic_eigenvalues": [
+        -2.4709845113817597,
+        1.2657889749612872
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.10311099541952319,
+      "rim_dihedral_rms_deg": 7.998812035816836,
+      "interior_dihedral_rms_deg": 7.393726104685136,
+      "common_band_dihedral_rms_deg": 7.998812035816836,
+      "common_interior_dihedral_rms_deg": 7.393726104685136,
+      "rigid_fit_rotation_deg": 27.11235111821175,
+      "actual_area": 1.8291103806690314,
+      "force_inf": 1.7203689179059122e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G10",
+      "area_excess": 0.0,
+      "source": "original",
+      "frame": 0,
+      "directory": "v1",
+      "display_valid": true,
+      "cup_depth": 0.0,
+      "quadratic_eigenvalues": [
+        0.0,
+        0.0
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.0,
+      "rim_dihedral_rms_deg": 0.0,
+      "interior_dihedral_rms_deg": 0.0,
+      "common_band_dihedral_rms_deg": 0.0,
+      "common_interior_dihedral_rms_deg": 0.0,
+      "rigid_fit_rotation_deg": 0.0,
+      "actual_area": 1.3338046273733641,
+      "force_inf": 1.5375974770278604e-16,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G10",
+      "area_excess": 0.05,
+      "source": "original",
+      "frame": 1,
+      "directory": "v1",
+      "display_valid": true,
+      "cup_depth": 0.047654589439370246,
+      "quadratic_eigenvalues": [
+        -1.0439698547497924,
+        0.2668119718897476
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.04977116261303741,
+      "rim_dihedral_rms_deg": 1.7455972119868042,
+      "interior_dihedral_rms_deg": 1.9693354116832784,
+      "common_band_dihedral_rms_deg": 1.7455972119868042,
+      "common_interior_dihedral_rms_deg": 1.9693354116832784,
+      "rigid_fit_rotation_deg": 7.766780306169646,
+      "actual_area": 1.3999625794707926,
+      "force_inf": 1.720201300810104e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G10",
+      "area_excess": 0.1,
+      "source": "original",
+      "frame": 2,
+      "directory": "v1",
+      "display_valid": true,
+      "cup_depth": 0.07168162072358976,
+      "quadratic_eigenvalues": [
+        -1.703581605605952,
+        0.41724424103855495
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.08149553026616643,
+      "rim_dihedral_rms_deg": 3.415223521654442,
+      "interior_dihedral_rms_deg": 3.484955161445686,
+      "common_band_dihedral_rms_deg": 3.415223521654442,
+      "common_interior_dihedral_rms_deg": 3.484955161445686,
+      "rigid_fit_rotation_deg": 11.420012461805268,
+      "actual_area": 1.4646636014073608,
+      "force_inf": 1.8403423262581837e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G10",
+      "area_excess": 0.2,
+      "source": "original",
+      "frame": 3,
+      "directory": "v1",
+      "display_valid": true,
+      "cup_depth": -0.07608142029909518,
+      "quadratic_eigenvalues": [
+        -0.41441633743833367,
+        -0.31300762845665586
+      ],
+      "bowl_same_sign": true,
+      "rim_residual_rms": 0.13345879169175975,
+      "rim_dihedral_rms_deg": 6.322409401772756,
+      "interior_dihedral_rms_deg": 5.317310663320447,
+      "common_band_dihedral_rms_deg": 6.322409401772756,
+      "common_interior_dihedral_rms_deg": 5.317310663320447,
+      "rigid_fit_rotation_deg": -5.080840309100163,
+      "actual_area": 1.5912037407814728,
+      "force_inf": 1.7748383776875452e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G10",
+      "area_excess": 0.3,
+      "source": "original",
+      "frame": 4,
+      "directory": "v1",
+      "display_valid": true,
+      "cup_depth": -0.10739930993417568,
+      "quadratic_eigenvalues": [
+        -0.45336748856581405,
+        -0.3250818168918149
+      ],
+      "bowl_same_sign": true,
+      "rim_residual_rms": 0.15935563581930884,
+      "rim_dihedral_rms_deg": 7.6861570461121165,
+      "interior_dihedral_rms_deg": 6.436586527593251,
+      "common_band_dihedral_rms_deg": 7.6861570461121165,
+      "common_interior_dihedral_rms_deg": 6.436586527593251,
+      "rigid_fit_rotation_deg": -7.235665412313719,
+      "actual_area": 1.713795911868777,
+      "force_inf": 1.720533288242102e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G10",
+      "area_excess": 0.4,
+      "source": "original",
+      "frame": 5,
+      "directory": "v1",
+      "display_valid": true,
+      "cup_depth": -0.13155981505376532,
+      "quadratic_eigenvalues": [
+        -0.560784134771297,
+        -0.28128268708744875
+      ],
+      "bowl_same_sign": true,
+      "rim_residual_rms": 0.17888525317626042,
+      "rim_dihedral_rms_deg": 8.634337314119081,
+      "interior_dihedral_rms_deg": 7.2591530271793205,
+      "common_band_dihedral_rms_deg": 8.634337314119081,
+      "common_interior_dihedral_rms_deg": 7.2591530271793205,
+      "rigid_fit_rotation_deg": -8.637528704324701,
+      "actual_area": 1.8328870933682284,
+      "force_inf": 1.9584427376042116e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G05",
+      "area_excess": 0.0,
+      "source": "original",
+      "frame": 0,
+      "directory": "v1",
+      "display_valid": true,
+      "cup_depth": 0.0,
+      "quadratic_eigenvalues": [
+        0.0,
+        0.0
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.0,
+      "rim_dihedral_rms_deg": 0.0,
+      "interior_dihedral_rms_deg": 0.0,
+      "common_band_dihedral_rms_deg": 0.0,
+      "common_interior_dihedral_rms_deg": 0.0,
+      "rigid_fit_rotation_deg": 0.0,
+      "actual_area": 1.3338046273733641,
+      "force_inf": 1.5375974770278604e-16,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G05",
+      "area_excess": 0.05,
+      "source": "restart",
+      "frame": 0,
+      "directory": "restarts-v1",
+      "display_valid": true,
+      "cup_depth": 0.023218405303412758,
+      "quadratic_eigenvalues": [
+        -0.7011010839503589,
+        0.29607319580045854
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.0371625527534812,
+      "rim_dihedral_rms_deg": 1.542451344383552,
+      "interior_dihedral_rms_deg": 1.464890267680402,
+      "common_band_dihedral_rms_deg": 1.2930842082856826,
+      "common_interior_dihedral_rms_deg": 1.5489702616305947,
+      "rigid_fit_rotation_deg": 4.225770202672712,
+      "actual_area": 1.3967132031862188,
+      "force_inf": 1.4714308290661752e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G05",
+      "area_excess": 0.1,
+      "source": "restart",
+      "frame": 1,
+      "directory": "restarts-v1",
+      "display_valid": true,
+      "cup_depth": 0.04685048159974972,
+      "quadratic_eigenvalues": [
+        -1.4286632886218111,
+        0.2760532120304626
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.07741492306223598,
+      "rim_dihedral_rms_deg": 3.49376400242041,
+      "interior_dihedral_rms_deg": 2.858768372445841,
+      "common_band_dihedral_rms_deg": 2.9554774285116294,
+      "common_interior_dihedral_rms_deg": 3.0091560336260295,
+      "rigid_fit_rotation_deg": 10.342341169544476,
+      "actual_area": 1.4575844253316217,
+      "force_inf": 1.8993982516194298e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G05",
+      "area_excess": 0.2,
+      "source": "restart",
+      "frame": 2,
+      "directory": "restarts-v1",
+      "display_valid": true,
+      "cup_depth": 0.049637730121946715,
+      "quadratic_eigenvalues": [
+        -2.0299090416372314,
+        0.3056697451166664
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.12217163098499882,
+      "rim_dihedral_rms_deg": 6.431116013689169,
+      "interior_dihedral_rms_deg": 4.8167776391766255,
+      "common_band_dihedral_rms_deg": 5.563425772438175,
+      "common_interior_dihedral_rms_deg": 5.008756624852799,
+      "rigid_fit_rotation_deg": 14.215448127926106,
+      "actual_area": 1.5769450640504221,
+      "force_inf": 1.6019741619073373e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G05",
+      "area_excess": 0.3,
+      "source": "restart",
+      "frame": 3,
+      "directory": "restarts-v1",
+      "display_valid": true,
+      "cup_depth": 0.05535049912820311,
+      "quadratic_eigenvalues": [
+        -2.4164104892691896,
+        0.34412893446025394
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.14733661578277832,
+      "rim_dihedral_rms_deg": 8.586864420553097,
+      "interior_dihedral_rms_deg": 6.313866460499676,
+      "common_band_dihedral_rms_deg": 7.5917189649325305,
+      "common_interior_dihedral_rms_deg": 6.485313920490233,
+      "rigid_fit_rotation_deg": 16.80922159986332,
+      "actual_area": 1.6932720280806262,
+      "force_inf": 1.9706921952481783e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G05",
+      "area_excess": 0.4,
+      "source": "restart",
+      "frame": 4,
+      "directory": "restarts-v1",
+      "display_valid": true,
+      "cup_depth": 0.06136140069087204,
+      "quadratic_eigenvalues": [
+        -2.6491985645029,
+        0.37701297316191273
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.16387030706507213,
+      "rim_dihedral_rms_deg": 10.419849668338289,
+      "interior_dihedral_rms_deg": 7.472095263672485,
+      "common_band_dihedral_rms_deg": 9.313102669481983,
+      "common_interior_dihedral_rms_deg": 7.6129978584195115,
+      "rigid_fit_rotation_deg": 18.477611178209457,
+      "actual_area": 1.806690518056586,
+      "force_inf": 1.8068658314966983e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G10",
+      "area_excess": 0.0,
+      "source": "original",
+      "frame": 0,
+      "directory": "v1",
+      "display_valid": true,
+      "cup_depth": 0.0,
+      "quadratic_eigenvalues": [
+        0.0,
+        0.0
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.0,
+      "rim_dihedral_rms_deg": 0.0,
+      "interior_dihedral_rms_deg": 0.0,
+      "common_band_dihedral_rms_deg": 0.0,
+      "common_interior_dihedral_rms_deg": 0.0,
+      "rigid_fit_rotation_deg": 0.0,
+      "actual_area": 1.3338046273733641,
+      "force_inf": 1.5375974770278604e-16,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G10",
+      "area_excess": 0.05,
+      "source": "original",
+      "frame": 1,
+      "directory": "v1",
+      "display_valid": true,
+      "cup_depth": 0.05040611768237545,
+      "quadratic_eigenvalues": [
+        -1.0285802334792002,
+        0.2750413671187122
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.048789681346696936,
+      "rim_dihedral_rms_deg": 1.982564802641847,
+      "interior_dihedral_rms_deg": 1.8292703203206988,
+      "common_band_dihedral_rms_deg": 1.696078432354067,
+      "common_interior_dihedral_rms_deg": 1.9220523239692044,
+      "rigid_fit_rotation_deg": 8.088900164228539,
+      "actual_area": 1.3992115348822507,
+      "force_inf": 1.767533379258741e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G10",
+      "area_excess": 0.1,
+      "source": "original",
+      "frame": 2,
+      "directory": "v1",
+      "display_valid": true,
+      "cup_depth": 0.06387543349706604,
+      "quadratic_eigenvalues": [
+        -1.5775622391006925,
+        0.3713129411879253
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.08302539644529225,
+      "rim_dihedral_rms_deg": 3.9292404182488965,
+      "interior_dihedral_rms_deg": 3.1441153235768895,
+      "common_band_dihedral_rms_deg": 3.301646499872884,
+      "common_interior_dihedral_rms_deg": 3.3172173115210413,
+      "rigid_fit_rotation_deg": 10.793363593806118,
+      "actual_area": 1.4625138890111131,
+      "force_inf": 1.1708746529574734e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G10",
+      "area_excess": 0.2,
+      "source": "original",
+      "frame": 3,
+      "directory": "v1",
+      "display_valid": true,
+      "cup_depth": -0.0862531219481741,
+      "quadratic_eigenvalues": [
+        -0.3562361881274215,
+        -0.04870747516660567
+      ],
+      "bowl_same_sign": true,
+      "rim_residual_rms": 0.12214983031374008,
+      "rim_dihedral_rms_deg": 7.380995773277459,
+      "interior_dihedral_rms_deg": 4.944913891531534,
+      "common_band_dihedral_rms_deg": 6.327196408672568,
+      "common_interior_dihedral_rms_deg": 5.1445523911276725,
+      "rigid_fit_rotation_deg": -7.569773782103435,
+      "actual_area": 1.5861295113969875,
+      "force_inf": 1.8239474048486635e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G10",
+      "area_excess": 0.3,
+      "source": "original",
+      "frame": 4,
+      "directory": "v1",
+      "display_valid": true,
+      "cup_depth": -0.10257931057613001,
+      "quadratic_eigenvalues": [
+        -0.4227071680514003,
+        -0.10344280327086441
+      ],
+      "bowl_same_sign": true,
+      "rim_residual_rms": 0.15088794002184894,
+      "rim_dihedral_rms_deg": 9.270978816354344,
+      "interior_dihedral_rms_deg": 6.019345717655729,
+      "common_band_dihedral_rms_deg": 7.973846465410063,
+      "common_interior_dihedral_rms_deg": 6.240839596993375,
+      "rigid_fit_rotation_deg": -8.213293589432705,
+      "actual_area": 1.7067268713777677,
+      "force_inf": 1.8053024230790793e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G10",
+      "area_excess": 0.4,
+      "source": "original",
+      "frame": 5,
+      "directory": "v1",
+      "display_valid": true,
+      "cup_depth": -0.11694142804884695,
+      "quadratic_eigenvalues": [
+        -0.485382900413575,
+        -0.0988841933295022
+      ],
+      "bowl_same_sign": true,
+      "rim_residual_rms": 0.17177281263180696,
+      "rim_dihedral_rms_deg": 10.782096780062071,
+      "interior_dihedral_rms_deg": 6.828170755061484,
+      "common_band_dihedral_rms_deg": 9.286462061922443,
+      "common_interior_dihedral_rms_deg": 7.064183672286318,
+      "rigid_fit_rotation_deg": -8.88077327303868,
+      "actual_area": 1.8242989837069052,
+      "force_inf": 1.802333057798755e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G05-mirror",
+      "area_excess": 0.0,
+      "source": "original",
+      "frame": 0,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": 0.0,
+      "quadratic_eigenvalues": [
+        0.0,
+        0.0
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.0,
+      "rim_dihedral_rms_deg": 0.0,
+      "interior_dihedral_rms_deg": 0.0,
+      "common_band_dihedral_rms_deg": 0.0,
+      "common_interior_dihedral_rms_deg": 0.0,
+      "rigid_fit_rotation_deg": 0.0,
+      "actual_area": 1.3338046273733641,
+      "force_inf": 1.5375974770278604e-16,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G05-mirror",
+      "area_excess": 0.05,
+      "source": "original",
+      "frame": 1,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": -0.06484635992373396,
+      "quadratic_eigenvalues": [
+        -0.3337563818231102,
+        1.104099592244649
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.04905615850412606,
+      "rim_dihedral_rms_deg": 1.7524733051629948,
+      "interior_dihedral_rms_deg": 2.0487194343443793,
+      "common_band_dihedral_rms_deg": 1.7524733051629948,
+      "common_interior_dihedral_rms_deg": 2.0487194343443793,
+      "rigid_fit_rotation_deg": -9.765551373543909,
+      "actual_area": 1.3990615480813988,
+      "force_inf": 1.8688269055927082e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G05-mirror",
+      "area_excess": 0.1,
+      "source": "original",
+      "frame": 2,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": -0.10818271797537558,
+      "quadratic_eigenvalues": [
+        -0.5575762426039685,
+        1.7212219749007955
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.07299647448225839,
+      "rim_dihedral_rms_deg": 3.2606585822583685,
+      "interior_dihedral_rms_deg": 3.4990810769046297,
+      "common_band_dihedral_rms_deg": 3.2606585822583685,
+      "common_interior_dihedral_rms_deg": 3.4990810769046297,
+      "rigid_fit_rotation_deg": -14.909123275943411,
+      "actual_area": 1.4630726890162744,
+      "force_inf": 1.895247442039211e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G05-mirror",
+      "area_excess": 0.2,
+      "source": "original",
+      "frame": 3,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": -0.17001906461507107,
+      "quadratic_eigenvalues": [
+        -0.859798659694547,
+        2.247830371774377
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.0906172151225177,
+      "rim_dihedral_rms_deg": 5.322279625712069,
+      "interior_dihedral_rms_deg": 5.29595697216856,
+      "common_band_dihedral_rms_deg": 5.322279625712069,
+      "common_interior_dihedral_rms_deg": 5.29595697216856,
+      "rigid_fit_rotation_deg": -20.528530552879836,
+      "actual_area": 1.5883967218167556,
+      "force_inf": 1.8681475554005456e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G05-mirror",
+      "area_excess": 0.3,
+      "source": "original",
+      "frame": 4,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": -0.22030211316947004,
+      "quadratic_eigenvalues": [
+        -1.085417380334192,
+        2.431559604023474
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.09759478045202477,
+      "rim_dihedral_rms_deg": 6.812866172488985,
+      "interior_dihedral_rms_deg": 6.492248941561932,
+      "common_band_dihedral_rms_deg": 6.812866172488985,
+      "common_interior_dihedral_rms_deg": 6.492248941561932,
+      "rigid_fit_rotation_deg": -24.250176238839426,
+      "actual_area": 1.7103057414842322,
+      "force_inf": 1.9717128791843118e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G05-mirror",
+      "area_excess": 0.4,
+      "source": "original",
+      "frame": 5,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": -0.26292614382276386,
+      "quadratic_eigenvalues": [
+        -1.2657889749612872,
+        2.4709845113817597
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.10311099541952319,
+      "rim_dihedral_rms_deg": 7.998812035816836,
+      "interior_dihedral_rms_deg": 7.393726104685136,
+      "common_band_dihedral_rms_deg": 7.998812035816836,
+      "common_interior_dihedral_rms_deg": 7.393726104685136,
+      "rigid_fit_rotation_deg": -27.11235111821175,
+      "actual_area": 1.8291103806690314,
+      "force_inf": 1.7203689179059122e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G05-seed43",
+      "area_excess": 0.0,
+      "source": "original",
+      "frame": 0,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": 0.0,
+      "quadratic_eigenvalues": [
+        0.0,
+        0.0
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.0,
+      "rim_dihedral_rms_deg": 0.0,
+      "interior_dihedral_rms_deg": 0.0,
+      "common_band_dihedral_rms_deg": 0.0,
+      "common_interior_dihedral_rms_deg": 0.0,
+      "rigid_fit_rotation_deg": 0.0,
+      "actual_area": 1.3338046273733641,
+      "force_inf": 1.5375974770278604e-16,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G05-seed43",
+      "area_excess": 0.05,
+      "source": "original",
+      "frame": 1,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": 0.06477985924660215,
+      "quadratic_eigenvalues": [
+        -1.1035368439478352,
+        0.33401644551642584
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.049031430622763286,
+      "rim_dihedral_rms_deg": 1.7522077793107893,
+      "interior_dihedral_rms_deg": 2.048509130830114,
+      "common_band_dihedral_rms_deg": 1.7522077793107893,
+      "common_interior_dihedral_rms_deg": 2.048509130830114,
+      "rigid_fit_rotation_deg": 9.674578328817118,
+      "actual_area": 1.399061696602562,
+      "force_inf": 1.935578773719056e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G05-seed43",
+      "area_excess": 0.1,
+      "source": "original",
+      "frame": 2,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": 0.10818816940023511,
+      "quadratic_eigenvalues": [
+        -1.7212103204935587,
+        0.5575962178339177
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.0729952518738005,
+      "rim_dihedral_rms_deg": 3.260657916460448,
+      "interior_dihedral_rms_deg": 3.499084966242282,
+      "common_band_dihedral_rms_deg": 3.260657916460448,
+      "common_interior_dihedral_rms_deg": 3.499084966242282,
+      "rigid_fit_rotation_deg": 14.829865581380938,
+      "actual_area": 1.463072580030731,
+      "force_inf": 1.8658920876993756e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G05-seed43",
+      "area_excess": 0.2,
+      "source": "original",
+      "frame": 3,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": 0.17001408325144113,
+      "quadratic_eigenvalues": [
+        -2.247846015674304,
+        0.859767556827475
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.09062204279539503,
+      "rim_dihedral_rms_deg": 5.322288431751547,
+      "interior_dihedral_rms_deg": 5.2959508622171745,
+      "common_band_dihedral_rms_deg": 5.322288431751547,
+      "common_interior_dihedral_rms_deg": 5.2959508622171745,
+      "rigid_fit_rotation_deg": 20.445703971019114,
+      "actual_area": 1.5883968960142216,
+      "force_inf": 1.796686775938522e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G05-seed43",
+      "area_excess": 0.3,
+      "source": "original",
+      "frame": 4,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": 0.22030788413537286,
+      "quadratic_eigenvalues": [
+        -2.431537718660584,
+        1.0854329711501214
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.09759473938860877,
+      "rim_dihedral_rms_deg": 6.8128358942120215,
+      "interior_dihedral_rms_deg": 6.49226005113412,
+      "common_band_dihedral_rms_deg": 6.8128358942120215,
+      "common_interior_dihedral_rms_deg": 6.49226005113412,
+      "rigid_fit_rotation_deg": 24.169079429060915,
+      "actual_area": 1.7103055033138663,
+      "force_inf": 1.8744429867547708e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G05-seed43",
+      "area_excess": 0.4,
+      "source": "original",
+      "frame": 5,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": 0.26291732903489823,
+      "quadratic_eigenvalues": [
+        -2.471022869238654,
+        1.2657484100274254
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.10311496894109227,
+      "rim_dihedral_rms_deg": 7.998904497295486,
+      "interior_dihedral_rms_deg": 7.3937140236196,
+      "common_band_dihedral_rms_deg": 7.998904497295486,
+      "common_interior_dihedral_rms_deg": 7.3937140236196,
+      "rigid_fit_rotation_deg": 27.027470114133465,
+      "actual_area": 1.8291104751146263,
+      "force_inf": 1.6108747533426844e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G10-mirror",
+      "area_excess": 0.0,
+      "source": "original",
+      "frame": 0,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": 0.0,
+      "quadratic_eigenvalues": [
+        0.0,
+        0.0
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.0,
+      "rim_dihedral_rms_deg": 0.0,
+      "interior_dihedral_rms_deg": 0.0,
+      "common_band_dihedral_rms_deg": 0.0,
+      "common_interior_dihedral_rms_deg": 0.0,
+      "rigid_fit_rotation_deg": 0.0,
+      "actual_area": 1.3338046273733641,
+      "force_inf": 1.5375974770278604e-16,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G10-mirror",
+      "area_excess": 0.05,
+      "source": "original",
+      "frame": 1,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": -0.047654589439370246,
+      "quadratic_eigenvalues": [
+        -0.2668119718897476,
+        1.0439698547497924
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.04977116261303741,
+      "rim_dihedral_rms_deg": 1.7455972119868042,
+      "interior_dihedral_rms_deg": 1.9693354116832784,
+      "common_band_dihedral_rms_deg": 1.7455972119868042,
+      "common_interior_dihedral_rms_deg": 1.9693354116832784,
+      "rigid_fit_rotation_deg": -7.766780306169646,
+      "actual_area": 1.3999625794707926,
+      "force_inf": 1.720201300810104e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G10-mirror",
+      "area_excess": 0.1,
+      "source": "original",
+      "frame": 2,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": -0.07168162072358976,
+      "quadratic_eigenvalues": [
+        -0.41724424103855495,
+        1.703581605605952
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.08149553026616643,
+      "rim_dihedral_rms_deg": 3.415223521654442,
+      "interior_dihedral_rms_deg": 3.484955161445686,
+      "common_band_dihedral_rms_deg": 3.415223521654442,
+      "common_interior_dihedral_rms_deg": 3.484955161445686,
+      "rigid_fit_rotation_deg": -11.420012461805268,
+      "actual_area": 1.4646636014073608,
+      "force_inf": 1.8403423262581837e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G10-mirror",
+      "area_excess": 0.2,
+      "source": "original",
+      "frame": 3,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": 0.07608142029909518,
+      "quadratic_eigenvalues": [
+        0.31300762845665586,
+        0.41441633743833367
+      ],
+      "bowl_same_sign": true,
+      "rim_residual_rms": 0.13345879169175975,
+      "rim_dihedral_rms_deg": 6.322409401772756,
+      "interior_dihedral_rms_deg": 5.317310663320447,
+      "common_band_dihedral_rms_deg": 6.322409401772756,
+      "common_interior_dihedral_rms_deg": 5.317310663320447,
+      "rigid_fit_rotation_deg": 5.080840309100163,
+      "actual_area": 1.5912037407814728,
+      "force_inf": 1.7748383776875452e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G10-mirror",
+      "area_excess": 0.3,
+      "source": "original",
+      "frame": 4,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": 0.10739930993417568,
+      "quadratic_eigenvalues": [
+        0.3250818168918149,
+        0.45336748856581405
+      ],
+      "bowl_same_sign": true,
+      "rim_residual_rms": 0.15935563581930884,
+      "rim_dihedral_rms_deg": 7.6861570461121165,
+      "interior_dihedral_rms_deg": 6.436586527593251,
+      "common_band_dihedral_rms_deg": 7.6861570461121165,
+      "common_interior_dihedral_rms_deg": 6.436586527593251,
+      "rigid_fit_rotation_deg": 7.235665412313719,
+      "actual_area": 1.713795911868777,
+      "force_inf": 1.720533288242102e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G10-mirror",
+      "area_excess": 0.4,
+      "source": "original",
+      "frame": 5,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": 0.13155981505376532,
+      "quadratic_eigenvalues": [
+        0.28128268708744875,
+        0.560784134771297
+      ],
+      "bowl_same_sign": true,
+      "rim_residual_rms": 0.17888525317626042,
+      "rim_dihedral_rms_deg": 8.634337314119081,
+      "interior_dihedral_rms_deg": 7.2591530271793205,
+      "common_band_dihedral_rms_deg": 8.634337314119081,
+      "common_interior_dihedral_rms_deg": 7.2591530271793205,
+      "rigid_fit_rotation_deg": 8.637528704324701,
+      "actual_area": 1.8328870933682284,
+      "force_inf": 1.9584427376042116e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G10-seed43",
+      "area_excess": 0.0,
+      "source": "original",
+      "frame": 0,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": 0.0,
+      "quadratic_eigenvalues": [
+        0.0,
+        0.0
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.0,
+      "rim_dihedral_rms_deg": 0.0,
+      "interior_dihedral_rms_deg": 0.0,
+      "common_band_dihedral_rms_deg": 0.0,
+      "common_interior_dihedral_rms_deg": 0.0,
+      "rigid_fit_rotation_deg": 0.0,
+      "actual_area": 1.3338046273733641,
+      "force_inf": 1.5375974770278604e-16,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G10-seed43",
+      "area_excess": 0.05,
+      "source": "original",
+      "frame": 1,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": 0.04765814052924429,
+      "quadratic_eigenvalues": [
+        -1.0439856824653335,
+        0.26682592845045205
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.049770540781924985,
+      "rim_dihedral_rms_deg": 1.7456113509797746,
+      "interior_dihedral_rms_deg": 1.9693470392432741,
+      "common_band_dihedral_rms_deg": 1.7456113509797746,
+      "common_interior_dihedral_rms_deg": 1.9693470392432741,
+      "rigid_fit_rotation_deg": 7.710915533059404,
+      "actual_area": 1.3999625261256092,
+      "force_inf": 1.9765339634306503e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G10-seed43",
+      "area_excess": 0.1,
+      "source": "original",
+      "frame": 2,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": 0.07167244547830873,
+      "quadratic_eigenvalues": [
+        -1.703548903846262,
+        0.4171874147757002
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.08150164742661627,
+      "rim_dihedral_rms_deg": 3.4152427258462574,
+      "interior_dihedral_rms_deg": 3.4849362388041314,
+      "common_band_dihedral_rms_deg": 3.4152427258462574,
+      "common_interior_dihedral_rms_deg": 3.4849362388041314,
+      "rigid_fit_rotation_deg": 11.360549112285645,
+      "actual_area": 1.4646635918415465,
+      "force_inf": 1.9856657255888882e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G10-seed43",
+      "area_excess": 0.2,
+      "source": "original",
+      "frame": 3,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": -0.07604183916222597,
+      "quadratic_eigenvalues": [
+        -0.41496898660094916,
+        -0.3128128016782024
+      ],
+      "bowl_same_sign": true,
+      "rim_residual_rms": 0.13347090315238816,
+      "rim_dihedral_rms_deg": 6.322417912402511,
+      "interior_dihedral_rms_deg": 5.317292474997699,
+      "common_band_dihedral_rms_deg": 6.322417912402511,
+      "common_interior_dihedral_rms_deg": 5.317292474997699,
+      "rigid_fit_rotation_deg": -5.085336815678907,
+      "actual_area": 1.5912035473781971,
+      "force_inf": 1.6379984157021896e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G10-seed43",
+      "area_excess": 0.3,
+      "source": "original",
+      "frame": 4,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": -0.10740439539814198,
+      "quadratic_eigenvalues": [
+        -0.45338911905944085,
+        -0.32509372888996735
+      ],
+      "bowl_same_sign": true,
+      "rim_residual_rms": 0.1593557265423414,
+      "rim_dihedral_rms_deg": 7.686137082399327,
+      "interior_dihedral_rms_deg": 6.4365971736852545,
+      "common_band_dihedral_rms_deg": 7.686137082399327,
+      "common_interior_dihedral_rms_deg": 6.4365971736852545,
+      "rigid_fit_rotation_deg": -7.246178252240791,
+      "actual_area": 1.7137959099602944,
+      "force_inf": 1.6945063217244774e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G10-seed43",
+      "area_excess": 0.4,
+      "source": "original",
+      "frame": 5,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": -0.13155570999445765,
+      "quadratic_eigenvalues": [
+        -0.5607587631673292,
+        -0.28128372369738375
+      ],
+      "bowl_same_sign": true,
+      "rim_residual_rms": 0.17888521077246702,
+      "rim_dihedral_rms_deg": 8.634370402281569,
+      "interior_dihedral_rms_deg": 7.25915124932782,
+      "common_band_dihedral_rms_deg": 8.634370402281569,
+      "common_interior_dihedral_rms_deg": 7.25915124932782,
+      "rigid_fit_rotation_deg": -8.646816975090154,
+      "actual_area": 1.8328870055057265,
+      "force_inf": 1.91566904847527e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G05-mirror",
+      "area_excess": 0.0,
+      "source": "original",
+      "frame": 0,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": 0.0,
+      "quadratic_eigenvalues": [
+        0.0,
+        0.0
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.0,
+      "rim_dihedral_rms_deg": 0.0,
+      "interior_dihedral_rms_deg": 0.0,
+      "common_band_dihedral_rms_deg": 0.0,
+      "common_interior_dihedral_rms_deg": 0.0,
+      "rigid_fit_rotation_deg": 0.0,
+      "actual_area": 1.3338046273733641,
+      "force_inf": 1.5375974770278604e-16,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G05-mirror",
+      "area_excess": 0.05,
+      "source": "restart",
+      "frame": 0,
+      "directory": "control-restarts-v1",
+      "display_valid": true,
+      "cup_depth": -0.023218405303412758,
+      "quadratic_eigenvalues": [
+        -0.29607319580045854,
+        0.7011010839503589
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.0371625527534812,
+      "rim_dihedral_rms_deg": 1.542451344383552,
+      "interior_dihedral_rms_deg": 1.464890267680402,
+      "common_band_dihedral_rms_deg": 1.2930842082856826,
+      "common_interior_dihedral_rms_deg": 1.5489702616305947,
+      "rigid_fit_rotation_deg": -4.225770202672712,
+      "actual_area": 1.3967132031862188,
+      "force_inf": 1.4714308290661752e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G05-mirror",
+      "area_excess": 0.1,
+      "source": "restart",
+      "frame": 1,
+      "directory": "control-restarts-v1",
+      "display_valid": true,
+      "cup_depth": -0.04685048159974972,
+      "quadratic_eigenvalues": [
+        -0.2760532120304626,
+        1.4286632886218111
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.07741492306223598,
+      "rim_dihedral_rms_deg": 3.49376400242041,
+      "interior_dihedral_rms_deg": 2.858768372445841,
+      "common_band_dihedral_rms_deg": 2.9554774285116294,
+      "common_interior_dihedral_rms_deg": 3.0091560336260295,
+      "rigid_fit_rotation_deg": -10.342341169544476,
+      "actual_area": 1.4575844253316217,
+      "force_inf": 1.8993982516194298e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G05-mirror",
+      "area_excess": 0.2,
+      "source": "restart",
+      "frame": 2,
+      "directory": "control-restarts-v1",
+      "display_valid": true,
+      "cup_depth": -0.049637730121946715,
+      "quadratic_eigenvalues": [
+        -0.3056697451166664,
+        2.0299090416372314
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.12217163098499882,
+      "rim_dihedral_rms_deg": 6.431116013689169,
+      "interior_dihedral_rms_deg": 4.8167776391766255,
+      "common_band_dihedral_rms_deg": 5.563425772438175,
+      "common_interior_dihedral_rms_deg": 5.008756624852799,
+      "rigid_fit_rotation_deg": -14.215448127926106,
+      "actual_area": 1.5769450640504221,
+      "force_inf": 1.6019741619073373e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G05-mirror",
+      "area_excess": 0.3,
+      "source": "restart",
+      "frame": 3,
+      "directory": "control-restarts-v1",
+      "display_valid": true,
+      "cup_depth": -0.05535049912820311,
+      "quadratic_eigenvalues": [
+        -0.34412893446025394,
+        2.4164104892691896
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.14733661578277832,
+      "rim_dihedral_rms_deg": 8.586864420553097,
+      "interior_dihedral_rms_deg": 6.313866460499676,
+      "common_band_dihedral_rms_deg": 7.5917189649325305,
+      "common_interior_dihedral_rms_deg": 6.485313920490233,
+      "rigid_fit_rotation_deg": -16.80922159986332,
+      "actual_area": 1.6932720280806262,
+      "force_inf": 1.9706921952481783e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G05-mirror",
+      "area_excess": 0.4,
+      "source": "restart",
+      "frame": 4,
+      "directory": "control-restarts-v1",
+      "display_valid": true,
+      "cup_depth": -0.06136140069087204,
+      "quadratic_eigenvalues": [
+        -0.37701297316191273,
+        2.6491985645029
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.16387030706507213,
+      "rim_dihedral_rms_deg": 10.419849668338289,
+      "interior_dihedral_rms_deg": 7.472095263672485,
+      "common_band_dihedral_rms_deg": 9.313102669481983,
+      "common_interior_dihedral_rms_deg": 7.6129978584195115,
+      "rigid_fit_rotation_deg": -18.477611178209457,
+      "actual_area": 1.806690518056586,
+      "force_inf": 1.8068658314966983e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G05-seed43",
+      "area_excess": 0.0,
+      "source": "original",
+      "frame": 0,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": 0.0,
+      "quadratic_eigenvalues": [
+        0.0,
+        0.0
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.0,
+      "rim_dihedral_rms_deg": 0.0,
+      "interior_dihedral_rms_deg": 0.0,
+      "common_band_dihedral_rms_deg": 0.0,
+      "common_interior_dihedral_rms_deg": 0.0,
+      "rigid_fit_rotation_deg": 0.0,
+      "actual_area": 1.3338046273733641,
+      "force_inf": 1.5375974770278604e-16,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G05-seed43",
+      "area_excess": 0.05,
+      "source": "original",
+      "frame": 1,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": 0.023205981102151826,
+      "quadratic_eigenvalues": [
+        -0.7009317032901052,
+        0.2961937071237836
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.03715215037809129,
+      "rim_dihedral_rms_deg": 1.5422238568021855,
+      "interior_dihedral_rms_deg": 1.4647770215246017,
+      "common_band_dihedral_rms_deg": 1.2928840430272057,
+      "common_interior_dihedral_rms_deg": 1.5488543615966357,
+      "rigid_fit_rotation_deg": 4.184192506941877,
+      "actual_area": 1.396713448409535,
+      "force_inf": 1.518059704045779e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G05-seed43",
+      "area_excess": 0.1,
+      "source": "original",
+      "frame": 2,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": 0.046850513675244274,
+      "quadratic_eigenvalues": [
+        -1.4286634461917513,
+        0.2760526602469025
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.07741525671744402,
+      "rim_dihedral_rms_deg": 3.493795154199968,
+      "interior_dihedral_rms_deg": 2.858776481040249,
+      "common_band_dihedral_rms_deg": 2.955501104365531,
+      "common_interior_dihedral_rms_deg": 3.0091653350063483,
+      "rigid_fit_rotation_deg": 10.31578550944665,
+      "actual_area": 1.4575844145756602,
+      "force_inf": 1.2089523638054316e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G05-seed43",
+      "area_excess": 0.2,
+      "source": "original",
+      "frame": 3,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": 0.04963247197579185,
+      "quadratic_eigenvalues": [
+        -2.029946518837715,
+        0.30565445766108085
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.1221723826494204,
+      "rim_dihedral_rms_deg": 6.4311644407516075,
+      "interior_dihedral_rms_deg": 4.816812676406983,
+      "common_band_dihedral_rms_deg": 5.5634774678764884,
+      "common_interior_dihedral_rms_deg": 5.008788654872893,
+      "rigid_fit_rotation_deg": 14.188801364486347,
+      "actual_area": 1.5769452744412744,
+      "force_inf": 1.452185200459229e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G05-seed43",
+      "area_excess": 0.3,
+      "source": "original",
+      "frame": 4,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": 0.055352367508541854,
+      "quadratic_eigenvalues": [
+        -2.4164384578838827,
+        0.3441485281379083
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.1473345234861183,
+      "rim_dihedral_rms_deg": 8.586801953316018,
+      "interior_dihedral_rms_deg": 6.313870648590038,
+      "common_band_dihedral_rms_deg": 7.591667068477212,
+      "common_interior_dihedral_rms_deg": 6.485320086886513,
+      "rigid_fit_rotation_deg": 16.782488181053083,
+      "actual_area": 1.6932721146305287,
+      "force_inf": 1.871352609356206e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G05-seed43",
+      "area_excess": 0.4,
+      "source": "original",
+      "frame": 5,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": 0.061367187737304825,
+      "quadratic_eigenvalues": [
+        -2.6492390419231677,
+        0.37705778195870987
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.1638661460642187,
+      "rim_dihedral_rms_deg": 10.419730739020082,
+      "interior_dihedral_rms_deg": 7.472092957996767,
+      "common_band_dihedral_rms_deg": 9.313010783217246,
+      "common_interior_dihedral_rms_deg": 7.612995559486877,
+      "rigid_fit_rotation_deg": 18.45116639358086,
+      "actual_area": 1.8066905412220977,
+      "force_inf": 1.8691410491752068e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G10-mirror",
+      "area_excess": 0.0,
+      "source": "original",
+      "frame": 0,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": 0.0,
+      "quadratic_eigenvalues": [
+        0.0,
+        0.0
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.0,
+      "rim_dihedral_rms_deg": 0.0,
+      "interior_dihedral_rms_deg": 0.0,
+      "common_band_dihedral_rms_deg": 0.0,
+      "common_interior_dihedral_rms_deg": 0.0,
+      "rigid_fit_rotation_deg": 0.0,
+      "actual_area": 1.3338046273733641,
+      "force_inf": 1.5375974770278604e-16,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G10-mirror",
+      "area_excess": 0.05,
+      "source": "original",
+      "frame": 1,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": -0.05040611768237545,
+      "quadratic_eigenvalues": [
+        -0.2750413671187122,
+        1.0285802334792002
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.048789681346696936,
+      "rim_dihedral_rms_deg": 1.982564802641847,
+      "interior_dihedral_rms_deg": 1.8292703203206988,
+      "common_band_dihedral_rms_deg": 1.696078432354067,
+      "common_interior_dihedral_rms_deg": 1.9220523239692044,
+      "rigid_fit_rotation_deg": -8.088900164228539,
+      "actual_area": 1.3992115348822507,
+      "force_inf": 1.767533379258741e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G10-mirror",
+      "area_excess": 0.1,
+      "source": "original",
+      "frame": 2,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": -0.06387543349706604,
+      "quadratic_eigenvalues": [
+        -0.3713129411879253,
+        1.5775622391006925
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.08302539644529225,
+      "rim_dihedral_rms_deg": 3.9292404182488965,
+      "interior_dihedral_rms_deg": 3.1441153235768895,
+      "common_band_dihedral_rms_deg": 3.301646499872884,
+      "common_interior_dihedral_rms_deg": 3.3172173115210413,
+      "rigid_fit_rotation_deg": -10.793363593806118,
+      "actual_area": 1.4625138890111131,
+      "force_inf": 1.1708746529574734e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G10-mirror",
+      "area_excess": 0.2,
+      "source": "original",
+      "frame": 3,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": 0.0862531219481741,
+      "quadratic_eigenvalues": [
+        0.04870747516660567,
+        0.3562361881274215
+      ],
+      "bowl_same_sign": true,
+      "rim_residual_rms": 0.12214983031374008,
+      "rim_dihedral_rms_deg": 7.380995773277459,
+      "interior_dihedral_rms_deg": 4.944913891531534,
+      "common_band_dihedral_rms_deg": 6.327196408672568,
+      "common_interior_dihedral_rms_deg": 5.1445523911276725,
+      "rigid_fit_rotation_deg": 7.569773782103435,
+      "actual_area": 1.5861295113969875,
+      "force_inf": 1.8239474048486635e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G10-mirror",
+      "area_excess": 0.3,
+      "source": "original",
+      "frame": 4,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": 0.10257931057613001,
+      "quadratic_eigenvalues": [
+        0.10344280327086441,
+        0.4227071680514003
+      ],
+      "bowl_same_sign": true,
+      "rim_residual_rms": 0.15088794002184894,
+      "rim_dihedral_rms_deg": 9.270978816354344,
+      "interior_dihedral_rms_deg": 6.019345717655729,
+      "common_band_dihedral_rms_deg": 7.973846465410063,
+      "common_interior_dihedral_rms_deg": 6.240839596993375,
+      "rigid_fit_rotation_deg": 8.213293589432705,
+      "actual_area": 1.7067268713777677,
+      "force_inf": 1.8053024230790793e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G10-mirror",
+      "area_excess": 0.4,
+      "source": "original",
+      "frame": 5,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": 0.11694142804884695,
+      "quadratic_eigenvalues": [
+        0.0988841933295022,
+        0.485382900413575
+      ],
+      "bowl_same_sign": true,
+      "rim_residual_rms": 0.17177281263180696,
+      "rim_dihedral_rms_deg": 10.782096780062071,
+      "interior_dihedral_rms_deg": 6.828170755061484,
+      "common_band_dihedral_rms_deg": 9.286462061922443,
+      "common_interior_dihedral_rms_deg": 7.064183672286318,
+      "rigid_fit_rotation_deg": 8.88077327303868,
+      "actual_area": 1.8242989837069052,
+      "force_inf": 1.802333057798755e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G10-seed43",
+      "area_excess": 0.0,
+      "source": "original",
+      "frame": 0,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": 0.0,
+      "quadratic_eigenvalues": [
+        0.0,
+        0.0
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.0,
+      "rim_dihedral_rms_deg": 0.0,
+      "interior_dihedral_rms_deg": 0.0,
+      "common_band_dihedral_rms_deg": 0.0,
+      "common_interior_dihedral_rms_deg": 0.0,
+      "rigid_fit_rotation_deg": 0.0,
+      "actual_area": 1.3338046273733641,
+      "force_inf": 1.5375974770278604e-16,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G10-seed43",
+      "area_excess": 0.05,
+      "source": "original",
+      "frame": 1,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": 0.05040650758850698,
+      "quadratic_eigenvalues": [
+        -1.0285659539494962,
+        0.2750378441292179
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.048790361283942985,
+      "rim_dihedral_rms_deg": 1.9825594386633765,
+      "interior_dihedral_rms_deg": 1.8292636662688981,
+      "common_band_dihedral_rms_deg": 1.6960715151137071,
+      "common_interior_dihedral_rms_deg": 1.922046119234633,
+      "rigid_fit_rotation_deg": 8.017724579152285,
+      "actual_area": 1.3992115549677284,
+      "force_inf": 1.9993008247374134e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G10-seed43",
+      "area_excess": 0.1,
+      "source": "original",
+      "frame": 2,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": 0.06387039198983459,
+      "quadratic_eigenvalues": [
+        -1.5775122957594547,
+        0.3712695268781512
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.08303139445963235,
+      "rim_dihedral_rms_deg": 3.9293247041561408,
+      "interior_dihedral_rms_deg": 3.144099527548647,
+      "common_band_dihedral_rms_deg": 3.3017009192829097,
+      "common_interior_dihedral_rms_deg": 3.317206220217597,
+      "rigid_fit_rotation_deg": 10.722159342774301,
+      "actual_area": 1.4625138690437687,
+      "force_inf": 1.871499701915354e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G10-seed43",
+      "area_excess": 0.2,
+      "source": "original",
+      "frame": 3,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": -0.08623595012247064,
+      "quadratic_eigenvalues": [
+        -0.35612859220136756,
+        -0.04922483297713362
+      ],
+      "bowl_same_sign": true,
+      "rim_residual_rms": 0.12216170694897899,
+      "rim_dihedral_rms_deg": 7.3810265011618705,
+      "interior_dihedral_rms_deg": 4.944912775916535,
+      "common_band_dihedral_rms_deg": 6.32722909911776,
+      "common_interior_dihedral_rms_deg": 5.144547215904412,
+      "rigid_fit_rotation_deg": -7.634259410794411,
+      "actual_area": 1.5861292272453362,
+      "force_inf": 1.609109727267763e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G10-seed43",
+      "area_excess": 0.3,
+      "source": "original",
+      "frame": 4,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": -0.10258106567957628,
+      "quadratic_eigenvalues": [
+        -0.4227059902907724,
+        -0.10356635759921287
+      ],
+      "bowl_same_sign": true,
+      "rim_residual_rms": 0.1508903990466118,
+      "rim_dihedral_rms_deg": 9.270938733618323,
+      "interior_dihedral_rms_deg": 6.019343424660245,
+      "common_band_dihedral_rms_deg": 7.973822847067382,
+      "common_interior_dihedral_rms_deg": 6.240832825949885,
+      "rigid_fit_rotation_deg": -8.28095766428447,
+      "actual_area": 1.7067266600432585,
+      "force_inf": 1.863096540623754e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G10-seed43",
+      "area_excess": 0.4,
+      "source": "original",
+      "frame": 5,
+      "directory": "controls-v1",
+      "display_valid": true,
+      "cup_depth": -0.11695062803155462,
+      "quadratic_eigenvalues": [
+        -0.4854128264704093,
+        -0.098903062191959
+      ],
+      "bowl_same_sign": true,
+      "rim_residual_rms": 0.17177216902801667,
+      "rim_dihedral_rms_deg": 10.782038361120074,
+      "interior_dihedral_rms_deg": 6.82816723554165,
+      "common_band_dihedral_rms_deg": 9.286423190977306,
+      "common_interior_dihedral_rms_deg": 7.064175793802472,
+      "rigid_fit_rotation_deg": -8.94967382392914,
+      "actual_area": 1.8242991069206753,
+      "force_inf": 1.3266962283660908e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G05-diagonal",
+      "area_excess": 0.0,
+      "source": "original",
+      "frame": 0,
+      "directory": "diagonal-v1",
+      "display_valid": true,
+      "cup_depth": 0.0,
+      "quadratic_eigenvalues": [
+        0.0,
+        0.0
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.0,
+      "rim_dihedral_rms_deg": 0.0,
+      "interior_dihedral_rms_deg": 0.0,
+      "common_band_dihedral_rms_deg": 0.0,
+      "common_interior_dihedral_rms_deg": 0.0,
+      "rigid_fit_rotation_deg": 0.0,
+      "actual_area": 1.333804627373364,
+      "force_inf": 1.5535878056060072e-16,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G05-diagonal",
+      "area_excess": 0.05,
+      "source": "original",
+      "frame": 1,
+      "directory": "diagonal-v1",
+      "display_valid": true,
+      "cup_depth": 0.06453117382738265,
+      "quadratic_eigenvalues": [
+        -1.0554175031816264,
+        0.326751121383058
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.045957803726712855,
+      "rim_dihedral_rms_deg": 1.7975407651203825,
+      "interior_dihedral_rms_deg": 2.0282950516038083,
+      "common_band_dihedral_rms_deg": 1.7975407651203825,
+      "common_interior_dihedral_rms_deg": 2.0282950516038083,
+      "rigid_fit_rotation_deg": 9.802590598325922,
+      "actual_area": 1.3991740038507299,
+      "force_inf": 1.6468512021531462e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G05-diagonal",
+      "area_excess": 0.1,
+      "source": "original",
+      "frame": 2,
+      "directory": "diagonal-v1",
+      "display_valid": true,
+      "cup_depth": 0.11621049816936467,
+      "quadratic_eigenvalues": [
+        -1.6685551735558533,
+        0.5742195712312271
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.07007284044396779,
+      "rim_dihedral_rms_deg": 3.568193192601756,
+      "interior_dihedral_rms_deg": 3.627420405791517,
+      "common_band_dihedral_rms_deg": 3.568193192601756,
+      "common_interior_dihedral_rms_deg": 3.627420405791517,
+      "rigid_fit_rotation_deg": 16.07883529135299,
+      "actual_area": 1.463226490107517,
+      "force_inf": 1.6971827876508406e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G05-diagonal",
+      "area_excess": 0.2,
+      "source": "original",
+      "frame": 3,
+      "directory": "diagonal-v1",
+      "display_valid": true,
+      "cup_depth": 0.1810184664437674,
+      "quadratic_eigenvalues": [
+        -2.1595230471400066,
+        0.8910770969714027
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.08764442973015807,
+      "rim_dihedral_rms_deg": 6.002631636285399,
+      "interior_dihedral_rms_deg": 5.588967265156321,
+      "common_band_dihedral_rms_deg": 6.002631636285399,
+      "common_interior_dihedral_rms_deg": 5.588967265156321,
+      "rigid_fit_rotation_deg": 22.051704597626365,
+      "actual_area": 1.5885832532583612,
+      "force_inf": 1.7008287284971634e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G05-diagonal",
+      "area_excess": 0.3,
+      "source": "original",
+      "frame": 4,
+      "directory": "diagonal-v1",
+      "display_valid": true,
+      "cup_depth": 0.23177181725261295,
+      "quadratic_eigenvalues": [
+        -2.314135217692244,
+        1.1167380911487748
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.09633076243286849,
+      "rim_dihedral_rms_deg": 7.685118949861106,
+      "interior_dihedral_rms_deg": 6.893541183923168,
+      "common_band_dihedral_rms_deg": 7.685118949861106,
+      "common_interior_dihedral_rms_deg": 6.893541183923168,
+      "rigid_fit_rotation_deg": 25.86266708321152,
+      "actual_area": 1.7104284590261651,
+      "force_inf": 1.7475331415663445e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G05-diagonal",
+      "area_excess": 0.4,
+      "source": "original",
+      "frame": 5,
+      "directory": "diagonal-v1",
+      "display_valid": true,
+      "cup_depth": 0.2748843272603737,
+      "quadratic_eigenvalues": [
+        -2.3326519050536136,
+        1.2945518742387838
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.10338891456809368,
+      "rim_dihedral_rms_deg": 8.974033871454328,
+      "interior_dihedral_rms_deg": 7.874227778536262,
+      "common_band_dihedral_rms_deg": 8.974033871454328,
+      "common_interior_dihedral_rms_deg": 7.874227778536262,
+      "rigid_fit_rotation_deg": 28.863688987487397,
+      "actual_area": 1.8290643050467295,
+      "force_inf": 1.4430417580080278e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G10-diagonal",
+      "area_excess": 0.0,
+      "source": "original",
+      "frame": 0,
+      "directory": "diagonal-v1",
+      "display_valid": true,
+      "cup_depth": 0.0,
+      "quadratic_eigenvalues": [
+        0.0,
+        0.0
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.0,
+      "rim_dihedral_rms_deg": 0.0,
+      "interior_dihedral_rms_deg": 0.0,
+      "common_band_dihedral_rms_deg": 0.0,
+      "common_interior_dihedral_rms_deg": 0.0,
+      "rigid_fit_rotation_deg": 0.0,
+      "actual_area": 1.333804627373364,
+      "force_inf": 1.5535878056060072e-16,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G10-diagonal",
+      "area_excess": 0.05,
+      "source": "original",
+      "frame": 1,
+      "directory": "diagonal-v1",
+      "display_valid": true,
+      "cup_depth": 0.053195379084754316,
+      "quadratic_eigenvalues": [
+        -0.9769594470793119,
+        0.27625860287822523
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.04489278103250876,
+      "rim_dihedral_rms_deg": 1.7475208081057547,
+      "interior_dihedral_rms_deg": 1.9290608006394916,
+      "common_band_dihedral_rms_deg": 1.7475208081057547,
+      "common_interior_dihedral_rms_deg": 1.9290608006394916,
+      "rigid_fit_rotation_deg": 8.433116772931283,
+      "actual_area": 1.400046988807892,
+      "force_inf": 1.9180452737633125e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G10-diagonal",
+      "area_excess": 0.1,
+      "source": "original",
+      "frame": 2,
+      "directory": "diagonal-v1",
+      "display_valid": true,
+      "cup_depth": 0.09018677504047518,
+      "quadratic_eigenvalues": [
+        -1.6594650671004143,
+        0.4856268619986539
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.07199548637038414,
+      "rim_dihedral_rms_deg": 3.6910993896382807,
+      "interior_dihedral_rms_deg": 3.5915139994457785,
+      "common_band_dihedral_rms_deg": 3.6910993896382807,
+      "common_interior_dihedral_rms_deg": 3.5915139994457785,
+      "rigid_fit_rotation_deg": 13.325386825622761,
+      "actual_area": 1.4647741579167692,
+      "force_inf": 1.748757168533368e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G10-diagonal",
+      "area_excess": 0.2,
+      "source": "original",
+      "frame": 3,
+      "directory": "diagonal-v1",
+      "display_valid": true,
+      "cup_depth": 0.1323602724079208,
+      "quadratic_eigenvalues": [
+        -2.249200786842592,
+        0.7259900281514245
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.09716025446195763,
+      "rim_dihedral_rms_deg": 6.390891674212871,
+      "interior_dihedral_rms_deg": 5.643376491521646,
+      "common_band_dihedral_rms_deg": 6.390891674212871,
+      "common_interior_dihedral_rms_deg": 5.643376491521646,
+      "rigid_fit_rotation_deg": 17.606919179012884,
+      "actual_area": 1.5911531863741188,
+      "force_inf": 1.8412879098218902e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G10-diagonal",
+      "area_excess": 0.3,
+      "source": "original",
+      "frame": 4,
+      "directory": "diagonal-v1",
+      "display_valid": true,
+      "cup_depth": 0.16280211076537235,
+      "quadratic_eigenvalues": [
+        -2.508719992352253,
+        0.8774104081765733
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.11338209961314727,
+      "rim_dihedral_rms_deg": 8.252313021026938,
+      "interior_dihedral_rms_deg": 7.00041883767049,
+      "common_band_dihedral_rms_deg": 8.252313021026938,
+      "common_interior_dihedral_rms_deg": 7.00041883767049,
+      "rigid_fit_rotation_deg": 19.987486377721645,
+      "actual_area": 1.713667311403996,
+      "force_inf": 1.5613840541241902e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F05-G10-diagonal",
+      "area_excess": 0.4,
+      "source": "original",
+      "frame": 5,
+      "directory": "diagonal-v1",
+      "display_valid": true,
+      "cup_depth": 0.187930562603642,
+      "quadratic_eigenvalues": [
+        -2.6348793909287815,
+        0.9877922678452937
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.1264943429695576,
+      "rim_dihedral_rms_deg": 9.667656110116969,
+      "interior_dihedral_rms_deg": 8.01619208917739,
+      "common_band_dihedral_rms_deg": 9.667656110116969,
+      "common_interior_dihedral_rms_deg": 8.01619208917739,
+      "rigid_fit_rotation_deg": 21.702731256353793,
+      "actual_area": 1.832700423125977,
+      "force_inf": 1.602115336511896e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G05-diagonal",
+      "area_excess": 0.0,
+      "source": "original",
+      "frame": 0,
+      "directory": "diagonal-v1",
+      "display_valid": true,
+      "cup_depth": 0.0,
+      "quadratic_eigenvalues": [
+        0.0,
+        0.0
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.0,
+      "rim_dihedral_rms_deg": 0.0,
+      "interior_dihedral_rms_deg": 0.0,
+      "common_band_dihedral_rms_deg": 0.0,
+      "common_interior_dihedral_rms_deg": 0.0,
+      "rigid_fit_rotation_deg": 0.0,
+      "actual_area": 1.333804627373364,
+      "force_inf": 1.5535878056060072e-16,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G05-diagonal",
+      "area_excess": 0.05,
+      "source": "original",
+      "frame": 1,
+      "directory": "diagonal-v1",
+      "display_valid": true,
+      "cup_depth": -0.006659078051120865,
+      "quadratic_eigenvalues": [
+        -0.48458530562097946,
+        0.4293367042575495
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.025452874147736403,
+      "rim_dihedral_rms_deg": 1.2969942467410338,
+      "interior_dihedral_rms_deg": 1.3090285474135008,
+      "common_band_dihedral_rms_deg": 1.0821565729454883,
+      "common_interior_dihedral_rms_deg": 1.3867146670713728,
+      "rigid_fit_rotation_deg": -1.1400905512191566,
+      "actual_area": 1.3970552073077118,
+      "force_inf": 1.996356069550783e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G05-diagonal",
+      "area_excess": 0.1,
+      "source": "original",
+      "frame": 2,
+      "directory": "diagonal-v1",
+      "display_valid": true,
+      "cup_depth": -0.03297794828409329,
+      "quadratic_eigenvalues": [
+        -0.26832453370246107,
+        0.6394761023626814
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.081534423864192,
+      "rim_dihedral_rms_deg": 3.982587448118751,
+      "interior_dihedral_rms_deg": 2.9801067545345115,
+      "common_band_dihedral_rms_deg": 3.376841518162887,
+      "common_interior_dihedral_rms_deg": 3.1283048737161647,
+      "rigid_fit_rotation_deg": -6.3995484561117655,
+      "actual_area": 1.4577163345331094,
+      "force_inf": 1.9571158445166187e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G05-diagonal",
+      "area_excess": 0.2,
+      "source": "original",
+      "frame": 3,
+      "directory": "diagonal-v1",
+      "display_valid": true,
+      "cup_depth": -0.01779682019918759,
+      "quadratic_eigenvalues": [
+        -0.5007240924070611,
+        0.2209033555585652
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.13410062260163372,
+      "rim_dihedral_rms_deg": 7.254384523345726,
+      "interior_dihedral_rms_deg": 5.027418795993568,
+      "common_band_dihedral_rms_deg": 6.252617816572093,
+      "common_interior_dihedral_rms_deg": 5.2191503028807755,
+      "rigid_fit_rotation_deg": -1.9783580245474592,
+      "actual_area": 1.5771189104889574,
+      "force_inf": 1.592414834933678e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G05-diagonal",
+      "area_excess": 0.3,
+      "source": "original",
+      "frame": 4,
+      "directory": "diagonal-v1",
+      "display_valid": true,
+      "cup_depth": -0.01721663195403534,
+      "quadratic_eigenvalues": [
+        -0.6870007231082611,
+        0.18231260849656167
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.16692694445678258,
+      "rim_dihedral_rms_deg": 9.561957073824814,
+      "interior_dihedral_rms_deg": 6.471320639156334,
+      "common_band_dihedral_rms_deg": 8.333578719377476,
+      "common_interior_dihedral_rms_deg": 6.664809313359791,
+      "rigid_fit_rotation_deg": -0.9859053243603668,
+      "actual_area": 1.6930964483493307,
+      "force_inf": 1.4446560993014565e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G05-diagonal",
+      "area_excess": 0.4,
+      "source": "original",
+      "frame": 5,
+      "directory": "diagonal-v1",
+      "display_valid": true,
+      "cup_depth": -0.016541420997517143,
+      "quadratic_eigenvalues": [
+        -0.7903937204808322,
+        0.16295065740110665
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.19135393583178206,
+      "rim_dihedral_rms_deg": 11.365085678292584,
+      "interior_dihedral_rms_deg": 7.603219508136157,
+      "common_band_dihedral_rms_deg": 9.994275858832278,
+      "common_interior_dihedral_rms_deg": 7.779097309232098,
+      "rigid_fit_rotation_deg": -0.36545491555901327,
+      "actual_area": 1.8059068383931698,
+      "force_inf": 1.8466762177369797e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G10-diagonal",
+      "area_excess": 0.0,
+      "source": "original",
+      "frame": 0,
+      "directory": "diagonal-v1",
+      "display_valid": true,
+      "cup_depth": 0.0,
+      "quadratic_eigenvalues": [
+        0.0,
+        0.0
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.0,
+      "rim_dihedral_rms_deg": 0.0,
+      "interior_dihedral_rms_deg": 0.0,
+      "common_band_dihedral_rms_deg": 0.0,
+      "common_interior_dihedral_rms_deg": 0.0,
+      "rigid_fit_rotation_deg": 0.0,
+      "actual_area": 1.333804627373364,
+      "force_inf": 1.5535878056060072e-16,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G10-diagonal",
+      "area_excess": 0.05,
+      "source": "original",
+      "frame": 1,
+      "directory": "diagonal-v1",
+      "display_valid": true,
+      "cup_depth": 0.05505590176146762,
+      "quadratic_eigenvalues": [
+        -0.9743561690849726,
+        0.2817012149142518
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.04465369186658317,
+      "rim_dihedral_rms_deg": 1.9960515164744508,
+      "interior_dihedral_rms_deg": 1.8206863080976416,
+      "common_band_dihedral_rms_deg": 1.719661621467075,
+      "common_interior_dihedral_rms_deg": 1.9085763543082017,
+      "rigid_fit_rotation_deg": 8.481732772367625,
+      "actual_area": 1.3995297668639741,
+      "force_inf": 1.912056031853817e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G10-diagonal",
+      "area_excess": 0.1,
+      "source": "original",
+      "frame": 2,
+      "directory": "diagonal-v1",
+      "display_valid": true,
+      "cup_depth": 0.07969986519231402,
+      "quadratic_eigenvalues": [
+        -1.5631284169529187,
+        0.4412879694596734
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.07003234809325634,
+      "rim_dihedral_rms_deg": 4.004033170371912,
+      "interior_dihedral_rms_deg": 3.2243770781044923,
+      "common_band_dihedral_rms_deg": 3.3971329433686748,
+      "common_interior_dihedral_rms_deg": 3.389129109389589,
+      "rigid_fit_rotation_deg": 11.932153552264499,
+      "actual_area": 1.4631129079761354,
+      "force_inf": 1.6227929943278692e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G10-diagonal",
+      "area_excess": 0.2,
+      "source": "original",
+      "frame": 3,
+      "directory": "diagonal-v1",
+      "display_valid": true,
+      "cup_depth": -0.020645115334932376,
+      "quadratic_eigenvalues": [
+        -0.559591537507356,
+        0.3521467121582048
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.14786346272031947,
+      "rim_dihedral_rms_deg": 7.69313497018351,
+      "interior_dihedral_rms_deg": 5.228026238636246,
+      "common_band_dihedral_rms_deg": 6.528730676955461,
+      "common_interior_dihedral_rms_deg": 5.471991197959992,
+      "rigid_fit_rotation_deg": -3.4729059056916647,
+      "actual_area": 1.5868678798539824,
+      "force_inf": 1.7836148863631732e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G10-diagonal",
+      "area_excess": 0.3,
+      "source": "original",
+      "frame": 4,
+      "directory": "diagonal-v1",
+      "display_valid": true,
+      "cup_depth": -0.023121807521948576,
+      "quadratic_eigenvalues": [
+        -0.7329846219568342,
+        0.35242616295268925
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.18153761748312192,
+      "rim_dihedral_rms_deg": 9.82677310631923,
+      "interior_dihedral_rms_deg": 6.464168792286767,
+      "common_band_dihedral_rms_deg": 8.32439180250074,
+      "common_interior_dihedral_rms_deg": 6.76671929564647,
+      "rigid_fit_rotation_deg": -3.0586061409173304,
+      "actual_area": 1.7071541715263943,
+      "force_inf": 1.728479134908284e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    },
+    {
+      "case": "F10-G10-diagonal",
+      "area_excess": 0.4,
+      "source": "original",
+      "frame": 5,
+      "directory": "diagonal-v1",
+      "display_valid": true,
+      "cup_depth": -0.025084722199144878,
+      "quadratic_eigenvalues": [
+        -0.8557183047158649,
+        0.3482878475556013
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.20673641717433913,
+      "rim_dihedral_rms_deg": 11.448038936444018,
+      "interior_dihedral_rms_deg": 7.396578885298466,
+      "common_band_dihedral_rms_deg": 9.690896266598703,
+      "common_interior_dihedral_rms_deg": 7.742204464360178,
+      "rigid_fit_rotation_deg": -2.7699354065163058,
+      "actual_area": 1.824159956550456,
+      "force_inf": 1.6320756859259516e-08,
+      "scipy_success": true,
+      "geometry": "certified_no_intersection",
+      "invalid_reasons": [],
+      "stability": "not_assessed"
+    }
+  ],
+  "failures": [
+    {
+      "case": "F10-G05",
+      "source": "original",
+      "directory": "v1",
+      "frame": 1,
+      "area_excess": 0.05,
+      "invalid_reasons": [
+        "force_not_converged"
+      ],
+      "solver": {
+        "success": false,
+        "status": 1,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+        "iterations": 24000,
+        "evaluations": 24692,
+        "energy_stretch": 0.0002794780580262702,
+        "energy_bend": 5.820458689163294e-05,
+        "free_gradient_inf": 1.3076040456534412e-07,
+        "force_converged": false,
+        "equilibrium_claim": "unverified",
+        "planar_constraint": false,
+        "options": {
+          "ftol": 0.0,
+          "gtol": 2e-08,
+          "maxiter": 24000,
+          "maxfun": 32000,
+          "maxls": 40,
+          "gradient_accept": 1e-07
+        }
+      },
+      "geometry": "certified_no_intersection"
+    },
+    {
+      "case": "F10-G05-mirror",
+      "source": "original",
+      "directory": "controls-v1",
+      "frame": 1,
+      "area_excess": 0.05,
+      "invalid_reasons": [
+        "force_not_converged"
+      ],
+      "solver": {
+        "success": false,
+        "status": 1,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+        "iterations": 24000,
+        "evaluations": 24692,
+        "energy_stretch": 0.0002794780580262702,
+        "energy_bend": 5.820458689163294e-05,
+        "free_gradient_inf": 1.3076040456534412e-07,
+        "force_converged": false,
+        "equilibrium_claim": "unverified",
+        "planar_constraint": false,
+        "options": {
+          "ftol": 0.0,
+          "gtol": 2e-08,
+          "maxiter": 24000,
+          "maxfun": 32000,
+          "maxls": 40,
+          "gradient_accept": 1e-07
+        }
+      },
+      "geometry": "certified_no_intersection"
+    }
+  ],
+  "factorial": [
+    {
+      "variant": "seed7",
+      "area_excess": 0.0,
+      "all_four_valid": true,
+      "same_sign": {
+        "F05-G05": false,
+        "F05-G10": false,
+        "F10-G05": false,
+        "F10-G10": false
+      },
+      "effects": {
+        "rim_residual_rms": {
+          "pin_at_G05": 0.0,
+          "pin_at_G10": 0.0,
+          "growth_at_F05": 0.0,
+          "growth_at_F10": 0.0,
+          "interaction": 0.0
+        },
+        "common_band_dihedral_rms_deg": {
+          "pin_at_G05": 0.0,
+          "pin_at_G10": 0.0,
+          "growth_at_F05": 0.0,
+          "growth_at_F10": 0.0,
+          "interaction": 0.0
+        },
+        "cup_depth": {
+          "pin_at_G05": 0.0,
+          "pin_at_G10": 0.0,
+          "growth_at_F05": 0.0,
+          "growth_at_F10": 0.0,
+          "interaction": 0.0
+        }
+      }
+    },
+    {
+      "variant": "seed7",
+      "area_excess": 0.05,
+      "all_four_valid": true,
+      "same_sign": {
+        "F05-G05": false,
+        "F05-G10": false,
+        "F10-G05": false,
+        "F10-G10": false
+      },
+      "effects": {
+        "rim_residual_rms": {
+          "pin_at_G05": -0.01189360575064486,
+          "pin_at_G10": -0.0009814812663404768,
+          "growth_at_F05": 0.0007150041089113504,
+          "growth_at_F10": 0.011627128593215734,
+          "interaction": 0.010912124484304384
+        },
+        "common_band_dihedral_rms_deg": {
+          "pin_at_G05": -0.4593890968773122,
+          "pin_at_G10": -0.04951877963273721,
+          "growth_at_F05": -0.006876093176190645,
+          "growth_at_F10": 0.40299422406838437,
+          "interaction": 0.409870317244575
+        },
+        "cup_depth": {
+          "pin_at_G05": -0.0416279546203212,
+          "pin_at_G10": 0.0027515282430052024,
+          "growth_at_F05": -0.01719177048436371,
+          "growth_at_F10": 0.02718771237896269,
+          "interaction": 0.0443794828633264
+        }
+      }
+    },
+    {
+      "variant": "seed7",
+      "area_excess": 0.1,
+      "all_four_valid": true,
+      "same_sign": {
+        "F05-G05": false,
+        "F05-G10": false,
+        "F10-G05": false,
+        "F10-G10": false
+      },
+      "effects": {
+        "rim_residual_rms": {
+          "pin_at_G05": 0.004418448579977585,
+          "pin_at_G10": 0.0015298661791258161,
+          "growth_at_F05": 0.008499055783908041,
+          "growth_at_F10": 0.005610473383056272,
+          "interaction": -0.002888582400851769
+        },
+        "common_band_dihedral_rms_deg": {
+          "pin_at_G05": -0.30518115374673904,
+          "pin_at_G10": -0.11357702178155815,
+          "growth_at_F05": 0.15456493939607352,
+          "growth_at_F10": 0.3461690713612544,
+          "interaction": 0.1916041319651809
+        },
+        "cup_depth": {
+          "pin_at_G05": -0.06133223637562586,
+          "pin_at_G10": -0.0078061872265237225,
+          "growth_at_F05": -0.036501097251785825,
+          "growth_at_F10": 0.017024951897316315,
+          "interaction": 0.05352604914910214
+        }
+      }
+    },
+    {
+      "variant": "seed7",
+      "area_excess": 0.2,
+      "all_four_valid": true,
+      "same_sign": {
+        "F05-G05": false,
+        "F05-G10": true,
+        "F10-G05": false,
+        "F10-G10": true
+      },
+      "effects": {
+        "rim_residual_rms": {
+          "pin_at_G05": 0.03155441586248112,
+          "pin_at_G10": -0.011308961378019677,
+          "growth_at_F05": 0.04284157656924205,
+          "growth_at_F10": -2.1800671258745408e-05,
+          "interaction": -0.04286337724050081
+        },
+        "common_band_dihedral_rms_deg": {
+          "pin_at_G05": 0.24114614672610646,
+          "pin_at_G10": 0.004787006899811708,
+          "growth_at_F05": 1.000129776060687,
+          "growth_at_F10": 0.7637706362343923,
+          "interaction": -0.23635913982629475
+        },
+        "cup_depth": {
+          "pin_at_G05": -0.12038133449312435,
+          "pin_at_G10": -0.01017170164907892,
+          "growth_at_F05": -0.24610048491416625,
+          "growth_at_F10": -0.1358908520701208,
+          "interaction": 0.11020963284404545
+        }
+      }
+    },
+    {
+      "variant": "seed7",
+      "area_excess": 0.3,
+      "all_four_valid": true,
+      "same_sign": {
+        "F05-G05": false,
+        "F05-G10": true,
+        "F10-G05": false,
+        "F10-G10": true
+      },
+      "effects": {
+        "rim_residual_rms": {
+          "pin_at_G05": 0.04974183533075355,
+          "pin_at_G10": -0.008467695797459901,
+          "growth_at_F05": 0.06176085536728407,
+          "growth_at_F10": 0.003551324239070619,
+          "interaction": -0.05820953112821345
+        },
+        "common_band_dihedral_rms_deg": {
+          "pin_at_G05": 0.7788527924435451,
+          "pin_at_G10": 0.2876894192979469,
+          "growth_at_F05": 0.8732908736231311,
+          "growth_at_F10": 0.38212750047753286,
+          "interaction": -0.4911633731455982
+        },
+        "cup_depth": {
+          "pin_at_G05": -0.16495161404126693,
+          "pin_at_G10": 0.004819999358045668,
+          "growth_at_F05": -0.3277014231036457,
+          "growth_at_F10": -0.15792980970433312,
+          "interaction": 0.1697716133993126
+        }
+      }
+    },
+    {
+      "variant": "seed7",
+      "area_excess": 0.4,
+      "all_four_valid": true,
+      "same_sign": {
+        "F05-G05": false,
+        "F05-G10": true,
+        "F10-G05": false,
+        "F10-G10": true
+      },
+      "effects": {
+        "rim_residual_rms": {
+          "pin_at_G05": 0.060759311645548944,
+          "pin_at_G10": -0.007112440544453452,
+          "growth_at_F05": 0.07577425775673723,
+          "growth_at_F10": 0.00790250556673483,
+          "interaction": -0.0678717521900024
+        },
+        "common_band_dihedral_rms_deg": {
+          "pin_at_G05": 1.3142906336651476,
+          "pin_at_G10": 0.6521247478033612,
+          "growth_at_F05": 0.6355252783022456,
+          "growth_at_F10": -0.026640607559540896,
+          "interaction": -0.6621658858617865
+        },
+        "cup_depth": {
+          "pin_at_G05": -0.20156474313189182,
+          "pin_at_G10": 0.014618387004918368,
+          "growth_at_F05": -0.39448595887652915,
+          "growth_at_F10": -0.17830282873971898,
+          "interaction": 0.2161831301368102
+        }
+      }
+    },
+    {
+      "variant": "-mirror",
+      "area_excess": 0.0,
+      "all_four_valid": true,
+      "same_sign": {
+        "F05-G05": false,
+        "F05-G10": false,
+        "F10-G05": false,
+        "F10-G10": false
+      },
+      "effects": {
+        "rim_residual_rms": {
+          "pin_at_G05": 0.0,
+          "pin_at_G10": 0.0,
+          "growth_at_F05": 0.0,
+          "growth_at_F10": 0.0,
+          "interaction": 0.0
+        },
+        "common_band_dihedral_rms_deg": {
+          "pin_at_G05": 0.0,
+          "pin_at_G10": 0.0,
+          "growth_at_F05": 0.0,
+          "growth_at_F10": 0.0,
+          "interaction": 0.0
+        },
+        "cup_depth": {
+          "pin_at_G05": 0.0,
+          "pin_at_G10": 0.0,
+          "growth_at_F05": 0.0,
+          "growth_at_F10": 0.0,
+          "interaction": 0.0
+        }
+      }
+    },
+    {
+      "variant": "-mirror",
+      "area_excess": 0.05,
+      "all_four_valid": true,
+      "same_sign": {
+        "F05-G05": false,
+        "F05-G10": false,
+        "F10-G05": false,
+        "F10-G10": false
+      },
+      "effects": {
+        "rim_residual_rms": {
+          "pin_at_G05": -0.01189360575064486,
+          "pin_at_G10": -0.0009814812663404768,
+          "growth_at_F05": 0.0007150041089113504,
+          "growth_at_F10": 0.011627128593215734,
+          "interaction": 0.010912124484304384
+        },
+        "common_band_dihedral_rms_deg": {
+          "pin_at_G05": -0.4593890968773122,
+          "pin_at_G10": -0.04951877963273721,
+          "growth_at_F05": -0.006876093176190645,
+          "growth_at_F10": 0.40299422406838437,
+          "interaction": 0.409870317244575
+        },
+        "cup_depth": {
+          "pin_at_G05": 0.0416279546203212,
+          "pin_at_G10": -0.0027515282430052024,
+          "growth_at_F05": 0.01719177048436371,
+          "growth_at_F10": -0.02718771237896269,
+          "interaction": -0.0443794828633264
+        }
+      }
+    },
+    {
+      "variant": "-mirror",
+      "area_excess": 0.1,
+      "all_four_valid": true,
+      "same_sign": {
+        "F05-G05": false,
+        "F05-G10": false,
+        "F10-G05": false,
+        "F10-G10": false
+      },
+      "effects": {
+        "rim_residual_rms": {
+          "pin_at_G05": 0.004418448579977585,
+          "pin_at_G10": 0.0015298661791258161,
+          "growth_at_F05": 0.008499055783908041,
+          "growth_at_F10": 0.005610473383056272,
+          "interaction": -0.002888582400851769
+        },
+        "common_band_dihedral_rms_deg": {
+          "pin_at_G05": -0.30518115374673904,
+          "pin_at_G10": -0.11357702178155815,
+          "growth_at_F05": 0.15456493939607352,
+          "growth_at_F10": 0.3461690713612544,
+          "interaction": 0.1916041319651809
+        },
+        "cup_depth": {
+          "pin_at_G05": 0.06133223637562586,
+          "pin_at_G10": 0.0078061872265237225,
+          "growth_at_F05": 0.036501097251785825,
+          "growth_at_F10": -0.017024951897316315,
+          "interaction": -0.05352604914910214
+        }
+      }
+    },
+    {
+      "variant": "-mirror",
+      "area_excess": 0.2,
+      "all_four_valid": true,
+      "same_sign": {
+        "F05-G05": false,
+        "F05-G10": true,
+        "F10-G05": false,
+        "F10-G10": true
+      },
+      "effects": {
+        "rim_residual_rms": {
+          "pin_at_G05": 0.03155441586248112,
+          "pin_at_G10": -0.011308961378019677,
+          "growth_at_F05": 0.04284157656924205,
+          "growth_at_F10": -2.1800671258745408e-05,
+          "interaction": -0.04286337724050081
+        },
+        "common_band_dihedral_rms_deg": {
+          "pin_at_G05": 0.24114614672610646,
+          "pin_at_G10": 0.004787006899811708,
+          "growth_at_F05": 1.000129776060687,
+          "growth_at_F10": 0.7637706362343923,
+          "interaction": -0.23635913982629475
+        },
+        "cup_depth": {
+          "pin_at_G05": 0.12038133449312435,
+          "pin_at_G10": 0.01017170164907892,
+          "growth_at_F05": 0.24610048491416625,
+          "growth_at_F10": 0.1358908520701208,
+          "interaction": -0.11020963284404545
+        }
+      }
+    },
+    {
+      "variant": "-mirror",
+      "area_excess": 0.3,
+      "all_four_valid": true,
+      "same_sign": {
+        "F05-G05": false,
+        "F05-G10": true,
+        "F10-G05": false,
+        "F10-G10": true
+      },
+      "effects": {
+        "rim_residual_rms": {
+          "pin_at_G05": 0.04974183533075355,
+          "pin_at_G10": -0.008467695797459901,
+          "growth_at_F05": 0.06176085536728407,
+          "growth_at_F10": 0.003551324239070619,
+          "interaction": -0.05820953112821345
+        },
+        "common_band_dihedral_rms_deg": {
+          "pin_at_G05": 0.7788527924435451,
+          "pin_at_G10": 0.2876894192979469,
+          "growth_at_F05": 0.8732908736231311,
+          "growth_at_F10": 0.38212750047753286,
+          "interaction": -0.4911633731455982
+        },
+        "cup_depth": {
+          "pin_at_G05": 0.16495161404126693,
+          "pin_at_G10": -0.004819999358045668,
+          "growth_at_F05": 0.3277014231036457,
+          "growth_at_F10": 0.15792980970433312,
+          "interaction": -0.1697716133993126
+        }
+      }
+    },
+    {
+      "variant": "-mirror",
+      "area_excess": 0.4,
+      "all_four_valid": true,
+      "same_sign": {
+        "F05-G05": false,
+        "F05-G10": true,
+        "F10-G05": false,
+        "F10-G10": true
+      },
+      "effects": {
+        "rim_residual_rms": {
+          "pin_at_G05": 0.060759311645548944,
+          "pin_at_G10": -0.007112440544453452,
+          "growth_at_F05": 0.07577425775673723,
+          "growth_at_F10": 0.00790250556673483,
+          "interaction": -0.0678717521900024
+        },
+        "common_band_dihedral_rms_deg": {
+          "pin_at_G05": 1.3142906336651476,
+          "pin_at_G10": 0.6521247478033612,
+          "growth_at_F05": 0.6355252783022456,
+          "growth_at_F10": -0.026640607559540896,
+          "interaction": -0.6621658858617865
+        },
+        "cup_depth": {
+          "pin_at_G05": 0.20156474313189182,
+          "pin_at_G10": -0.014618387004918368,
+          "growth_at_F05": 0.39448595887652915,
+          "growth_at_F10": 0.17830282873971898,
+          "interaction": -0.2161831301368102
+        }
+      }
+    },
+    {
+      "variant": "-seed43",
+      "area_excess": 0.0,
+      "all_four_valid": true,
+      "same_sign": {
+        "F05-G05": false,
+        "F05-G10": false,
+        "F10-G05": false,
+        "F10-G10": false
+      },
+      "effects": {
+        "rim_residual_rms": {
+          "pin_at_G05": 0.0,
+          "pin_at_G10": 0.0,
+          "growth_at_F05": 0.0,
+          "growth_at_F10": 0.0,
+          "interaction": 0.0
+        },
+        "common_band_dihedral_rms_deg": {
+          "pin_at_G05": 0.0,
+          "pin_at_G10": 0.0,
+          "growth_at_F05": 0.0,
+          "growth_at_F10": 0.0,
+          "interaction": 0.0
+        },
+        "cup_depth": {
+          "pin_at_G05": 0.0,
+          "pin_at_G10": 0.0,
+          "growth_at_F05": 0.0,
+          "growth_at_F10": 0.0,
+          "interaction": 0.0
+        }
+      }
+    },
+    {
+      "variant": "-seed43",
+      "area_excess": 0.05,
+      "all_four_valid": true,
+      "same_sign": {
+        "F05-G05": false,
+        "F05-G10": false,
+        "F10-G05": false,
+        "F10-G10": false
+      },
+      "effects": {
+        "rim_residual_rms": {
+          "pin_at_G05": -0.011879280244671997,
+          "pin_at_G10": -0.0009801794979820005,
+          "growth_at_F05": 0.0007391101591616989,
+          "growth_at_F10": 0.011638210905851695,
+          "interaction": 0.010899100746689996
+        },
+        "common_band_dihedral_rms_deg": {
+          "pin_at_G05": -0.4593237362835836,
+          "pin_at_G10": -0.04953983586606747,
+          "growth_at_F05": -0.006596428331014703,
+          "growth_at_F10": 0.4031874720865014,
+          "interaction": 0.4097839004175161
+        },
+        "cup_depth": {
+          "pin_at_G05": -0.04157387814445032,
+          "pin_at_G10": 0.0027483670592626935,
+          "growth_at_F05": -0.01712171871735786,
+          "growth_at_F10": 0.027200526486355157,
+          "interaction": 0.044322245203713015
+        }
+      }
+    },
+    {
+      "variant": "-seed43",
+      "area_excess": 0.1,
+      "all_four_valid": true,
+      "same_sign": {
+        "F05-G05": false,
+        "F05-G10": false,
+        "F10-G05": false,
+        "F10-G10": false
+      },
+      "effects": {
+        "rim_residual_rms": {
+          "pin_at_G05": 0.004420004843643521,
+          "pin_at_G10": 0.0015297470330160878,
+          "growth_at_F05": 0.008506395552815765,
+          "growth_at_F10": 0.005616137742188332,
+          "interaction": -0.0028902578106274335
+        },
+        "common_band_dihedral_rms_deg": {
+          "pin_at_G05": -0.3051568120949173,
+          "pin_at_G10": -0.11354180656334778,
+          "growth_at_F05": 0.15458480938580932,
+          "growth_at_F10": 0.34619981491737883,
+          "interaction": 0.19161500553156952
+        },
+        "cup_depth": {
+          "pin_at_G05": -0.061337655724990836,
+          "pin_at_G10": -0.007802053488474139,
+          "growth_at_F05": -0.03651572392192638,
+          "growth_at_F10": 0.017019878314590314,
+          "interaction": 0.0535356022365167
+        }
+      }
+    },
+    {
+      "variant": "-seed43",
+      "area_excess": 0.2,
+      "all_four_valid": true,
+      "same_sign": {
+        "F05-G05": false,
+        "F05-G10": true,
+        "F10-G05": false,
+        "F10-G10": true
+      },
+      "effects": {
+        "rim_residual_rms": {
+          "pin_at_G05": 0.031550339854025375,
+          "pin_at_G10": -0.011309196203409172,
+          "growth_at_F05": 0.04284886035699313,
+          "growth_at_F10": -1.067570044141486e-05,
+          "interaction": -0.04285953605743455
+        },
+        "common_band_dihedral_rms_deg": {
+          "pin_at_G05": 0.24118903612494158,
+          "pin_at_G10": 0.004811186715249605,
+          "growth_at_F05": 1.0001294806509637,
+          "growth_at_F10": 0.7637516312412718,
+          "interaction": -0.23637784940969198
+        },
+        "cup_depth": {
+          "pin_at_G05": -0.12038161127564928,
+          "pin_at_G10": -0.010194110960244668,
+          "growth_at_F05": -0.24605592241366708,
+          "growth_at_F10": -0.1358684220982625,
+          "interaction": 0.1101875003154046
+        }
+      }
+    },
+    {
+      "variant": "-seed43",
+      "area_excess": 0.3,
+      "all_four_valid": true,
+      "same_sign": {
+        "F05-G05": false,
+        "F05-G10": true,
+        "F10-G05": false,
+        "F10-G10": true
+      },
+      "effects": {
+        "rim_residual_rms": {
+          "pin_at_G05": 0.04973978409750954,
+          "pin_at_G10": -0.008465327495729591,
+          "growth_at_F05": 0.06176098715373263,
+          "growth_at_F10": 0.003555875560493499,
+          "interaction": -0.05820511159323913
+        },
+        "common_band_dihedral_rms_deg": {
+          "pin_at_G05": 0.7788311742651901,
+          "pin_at_G10": 0.28768576466805484,
+          "growth_at_F05": 0.8733011881873054,
+          "growth_at_F10": 0.38215577859017014,
+          "interaction": -0.49114540959713526
+        },
+        "cup_depth": {
+          "pin_at_G05": -0.164955516626831,
+          "pin_at_G10": 0.004823329718565694,
+          "growth_at_F05": -0.32771227953351484,
+          "growth_at_F10": -0.15793343318811814,
+          "interaction": 0.1697788463453967
+        }
+      }
+    },
+    {
+      "variant": "-seed43",
+      "area_excess": 0.4,
+      "all_four_valid": true,
+      "same_sign": {
+        "F05-G05": false,
+        "F05-G10": true,
+        "F10-G05": false,
+        "F10-G10": true
+      },
+      "effects": {
+        "rim_residual_rms": {
+          "pin_at_G05": 0.06075117712312643,
+          "pin_at_G10": -0.007113041744450349,
+          "growth_at_F05": 0.07577024183137475,
+          "growth_at_F10": 0.00790602296379797,
+          "interaction": -0.06786421886757678
+        },
+        "common_band_dihedral_rms_deg": {
+          "pin_at_G05": 1.3141062859217598,
+          "pin_at_G10": 0.6520527886957375,
+          "growth_at_F05": 0.6354659049860825,
+          "growth_at_F10": -0.026587592239939895,
+          "interaction": -0.6620534972260224
+        },
+        "cup_depth": {
+          "pin_at_G05": -0.2015501412975934,
+          "pin_at_G10": 0.014605081962903027,
+          "growth_at_F05": -0.3944730390293559,
+          "growth_at_F10": -0.17831781576885944,
+          "interaction": 0.21615522326049644
+        }
+      }
+    },
+    {
+      "variant": "-diagonal",
+      "area_excess": 0.0,
+      "all_four_valid": true,
+      "same_sign": {
+        "F05-G05": false,
+        "F05-G10": false,
+        "F10-G05": false,
+        "F10-G10": false
+      },
+      "effects": {
+        "rim_residual_rms": {
+          "pin_at_G05": 0.0,
+          "pin_at_G10": 0.0,
+          "growth_at_F05": 0.0,
+          "growth_at_F10": 0.0,
+          "interaction": 0.0
+        },
+        "common_band_dihedral_rms_deg": {
+          "pin_at_G05": 0.0,
+          "pin_at_G10": 0.0,
+          "growth_at_F05": 0.0,
+          "growth_at_F10": 0.0,
+          "interaction": 0.0
+        },
+        "cup_depth": {
+          "pin_at_G05": 0.0,
+          "pin_at_G10": 0.0,
+          "growth_at_F05": 0.0,
+          "growth_at_F10": 0.0,
+          "interaction": 0.0
+        }
+      }
+    },
+    {
+      "variant": "-diagonal",
+      "area_excess": 0.05,
+      "all_four_valid": true,
+      "same_sign": {
+        "F05-G05": false,
+        "F05-G10": false,
+        "F10-G05": false,
+        "F10-G10": false
+      },
+      "effects": {
+        "rim_residual_rms": {
+          "pin_at_G05": -0.02050492957897645,
+          "pin_at_G10": -0.0002390891659255906,
+          "growth_at_F05": -0.0010650226942040958,
+          "growth_at_F10": 0.019200817718846765,
+          "interaction": 0.02026584041305086
+        },
+        "common_band_dihedral_rms_deg": {
+          "pin_at_G05": -0.7153841921748942,
+          "pin_at_G10": -0.0278591866386797,
+          "growth_at_F05": -0.0500199570146278,
+          "growth_at_F10": 0.6375050485215867,
+          "interaction": 0.6875250055362145
+        },
+        "cup_depth": {
+          "pin_at_G05": -0.07119025187850352,
+          "pin_at_G10": 0.0018605226767133068,
+          "growth_at_F05": -0.01133579474262833,
+          "growth_at_F10": 0.061714979812588486,
+          "interaction": 0.07305077455521682
+        }
+      }
+    },
+    {
+      "variant": "-diagonal",
+      "area_excess": 0.1,
+      "all_four_valid": true,
+      "same_sign": {
+        "F05-G05": false,
+        "F05-G10": false,
+        "F10-G05": false,
+        "F10-G10": false
+      },
+      "effects": {
+        "rim_residual_rms": {
+          "pin_at_G05": 0.011461583420224214,
+          "pin_at_G10": -0.001963138277127796,
+          "growth_at_F05": 0.001922645926416347,
+          "growth_at_F10": -0.011502075770935663,
+          "interaction": -0.01342472169735201
+        },
+        "common_band_dihedral_rms_deg": {
+          "pin_at_G05": -0.1913516744388688,
+          "pin_at_G10": -0.2939664462696059,
+          "growth_at_F05": 0.12290619703652483,
+          "growth_at_F10": 0.02029142520578775,
+          "interaction": -0.10261477183073708
+        },
+        "cup_depth": {
+          "pin_at_G05": -0.14918844645345797,
+          "pin_at_G10": -0.010486909848161155,
+          "growth_at_F05": -0.026023723128889495,
+          "growth_at_F10": 0.11267781347640732,
+          "interaction": 0.13870153660529683
+        }
+      }
+    },
+    {
+      "variant": "-diagonal",
+      "area_excess": 0.2,
+      "all_four_valid": true,
+      "same_sign": {
+        "F05-G05": false,
+        "F05-G10": false,
+        "F10-G05": false,
+        "F10-G10": false
+      },
+      "effects": {
+        "rim_residual_rms": {
+          "pin_at_G05": 0.04645619287147565,
+          "pin_at_G10": 0.050703208258361845,
+          "growth_at_F05": 0.009515824731799558,
+          "growth_at_F10": 0.013762840118685754,
+          "interaction": 0.0042470153868861965
+        },
+        "common_band_dihedral_rms_deg": {
+          "pin_at_G05": 0.24998618028669473,
+          "pin_at_G10": 0.13783900274258976,
+          "growth_at_F05": 0.38826003792747255,
+          "growth_at_F10": 0.2761128603833676,
+          "interaction": -0.11214717754410497
+        },
+        "cup_depth": {
+          "pin_at_G05": -0.198815286642955,
+          "pin_at_G10": -0.1530053877428532,
+          "growth_at_F05": -0.04865819403584659,
+          "growth_at_F10": -0.002848295135744784,
+          "interaction": 0.045809898900101814
+        }
+      }
+    },
+    {
+      "variant": "-diagonal",
+      "area_excess": 0.3,
+      "all_four_valid": true,
+      "same_sign": {
+        "F05-G05": false,
+        "F05-G10": false,
+        "F10-G05": false,
+        "F10-G10": false
+      },
+      "effects": {
+        "rim_residual_rms": {
+          "pin_at_G05": 0.07059618202391409,
+          "pin_at_G10": 0.06815551786997465,
+          "growth_at_F05": 0.017051337180278778,
+          "growth_at_F10": 0.014610673026339338,
+          "interaction": -0.0024406641539394397
+        },
+        "common_band_dihedral_rms_deg": {
+          "pin_at_G05": 0.6484597695163696,
+          "pin_at_G10": 0.07207878147380242,
+          "growth_at_F05": 0.5671940711658312,
+          "growth_at_F10": -0.009186916876736007,
+          "interaction": -0.5763809880425672
+        },
+        "cup_depth": {
+          "pin_at_G05": -0.24898844920664828,
+          "pin_at_G10": -0.1859239182873209,
+          "growth_at_F05": -0.0689697064872406,
+          "growth_at_F10": -0.005905175567913236,
+          "interaction": 0.06306453091932737
+        }
+      }
+    },
+    {
+      "variant": "-diagonal",
+      "area_excess": 0.4,
+      "all_four_valid": true,
+      "same_sign": {
+        "F05-G05": false,
+        "F05-G10": false,
+        "F10-G05": false,
+        "F10-G10": false
+      },
+      "effects": {
+        "rim_residual_rms": {
+          "pin_at_G05": 0.08796502126368838,
+          "pin_at_G10": 0.08024207420478152,
+          "growth_at_F05": 0.02310542840146393,
+          "growth_at_F10": 0.01538248134255707,
+          "interaction": -0.007722947058906859
+        },
+        "common_band_dihedral_rms_deg": {
+          "pin_at_G05": 1.0202419873779505,
+          "pin_at_G10": 0.02324015648173372,
+          "growth_at_F05": 0.6936222386626412,
+          "growth_at_F10": -0.3033795922335756,
+          "interaction": -0.9970018308962167
+        },
+        "cup_depth": {
+          "pin_at_G05": -0.29142574825789086,
+          "pin_at_G10": -0.21301528480278686,
+          "growth_at_F05": -0.08695376465673171,
+          "growth_at_F10": -0.008543301201627735,
+          "interaction": 0.07841046345510397
+        }
+      }
+    }
+  ],
+  "warning": "ear data have a different noise mapping; this study compares attachment archives only"
+}

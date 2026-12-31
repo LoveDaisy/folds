@@ -1,0 +1,85 @@
+{
+  "selections": [
+    {
+      "run": "narrow",
+      "frame": 7,
+      "q": 0.24,
+      "label": "narrow 96x28",
+      "files": {
+        "config.json": "7bbb7ddc6fee98a9ebdf814686391510a670a8c4e779e114be76228790dfe724",
+        "history.json": "276971c059c23026c6458a882e8f672f801f15dee563ede341c3e3af46563e6a",
+        "history.npz": "4b1cc852f855b7a97a9ae401d0d56ce8063a4cd8b9ae759cfce1433d309272db",
+        "trials.jsonl": "2a76f59ea931d589231c688cc39086d4cbe232b50942e3e06da05c046f32fa28",
+        "binding.json": "804efe9f6ca9d1ac90e6416dcb558a4080496bff5177ce265be21cde642892f9"
+      },
+      "replay_sha256": "5b567e92d2ab746e2efc205a155752996a90446d274ee52004a5a8bbba0d1593",
+      "faces": "all"
+    },
+    {
+      "run": "narrow",
+      "frame": 7,
+      "q": 0.24,
+      "label": "narrow 144x42",
+      "files": {
+        "config.json": "fd932f30f8ac0c974f2d3447eac998c71676f5371d6d09bf4d064bb133bc29c1",
+        "history.json": "fe408ac8b1cbf74ed9542f3bed5522a161f61a9a2e7af25148569533e4fb4a6c",
+        "history.npz": "39f1bbea69ae500461f084362bf3a7720cf53b7495763e8256a8c08bcdf15deb",
+        "trials.jsonl": "6e3691348754f443346f7f65d9441de799e38a66a76e7b2fab52f514b4d90733",
+        "binding.json": "50a6ec1ba88a31c525d30841529c988f0b8d5caa16d11388acc02074a9a1fd1a"
+      },
+      "replay_sha256": "2c9a84905174dea124cfebc912f538cde3a82b8ee65f64a7c3961d18f2d34535",
+      "faces": "all"
+    },
+    {
+      "run": "spread",
+      "frame": 7,
+      "q": 0.24,
+      "label": "spread 96x28",
+      "files": {
+        "config.json": "1125194b1a82604a6d48c453545ccc1ad884b98aac06dccdc82b9e52d407e06c",
+        "history.json": "79ec50e0b8492f736b5f59bfbee025af00f76a60525f5f67b871f4776a8bcdac",
+        "history.npz": "042c9b04b11a21007a910c7f883178a0e8d991fe17199c7dd9e32f77e0ba3db4",
+        "trials.jsonl": "743fd81b6bb5fd0f0ec563d63a46e40290497219ffa845675f4ae0d7e0ee847f",
+        "binding.json": "ed29dd0f2c5f3d793d20767c865c50b63d2738f09e8891f44a1cab0409519b68"
+      },
+      "replay_sha256": "cf194efd6f35496a7120cb4ed6f45b69915932ac987bce87d469dfe6391f9e12",
+      "faces": "all"
+    },
+    {
+      "run": "relinked",
+      "frame": 7,
+      "q": 0.24,
+      "label": "relinked 96x28",
+      "files": {
+        "config.json": "3f250e445ad955d5a58be688b36d33e1514b1307e198b35ff59995575522b6c4",
+        "history.json": "cf29e57b70aaf4c99df3201282a4bd6c615d27fa3c906c647a4ca79cbe6b0338",
+        "history.npz": "0fb74190b59a2c13858e294fdc4c444d3141b4de4ab2297d7552caa4e5453bbb",
+        "trials.jsonl": "d8e87b0bf7fb1f2fe1af4dac4aa12fb1114c6cb6d30740ffa3621a5b5c5eaea0",
+        "binding.json": "59b8b5e2f471b75e61553134234f8e098e97f8f1d65b10aa839a3cf59a950b6d"
+      },
+      "replay_sha256": "20b44659b522734406464a9e64751c5d604656aa3c14a432eef2ef6636eda732",
+      "faces": "all"
+    }
+  ],
+  "camera": [
+    14,
+    35
+  ],
+  "limits": [
+    [
+      -0.9416044303870235,
+      1.3512866955688658
+    ],
+    [
+      -1.0600694507531592,
+      1.2328216752027301
+    ],
+    [
+      -1.4236368590473936,
+      0.8692542669084957
+    ]
+  ],
+  "equal_xyz": true,
+  "coloring": "coral = actual face normal z < 0; other faces = actual z",
+  "geometry": "raw vertices/triangles; local view selects whole actual faces"
+}

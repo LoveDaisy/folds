@@ -1,0 +1,22 @@
+{
+  "schema": "fork.browser/1",
+  "checks": [
+    "paired actual frame 0, q=0: both material circles / shared scale-camera",
+    "paired actual frame 1, q=0.04: both material circles / shared scale-camera",
+    "paired actual frame 2, q=0.06: both material circles / shared scale-camera",
+    "paired actual frame 3, q=0.08: both material circles / shared scale-camera",
+    "paired actual frame 4, q=0.1: both material circles / shared scale-camera",
+    "paired actual frame 5, q=0.12: both material circles / shared scale-camera",
+    "single-surface arm switching",
+    "desktop/mobile layout and screenshots"
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "status": "passed",
+  "source_sha256": {
+    "viewer.html": "2ce596ee407cc1cad3d3073a2673c204110fcbe446fca57470333a2753bd64a7",
+    "check-browser.mjs": "364a0f7fb9bca3c78624534bcf096e6f180cff8b6790cff0e1281592282f1f5e",
+    "data/v1/index.json": "92948a51aba40dfd88ec70c4bc52793e1f219a4416ea67f4f49634bbe551a27f",
+    "data/v1/geometry.bin": "ca0374c82e05bd62fd1de5fd3db6423ebcb96dff668b6c1f0a5ff2be5ccfb3c9"
+  }
+}

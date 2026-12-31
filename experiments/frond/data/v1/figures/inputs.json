@@ -1,0 +1,7 @@
+{
+  "source_main": "b51135b658371a8d7e5dc4c4ae92dd67126cb80b561add5adf38dc93feeb4109",
+  "source_spread": "4070ceeaed9985bd3612578c6cff4dbaa81b0f49133bcc92b89933967f4d8f70",
+  "main_frame": 3,
+  "spread_frame": 3,
+  "kind": "specified input on unchanged material triangles; not a deformed surface"
+}

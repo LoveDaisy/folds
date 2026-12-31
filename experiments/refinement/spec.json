@@ -1,0 +1,36 @@
+{
+  "id": "narrow",
+  "mesh": {
+    "n": 144,
+    "m": 42,
+    "skew": 0.12
+  },
+  "kappa": 3e-05,
+  "fields": {
+    "broad_width": 0.28,
+    "edge_width": 0.035,
+    "edge_ratio": 0.008,
+    "soft_width": 0.18
+  },
+  "growth": {
+    "spread": false
+  },
+  "seed": 7,
+  "perturb_rms": 0.00125,
+  "loads": [
+    0.0,
+    0.04,
+    0.06,
+    0.09,
+    0.12,
+    0.16,
+    0.2,
+    0.24
+  ],
+  "solver": {
+    "gtol": 2e-08,
+    "gradient_accept": 1e-07,
+    "maxiter": 16000,
+    "maxfun": 24000
+  }
+}

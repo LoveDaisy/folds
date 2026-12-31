@@ -1,0 +1,8 @@
+{
+  "brain_fem.cu": "a5a3dd35365541ddd5c16f889cc45d1a130064e28e5d9e0db11c986eeb75e725",
+  "diff_growth.cpp": "21e683f02b33a15a567e62542696d96c4d91a6a4a9b7bc4190b30e08b4c5e7b2",
+  "render_brain.py": "a9bd44a6a674aeb8abaf4368c4d445727c626e9441c858621de93fb43ed08d17",
+  "render_specimen.py": "a7fb15710c8e1aad7d1b9edafed4bb6919d83509f4581f13f08551efc250f974",
+  "render_walnut.py": "c7826fea6c30681fd9eb4fb703f66005a2adf440bb26543e3f2cbab2ec686a9d",
+  "walnut_growth.cpp": "36d5f667e86eff47e9dcdf3e35b55eb2171900b26da9b42e8f2177e8ae131da4"
+}

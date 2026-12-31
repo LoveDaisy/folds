@@ -1,0 +1,3292 @@
+{
+  "schema": "folds.coil.audit/1",
+  "states": 1298,
+  "trials": 2228,
+  "path_rejections": 0,
+  "minimum_path_lower_bound": 0.0020014412389357038,
+  "frames": [
+    {
+      "curvature": 0.0,
+      "state": 0,
+      "total_energy": 0.0,
+      "stretch": 0.0,
+      "natural_hinge": 0.0,
+      "contact": {
+        "active_pairs": 0,
+        "force_norm": 0.0,
+        "energy": 0.0
+      },
+      "free_gradient_inf": 0.0,
+      "force_converged": true,
+      "iterations": 0,
+      "exit": "free_xyz_gradient_tolerance",
+      "stability": "not_assessed",
+      "geometry": {
+        "minimum": {
+          "face_pair": [
+            45,
+            48
+          ],
+          "distance": 0.0492515233577851,
+          "barycentric": [
+            [
+              0.6209824135839903,
+              0.37901758641600974,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "xyz": [
+            [
+              0.7111885991510007,
+              -0.04967859308671923,
+              0.0
+            ],
+            [
+              0.75,
+              -0.08,
+              0.0
+            ]
+          ],
+          "material": [
+            [
+              0.7111885991510007,
+              -0.04967859308671923
+            ],
+            [
+              0.75,
+              -0.08
+            ]
+          ],
+          "material_witness_distance": 0.0492515233577851,
+          "minimum_material_vertex_distance": 0.0625,
+          "remote": false
+        },
+        "remote_minimum": {
+          "face_pair": [
+            0,
+            24
+          ],
+          "distance": 0.3125,
+          "barycentric": [
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "xyz": [
+            [
+              0.0625,
+              -0.08,
+              0.0
+            ],
+            [
+              0.375,
+              -0.08,
+              0.0
+            ]
+          ],
+          "material": [
+            [
+              0.0625,
+              -0.08
+            ],
+            [
+              0.375,
+              -0.08
+            ]
+          ],
+          "material_witness_distance": 0.3125,
+          "minimum_material_vertex_distance": 0.3125,
+          "remote": true
+        },
+        "active": []
+      },
+      "independent_static": {
+        "status": "certified_no_intersection",
+        "method": "triangle_sat_3d_v1",
+        "relative_tolerance": 1e-10,
+        "candidate_pairs": 336,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "bbox": [
+        1.0,
+        0.16,
+        0.0
+      ],
+      "directional_error": 5.071242232554139e-15
+    },
+    {
+      "curvature": 1.0,
+      "state": 210,
+      "total_energy": 9.949851326057242e-09,
+      "stretch": 9.753954118089458e-09,
+      "natural_hinge": 1.9589720796778352e-10,
+      "contact": {
+        "active_pairs": 0,
+        "force_norm": 0.0,
+        "energy": 0.0
+      },
+      "free_gradient_inf": 1.0951884617766998e-07,
+      "force_converged": true,
+      "iterations": 210,
+      "exit": "free_xyz_gradient_tolerance",
+      "stability": "not_assessed",
+      "geometry": {
+        "minimum": {
+          "face_pair": [
+            27,
+            30
+          ],
+          "distance": 0.04923526896189374,
+          "barycentric": [
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.37889248302147993,
+              0.0,
+              0.6211075169785201
+            ]
+          ],
+          "xyz": [
+            [
+              0.4303872307670205,
+              0.0813950532138671,
+              0.06267354430546475
+            ],
+            [
+              0.4660378454202944,
+              0.05182429266633865,
+              0.0793683190938385
+            ]
+          ],
+          "material": [
+            [
+              0.4375,
+              0.08
+            ],
+            [
+              0.4763192198111575,
+              0.049688601358281605
+            ]
+          ],
+          "material_witness_distance": 0.04925152499531492,
+          "minimum_material_vertex_distance": 0.0625,
+          "remote": false
+        },
+        "remote_minimum": {
+          "face_pair": [
+            18,
+            43
+          ],
+          "distance": 0.3112671739877407,
+          "barycentric": [
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              0.014592195373097607,
+              0.0,
+              0.9854078046269024
+            ]
+          ],
+          "xyz": [
+            [
+              0.3104825839822386,
+              0.08030031724096101,
+              0.027712458440213895
+            ],
+            [
+              0.6002071852085318,
+              0.0845449398770157,
+              0.14141774514781294
+            ]
+          ],
+          "material": [
+            [
+              0.3125,
+              0.08
+            ],
+            [
+              0.625,
+              0.07883262437015219
+            ]
+          ],
+          "material_witness_distance": 0.3125021804177711,
+          "minimum_material_vertex_distance": 0.3125,
+          "remote": true
+        },
+        "active": []
+      },
+      "independent_static": {
+        "status": "certified_no_intersection",
+        "method": "triangle_sat_3d_v1",
+        "relative_tolerance": 1e-10,
+        "candidate_pairs": 262,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "bbox": [
+        0.8847029556304938,
+        0.18991820730163259,
+        0.4168475730920684
+      ],
+      "directional_error": 1.0808331637887605e-14
+    },
+    {
+      "curvature": 2.0,
+      "state": 281,
+      "total_energy": 1.5068940308997585e-07,
+      "stretch": 1.3964569810753332e-07,
+      "natural_hinge": 1.1043704982442527e-08,
+      "contact": {
+        "active_pairs": 0,
+        "force_norm": 0.0,
+        "energy": 0.0
+      },
+      "free_gradient_inf": 1.7973388188616797e-07,
+      "force_converged": true,
+      "iterations": 71,
+      "exit": "free_xyz_gradient_tolerance",
+      "stability": "not_assessed",
+      "geometry": {
+        "minimum": {
+          "face_pair": [
+            33,
+            36
+          ],
+          "distance": 0.04919020377175511,
+          "barycentric": [
+            [
+              0.6214527223879278,
+              0.37854727761207224,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "xyz": [
+            [
+              0.45745015502425496,
+              -0.03478893964248443,
+              0.20723850124353907
+            ],
+            [
+              0.4752955033293026,
+              -0.05972210094007035,
+              0.24570351338037438
+            ]
+          ],
+          "material": [
+            [
+              0.5236592048507546,
+              -0.049716217791034224
+            ],
+            [
+              0.5625,
+              -0.08
+            ]
+          ],
+          "material_witness_distance": 0.049251546500650306,
+          "minimum_material_vertex_distance": 0.0625,
+          "remote": false
+        },
+        "remote_minimum": {
+          "face_pair": [
+            24,
+            48
+          ],
+          "distance": 0.3076113619230216,
+          "barycentric": [
+            [
+              0.0,
+              0.9416035307904059,
+              0.05839646920959411
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "xyz": [
+            [
+              0.3979259977489288,
+              -0.06694013579579038,
+              0.14817339918837447
+            ],
+            [
+              0.5442990548795598,
+              -0.028308551930331705,
+              0.41595554732079804
+            ]
+          ],
+          "material": [
+            [
+              0.4375,
+              -0.07532828246323248
+            ],
+            [
+              0.75,
+              -0.08
+            ]
+          ],
+          "material_witness_distance": 0.312534917960767,
+          "minimum_material_vertex_distance": 0.3125,
+          "remote": true
+        },
+        "active": []
+      },
+      "independent_static": {
+        "status": "certified_no_intersection",
+        "method": "triangle_sat_3d_v1",
+        "relative_tolerance": 1e-10,
+        "candidate_pairs": 260,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "bbox": [
+        0.6031479560532419,
+        0.266451944600683,
+        0.6528681464461364
+      ],
+      "directional_error": 2.1417779503008536e-15
+    },
+    {
+      "curvature": 3.0,
+      "state": 350,
+      "total_energy": 7.011578527333004e-07,
+      "stretch": 5.961446876426682e-07,
+      "natural_hinge": 1.050131650906322e-07,
+      "contact": {
+        "active_pairs": 0,
+        "force_norm": 0.0,
+        "energy": 0.0
+      },
+      "free_gradient_inf": 1.8746711677530966e-07,
+      "force_converged": true,
+      "iterations": 69,
+      "exit": "free_xyz_gradient_tolerance",
+      "stability": "not_assessed",
+      "geometry": {
+        "minimum": {
+          "face_pair": [
+            37,
+            40
+          ],
+          "distance": 0.04912479957129474,
+          "barycentric": [
+            [
+              0.6219478805304838,
+              0.3780521194695162,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "xyz": [
+            [
+              0.39087629969378335,
+              -0.0030843313625862102,
+              0.34152700129405067
+            ],
+            [
+              0.3796167994507899,
+              -0.01988506675165987,
+              0.38629534812062266
+            ]
+          ],
+          "material": [
+            [
+              0.5861282574668447,
+              -0.049755830442438705
+            ],
+            [
+              0.625,
+              -0.08
+            ]
+          ],
+          "material_witness_distance": 0.049251620884905215,
+          "minimum_material_vertex_distance": 0.0625,
+          "remote": false
+        },
+        "remote_minimum": {
+          "face_pair": [
+            28,
+            52
+          ],
+          "distance": 0.30162299590201835,
+          "barycentric": [
+            [
+              0.0,
+              0.8689427472778324,
+              0.13105725272216756
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "xyz": [
+            [
+              0.3741499553470077,
+              -0.04088301187337686,
+              0.26361733560459366
+            ],
+            [
+              0.31562109148901885,
+              0.050082843257452006,
+              0.5451773060420105
+            ]
+          ],
+          "material": [
+            [
+              0.5,
+              -0.0695154197822266
+            ],
+            [
+              0.8125,
+              -0.08
+            ]
+          ],
+          "material_witness_distance": 0.31267583280826633,
+          "minimum_material_vertex_distance": 0.3125,
+          "remote": true
+        },
+        "active": []
+      },
+      "independent_static": {
+        "status": "certified_no_intersection",
+        "method": "triangle_sat_3d_v1",
+        "relative_tolerance": 1e-10,
+        "candidate_pairs": 256,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "bbox": [
+        0.42978267380536195,
+        0.35727616330503265,
+        0.6365577293026212
+      ],
+      "directional_error": 1.6320169777074757e-14
+    },
+    {
+      "curvature": 4.0,
+      "state": 428,
+      "total_energy": 1.9933097608755126e-06,
+      "stretch": 1.5228345542100026e-06,
+      "natural_hinge": 4.7047520666550986e-07,
+      "contact": {
+        "active_pairs": 0,
+        "force_norm": 0.0,
+        "energy": 0.0
+      },
+      "free_gradient_inf": 1.4665378513010542e-07,
+      "force_converged": true,
+      "iterations": 78,
+      "exit": "free_xyz_gradient_tolerance",
+      "stability": "not_assessed",
+      "geometry": {
+        "minimum": {
+          "face_pair": [
+            41,
+            44
+          ],
+          "distance": 0.04904828417421165,
+          "barycentric": [
+            [
+              0.6225200188379743,
+              0.37747998116202575,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "xyz": [
+            [
+              0.24246583915462927,
+              0.05293880186376659,
+              0.42579193744419175
+            ],
+            [
+              0.20172848842021823,
+              0.04546882038123079,
+              0.45206743576917835
+            ]
+          ],
+          "material": [
+            [
+              0.6485924988226266,
+              -0.04980160150703794
+            ],
+            [
+              0.6875,
+              -0.08
+            ]
+          ],
+          "material_witness_distance": 0.049251770723569385,
+          "minimum_material_vertex_distance": 0.0625,
+          "remote": false
+        },
+        "remote_minimum": {
+          "face_pair": [
+            28,
+            52
+          ],
+          "distance": 0.29336292076113296,
+          "barycentric": [
+            [
+              0.0,
+              0.7690879996034318,
+              0.23091200039656823
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "xyz": [
+            [
+              0.29688432808287524,
+              -0.014241926929668991,
+              0.30661335551800806
+            ],
+            [
+              0.10334731178830746,
+              0.1111348837093583,
+              0.48795800516415694
+            ]
+          ],
+          "material": [
+            [
+              0.5,
+              -0.06152703996827454
+            ],
+            [
+              0.8125,
+              -0.08
+            ]
+          ],
+          "material_witness_distance": 0.31304552424900395,
+          "minimum_material_vertex_distance": 0.3125,
+          "remote": true
+        },
+        "active": []
+      },
+      "independent_static": {
+        "status": "certified_no_intersection",
+        "method": "triangle_sat_3d_v1",
+        "relative_tolerance": 1e-10,
+        "candidate_pairs": 254,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "bbox": [
+        0.3816581505890702,
+        0.4276898432353527,
+        0.49644759016752754
+      ],
+      "directional_error": 8.802875878184463e-15
+    },
+    {
+      "curvature": 5.0,
+      "state": 488,
+      "total_energy": 4.3159372583650796e-06,
+      "stretch": 2.9223597757473834e-06,
+      "natural_hinge": 1.3935774826176966e-06,
+      "contact": {
+        "active_pairs": 0,
+        "force_norm": 0.0,
+        "energy": 0.0
+      },
+      "free_gradient_inf": 1.9804248822516274e-07,
+      "force_converged": true,
+      "iterations": 60,
+      "exit": "free_xyz_gradient_tolerance",
+      "stability": "not_assessed",
+      "geometry": {
+        "minimum": {
+          "face_pair": [
+            45,
+            48
+          ],
+          "distance": 0.04896851747123052,
+          "barycentric": [
+            [
+              0.6231405937222485,
+              0.37685940627775144,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "xyz": [
+            [
+              0.061543304657170284,
+              0.1240810310507202,
+              0.39214882037191723
+            ],
+            [
+              0.014782219338437678,
+              0.12056853022695184,
+              0.3780428308246559
+            ]
+          ],
+          "material": [
+            [
+              0.7110537128923594,
+              -0.04985124749777988
+            ],
+            [
+              0.75,
+              -0.08
+            ]
+          ],
+          "material_witness_distance": 0.04925201068901548,
+          "minimum_material_vertex_distance": 0.0625,
+          "remote": false
+        },
+        "remote_minimum": {
+          "face_pair": [
+            3,
+            60
+          ],
+          "distance": 0.24096678183835732,
+          "barycentric": [
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "xyz": [
+            [
+              0.0009950951272996254,
+              0.0777097960513936,
+              0.022136515072362334
+            ],
+            [
+              -0.07170705577732721,
+              0.23391572578090472,
+              0.1905974741124746
+            ]
+          ],
+          "material": [
+            [
+              0.0,
+              0.08
+            ],
+            [
+              1.0,
+              -0.08
+            ]
+          ],
+          "material_witness_distance": 1.012719112093773,
+          "minimum_material_vertex_distance": 0.8895082911361759,
+          "remote": true
+        },
+        "active": []
+      },
+      "independent_static": {
+        "status": "certified_no_intersection",
+        "method": "triangle_sat_3d_v1",
+        "relative_tolerance": 1e-10,
+        "candidate_pairs": 252,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "bbox": [
+        0.3628834840808154,
+        0.45679173763497233,
+        0.39990963502180926
+      ],
+      "directional_error": 7.799451664458355e-15
+    },
+    {
+      "curvature": 6.0,
+      "state": 559,
+      "total_energy": 7.872952613338195e-06,
+      "stretch": 4.686146966100421e-06,
+      "natural_hinge": 3.186805647237774e-06,
+      "contact": {
+        "active_pairs": 0,
+        "force_norm": 0.0,
+        "energy": 0.0
+      },
+      "free_gradient_inf": 1.7599351510069045e-07,
+      "force_converged": true,
+      "iterations": 71,
+      "exit": "free_xyz_gradient_tolerance",
+      "stability": "not_assessed",
+      "geometry": {
+        "minimum": {
+          "face_pair": [
+            45,
+            48
+          ],
+          "distance": 0.04888891397833405,
+          "barycentric": [
+            [
+              0.6167223698737262,
+              0.3832776301262738,
+              0.0
+            ],
+            [
+              0.9929761140803088,
+              0.0,
+              0.007023885919691164
+            ]
+          ],
+          "xyz": [
+            [
+              -0.01955999584690038,
+              0.15298237159971242,
+              0.28130304809159806
+            ],
+            [
+              -0.048668727152640284,
+              0.14600383694981375,
+              0.24264935841142202
+            ]
+          ],
+          "material": [
+            [
+              0.711454851882892,
+              -0.049337789589898096
+            ],
+            [
+              0.7504389928699807,
+              -0.07943808912642471
+            ]
+          ],
+          "material_witness_distance": 0.04925232259183147,
+          "minimum_material_vertex_distance": 0.0625,
+          "remote": false
+        },
+        "remote_minimum": {
+          "face_pair": [
+            3,
+            60
+          ],
+          "distance": 0.13442220294780965,
+          "barycentric": [
+            [
+              0.0,
+              0.2559717578293478,
+              0.7440282421706522
+            ],
+            [
+              0.3017530301746979,
+              0.6982469698253021,
+              0.0
+            ]
+          ],
+          "xyz": [
+            [
+              0.01688590523373432,
+              0.07763279916233859,
+              0.0214827602458955
+            ],
+            [
+              0.01918316186086224,
+              0.20884085163615637,
+              0.05061175307707873
+            ]
+          ],
+          "material": [
+            [
+              0.015998234864334236,
+              0.08
+            ],
+            [
+              0.9811404356140814,
+              -0.08
+            ]
+          ],
+          "material_witness_distance": 0.9783146056704178,
+          "minimum_material_vertex_distance": 0.8895082911361759,
+          "remote": true
+        },
+        "active": []
+      },
+      "independent_static": {
+        "status": "certified_no_intersection",
+        "method": "triangle_sat_3d_v1",
+        "relative_tolerance": 1e-10,
+        "candidate_pairs": 253,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "bbox": [
+        0.31278665544580375,
+        0.4452559288195607,
+        0.3387897024530221
+      ],
+      "directional_error": 3.3345790199807706e-14
+    },
+    {
+      "curvature": 7.0,
+      "state": 639,
+      "total_energy": 1.2784878470439222e-05,
+      "stretch": 6.665043595598641e-06,
+      "natural_hinge": 6.119834874840581e-06,
+      "contact": {
+        "active_pairs": 0,
+        "force_norm": 0.0,
+        "energy": 0.0
+      },
+      "free_gradient_inf": 1.2766338034769779e-07,
+      "force_converged": true,
+      "iterations": 80,
+      "exit": "free_xyz_gradient_tolerance",
+      "stability": "not_assessed",
+      "geometry": {
+        "minimum": {
+          "face_pair": [
+            45,
+            48
+          ],
+          "distance": 0.04880985066088568,
+          "barycentric": [
+            [
+              0.580416297292258,
+              0.419583702707742,
+              0.0
+            ],
+            [
+              0.9557264701162284,
+              0.0,
+              0.044273529883771645
+            ]
+          ],
+          "xyz": [
+            [
+              -0.03592122794909668,
+              0.1680664179104846,
+              0.16250558505935916
+            ],
+            [
+              -0.03628364841414319,
+              0.15353763606182913,
+              0.1159096123692365
+            ]
+          ],
+          "material": [
+            [
+              0.7137239814192338,
+              -0.04643330378338064
+            ],
+            [
+              0.7527670956177357,
+              -0.07645811760929827
+            ]
+          ],
+          "material_witness_distance": 0.049252961450031385,
+          "minimum_material_vertex_distance": 0.0625,
+          "remote": false
+        },
+        "remote_minimum": {
+          "face_pair": [
+            7,
+            56
+          ],
+          "distance": 0.09236417949115278,
+          "barycentric": [
+            [
+              0.0,
+              0.346882439099197,
+              0.653117560900803
+            ],
+            [
+              0.36623156687926095,
+              0.633768433120739,
+              0.0
+            ]
+          ],
+          "xyz": [
+            [
+              0.0827899553698492,
+              0.0796767689416162,
+              0.011797326177864182
+            ],
+            [
+              0.0814629743118937,
+              0.17159224674858503,
+              0.02079319822354892
+            ]
+          ],
+          "material": [
+            [
+              0.08418015244369981,
+              0.08
+            ],
+            [
+              0.9146105270700462,
+              -0.08
+            ]
+          ],
+          "material_witness_distance": 0.8457036165832886,
+          "minimum_material_vertex_distance": 0.7668767828015136,
+          "remote": true
+        },
+        "active": []
+      },
+      "independent_static": {
+        "status": "certified_no_intersection",
+        "method": "triangle_sat_3d_v1",
+        "relative_tolerance": 1e-10,
+        "candidate_pairs": 252,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "bbox": [
+        0.27556087830331644,
+        0.41207572549430427,
+        0.2923520077665305
+      ],
+      "directional_error": 1.4639201242009639e-15
+    },
+    {
+      "curvature": 8.0,
+      "state": 710,
+      "total_energy": 1.9109475105789776e-05,
+      "stretch": 8.716749309464715e-06,
+      "natural_hinge": 1.0392725796325062e-05,
+      "contact": {
+        "active_pairs": 0,
+        "force_norm": 0.0,
+        "energy": 0.0
+      },
+      "free_gradient_inf": 1.98088947697784e-07,
+      "force_converged": true,
+      "iterations": 71,
+      "exit": "free_xyz_gradient_tolerance",
+      "stability": "not_assessed",
+      "geometry": {
+        "minimum": {
+          "face_pair": [
+            45,
+            48
+          ],
+          "distance": 0.0487278425627403,
+          "barycentric": [
+            [
+              0.5479215974223928,
+              0.4520784025776073,
+              0.0
+            ],
+            [
+              0.9221438180973253,
+              0.0,
+              0.07785618190267474
+            ]
+          ],
+          "xyz": [
+            [
+              0.0013435163934352162,
+              0.16667478139922032,
+              0.06897343786803539
+            ],
+            [
+              0.027675531050110173,
+              0.14367552592648267,
+              0.03503140061863612
+            ]
+          ],
+          "material": [
+            [
+              0.7157549001611005,
+              -0.043833727793791424
+            ],
+            [
+              0.7548660113689172,
+              -0.07377150544778602
+            ]
+          ],
+          "material_witness_distance": 0.049253929292699256,
+          "minimum_material_vertex_distance": 0.0625,
+          "remote": false
+        },
+        "remote_minimum": {
+          "face_pair": [
+            7,
+            48
+          ],
+          "distance": 0.06101250526623275,
+          "barycentric": [
+            [
+              0.0,
+              0.17310448401616763,
+              0.8268955159838324
+            ],
+            [
+              0.18305766596465078,
+              0.8169423340353492,
+              0.0
+            ]
+          ],
+          "xyz": [
+            [
+              0.0718509938013151,
+              0.07955668588734421,
+              0.011681792581427385
+            ],
+            [
+              0.07073717147041894,
+              0.14012312644841263,
+              0.018961317046654755
+            ]
+          ],
+          "material": [
+            [
+              0.07331903025101047,
+              0.08
+            ],
+            [
+              0.8010588958772094,
+              -0.08
+            ]
+          ],
+          "material_witness_distance": 0.7451210049526439,
+          "minimum_material_vertex_distance": 0.6451550201308209,
+          "remote": true
+        },
+        "active": []
+      },
+      "independent_static": {
+        "status": "certified_no_intersection",
+        "method": "triangle_sat_3d_v1",
+        "relative_tolerance": 1e-10,
+        "candidate_pairs": 252,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "bbox": [
+        0.2865235308615699,
+        0.3824590886631766,
+        0.2591525353809368
+      ],
+      "directional_error": 9.54513504201475e-14
+    },
+    {
+      "curvature": 9.0,
+      "state": 782,
+      "total_energy": 2.6864743480528403e-05,
+      "stretch": 1.0733204886504142e-05,
+      "natural_hinge": 1.613153859402426e-05,
+      "contact": {
+        "active_pairs": 0,
+        "force_norm": 0.0,
+        "energy": 0.0
+      },
+      "free_gradient_inf": 1.7205517029219155e-07,
+      "force_converged": true,
+      "iterations": 72,
+      "exit": "free_xyz_gradient_tolerance",
+      "stability": "not_assessed",
+      "geometry": {
+        "minimum": {
+          "face_pair": [
+            7,
+            44
+          ],
+          "distance": 0.036496845856720195,
+          "barycentric": [
+            [
+              0.0,
+              0.3054352504900695,
+              0.6945647495099305
+            ],
+            [
+              0.32882223964947377,
+              0.6711777603505262,
+              0.0
+            ]
+          ],
+          "xyz": [
+            [
+              0.07980091450168889,
+              0.0795392041282454,
+              0.01346031636226901
+            ],
+            [
+              0.07917874450312515,
+              0.11586210503403094,
+              0.016964532647055865
+            ]
+          ],
+          "material": [
+            [
+              0.08158970315562934,
+              0.08
+            ],
+            [
+              0.7294486100219079,
+              -0.08
+            ]
+          ],
+          "material_witness_distance": 0.6673238817890226,
+          "minimum_material_vertex_distance": 0.584813004301375,
+          "remote": true
+        },
+        "remote_minimum": {
+          "face_pair": [
+            7,
+            44
+          ],
+          "distance": 0.036496845856720195,
+          "barycentric": [
+            [
+              0.0,
+              0.3054352504900695,
+              0.6945647495099305
+            ],
+            [
+              0.32882223964947377,
+              0.6711777603505262,
+              0.0
+            ]
+          ],
+          "xyz": [
+            [
+              0.07980091450168889,
+              0.0795392041282454,
+              0.01346031636226901
+            ],
+            [
+              0.07917874450312515,
+              0.11586210503403094,
+              0.016964532647055865
+            ]
+          ],
+          "material": [
+            [
+              0.08158970315562934,
+              0.08
+            ],
+            [
+              0.7294486100219079,
+              -0.08
+            ]
+          ],
+          "material_witness_distance": 0.6673238817890226,
+          "minimum_material_vertex_distance": 0.584813004301375,
+          "remote": true
+        },
+        "active": []
+      },
+      "independent_static": {
+        "status": "certified_no_intersection",
+        "method": "triangle_sat_3d_v1",
+        "relative_tolerance": 1e-10,
+        "candidate_pairs": 252,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "bbox": [
+        0.2805334353644083,
+        0.3737551016820017,
+        0.23384401714315964
+      ],
+      "directional_error": 1.0207989777184064e-13
+    },
+    {
+      "curvature": 10.0,
+      "state": 858,
+      "total_energy": 3.6062103677948586e-05,
+      "stretch": 1.2643919936486855e-05,
+      "natural_hinge": 2.3418165929051083e-05,
+      "contact": {
+        "active_pairs": 2,
+        "force_norm": 2.0098277252284048e-05,
+        "energy": 1.7812410641553528e-11
+      },
+      "free_gradient_inf": 1.832938319399767e-07,
+      "force_converged": true,
+      "iterations": 76,
+      "exit": "free_xyz_gradient_tolerance",
+      "stability": "not_assessed",
+      "geometry": {
+        "minimum": {
+          "face_pair": [
+            7,
+            40
+          ],
+          "distance": 0.017998620602576853,
+          "barycentric": [
+            [
+              0.0,
+              0.2795362307583238,
+              0.7204637692416762
+            ],
+            [
+              0.36326551011293173,
+              0.6367344898870683,
+              0.0
+            ]
+          ],
+          "xyz": [
+            [
+              0.07802178177209083,
+              0.07945751440471137,
+              0.014112059597351775
+            ],
+            [
+              0.07768843649896932,
+              0.09736510200676902,
+              0.015889003828053007
+            ]
+          ],
+          "material": [
+            [
+              0.07997101442239524,
+              0.08
+            ],
+            [
+              0.6647959056179418,
+              -0.08
+            ]
+          ],
+          "material_witness_distance": 0.6063168753728391,
+          "minimum_material_vertex_distance": 0.5249761899362675,
+          "remote": true
+        },
+        "remote_minimum": {
+          "face_pair": [
+            7,
+            40
+          ],
+          "distance": 0.017998620602576853,
+          "barycentric": [
+            [
+              0.0,
+              0.2795362307583238,
+              0.7204637692416762
+            ],
+            [
+              0.36326551011293173,
+              0.6367344898870683,
+              0.0
+            ]
+          ],
+          "xyz": [
+            [
+              0.07802178177209083,
+              0.07945751440471137,
+              0.014112059597351775
+            ],
+            [
+              0.07768843649896932,
+              0.09736510200676902,
+              0.015889003828053007
+            ]
+          ],
+          "material": [
+            [
+              0.07997101442239524,
+              0.08
+            ],
+            [
+              0.6647959056179418,
+              -0.08
+            ]
+          ],
+          "material_witness_distance": 0.6063168753728391,
+          "minimum_material_vertex_distance": 0.5249761899362675,
+          "remote": true
+        },
+        "active": [
+          {
+            "face_pair": [
+              7,
+              40
+            ],
+            "distance": 0.017998620602576853,
+            "barycentric": [
+              [
+                0.0,
+                0.2795362307583238,
+                0.7204637692416762
+              ],
+              [
+                0.36326551011293173,
+                0.6367344898870683,
+                0.0
+              ]
+            ],
+            "xyz": [
+              [
+                0.07802178177209083,
+                0.07945751440471137,
+                0.014112059597351775
+              ],
+              [
+                0.07768843649896932,
+                0.09736510200676902,
+                0.015889003828053007
+              ]
+            ],
+            "material": [
+              [
+                0.07997101442239524,
+                0.08
+              ],
+              [
+                0.6647959056179418,
+                -0.08
+              ]
+            ],
+            "material_witness_distance": 0.6063168753728391,
+            "minimum_material_vertex_distance": 0.5249761899362675,
+            "remote": true
+          },
+          {
+            "face_pair": [
+              23,
+              56
+            ],
+            "distance": 0.017998711689137928,
+            "barycentric": [
+              [
+                0.0,
+                0.36438040310266384,
+                0.6356195968973362
+              ],
+              [
+                0.28061907889814275,
+                0.7193809211018573,
+                0.0
+              ]
+            ],
+            "xyz": [
+              [
+                0.15142691596534885,
+                0.11897534427717243,
+                0.18793634728015343
+              ],
+              [
+                0.16019004044986937,
+                0.13458077356337303,
+                0.18603060634002017
+              ]
+            ],
+            "material": [
+              [
+                0.3352737751939165,
+                0.08
+              ],
+              [
+                0.9199613075688661,
+                -0.08
+              ]
+            ],
+            "material_witness_distance": 0.606184386564606,
+            "minimum_material_vertex_distance": 0.5249761899362675,
+            "remote": true
+          }
+        ]
+      },
+      "independent_static": {
+        "status": "certified_no_intersection",
+        "method": "triangle_sat_3d_v1",
+        "relative_tolerance": 1e-10,
+        "candidate_pairs": 255,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "bbox": [
+        0.2598750752650551,
+        0.38768958089437977,
+        0.22272396789357135
+      ],
+      "directional_error": 4.02617676174008e-14
+    },
+    {
+      "curvature": 11.0,
+      "state": 990,
+      "total_energy": 5.190962886533401e-05,
+      "stretch": 1.5146991336755822e-05,
+      "natural_hinge": 3.675721660690977e-05,
+      "contact": {
+        "active_pairs": 4,
+        "force_norm": 0.000423635965809411,
+        "energy": 5.4209216684136576e-09
+      },
+      "free_gradient_inf": 8.517834522750559e-08,
+      "force_converged": true,
+      "iterations": 132,
+      "exit": "free_xyz_gradient_tolerance",
+      "stability": "not_assessed",
+      "geometry": {
+        "minimum": {
+          "face_pair": [
+            3,
+            32
+          ],
+          "distance": 0.01797749838950228,
+          "barycentric": [
+            [
+              0.0,
+              0.00022389298695713045,
+              0.9997761070130429
+            ],
+            [
+              0.23526717766145144,
+              0.7647328223385486,
+              0.0
+            ]
+          ],
+          "xyz": [
+            [
+              0.005884252448490721,
+              0.0719926742275313,
+              0.0417419345320919
+            ],
+            [
+              0.006938094793260254,
+              0.0888456197634927,
+              0.04791105857192499
+            ]
+          ],
+          "material": [
+            [
+              1.3993311684820653e-05,
+              0.08
+            ],
+            [
+              0.5477958013961592,
+              -0.08
+            ]
+          ],
+          "material_witness_distance": 0.5706705785900443,
+          "minimum_material_vertex_distance": 0.465839296324387,
+          "remote": true
+        },
+        "remote_minimum": {
+          "face_pair": [
+            3,
+            32
+          ],
+          "distance": 0.01797749838950228,
+          "barycentric": [
+            [
+              0.0,
+              0.00022389298695713045,
+              0.9997761070130429
+            ],
+            [
+              0.23526717766145144,
+              0.7647328223385486,
+              0.0
+            ]
+          ],
+          "xyz": [
+            [
+              0.005884252448490721,
+              0.0719926742275313,
+              0.0417419345320919
+            ],
+            [
+              0.006938094793260254,
+              0.0888456197634927,
+              0.04791105857192499
+            ]
+          ],
+          "material": [
+            [
+              1.3993311684820653e-05,
+              0.08
+            ],
+            [
+              0.5477958013961592,
+              -0.08
+            ]
+          ],
+          "material_witness_distance": 0.5706705785900443,
+          "minimum_material_vertex_distance": 0.465839296324387,
+          "remote": true
+        },
+        "active": [
+          {
+            "face_pair": [
+              3,
+              32
+            ],
+            "distance": 0.01797749838950228,
+            "barycentric": [
+              [
+                0.0,
+                0.00022389298695713045,
+                0.9997761070130429
+              ],
+              [
+                0.23526717766145144,
+                0.7647328223385486,
+                0.0
+              ]
+            ],
+            "xyz": [
+              [
+                0.005884252448490721,
+                0.0719926742275313,
+                0.0417419345320919
+              ],
+              [
+                0.006938094793260254,
+                0.0888456197634927,
+                0.04791105857192499
+              ]
+            ],
+            "material": [
+              [
+                1.3993311684820653e-05,
+                0.08
+              ],
+              [
+                0.5477958013961592,
+                -0.08
+              ]
+            ],
+            "material_witness_distance": 0.5706705785900443,
+            "minimum_material_vertex_distance": 0.465839296324387,
+            "remote": true
+          },
+          {
+            "face_pair": [
+              15,
+              44
+            ],
+            "distance": 0.017993261388703434,
+            "barycentric": [
+              [
+                0.0,
+                0.10197081390728624,
+                0.8980291860927138
+              ],
+              [
+                0.0901697129027158,
+                0.9098302870972842,
+                0.0
+              ]
+            ],
+            "xyz": [
+              [
+                0.16747995981705213,
+                0.08236180801600261,
+                0.07070418022574086
+              ],
+              [
+                0.17027640474294498,
+                0.09981410905632292,
+                0.06733453045511353
+              ]
+            ],
+            "material": [
+              [
+                0.19387317586920538,
+                0.08
+              ],
+              [
+                0.7443643929435803,
+                -0.08
+              ]
+            ],
+            "material_witness_distance": 0.5732718204098528,
+            "minimum_material_vertex_distance": 0.465839296324387,
+            "remote": true
+          },
+          {
+            "face_pair": [
+              19,
+              48
+            ],
+            "distance": 0.017992080164032725,
+            "barycentric": [
+              [
+                0.0,
+                0.08822693894399336,
+                0.9117730610560066
+              ],
+              [
+                0.10325672941532982,
+                0.8967432705846702,
+                0.0
+              ]
+            ],
+            "xyz": [
+              [
+                0.17568075305363334,
+                0.0929897177655317,
+                0.12929849953044067
+              ],
+              [
+                0.18193737334861954,
+                0.10943051170583246,
+                0.1255209413606812
+              ]
+            ],
+            "material": [
+              [
+                0.2555141836839996,
+                0.08
+              ],
+              [
+                0.8060464544115419,
+                -0.08
+              ]
+            ],
+            "material_witness_distance": 0.5733112427926247,
+            "minimum_material_vertex_distance": 0.465839296324387,
+            "remote": true
+          },
+          {
+            "face_pair": [
+              31,
+              60
+            ],
+            "distance": 0.017978326763630297,
+            "barycentric": [
+              [
+                0.0,
+                0.24410699561723093,
+                0.7558930043827691
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "xyz": [
+              [
+                0.051659453091114096,
+                0.18811390753429388,
+                0.18274464311889962
+              ],
+              [
+                0.06133578353272766,
+                0.2024415054027965,
+                0.18767503881529632
+              ]
+            ],
+            "material": [
+              [
+                0.4527566872260769,
+                0.08
+              ],
+              [
+                1.0,
+                -0.08
+              ]
+            ],
+            "material_witness_distance": 0.5701537015365049,
+            "minimum_material_vertex_distance": 0.465839296324387,
+            "remote": true
+          }
+        ]
+      },
+      "independent_static": {
+        "status": "certified_no_intersection",
+        "method": "triangle_sat_3d_v1",
+        "relative_tolerance": 1e-10,
+        "candidate_pairs": 261,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "bbox": [
+        0.24737897406656228,
+        0.4115186246734743,
+        0.22014003981720928
+      ],
+      "directional_error": 9.421100479953863e-14
+    },
+    {
+      "curvature": 12.0,
+      "state": 1147,
+      "total_energy": 7.226407324779251e-05,
+      "stretch": 1.6622823139150846e-05,
+      "natural_hinge": 5.56364885591914e-05,
+      "contact": {
+        "active_pairs": 14,
+        "force_norm": 0.0004961466550596039,
+        "energy": 4.761549450271979e-09
+      },
+      "free_gradient_inf": 1.4468385957773456e-07,
+      "force_converged": true,
+      "iterations": 157,
+      "exit": "free_xyz_gradient_tolerance",
+      "stability": "not_assessed",
+      "geometry": {
+        "minimum": {
+          "face_pair": [
+            35,
+            60
+          ],
+          "distance": 0.017981375519875397,
+          "barycentric": [
+            [
+              0.061582808427416036,
+              0.12680983704810786,
+              0.8116073545244761
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "xyz": [
+            [
+              0.018971853115365735,
+              0.21539260147229264,
+              0.08592102909421133
+            ],
+            [
+              0.03506682351256747,
+              0.20913859879488728,
+              0.09093792494832079
+            ]
+          ],
+          "material": [
+            [
+              0.5079256148155067,
+              0.07507337532580671
+            ],
+            [
+              1.0,
+              -0.08
+            ]
+          ],
+          "material_witness_distance": 0.5159311507261755,
+          "minimum_material_vertex_distance": 0.4077070026379238,
+          "remote": true
+        },
+        "remote_minimum": {
+          "face_pair": [
+            35,
+            60
+          ],
+          "distance": 0.017981375519875397,
+          "barycentric": [
+            [
+              0.061582808427416036,
+              0.12680983704810786,
+              0.8116073545244761
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "xyz": [
+            [
+              0.018971853115365735,
+              0.21539260147229264,
+              0.08592102909421133
+            ],
+            [
+              0.03506682351256747,
+              0.20913859879488728,
+              0.09093792494832079
+            ]
+          ],
+          "material": [
+            [
+              0.5079256148155067,
+              0.07507337532580671
+            ],
+            [
+              1.0,
+              -0.08
+            ]
+          ],
+          "material_witness_distance": 0.5159311507261755,
+          "minimum_material_vertex_distance": 0.4077070026379238,
+          "remote": true
+        },
+        "active": [
+          {
+            "face_pair": [
+              3,
+              28
+            ],
+            "distance": 0.017981404259005934,
+            "barycentric": [
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.12437395924980442,
+                0.8101699400630847,
+                0.06545610068711084
+              ]
+            ],
+            "xyz": [
+              [
+                0.007996064854635342,
+                0.07139992531079473,
+                0.045214576518600315
+              ],
+              [
+                -0.009095331469738671,
+                0.07479819346374184,
+                0.040779844917969175
+              ]
+            ],
+            "material": [
+              [
+                0.0,
+                0.08
+              ],
+              [
+                0.49222662754688723,
+                -0.07476351194503114
+              ]
+            ],
+            "material_witness_distance": 0.515983330637475,
+            "minimum_material_vertex_distance": 0.4077070026379238,
+            "remote": true
+          },
+          {
+            "face_pair": [
+              6,
+              40
+            ],
+            "distance": 0.017996484978418208,
+            "barycentric": [
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.5117564739693503,
+                0.4882435260306497,
+                0.0
+              ]
+            ],
+            "xyz": [
+              [
+                0.12137416573373574,
+                0.0793862419586815,
+                0.023303964783985526
+              ],
+              [
+                0.12889561306988584,
+                0.09043534998996755,
+                0.011253300351643085
+              ]
+            ],
+            "material": [
+              [
+                0.125,
+                0.08
+              ],
+              [
+                0.6555152203769156,
+                -0.08
+              ]
+            ],
+            "material_witness_distance": 0.5541176761767912,
+            "minimum_material_vertex_distance": 0.5063595560468865,
+            "remote": true
+          },
+          {
+            "face_pair": [
+              7,
+              40
+            ],
+            "distance": 0.017996484978418208,
+            "barycentric": [
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.5117564739693503,
+                0.4882435260306497,
+                0.0
+              ]
+            ],
+            "xyz": [
+              [
+                0.12137416573373574,
+                0.0793862419586815,
+                0.023303964783985526
+              ],
+              [
+                0.12889561306988584,
+                0.09043534998996755,
+                0.011253300351643085
+              ]
+            ],
+            "material": [
+              [
+                0.125,
+                0.08
+              ],
+              [
+                0.6555152203769156,
+                -0.08
+              ]
+            ],
+            "material_witness_distance": 0.5541176761767912,
+            "minimum_material_vertex_distance": 0.5249761899362675,
+            "remote": true
+          },
+          {
+            "face_pair": [
+              10,
+              44
+            ],
+            "distance": 0.01799448311792944,
+            "barycentric": [
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.3643394498812794,
+                0.6356605501187206,
+                0.0
+              ]
+            ],
+            "xyz": [
+              [
+                0.16018639148070724,
+                0.08185493977514699,
+                0.07085721527724488
+              ],
+              [
+                0.16669542361329326,
+                0.09800183341417787,
+                0.06630619899643085
+              ]
+            ],
+            "material": [
+              [
+                0.1875,
+                0.08
+              ],
+              [
+                0.7272287843824201,
+                -0.08
+              ]
+            ],
+            "material_witness_distance": 0.5629450778636624,
+            "minimum_material_vertex_distance": 0.5063595560468865,
+            "remote": true
+          },
+          {
+            "face_pair": [
+              11,
+              40
+            ],
+            "distance": 0.017996484978418208,
+            "barycentric": [
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.5117564739693503,
+                0.4882435260306497,
+                0.0
+              ]
+            ],
+            "xyz": [
+              [
+                0.12137416573373574,
+                0.0793862419586815,
+                0.023303964783985526
+              ],
+              [
+                0.12889561306988584,
+                0.09043534998996755,
+                0.011253300351643085
+              ]
+            ],
+            "material": [
+              [
+                0.125,
+                0.08
+              ],
+              [
+                0.6555152203769156,
+                -0.08
+              ]
+            ],
+            "material_witness_distance": 0.5541176761767912,
+            "minimum_material_vertex_distance": 0.465839296324387,
+            "remote": true
+          },
+          {
+            "face_pair": [
+              11,
+              44
+            ],
+            "distance": 0.01799448311792944,
+            "barycentric": [
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.36433944988127953,
+                0.6356605501187205,
+                0.0
+              ]
+            ],
+            "xyz": [
+              [
+                0.16018639148070724,
+                0.08185493977514699,
+                0.07085721527724488
+              ],
+              [
+                0.16669542361329326,
+                0.09800183341417787,
+                0.06630619899643085
+              ]
+            ],
+            "material": [
+              [
+                0.1875,
+                0.08
+              ],
+              [
+                0.72722878438242,
+                -0.08
+              ]
+            ],
+            "material_witness_distance": 0.5629450778636623,
+            "minimum_material_vertex_distance": 0.5249761899362675,
+            "remote": true
+          },
+          {
+            "face_pair": [
+              15,
+              44
+            ],
+            "distance": 0.01799448311792944,
+            "barycentric": [
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.36433944988127953,
+                0.6356605501187205,
+                0.0
+              ]
+            ],
+            "xyz": [
+              [
+                0.16018639148070724,
+                0.08185493977514699,
+                0.07085721527724488
+              ],
+              [
+                0.16669542361329326,
+                0.09800183341417787,
+                0.06630619899643085
+              ]
+            ],
+            "material": [
+              [
+                0.1875,
+                0.08
+              ],
+              [
+                0.72722878438242,
+                -0.08
+              ]
+            ],
+            "material_witness_distance": 0.5629450778636623,
+            "minimum_material_vertex_distance": 0.465839296324387,
+            "remote": true
+          },
+          {
+            "face_pair": [
+              19,
+              48
+            ],
+            "distance": 0.017994323288801687,
+            "barycentric": [
+              [
+                0.0,
+                0.3646819879755807,
+                0.6353180120244193
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "xyz": [
+              [
+                0.145547742808193,
+                0.10387679789259521,
+                0.1465926558464578
+              ],
+              [
+                0.1511318708117948,
+                0.12028285845233075,
+                0.14174968547987585
+              ]
+            ],
+            "material": [
+              [
+                0.2727926242484738,
+                0.08
+              ],
+              [
+                0.8125,
+                -0.08
+              ]
+            ],
+            "material_witness_distance": 0.5629245521742671,
+            "minimum_material_vertex_distance": 0.465839296324387,
+            "remote": true
+          },
+          {
+            "face_pair": [
+              19,
+              52
+            ],
+            "distance": 0.017994323288801687,
+            "barycentric": [
+              [
+                0.0,
+                0.3646819879755807,
+                0.6353180120244193
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "xyz": [
+              [
+                0.145547742808193,
+                0.10387679789259521,
+                0.1465926558464578
+              ],
+              [
+                0.1511318708117948,
+                0.12028285845233075,
+                0.14174968547987585
+              ]
+            ],
+            "material": [
+              [
+                0.2727926242484738,
+                0.08
+              ],
+              [
+                0.8125,
+                -0.08
+              ]
+            ],
+            "material_witness_distance": 0.5629245521742671,
+            "minimum_material_vertex_distance": 0.5249761899362675,
+            "remote": true
+          },
+          {
+            "face_pair": [
+              19,
+              53
+            ],
+            "distance": 0.017994323288801687,
+            "barycentric": [
+              [
+                0.0,
+                0.3646819879755807,
+                0.6353180120244193
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "xyz": [
+              [
+                0.145547742808193,
+                0.10387679789259521,
+                0.1465926558464578
+              ],
+              [
+                0.1511318708117948,
+                0.12028285845233075,
+                0.14174968547987585
+              ]
+            ],
+            "material": [
+              [
+                0.2727926242484738,
+                0.08
+              ],
+              [
+                0.8125,
+                -0.08
+              ]
+            ],
+            "material_witness_distance": 0.5629245521742671,
+            "minimum_material_vertex_distance": 0.5063595560468865,
+            "remote": true
+          },
+          {
+            "face_pair": [
+              23,
+              52
+            ],
+            "distance": 0.017996604522447203,
+            "barycentric": [
+              [
+                0.0,
+                0.5124040073308315,
+                0.48759599266916853
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "xyz": [
+              [
+                0.09533992917398268,
+                0.1370582624555993,
+                0.176562738426506
+              ],
+              [
+                0.10134823312021263,
+                0.14852299605236013,
+                0.16405922125802944
+              ]
+            ],
+            "material": [
+              [
+                0.34452525045817695,
+                0.08
+              ],
+              [
+                0.875,
+                -0.08
+              ]
+            ],
+            "material_witness_distance": 0.5540789293065203,
+            "minimum_material_vertex_distance": 0.465839296324387,
+            "remote": true
+          },
+          {
+            "face_pair": [
+              23,
+              56
+            ],
+            "distance": 0.01799660452244721,
+            "barycentric": [
+              [
+                0.0,
+                0.5124040073308316,
+                0.4875959926691684
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "xyz": [
+              [
+                0.09533992917398267,
+                0.13705826245559932,
+                0.17656273842650602
+              ],
+              [
+                0.10134823312021263,
+                0.14852299605236013,
+                0.16405922125802944
+              ]
+            ],
+            "material": [
+              [
+                0.34452525045817695,
+                0.08
+              ],
+              [
+                0.875,
+                -0.08
+              ]
+            ],
+            "material_witness_distance": 0.5540789293065203,
+            "minimum_material_vertex_distance": 0.5249761899362675,
+            "remote": true
+          },
+          {
+            "face_pair": [
+              23,
+              57
+            ],
+            "distance": 0.01799660452244721,
+            "barycentric": [
+              [
+                0.0,
+                0.5124040073308316,
+                0.4875959926691684
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "xyz": [
+              [
+                0.09533992917398267,
+                0.13705826245559932,
+                0.17656273842650602
+              ],
+              [
+                0.10134823312021263,
+                0.14852299605236013,
+                0.16405922125802944
+              ]
+            ],
+            "material": [
+              [
+                0.34452525045817695,
+                0.08
+              ],
+              [
+                0.875,
+                -0.08
+              ]
+            ],
+            "material_witness_distance": 0.5540789293065203,
+            "minimum_material_vertex_distance": 0.5063595560468865,
+            "remote": true
+          },
+          {
+            "face_pair": [
+              35,
+              60
+            ],
+            "distance": 0.017981375519875397,
+            "barycentric": [
+              [
+                0.061582808427416036,
+                0.12680983704810786,
+                0.8116073545244761
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "xyz": [
+              [
+                0.018971853115365735,
+                0.21539260147229264,
+                0.08592102909421133
+              ],
+              [
+                0.03506682351256747,
+                0.20913859879488728,
+                0.09093792494832079
+              ]
+            ],
+            "material": [
+              [
+                0.5079256148155067,
+                0.07507337532580671
+              ],
+              [
+                1.0,
+                -0.08
+              ]
+            ],
+            "material_witness_distance": 0.5159311507261755,
+            "minimum_material_vertex_distance": 0.4077070026379238,
+            "remote": true
+          }
+        ]
+      },
+      "independent_static": {
+        "status": "certified_no_intersection",
+        "method": "triangle_sat_3d_v1",
+        "relative_tolerance": 1e-10,
+        "candidate_pairs": 262,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "bbox": [
+        0.2359002037221806,
+        0.42908142436604446,
+        0.18527997194380819
+      ],
+      "directional_error": 8.722084454248183e-14
+    },
+    {
+      "curvature": 13.0,
+      "state": 1297,
+      "total_energy": 9.967078217203364e-05,
+      "stretch": 1.983092563128965e-05,
+      "natural_hinge": 7.981430365693744e-05,
+      "contact": {
+        "active_pairs": 12,
+        "force_norm": 0.0010153640469480456,
+        "energy": 2.555288380655969e-08
+      },
+      "free_gradient_inf": 8.723237277582108e-08,
+      "force_converged": true,
+      "iterations": 150,
+      "exit": "free_xyz_gradient_tolerance",
+      "stability": "not_assessed",
+      "geometry": {
+        "minimum": {
+          "face_pair": [
+            11,
+            44
+          ],
+          "distance": 0.017959960146630528,
+          "barycentric": [
+            [
+              0.0,
+              0.9503358677293741,
+              0.04966413227062589
+            ],
+            [
+              0.8950144627863773,
+              0.10498553721362268,
+              0.0
+            ]
+          ],
+          "xyz": [
+            [
+              0.15445467399571164,
+              0.08176273462114045,
+              0.0724575577570161
+            ],
+            [
+              0.15824859012490458,
+              0.09895259949357535,
+              0.06889737313530964
+            ]
+          ],
+          "material": [
+            [
+              0.18439599173308588,
+              0.07999999999999999
+            ],
+            [
+              0.6940615960758515,
+              -0.08
+            ]
+          ],
+          "material_witness_distance": 0.5341900675322189,
+          "minimum_material_vertex_distance": 0.5249761899362675,
+          "remote": true
+        },
+        "remote_minimum": {
+          "face_pair": [
+            11,
+            44
+          ],
+          "distance": 0.017959960146630528,
+          "barycentric": [
+            [
+              0.0,
+              0.9503358677293741,
+              0.04966413227062589
+            ],
+            [
+              0.8950144627863773,
+              0.10498553721362268,
+              0.0
+            ]
+          ],
+          "xyz": [
+            [
+              0.15445467399571164,
+              0.08176273462114045,
+              0.0724575577570161
+            ],
+            [
+              0.15824859012490458,
+              0.09895259949357535,
+              0.06889737313530964
+            ]
+          ],
+          "material": [
+            [
+              0.18439599173308588,
+              0.07999999999999999
+            ],
+            [
+              0.6940615960758515,
+              -0.08
+            ]
+          ],
+          "material_witness_distance": 0.5341900675322189,
+          "minimum_material_vertex_distance": 0.5249761899362675,
+          "remote": true
+        },
+        "active": [
+          {
+            "face_pair": [
+              3,
+              28
+            ],
+            "distance": 0.017983061083952236,
+            "barycentric": [
+              [
+                0.16702390401185488,
+                0.0,
+                0.8329760959881451
+              ],
+              [
+                0.5764404139168533,
+                0.42355958608314676,
+                0.0
+              ]
+            ],
+            "xyz": [
+              [
+                0.00819547410650862,
+                0.058108992278785784,
+                0.04287633599904303
+              ],
+              [
+                -0.0068380172431857615,
+                0.06304918006383821,
+                0.03433355141576806
+              ]
+            ],
+            "material": [
+              [
+                0.0,
+                0.06663808767905162
+              ],
+              [
+                0.4639724741301967,
+                -0.08000000000000002
+              ]
+            ],
+            "material_witness_distance": 0.4865934499237174,
+            "minimum_material_vertex_distance": 0.4077070026379238,
+            "remote": true
+          },
+          {
+            "face_pair": [
+              11,
+              44
+            ],
+            "distance": 0.017959960146630528,
+            "barycentric": [
+              [
+                0.0,
+                0.9503358677293741,
+                0.04966413227062589
+              ],
+              [
+                0.8950144627863773,
+                0.10498553721362268,
+                0.0
+              ]
+            ],
+            "xyz": [
+              [
+                0.15445467399571164,
+                0.08176273462114045,
+                0.0724575577570161
+              ],
+              [
+                0.15824859012490458,
+                0.09895259949357535,
+                0.06889737313530964
+              ]
+            ],
+            "material": [
+              [
+                0.18439599173308588,
+                0.07999999999999999
+              ],
+              [
+                0.6940615960758515,
+                -0.08
+              ]
+            ],
+            "material_witness_distance": 0.5341900675322189,
+            "minimum_material_vertex_distance": 0.5249761899362675,
+            "remote": true
+          },
+          {
+            "face_pair": [
+              15,
+              44
+            ],
+            "distance": 0.01796052520069649,
+            "barycentric": [
+              [
+                0.0,
+                0.5657973844924771,
+                0.4342026155075229
+              ],
+              [
+                0.29651125313582616,
+                0.7034887468641738,
+                0.0
+              ]
+            ],
+            "xyz": [
+              [
+                0.1510842067541875,
+                0.09053495799694136,
+                0.10838062484970956
+              ],
+              [
+                0.1504978105277795,
+                0.1078929067775744,
+                0.10380479497094135
+              ]
+            ],
+            "material": [
+              [
+                0.2228623365307798,
+                0.08
+              ],
+              [
+                0.7314680466790109,
+                -0.08
+              ]
+            ],
+            "material_witness_distance": 0.5331789271861618,
+            "minimum_material_vertex_distance": 0.465839296324387,
+            "remote": true
+          },
+          {
+            "face_pair": [
+              15,
+              48
+            ],
+            "distance": 0.017999600773027744,
+            "barycentric": [
+              [
+                0.0,
+                0.8612255872697723,
+                0.13877441273022773
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "xyz": [
+              [
+                0.14841628752622213,
+                0.09504546150732672,
+                0.12583266060967355
+              ],
+              [
+                0.14665790903006654,
+                0.1123221256580307,
+                0.12109867614873383
+              ]
+            ],
+            "material": [
+              [
+                0.24132659920436078,
+                0.08
+              ],
+              [
+                0.75,
+                -0.08
+              ]
+            ],
+            "material_witness_distance": 0.533243498485449,
+            "minimum_material_vertex_distance": 0.5249761899362675,
+            "remote": true
+          },
+          {
+            "face_pair": [
+              15,
+              49
+            ],
+            "distance": 0.017999600773027744,
+            "barycentric": [
+              [
+                0.0,
+                0.8612255872697723,
+                0.13877441273022773
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "xyz": [
+              [
+                0.14841628752622213,
+                0.09504546150732672,
+                0.12583266060967355
+              ],
+              [
+                0.14665790903006654,
+                0.1123221256580307,
+                0.12109867614873383
+              ]
+            ],
+            "material": [
+              [
+                0.24132659920436078,
+                0.08
+              ],
+              [
+                0.75,
+                -0.08
+              ]
+            ],
+            "material_witness_distance": 0.533243498485449,
+            "minimum_material_vertex_distance": 0.5063595560468865,
+            "remote": true
+          },
+          {
+            "face_pair": [
+              23,
+              48
+            ],
+            "distance": 0.017997821676559805,
+            "barycentric": [
+              [
+                0.0,
+                0.1892386318652569,
+                0.8107613681347431
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "xyz": [
+              [
+                0.09362505624274975,
+                0.13186301214900675,
+                0.16710892535372965
+              ],
+              [
+                0.09890850843554899,
+                0.1369329750553545,
+                0.1506680557247864
+              ]
+            ],
+            "material": [
+              [
+                0.32432741449157854,
+                0.08
+              ],
+              [
+                0.8125,
+                -0.08
+              ]
+            ],
+            "material_witness_distance": 0.5137241217248584,
+            "minimum_material_vertex_distance": 0.4077070026379238,
+            "remote": true
+          },
+          {
+            "face_pair": [
+              23,
+              52
+            ],
+            "distance": 0.01799782167655983,
+            "barycentric": [
+              [
+                0.0,
+                0.18923863186525702,
+                0.810761368134743
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "xyz": [
+              [
+                0.09362505624274976,
+                0.13186301214900675,
+                0.16710892535372968
+              ],
+              [
+                0.09890850843554899,
+                0.1369329750553545,
+                0.1506680557247864
+              ]
+            ],
+            "material": [
+              [
+                0.3243274144915786,
+                0.08
+              ],
+              [
+                0.8125,
+                -0.08
+              ]
+            ],
+            "material_witness_distance": 0.5137241217248583,
+            "minimum_material_vertex_distance": 0.465839296324387,
+            "remote": true
+          },
+          {
+            "face_pair": [
+              23,
+              53
+            ],
+            "distance": 0.01799782167655983,
+            "barycentric": [
+              [
+                0.0,
+                0.18923863186525702,
+                0.810761368134743
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "xyz": [
+              [
+                0.09362505624274976,
+                0.13186301214900675,
+                0.16710892535372968
+              ],
+              [
+                0.09890850843554899,
+                0.1369329750553545,
+                0.1506680557247864
+              ]
+            ],
+            "material": [
+              [
+                0.3243274144915786,
+                0.08
+              ],
+              [
+                0.8125,
+                -0.08
+              ]
+            ],
+            "material_witness_distance": 0.5137241217248583,
+            "minimum_material_vertex_distance": 0.44475414556808796,
+            "remote": true
+          },
+          {
+            "face_pair": [
+              27,
+              52
+            ],
+            "distance": 0.017995628730910068,
+            "barycentric": [
+              [
+                0.0,
+                0.4044851933121195,
+                0.5955148066878805
+              ],
+              [
+                0.0,
+                0.9308684660490442,
+                0.0691315339509558
+              ]
+            ],
+            "xyz": [
+              [
+                0.0382340485618239,
+                0.17379443427381594,
+                0.14603255596897707
+              ],
+              [
+                0.051281482733257035,
+                0.17207365791885545,
+                0.1337587609690969
+              ]
+            ],
+            "material": [
+              [
+                0.40028032458200746,
+                0.08
+              ],
+              [
+                0.875,
+                -0.07446947728392353
+              ]
+            ],
+            "material_witness_distance": 0.4992189796485434,
+            "minimum_material_vertex_distance": 0.4077070026379238,
+            "remote": true
+          },
+          {
+            "face_pair": [
+              27,
+              57
+            ],
+            "distance": 0.017995628730910065,
+            "barycentric": [
+              [
+                0.0,
+                0.4044851933121195,
+                0.5955148066878805
+              ],
+              [
+                0.9308684660490442,
+                0.0,
+                0.06913153395095584
+              ]
+            ],
+            "xyz": [
+              [
+                0.0382340485618239,
+                0.17379443427381594,
+                0.14603255596897707
+              ],
+              [
+                0.051281482733257035,
+                0.17207365791885548,
+                0.1337587609690969
+              ]
+            ],
+            "material": [
+              [
+                0.40028032458200746,
+                0.08
+              ],
+              [
+                0.875,
+                -0.07446947728392353
+              ]
+            ],
+            "material_witness_distance": 0.4992189796485434,
+            "minimum_material_vertex_distance": 0.44475414556808796,
+            "remote": true
+          },
+          {
+            "face_pair": [
+              35,
+              60
+            ],
+            "distance": 0.01796100542537002,
+            "barycentric": [
+              [
+                0.0,
+                0.8725085288482683,
+                0.12749147115173168
+              ],
+              [
+                0.0,
+                0.7101737024648174,
+                0.2898262975351827
+              ]
+            ],
+            "xyz": [
+              [
+                0.051613547417716926,
+                0.23705714477454395,
+                0.026112336652689964
+              ],
+              [
+                0.06587839649161797,
+                0.23458557262037377,
+                0.036742629587304995
+              ]
+            ],
+            "material": [
+              [
+                0.5545317830530168,
+                0.08000000000000002
+              ],
+              [
+                1.0,
+                -0.05681389619718539
+              ]
+            ],
+            "material_witness_distance": 0.4660042644682329,
+            "minimum_material_vertex_distance": 0.4077070026379238,
+            "remote": true
+          },
+          {
+            "face_pair": [
+              39,
+              60
+            ],
+            "distance": 0.017990573793675576,
+            "barycentric": [
+              [
+                0.2991095014927331,
+                0.08705469790869218,
+                0.6138358005985748
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "xyz": [
+              [
+                0.06332454963930761,
+                0.2172253872881928,
+                0.012634187576876711
+              ],
+              [
+                0.0674455404456096,
+                0.21268893428758293,
+                0.029548642175630944
+              ]
+            ],
+            "material": [
+              [
+                0.5679409186192932,
+                0.05607123988058136
+              ],
+              [
+                1.0,
+                -0.08
+              ]
+            ],
+            "material_witness_distance": 0.4529795051944171,
+            "minimum_material_vertex_distance": 0.351078694881931,
+            "remote": true
+          }
+        ]
+      },
+      "independent_static": {
+        "status": "certified_no_intersection",
+        "method": "triangle_sat_3d_v1",
+        "relative_tolerance": 1e-10,
+        "candidate_pairs": 270,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "bbox": [
+        0.2138550137400778,
+        0.4418776744292665,
+        0.1809208053814731
+      ],
+      "directional_error": 3.65467225921968e-14
+    }
+  ],
+  "max_global_independent_distance_error": 3.95516952522712e-16,
+  "independent_qp_calls": 2679,
+  "max_total_directional_error": 1.0207989777184064e-13,
+  "intervention": {
+    "curvature": 13.0,
+    "state": 1297,
+    "direction": [
+      -0.023289200713747602,
+      0.0076533334275047,
+      -0.01323442289589451,
+      -0.11616590356867523,
+      0.03815429321005422,
+      -0.06601182906751073,
+      -2.1839235713665695e-07,
+      1.2240933967951949e-05,
+      1.3755091807140423e-06,
+      1.6093418892589154e-05,
+      -3.0371366278188578e-06,
+      1.7990702366461977e-07,
+      1.531439852268205e-05,
+      -5.068256497904748e-06,
+      6.123607799135441e-06,
+      0.004134616205994517,
+      0.018759596319832365,
+      -0.003885507768963123,
+      -1.4136401362763764e-05,
+      3.0367757278973616e-06,
+      -1.1940776914660116e-05,
+      -1.015124350391763e-05,
+      -4.448204173044209e-06,
+      5.032900253346732e-06,
+      0.07355033886075266,
+      0.5228200572251959,
+      -0.11757041818194712,
+      5.825793213943728e-06,
+      4.305215323827778e-08,
+      5.170641458819035e-06,
+      -1.2278934436137192e-05,
+      1.3936186136636744e-05,
+      -1.8587750403129277e-05,
+      -0.007852602965659787,
+      0.2191103286261004,
+      -0.057818294687306884,
+      -5.593601920491564e-06,
+      2.425797602313236e-07,
+      1.5552829446100273e-05,
+      -5.83069829022179e-06,
+      1.6949058131401627e-06,
+      -4.035965786993153e-06,
+      0.01531553432360452,
+      0.014704148214216116,
+      -0.047665330796371995,
+      1.0587821188659199e-05,
+      -6.004640752830998e-06,
+      9.877842822055472e-06,
+      4.645399479969276e-06,
+      -3.5624419382710428e-06,
+      -1.6339904676996162e-05,
+      0.04076362232845302,
+      -0.001490227800226043,
+      -0.0460859771273848,
+      0.0803880661843597,
+      -0.02641836395369585,
+      0.04567303969393509,
+      -6.589048711799832e-06,
+      5.749305658864855e-06,
+      1.1586398872985931e-05,
+      0.02529962219137463,
+      -0.003341825183143352,
+      -0.023785068552935516,
+      0.05907876635785554,
+      -0.019398700110114676,
+      0.033568050455572464,
+      -1.1225014702083433e-05,
+      -5.0675296395939054e-06,
+      -9.862793835660396e-06,
+      0.03887919950693568,
+      -0.00673072997624586,
+      0.028970434999354054,
+      8.801032547493386e-06,
+      1.266809461196034e-06,
+      4.280137086264789e-06,
+      0.006365519356256744,
+      -0.007001459101970507,
+      0.026094278413003543,
+      0.27921771665790995,
+      -0.06047605481460485,
+      0.2519230309336227,
+      -8.607832397755896e-06,
+      6.159924069549429e-06,
+      -4.792022671463191e-06,
+      -1.7318228702081737e-05,
+      -5.38627219224207e-06,
+      5.8976168406531354e-06,
+      0.0018555384490178963,
+      -0.0020351144995451403,
+      0.007593973948223697,
+      -0.07077628982884575,
+      -0.4491871260880223,
+      0.09932366091195874,
+      -7.519250082048778e-06,
+      9.832103470229702e-06,
+      3.34660427569205e-06,
+      -5.255601169328437e-06,
+      -2.0517105179985817e-06,
+      -3.6826879476100644e-06,
+      0.0009759518483857841,
+      -0.3115284556833573,
+      0.07996306065682436,
+      1.2200627107373019e-05,
+      -6.432286944174923e-06,
+      -2.418561699336481e-06,
+      -2.2590956411281513e-06,
+      -2.818808228788634e-06,
+      -1.0305090013017426e-05,
+      -0.018889976998781755,
+      -0.01811526183260016,
+      0.058768374384342806,
+      2.3874985086400013e-05,
+      -5.070355755724953e-06,
+      5.62966202831631e-06,
+      -4.847033010623282e-06,
+      5.140285090748582e-06,
+      -1.8570244278376962e-05,
+      -0.05816170101262939,
+      0.007681221660541543,
+      0.054687467670937746,
+      -0.004362097213690209,
+      0.0005872556294208139,
+      0.0040708772495357,
+      -1.2273505760618828e-05,
+      2.6494769157756137e-06,
+      3.396933260998115e-05,
+      -1.7906189805507114e-05,
+      -1.2425337148817164e-05,
+      1.300707756479252e-05,
+      4.300196073736664e-05,
+      1.916133065348449e-08,
+      1.5906735558316774e-05,
+      3.6284905300198572e-06,
+      -7.916842851703523e-06,
+      -2.7966967006162763e-06,
+      -0.23788955453889626,
+      0.06093786604956989,
+      -0.24872264994625726,
+      -0.0884319141640017,
+      0.015316017605584127,
+      -0.06589558475976569,
+      9.369121045996754e-06,
+      1.6006458133507157e-06,
+      -4.775474820686073e-07
+    ],
+    "step": 1e-06,
+    "derivative_response_off": -0.0010153086043996704,
+    "derivative_as_run": 5.542594292695805e-08,
+    "path": {
+      "status": "certified",
+      "reason": "all_intervals_separated",
+      "nodes": 1,
+      "leaves": [
+        {
+          "t": [
+            0.0,
+            1.0
+          ],
+          "gap_lower_bound": 0.003414292034727789
+        }
+      ],
+      "failed_interval": null,
+      "minimum_gap_lower_bound": 0.003414292034727789,
+      "scope": "linear_vertex_path_nonincident_clearance_and_incident_zero_thickness"
+    },
+    "elastic_energy_change": -1.0148691409548726e-09,
+    "total_energy_change": 1.4973664235612416e-11
+  },
+  "simulation_seconds": 21.02270104177296,
+  "audit_seconds": 51.0418154168874
+}

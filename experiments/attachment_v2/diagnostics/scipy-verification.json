@@ -1,0 +1,39 @@
+{
+  "runs": [
+    {
+      "name": "F05-G05-alt",
+      "frames": 2,
+      "failed_frames": 1,
+      "q_reached": 0.05,
+      "shallow_candidates": 1,
+      "max_directional_gradient_error": 5.0215295233177215e-12,
+      "max_independent_energy_error": 5.421010862427522e-20,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F05-G05-back",
+      "frames": 2,
+      "failed_frames": 1,
+      "q_reached": 0.05,
+      "shallow_candidates": 1,
+      "max_directional_gradient_error": 2.6886259234765273e-12,
+      "max_independent_energy_error": 2.710505431213761e-19,
+      "geometry_recomputed": true
+    },
+    {
+      "name": "F05-G10-alt",
+      "frames": 2,
+      "failed_frames": 1,
+      "q_reached": 0.05,
+      "shallow_candidates": 1,
+      "max_directional_gradient_error": 5.0215295233177215e-12,
+      "max_independent_energy_error": 1.6263032587282567e-19,
+      "geometry_recomputed": true
+    }
+  ],
+  "frames": 6,
+  "failed_frames": 3,
+  "geometry_recomputed": true,
+  "stability": "not_assessed",
+  "path_contact": "not_checked"
+}

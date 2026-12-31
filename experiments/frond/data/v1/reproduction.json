@@ -1,0 +1,21 @@
+{
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 uv run --locked python -m experiments.frond.study --only main --out NEW_DIRECTORY --native-dir NATIVE_DIRECTORY",
+  "files": {
+    "config.json": {
+      "archived": "138fc8e205efce999c58036479c90f0f3f093ec72e50734eca16b37652137c21",
+      "replayed": "138fc8e205efce999c58036479c90f0f3f093ec72e50734eca16b37652137c21",
+      "identical": true
+    },
+    "history.json": {
+      "archived": "d8d1074d1e0188db2027cd9ab47f4a2f5e52f807d6f354fc988377bcc6c914cc",
+      "replayed": "d8d1074d1e0188db2027cd9ab47f4a2f5e52f807d6f354fc988377bcc6c914cc",
+      "identical": true
+    },
+    "history.npz": {
+      "archived": "b51135b658371a8d7e5dc4c4ae92dd67126cb80b561add5adf38dc93feeb4109",
+      "replayed": "b51135b658371a8d7e5dc4c4ae92dd67126cb80b561add5adf38dc93feeb4109",
+      "identical": true
+    }
+  },
+  "claim": "same-source same-backend fresh-directory replay, exact bytes including failure frame"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "edge.manifest/1",
+  "code_sha256": {
+    "experiments/edge/report.py": "724972eaa4eb5a04c864ae37f7878648509aaf4342bc6e89d8973afbaff73f71",
+    "experiments/edge/audit.py": "c6b02a6c37f603d832769a5d9184137e9dd62c06dab84f6300a81b4a7a29988b",
+    "experiments/edge/figures.py": "86959c2cf14f2382ea5eab7dd58cb3c8772e730f8e0c40eb8a350c413eb8e131",
+    "experiments/edge/browser.mjs": "c2c4028e6477d47954be145aca230e0671fb3a85673fe5ed63ef68936cf30e10",
+    "experiments/edge/check-browser.mjs": "b06434d977cc867178c24c32f9a3693f9ccf594bb00578844ab26d60389b4c00",
+    "experiments/edge/viewer.mjs": "4b00e14bda0248ce8d84869535e0afd7757c5a01f3d0a500cef73f6c627a07e4",
+    "experiments/edge/index.html": "4d8655db29e5041749e8cf0cef7d7e2ae9e67c008b2a6eab1bf699bbb7526d96",
+    "experiments/edge/check-ui.mjs": "add5847c84bc1553791e9a09ddc7e11927b2c75c16be153c4255c07ed5a91292",
+    "experiments/ring/analysis.py": "4b0cd0f89e47fec79b5faa49d1f72e813372fbe68e87cdfab8301d8bf425fc17",
+    "experiments/ring/browser.mjs": "292fb810e2c2a68d0892526ff63ccd9342e7360f0ef7ef4d6937e6b5263f6d30"
+  },
+  "files": {
+    "spec.json": "b0d18192edefb215c786a02b49bbec1a1caab1955a12729981dc2d0f9f6a574e",
+    "index.json": "c6e8dc37502cfd29990b3c903e4de1d9fbda08170998711a8e8e51cf4d5df938",
+    "geometry.bin": "91ac0b106f6f0447df4fe90eefc52c3481e36b243ac2efc94331dedb6d911349",
+    "statistics.json": "c5cc042cb1ae5320b41668e434b8c78f9e92078133ac5d2a863500c46429c398"
+  }
+}

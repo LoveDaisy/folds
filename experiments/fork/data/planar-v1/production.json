@@ -1,0 +1,10 @@
+{
+  "schema": "fork.production/1",
+  "mode": "fixed-historical",
+  "identity": "fe6201c-planar-v1",
+  "kind": "planar",
+  "raw_sha256": {
+    "diagnosis.json": "92fe47ee7c687ac1532c7e2f62d6111ae0bd064d294fb2054dfc28dbb52b77b7",
+    "diagnosis.npz": "8eca7b2903b401e0f66bb40a5091770eef7880c9f1fe1cd282602b0b65735bc5"
+  }
+}

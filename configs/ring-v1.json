@@ -1,0 +1,10 @@
+{
+  "schema": "folds.config/1",
+  "mesh": {"n": 80, "m": 9, "r0": 0.4, "diagonal": "alternating"},
+  "betas": [0.00005, 0.0002, 0.0008],
+  "growth": [0.03, 0.06, 0.09, 0.12, 0.15, 0.18],
+  "seed": 7,
+  "legacy_noise_sigma": 0.0001,
+  "visibility_threshold": 0.001,
+  "improved": {"perturb_free_rms": 0.02, "eigenpairs": 12, "cluster_atol": 1e-7, "cluster_rtol": 0.05}
+}

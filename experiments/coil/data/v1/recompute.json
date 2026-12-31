@@ -1,0 +1,21 @@
+{
+  "reference_case": "skew",
+  "model": "coil-hinge/1",
+  "source_sha256": {
+    "src/folds/coil.py": "2828ce535bf2cbd2657cfe9b912d9a78d920f42b827393f29d7bc39cd2b2a97c",
+    "src/folds/energy.py": "13a9cf35f03fc35a5a1597f49c15d5c84c76de1a2ac5c0d8eea11416468e9483",
+    "src/folds/mesh.py": "8122ab14a0e8c0d39ae61f8c36d4654d1c72a625ac77e88f4b98fc901a9954bd",
+    "src/folds/contact.py": "a57c89ccbb1578d878ab7aa5c19d993746765978faca6eac0f83809e65b6dbf3",
+    "src/folds/contact_geometry.py": "1897a3f701736914b3b92c6c24b460361210a4844471561ea749f39fba01e9f1",
+    "experiments/coil/run.py": "ceb319876d60f27795257b2f3ac63bef5650a0efb2eaa95b980bea71e41cdd89",
+    "uv.lock": "c2bb6ee96d0cb7a210062729cfde5a09a90efa4abcc2c1c244688fb0b0b486b7"
+  },
+  "max_absolute_array_errors": {
+    "X": 0.0,
+    "F": 0.0,
+    "states": 0.0,
+    "proposals": 0.0
+  },
+  "transcript_equal": true,
+  "command": "uv run --locked python -m experiments.coil.recompute experiments/coil/data/v1/skew --out outputs/coil-recompute"
+}

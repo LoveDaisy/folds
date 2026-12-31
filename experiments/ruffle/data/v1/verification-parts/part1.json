@@ -1,0 +1,326 @@
+{
+  "schema": "ruffle.audit/1",
+  "status": "passed",
+  "scope": "selected_runs",
+  "index_sha256": "e400039370c61643416e1301e48ecc1c63506fe7318c9a01b6bc12b5c2ee840d",
+  "geometry_sha256": "194595d20c979eb231db21e690e21728f952b34eee51c0e1a82dce83f87aa794",
+  "checker_sha256": "16ead9e49ab552e901518d16fc4fad47e421577a7f5fe13c77dac8102ae20966",
+  "selected_run_ids": [
+    "forward",
+    "history-retained",
+    "matched-forward-base",
+    "resolved-v2",
+    "single"
+  ],
+  "runs": [
+    {
+      "id": "resolved-v2",
+      "archive_sha256": {
+        "history.json": "3a02c77081909f48f49ec103daca579b3f0d2d5d88466a622f9a82ac603a1371",
+        "history.npz": "abb14407cabfe68afde58410d7f0e3cbd4ddcfe7b303dba1722396c613a237c1",
+        "preflight.npz": "b03a15afb3a683930ba4d5aef87fe3d632d51a305189e50fdc85ed319111941c",
+        "bending.npz": "acca0623587cfe8176fabe9e90c04c6beef9f7a82a2c88ecd71dafe130663ab6"
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "force": 5.564873343616212e-17,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 1,
+          "force": 1.8699866794337065e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": -0.005473205064023823
+        },
+        {
+          "frame": 2,
+          "force": 1.6398378330961892e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 3,
+          "force": 1.8863143216715673e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 4,
+          "force": 1.855366860961404e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 5,
+          "force": 1.9183696665534014e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        }
+      ],
+      "historical_sources": [
+        "src/folds/ruffle_solver_v1.py",
+        "src/folds/ruffle_patch_v2.py",
+        "experiments/ruffle/study.py"
+      ],
+      "stencil": {
+        "max_stencil_condition": 650.7389102420443,
+        "max_rings": 2
+      }
+    },
+    {
+      "id": "single",
+      "archive_sha256": {
+        "history.json": "16f4b336e69cf52b2a03c8b13929f9467f36304cb0c777967ad2192ff8ac0d7e",
+        "history.npz": "330b8449716622590985cdc4579100b3b3ff38a5de1e0a88315d24758162ece4",
+        "preflight.npz": "066d908edbb04ab104c73bd392530141e24b1d570232cd82de63a43b11f4d2da",
+        "bending.npz": "acca0623587cfe8176fabe9e90c04c6beef9f7a82a2c88ecd71dafe130663ab6"
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "force": 5.564873343616212e-17,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 1,
+          "force": 1.960281598317013e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": -0.03731690572147161
+        },
+        {
+          "frame": 2,
+          "force": 1.754981377817129e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 3,
+          "force": 1.856637214012435e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 4,
+          "force": 1.7909463300347736e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 5,
+          "force": 1.9762200163517486e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        }
+      ],
+      "historical_sources": [
+        "src/folds/ruffle_solver_v1.py",
+        "src/folds/ruffle_patch_v2.py",
+        "experiments/ruffle/study.py"
+      ],
+      "stencil": {
+        "max_stencil_condition": 650.7389102420443,
+        "max_rings": 2
+      }
+    },
+    {
+      "id": "forward",
+      "archive_sha256": {
+        "history.json": "800b5b29ab12364c9a0e3251c7462e7838f8e3552e98286ac0f4414eb3999a68",
+        "history.npz": "8cb98ff44344614cbf2e226357a9d0f309083eec706d8803a62e459fcec2f850",
+        "preflight.npz": "16f2d613e35c2e36d545d81e2230678526b675cae4c8d718892f09397f16460c",
+        "bending.npz": "acca0623587cfe8176fabe9e90c04c6beef9f7a82a2c88ecd71dafe130663ab6"
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "force": 2.7972711780596036e-17,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 1,
+          "force": 1.9890042442513512e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": -0.006143637887833568
+        },
+        {
+          "frame": 2,
+          "force": 1.872870788733094e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 3,
+          "force": 1.950296877561203e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 4,
+          "force": 1.914843750984163e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 5,
+          "force": 1.8582544688896464e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        }
+      ],
+      "historical_sources": [
+        "src/folds/ruffle_solver_v1.py",
+        "src/folds/ruffle_patch_v2.py",
+        "experiments/ruffle/study.py"
+      ],
+      "stencil": {
+        "max_stencil_condition": 728.1955892120033,
+        "max_rings": 2
+      }
+    },
+    {
+      "id": "history-retained",
+      "archive_sha256": {
+        "history.json": "867e4db6d64e76d0830214c48f2919ae61c4b5278dca91c9bc8430728354df74",
+        "history.npz": "fa1f6cd6aad03f528170fbf06806489dbe6258fc64d3d8823197ef90557a8570",
+        "preflight.npz": "b03a15afb3a683930ba4d5aef87fe3d632d51a305189e50fdc85ed319111941c",
+        "bending.npz": "acca0623587cfe8176fabe9e90c04c6beef9f7a82a2c88ecd71dafe130663ab6"
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "force": 5.564873343616212e-17,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 1,
+          "force": 1.9021734898995253e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": -0.005473205064023823
+        },
+        {
+          "frame": 2,
+          "force": 1.8129517684781317e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 3,
+          "force": 1.816163318055603e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 4,
+          "force": 1.8644230115564787e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 5,
+          "force": 1.5066698515120574e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        }
+      ],
+      "historical_sources": [
+        "src/folds/ruffle_patch_v2.py"
+      ],
+      "stencil": {
+        "max_stencil_condition": 650.7389102420443,
+        "max_rings": 2
+      }
+    },
+    {
+      "id": "matched-forward-base",
+      "archive_sha256": {
+        "history.json": "83d3a0d7022798972979e8a7c749a6c32fabd55822bc3f92b09b1f310f434e6a",
+        "history.npz": "b7d1087fd6e3cf34a9f07314f4490511c288e9a54e8858ba1a852d1773a1a9cb",
+        "preflight.npz": "b03a15afb3a683930ba4d5aef87fe3d632d51a305189e50fdc85ed319111941c",
+        "bending.npz": "acca0623587cfe8176fabe9e90c04c6beef9f7a82a2c88ecd71dafe130663ab6"
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "force": 5.564873343616212e-17,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 1,
+          "force": 1.757122281246432e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": -0.005473205064023823
+        },
+        {
+          "frame": 2,
+          "force": 1.9550549238374837e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 3,
+          "force": 1.8241932309323466e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 4,
+          "force": 1.696167149767335e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 5,
+          "force": 1.6839041501872156e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        }
+      ],
+      "historical_sources": [
+        "src/folds/ruffle_patch_v2.py"
+      ],
+      "stencil": {
+        "max_stencil_condition": 650.7389102420443,
+        "max_rings": 2
+      }
+    }
+  ],
+  "total_frames": 30,
+  "criterion": "record consistency; no required wave number, sign of energy change, or geometry result",
+  "limitations": "Nonplanar complete spectrum not computed; separate witness probes do not assess stability. Static certificate only. Historical source snapshots are hash checked; physics is recomputed by the current implementation."
+}

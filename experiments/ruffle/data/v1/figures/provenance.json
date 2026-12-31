@@ -1,0 +1,65 @@
+{
+  "index_sha256": "e400039370c61643416e1301e48ecc1c63506fe7318c9a01b6bc12b5c2ee840d",
+  "source_archive_sha256": {
+    "history.json": "3a02c77081909f48f49ec103daca579b3f0d2d5d88466a622f9a82ac603a1371",
+    "history.npz": "abb14407cabfe68afde58410d7f0e3cbd4ddcfe7b303dba1722396c613a237c1",
+    "preflight.npz": "b03a15afb3a683930ba4d5aef87fe3d632d51a305189e50fdc85ed319111941c",
+    "bending.npz": "acca0623587cfe8176fabe9e90c04c6beef9f7a82a2c88ecd71dafe130663ab6"
+  },
+  "main": "resolved-v2",
+  "radial_sources": [
+    {
+      "run": "resolved-v2",
+      "frame": 2,
+      "radial_indices": [
+        17,
+        24,
+        32
+      ]
+    },
+    {
+      "run": "resolved-v2",
+      "frame": 5,
+      "radial_indices": [
+        17,
+        24,
+        32
+      ]
+    },
+    {
+      "run": "refined",
+      "frame": 5,
+      "radial_indices": [
+        21,
+        30,
+        40
+      ]
+    },
+    {
+      "run": "together",
+      "frame": 5,
+      "radial_indices": [
+        17,
+        24,
+        32
+      ]
+    }
+  ],
+  "spoke_angles": [
+    0,
+    0.5235987755982988,
+    1.0471975511965976
+  ],
+  "files": {
+    "paths.png": "7934462f1a1bc8ebcc697e4a3edd39ccdeffe6867e72d5a7b724dec486802c5e",
+    "counterexamples.png": "15d42e578c931586b9a8d337f1a2b949c10d2c1ef8d3bede3e861789ef62f97d",
+    "candidates.png": "1225a67b436183a34952711fcb9c06fdc7849a10d7ae9b3ce9e8aa2e1fb0531e",
+    "sections.png": "ca2da9bf6db17744b9f6926863e8a8f65997bfbb577a551cfee77f2966332a17",
+    "comparison.png": "fe98e4ca50b57cb3c5db8389e9fda1a8f4eccc0fff17051cbb46294228e2b3a2",
+    "growth.png": "af2ac1d0f2ba41951da3f6622398cbd344f206cf0877515189621cdba967b5b1",
+    "radial.png": "029f694f760d5d0a7a557a6a5c13e008eff98d65dfd267b680be9edc7d12e03a",
+    "controls.png": "a154ab45864254961ef48190438f5a0ca6551f3bc4c10116a7b11136fda97cef",
+    "detail.png": "78f62ac41d38235238270236b2c00b03f4b7e1b2dbe53a82a4e86e56309e7cf2"
+  },
+  "display": "raw original vertices, fixed camera and equal xyz lengths; selected local faces only for detail"
+}

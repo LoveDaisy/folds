@@ -1,0 +1,82 @@
+:root{color-scheme:dark;--ground:#000;--surface:#111;--raised:#2a2a2a;--text:#fff;--muted:#b4b4b4;--faint:#949494;--accent:#e8b574;--rule:#222;font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;font-size:14px;background:var(--ground);color:var(--text)}
+*{box-sizing:border-box}body{margin:0}button,select,input{font:inherit}button,select{border:0;border-radius:24px;background:var(--surface);color:var(--text);min-height:36px;padding:6px 14px;cursor:pointer}button:hover,select:hover{background:var(--raised)}button:disabled{color:var(--faint);cursor:default}.primary{background:var(--text);color:var(--ground);font-weight:500}.primary:hover{background:#ddd}a{color:inherit;text-underline-offset:4px}button:focus-visible,select:focus-visible,input:focus-visible,canvas:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--text);outline-offset:3px}input{accent-color:var(--text)}[hidden]{display:none!important}h1,h2,p{margin:0}p{line-height:1.75;color:var(--muted)}
+/* 1200px shared column; comparison = (1200 - 24px) / 2 = 588px. */
+.shell,main,footer{width:calc(100% - 80px);max-width:1200px;margin:auto}.shell{height:48px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:9px;text-decoration:none;font-size:14px;white-space:nowrap}.brand svg{width:25px;height:24px;fill:none;stroke:var(--text);stroke-width:1.2}.series{color:var(--muted)}nav{display:flex;gap:24px;align-items:center;white-space:nowrap}nav button,nav a{background:none;padding:6px 0;font-size:14px;color:var(--faint);text-decoration:none}nav button[aria-current=page]{color:var(--text)}nav button:hover{background:none;color:var(--text)}.intro{padding-top:27px}h1{font-size:24px;line-height:1.5;font-weight:500}.intro p{margin-top:7px}.conditions{display:flex;align-items:center;gap:16px;margin-top:20px;min-height:40px}.conditions label{display:flex;align-items:center;gap:12px;color:var(--muted)}#compare{margin-left:auto}#compare[aria-pressed=true]{background:var(--raised)}
+.stage{height:clamp(420px,56vh,540px);position:relative;margin-top:8px}.stage canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}.stage canvas:active{cursor:grabbing}#stage-labels{position:absolute;top:16px;left:0;right:0;display:grid;grid-template-columns:1fr 1fr;gap:24px;pointer-events:none;color:var(--muted);font-size:13px}#stage-labels div{white-space:pre-line}.gesture{position:absolute;bottom:9px;right:0;pointer-events:none;color:var(--faint);font-size:12px}#loading,#failure{position:absolute;left:20%;right:20%;top:42%;text-align:center;color:var(--muted)}#failure button{margin-top:12px}.missing{position:absolute;top:40%;left:0;width:100%;text-align:center;color:var(--faint);font-size:14px;line-height:1.9;white-space:pre-line}.stage.pair .missing{width:calc(50% - 12px)}#missing-b{left:calc(50% + 12px)}.view-tools{display:flex;gap:6px;align-items:center;height:44px}.view-tools>label:first-child{margin-right:auto}.view-tools button{background:none;padding:6px 12px}.view-tools label{color:var(--muted);white-space:nowrap}.view-tools input{vertical-align:middle;width:16px;height:16px}.playback{display:grid;grid-template-columns:140px 36px 36px 36px 1fr 150px;gap:12px;align-items:center;margin-top:14px;min-height:40px}.playback .primary{white-space:nowrap}.playback input{grid-column:5;grid-row:1;width:100%;min-width:0;height:28px;cursor:pointer}.playback output{grid-column:6;grid-row:1;text-align:right;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}.reading{min-height:70px;padding-top:18px}.reading #finding{color:var(--text);line-height:1.7}.legend{font-size:12px;min-height:22px;color:var(--faint)}.legend.field{color:var(--accent)}.discrete{font-size:12px;color:var(--faint);margin-top:4px}
+details{margin-top:30px;background:var(--surface);padding:20px 24px}summary{cursor:pointer;font-size:15px;line-height:1.8}summary span{font-size:13px;color:var(--faint);margin-left:14px}#frame-evidence{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}article{margin-top:24px;max-width:880px}h2{font-weight:500;font-size:16px;margin-bottom:12px}article p{margin-top:10px;font-size:13px}dl{margin:0;display:grid;grid-template-columns:110px 1fr;gap:9px 12px;font-size:13px;line-height:1.7}dt{color:var(--faint)}dd{margin:0;color:var(--muted);overflow-wrap:anywhere}.links{display:flex;gap:14px 22px;flex-wrap:wrap;margin:20px 0 28px;font-size:13px}pre{font-size:13px;color:var(--muted);white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.85;margin:12px 0 24px}footer{display:flex;justify-content:space-between;gap:20px;padding:28px 0 32px;font-size:12px;color:var(--faint)}.sr-only{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+@media(max-width:900px){.shell,main,footer{width:calc(100% - 48px)}.stage{height:470px}.playback{grid-template-columns:130px 36px 36px 36px 1fr 144px;gap:8px}.conditions{gap:10px}.conditions label{gap:8px}}
+@media(max-width:540px){.shell,main,footer{width:calc(100% - 32px)}.shell{gap:12px}.brand{font-size:13px;gap:6px}.brand svg{width:21px}.series{display:none}nav{gap:18px}nav button,nav a{font-size:13px}.intro{padding-top:20px}h1{font-size:21px}.intro p{font-size:13px;max-width:345px;line-height:1.7;margin-top:6px;min-height:44px}.conditions{margin-top:10px;min-height:44px;gap:8px;flex-wrap:wrap}.conditions label{font-size:13px;gap:6px}.conditions select{max-width:160px;font-size:13px;padding:6px 12px}#compare{font-size:13px;padding:6px 12px;min-height:40px}#pair-label{flex-basis:100%;height:40px}#pair-label select{max-width:220px}.stage{height:clamp(300px,43vh,390px);margin-top:4px}#stage-labels{font-size:12px;gap:12px;top:12px}.gesture{font-size:12px;bottom:5px}.view-tools{height:44px;gap:0;font-size:13px}.view-tools button{padding:6px 9px;min-height:44px}.view-tools select{font-size:13px;max-width:148px;padding:6px 10px}.view-tools #contact-label{font-size:12px}.view-tools input{width:14px;height:14px;margin-left:0}.playback{grid-template-columns:110px 44px 44px 44px 1fr;gap:7px;margin-top:8px}.playback button{min-height:44px}.playback output{grid-column:5;font-size:12px}.playback input{grid-column:1/-1;grid-row:2;height:24px;margin:1px 0}.reading{padding-top:10px;min-height:84px}.reading #finding{font-size:13px}.legend{font-size:12px;line-height:1.65}.discrete{font-size:12px}details{margin-top:24px;padding:16px}summary{font-size:14px}summary span{font-size:12px;display:block;margin-left:0}#frame-evidence{grid-template-columns:1fr;gap:0}dl{grid-template-columns:84px 1fr;font-size:13px}footer{font-size:12px;gap:15px}.stage.pair .missing{width:calc(50% - 6px);font-size:12px}#missing-b{left:calc(50% + 6px)}}
+
+@media(max-width:540px){nav button,nav a{min-height:44px;display:flex;align-items:center}.conditions select,#compare,.view-tools select,.view-tools>label{min-height:44px}.view-tools>label{display:flex;align-items:center;gap:3px}}
+
+/* Reserve label and gesture lanes; the paired phone panes use the full width. */
+#stage-labels{top:0;bottom:20px;grid-template-rows:1fr}
+#stage-labels>div{padding-top:7px}
+#frame-view{color:var(--muted)}
+@media(max-width:540px){
+  .stage.pair{height:clamp(360px,50vh,440px)}
+  #stage.pair #stage-labels{grid-template-columns:1fr;grid-template-rows:var(--pane-height) var(--pane-height);gap:12px}
+  #stage.pair .missing{left:0;width:100%;top:calc((100% - 32px)/4 - 14px)}
+  #stage.pair #missing-b{top:calc((100% - 32px)*.75 + 12px - 14px)}
+  .view-tools{height:88px;display:grid;grid-template-columns:minmax(0,1fr) 32px 32px 84px;grid-template-rows:44px 44px;gap:0}
+  .view-tools>label:first-child{grid-area:1/1/2/3;margin:0}
+  .view-tools select{max-width:180px;padding:6px 8px}
+  .view-tools button{padding:6px 7px;white-space:nowrap}
+  .view-tools #frame-view{grid-area:1/3/2/5;justify-self:end}
+  .view-tools #contact-label{grid-area:2/1/3/2;margin:0}
+  .view-tools #zoom-in{grid-area:2/2/3/3}
+  .view-tools #zoom-out{grid-area:2/3/3/4}
+  .view-tools #reset{grid-area:2/4/3/5}
+}
+/* The material itself carries the first view; evidence and historical paths sit below. */
+.history-entry{display:flex;gap:24px;align-items:center;margin:22px 0 0;color:var(--faint);font-size:12px}.history-entry button{background:none;color:var(--faint);padding:0;font-size:12px}.history-entry button[aria-current=page]{color:var(--text)}
+#detail-view{color:var(--text)}#trace-label{font-size:13px}
+#where{margin:24px 0;max-width:760px}#where p{font-size:13px}.where-pictures{display:flex;align-items:center;gap:22px;margin:18px 0;color:var(--faint);font-size:12px}.where-pictures>div{display:grid;gap:8px;justify-items:center}.where-pictures svg{width:85px;height:70px;overflow:visible}.fan-base{fill:#28231d}.fan-band{fill:none;stroke:var(--accent);stroke-width:23}.where-narrow .fan-band{stroke-width:5}.ring-base,.ring-band{display:none}#where.ring .fan-base,#where.ring .fan-band{display:none}#where.ring .ring-base{display:block;fill:none;stroke:#36302a;stroke-width:24}#where.ring .ring-band{display:block;fill:none;stroke:var(--accent);stroke-width:14}#where.ring .where-narrow .ring-band{stroke-width:3}.where-pictures b{font-size:20px;font-weight:400}
+@media(max-width:540px){
+ nav{gap:18px}.shell{gap:8px}.brand{font-size:12px}.brand svg{width:20px}
+ .stage[data-scene=overfold],.stage[data-scene=fork]{height:clamp(290px,38vh,330px)}
+ .stage.pair[data-scene=overfold],.stage.pair[data-scene=fork]{height:clamp(360px,46vh,400px)}
+ .view-tools:has(#detail-view:not([hidden])){grid-template-columns:minmax(0,1fr) 32px 32px 84px}
+ .view-tools #detail-view{grid-area:1/3/2/5;justify-self:end}
+ .view-tools:has(#detail-view:not([hidden])) #frame-view{display:none}
+ .view-tools #trace-label{grid-area:2/1/3/2;font-size:12px}
+ .where-pictures{gap:12px}.where-pictures svg{width:68px;height:56px}
+}
+
+#meet-view{margin-top:6px;padding-left:0;background:none;color:var(--text);min-height:44px}
+
+/* Keep the research link in the existing scene row, including narrow phones. */
+@media(max-width:540px){nav{gap:12px}.shell{gap:6px}}
+
+/* The load label keeps its own row at 360px; no control is clipped. */
+@media(max-width:540px){
+.playback{grid-template-columns:minmax(96px,1fr) 44px 44px 44px;gap:6px}
+.playback output{grid-column:1/-1;grid-row:2;text-align:left}
+.playback input{grid-column:1/-1;grid-row:3;margin:0;width:100%}
+.stage{height:clamp(280px,37vh,330px)}
+}
+
+/* Budget the entire phone screen, including the reading navigation. Keep the
+   canvas, 48px scene row and control sizes; reclaim inter-section whitespace. */
+@media(max-width:540px){
+  .grow-page .site-context{margin:0 auto;font-size:12px;gap:4px 12px}
+  .grow-page .intro{padding-top:4px}
+  .grow-page .intro p{margin-top:4px}
+  .grow-page .conditions{margin-top:6px;row-gap:4px}
+  .grow-page #pair-label{height:auto;min-height:44px}
+  .grow-page .playback{margin-top:4px;row-gap:4px}
+}
+/* Three intrinsic-width controls fit from 360px upward. Labels sit above the
+   two selects instead of forcing the challenge to occupy a separate 44px row.
+   Smaller phones retain the wrapping layout, with no squeezed touch targets. */
+@media(min-width:360px) and (max-width:540px){
+  .grow-page .conditions:has(#pair-label:not([hidden])){flex-wrap:nowrap;align-items:flex-end;column-gap:0}
+  .grow-page .conditions:has(#pair-label:not([hidden])) label{flex-direction:column;align-items:flex-start;gap:2px}
+  .grow-page #pair-label:not([hidden]){flex-basis:auto;margin-right:auto}
+}
+/* Coil's shorter arm names also fit this arrangement at 320px. */
+@media(max-width:359px){
+  .grow-page .conditions:has(+ .stage[data-scene=coil]){flex-wrap:nowrap;align-items:flex-end;column-gap:0}
+  .grow-page .conditions:has(+ .stage[data-scene=coil]) label{flex-direction:column;align-items:flex-start;gap:2px}
+  .grow-page .conditions:has(+ .stage[data-scene=coil]) #pair-label{flex-basis:auto;margin-right:auto}
+}

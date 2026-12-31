@@ -1,0 +1,145 @@
+{
+  "selections": [
+    {
+      "run": "relinked",
+      "frame": 0,
+      "q": 0.0,
+      "label": "relinked",
+      "files": {
+        "config.json": "3f250e445ad955d5a58be688b36d33e1514b1307e198b35ff59995575522b6c4",
+        "history.json": "cf29e57b70aaf4c99df3201282a4bd6c615d27fa3c906c647a4ca79cbe6b0338",
+        "history.npz": "0fb74190b59a2c13858e294fdc4c444d3141b4de4ab2297d7552caa4e5453bbb",
+        "trials.jsonl": "d8e87b0bf7fb1f2fe1af4dac4aa12fb1114c6cb6d30740ffa3621a5b5c5eaea0",
+        "binding.json": "59b8b5e2f471b75e61553134234f8e098e97f8f1d65b10aa839a3cf59a950b6d"
+      },
+      "replay_sha256": "20b44659b522734406464a9e64751c5d604656aa3c14a432eef2ef6636eda732",
+      "faces": "all"
+    },
+    {
+      "run": "relinked",
+      "frame": 1,
+      "q": 0.04,
+      "label": "relinked",
+      "files": {
+        "config.json": "3f250e445ad955d5a58be688b36d33e1514b1307e198b35ff59995575522b6c4",
+        "history.json": "cf29e57b70aaf4c99df3201282a4bd6c615d27fa3c906c647a4ca79cbe6b0338",
+        "history.npz": "0fb74190b59a2c13858e294fdc4c444d3141b4de4ab2297d7552caa4e5453bbb",
+        "trials.jsonl": "d8e87b0bf7fb1f2fe1af4dac4aa12fb1114c6cb6d30740ffa3621a5b5c5eaea0",
+        "binding.json": "59b8b5e2f471b75e61553134234f8e098e97f8f1d65b10aa839a3cf59a950b6d"
+      },
+      "replay_sha256": "20b44659b522734406464a9e64751c5d604656aa3c14a432eef2ef6636eda732",
+      "faces": "all"
+    },
+    {
+      "run": "relinked",
+      "frame": 2,
+      "q": 0.06,
+      "label": "relinked",
+      "files": {
+        "config.json": "3f250e445ad955d5a58be688b36d33e1514b1307e198b35ff59995575522b6c4",
+        "history.json": "cf29e57b70aaf4c99df3201282a4bd6c615d27fa3c906c647a4ca79cbe6b0338",
+        "history.npz": "0fb74190b59a2c13858e294fdc4c444d3141b4de4ab2297d7552caa4e5453bbb",
+        "trials.jsonl": "d8e87b0bf7fb1f2fe1af4dac4aa12fb1114c6cb6d30740ffa3621a5b5c5eaea0",
+        "binding.json": "59b8b5e2f471b75e61553134234f8e098e97f8f1d65b10aa839a3cf59a950b6d"
+      },
+      "replay_sha256": "20b44659b522734406464a9e64751c5d604656aa3c14a432eef2ef6636eda732",
+      "faces": "all"
+    },
+    {
+      "run": "relinked",
+      "frame": 3,
+      "q": 0.09,
+      "label": "relinked",
+      "files": {
+        "config.json": "3f250e445ad955d5a58be688b36d33e1514b1307e198b35ff59995575522b6c4",
+        "history.json": "cf29e57b70aaf4c99df3201282a4bd6c615d27fa3c906c647a4ca79cbe6b0338",
+        "history.npz": "0fb74190b59a2c13858e294fdc4c444d3141b4de4ab2297d7552caa4e5453bbb",
+        "trials.jsonl": "d8e87b0bf7fb1f2fe1af4dac4aa12fb1114c6cb6d30740ffa3621a5b5c5eaea0",
+        "binding.json": "59b8b5e2f471b75e61553134234f8e098e97f8f1d65b10aa839a3cf59a950b6d"
+      },
+      "replay_sha256": "20b44659b522734406464a9e64751c5d604656aa3c14a432eef2ef6636eda732",
+      "faces": "all"
+    },
+    {
+      "run": "relinked",
+      "frame": 4,
+      "q": 0.12,
+      "label": "relinked",
+      "files": {
+        "config.json": "3f250e445ad955d5a58be688b36d33e1514b1307e198b35ff59995575522b6c4",
+        "history.json": "cf29e57b70aaf4c99df3201282a4bd6c615d27fa3c906c647a4ca79cbe6b0338",
+        "history.npz": "0fb74190b59a2c13858e294fdc4c444d3141b4de4ab2297d7552caa4e5453bbb",
+        "trials.jsonl": "d8e87b0bf7fb1f2fe1af4dac4aa12fb1114c6cb6d30740ffa3621a5b5c5eaea0",
+        "binding.json": "59b8b5e2f471b75e61553134234f8e098e97f8f1d65b10aa839a3cf59a950b6d"
+      },
+      "replay_sha256": "20b44659b522734406464a9e64751c5d604656aa3c14a432eef2ef6636eda732",
+      "faces": "all"
+    },
+    {
+      "run": "relinked",
+      "frame": 5,
+      "q": 0.16,
+      "label": "relinked",
+      "files": {
+        "config.json": "3f250e445ad955d5a58be688b36d33e1514b1307e198b35ff59995575522b6c4",
+        "history.json": "cf29e57b70aaf4c99df3201282a4bd6c615d27fa3c906c647a4ca79cbe6b0338",
+        "history.npz": "0fb74190b59a2c13858e294fdc4c444d3141b4de4ab2297d7552caa4e5453bbb",
+        "trials.jsonl": "d8e87b0bf7fb1f2fe1af4dac4aa12fb1114c6cb6d30740ffa3621a5b5c5eaea0",
+        "binding.json": "59b8b5e2f471b75e61553134234f8e098e97f8f1d65b10aa839a3cf59a950b6d"
+      },
+      "replay_sha256": "20b44659b522734406464a9e64751c5d604656aa3c14a432eef2ef6636eda732",
+      "faces": "all"
+    },
+    {
+      "run": "relinked",
+      "frame": 6,
+      "q": 0.2,
+      "label": "relinked",
+      "files": {
+        "config.json": "3f250e445ad955d5a58be688b36d33e1514b1307e198b35ff59995575522b6c4",
+        "history.json": "cf29e57b70aaf4c99df3201282a4bd6c615d27fa3c906c647a4ca79cbe6b0338",
+        "history.npz": "0fb74190b59a2c13858e294fdc4c444d3141b4de4ab2297d7552caa4e5453bbb",
+        "trials.jsonl": "d8e87b0bf7fb1f2fe1af4dac4aa12fb1114c6cb6d30740ffa3621a5b5c5eaea0",
+        "binding.json": "59b8b5e2f471b75e61553134234f8e098e97f8f1d65b10aa839a3cf59a950b6d"
+      },
+      "replay_sha256": "20b44659b522734406464a9e64751c5d604656aa3c14a432eef2ef6636eda732",
+      "faces": "all"
+    },
+    {
+      "run": "relinked",
+      "frame": 7,
+      "q": 0.24,
+      "label": "relinked",
+      "files": {
+        "config.json": "3f250e445ad955d5a58be688b36d33e1514b1307e198b35ff59995575522b6c4",
+        "history.json": "cf29e57b70aaf4c99df3201282a4bd6c615d27fa3c906c647a4ca79cbe6b0338",
+        "history.npz": "0fb74190b59a2c13858e294fdc4c444d3141b4de4ab2297d7552caa4e5453bbb",
+        "trials.jsonl": "d8e87b0bf7fb1f2fe1af4dac4aa12fb1114c6cb6d30740ffa3621a5b5c5eaea0",
+        "binding.json": "59b8b5e2f471b75e61553134234f8e098e97f8f1d65b10aa839a3cf59a950b6d"
+      },
+      "replay_sha256": "20b44659b522734406464a9e64751c5d604656aa3c14a432eef2ef6636eda732",
+      "faces": "all"
+    }
+  ],
+  "camera": [
+    28,
+    -63
+  ],
+  "limits": [
+    [
+      -0.9234690191840736,
+      1.318862776588686
+    ],
+    [
+      -1.0285215669983203,
+      1.2138102287744394
+    ],
+    [
+      -1.086484322466003,
+      1.1558474733067567
+    ]
+  ],
+  "equal_xyz": true,
+  "coloring": "coral = actual face normal z < 0; other faces = actual z",
+  "geometry": "raw vertices/triangles; local view selects whole actual faces"
+}

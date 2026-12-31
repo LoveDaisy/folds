@@ -1,0 +1,90 @@
+{
+  "selections": [
+    {
+      "run": "halfstep",
+      "frame": 0,
+      "label": "halfstep",
+      "archive_sha256": "19345581a5174527d0172833e53a53fa996bba261e10b444206983935682f078",
+      "metadata_sha256": "382e79b6ce1f35d475d19d9cdd22e8b55aff5585007e50c365a777c4b0acb165",
+      "candidate": true
+    },
+    {
+      "run": "halfstep",
+      "frame": 1,
+      "label": "halfstep",
+      "archive_sha256": "19345581a5174527d0172833e53a53fa996bba261e10b444206983935682f078",
+      "metadata_sha256": "382e79b6ce1f35d475d19d9cdd22e8b55aff5585007e50c365a777c4b0acb165",
+      "candidate": true
+    },
+    {
+      "run": "halfstep",
+      "frame": 2,
+      "label": "halfstep",
+      "archive_sha256": "19345581a5174527d0172833e53a53fa996bba261e10b444206983935682f078",
+      "metadata_sha256": "382e79b6ce1f35d475d19d9cdd22e8b55aff5585007e50c365a777c4b0acb165",
+      "candidate": true
+    },
+    {
+      "run": "halfstep",
+      "frame": 3,
+      "label": "halfstep",
+      "archive_sha256": "19345581a5174527d0172833e53a53fa996bba261e10b444206983935682f078",
+      "metadata_sha256": "382e79b6ce1f35d475d19d9cdd22e8b55aff5585007e50c365a777c4b0acb165",
+      "candidate": true
+    },
+    {
+      "run": "halfstep",
+      "frame": 4,
+      "label": "halfstep",
+      "archive_sha256": "19345581a5174527d0172833e53a53fa996bba261e10b444206983935682f078",
+      "metadata_sha256": "382e79b6ce1f35d475d19d9cdd22e8b55aff5585007e50c365a777c4b0acb165",
+      "candidate": true
+    },
+    {
+      "run": "halfstep",
+      "frame": 5,
+      "label": "halfstep",
+      "archive_sha256": "19345581a5174527d0172833e53a53fa996bba261e10b444206983935682f078",
+      "metadata_sha256": "382e79b6ce1f35d475d19d9cdd22e8b55aff5585007e50c365a777c4b0acb165",
+      "candidate": true
+    },
+    {
+      "run": "halfstep",
+      "frame": 6,
+      "label": "halfstep",
+      "archive_sha256": "19345581a5174527d0172833e53a53fa996bba261e10b444206983935682f078",
+      "metadata_sha256": "382e79b6ce1f35d475d19d9cdd22e8b55aff5585007e50c365a777c4b0acb165",
+      "candidate": true
+    },
+    {
+      "run": "halfstep",
+      "frame": 7,
+      "label": "halfstep",
+      "archive_sha256": "19345581a5174527d0172833e53a53fa996bba261e10b444206983935682f078",
+      "metadata_sha256": "382e79b6ce1f35d475d19d9cdd22e8b55aff5585007e50c365a777c4b0acb165",
+      "candidate": false,
+      "surface_withheld": true
+    }
+  ],
+  "camera": [
+    32,
+    -63
+  ],
+  "limits": [
+    [
+      -1.3,
+      1.7
+    ],
+    [
+      -1.7,
+      1.7
+    ],
+    [
+      -1.1,
+      1.1
+    ]
+  ],
+  "equal_xyz": true,
+  "detail": false,
+  "processing": "raw triangles; no interpolation/smoothing/displacement"
+}

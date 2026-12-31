@@ -1,0 +1,11 @@
+{
+  "schema": "folds.nonplanar-stability/1",
+  "status": "passed",
+  "cases": 4,
+  "maxima": {
+    "eigenvalue_difference": 1.525519890532151e-15,
+    "vector_residual": 6.760521164850827e-15,
+    "binary_error": 5.8850515349817556e-08
+  },
+  "checked": "source hashes/frames, free xyz, two Hessians, complete lowest spectra via evx, directional/energy curvature, perturbations, relaxed scalars, polish replay, controls, display"
+}

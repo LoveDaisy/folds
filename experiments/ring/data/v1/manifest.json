@@ -1,0 +1,24 @@
+{
+  "schema": "ring.manifest/1",
+  "code_sha256": {
+    "src/folds/energy.py": "13a9cf35f03fc35a5a1597f49c15d5c84c76de1a2ac5c0d8eea11416468e9483",
+    "src/folds/mesh.py": "8122ab14a0e8c0d39ae61f8c36d4654d1c72a625ac77e88f4b98fc901a9954bd",
+    "src/folds/solver.py": "924a1ab92fd7b48778cd78ad253d4c60a822937c33df324a5471e7f08d7ce836",
+    "src/folds/stability.py": "bcb3756f639335c6e6cb116e9633f67924b3a51c379a118f5a95b39442af933d",
+    "src/folds/history.py": "0ac450db954a7b9b0128f6bc1f46b48a6d61acb01f477c2a40dccf368f965807",
+    "src/folds/geometry.py": "79417a418ff07cc260bcc0dfbc18d2fafda371008263a52803cf5973cbab055f",
+    "uv.lock": "c2bb6ee96d0cb7a210062729cfde5a09a90efa4abcc2c1c244688fb0b0b486b7",
+    "experiments/ring/study.py": "19d993908ef11700333c2df7ae7a6beb44f2be850d138e5cd9fdc36972b71413",
+    "experiments/ring/analysis.py": "4b0cd0f89e47fec79b5faa49d1f72e813372fbe68e87cdfab8301d8bf425fc17",
+    "experiments/ring/audit.py": "cb8564eac82fed6a055a466a0d9c8e28ac82ed6953e3be05fbc8b8503a30c5a4",
+    "experiments/ring/figures.py": "9dc27db19b024209c0403cd6eb7906d62ce9c4b766fd96b0c2ab790b6b0830b6",
+    "experiments/ring/browser.mjs": "292fb810e2c2a68d0892526ff63ccd9342e7360f0ef7ef4d6937e6b5263f6d30",
+    "experiments/ring/report.py": "660a305c02d6228ecd9f0609c73392c12f61475749ff8539ef077b429bcd2248"
+  },
+  "files": {
+    "spec.json": "ad6238984abb1521649ccf653f0e742d63d78b8ca3d86a6edc76e331edc76b17",
+    "map.json": "bc1a409f89caf93a751b21bb32c69764323c684132b263a4e225fa96429c1075",
+    "geometry.bin": "96adcd1e5ba9eafb88417b7fa02e9d2ba0e10203662bd7c477b1e5f1032b3d4e",
+    "statistics.json": "d24bfac96321df09e7dcc4cf4337a8feb002a932564b928a6c958e711844387a"
+  }
+}

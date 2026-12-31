@@ -1,0 +1,36 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>开放扇叶 · 原始三维轨迹</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3ee;color:#163b3b;font:16px system-ui,sans-serif}main{max-width:1350px;margin:auto;padding:28px}h1{font-weight:500}p{max-width:80ch;line-height:1.65}select,button,input{font:inherit;margin:5px;padding:6px}section{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel{min-width:0;background:white;border:1px solid #d3dcd7;padding:12px}canvas{width:100%;height:440px;touch-action:none;cursor:grab}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px ui-monospace,monospace;line-height:1.5}label{display:inline-block}a{color:#197770}@media(max-width:700px){section{grid-template-columns:1fr}canvas{height:320px}main{padding:16px}}
+</style><main><h1>一张开放的扇叶</h1><p>短基部固定，长自由边。先长宽带，再让窄边缘继续生长。输入没有波数，起伏来自同一个薄片能量的求解。拖动任一面板共用视角，滚轮等比缩放；仅显示原顶点与真实保存帧，三轴同一比例。</p>
+<label>左侧 <select id="left"></select></label><label>右侧 <select id="right"></select></label><br>
+<button id="prev">上一实际载荷</button><input id="frame" type="range" min="0" value="0"><button id="next">下一实际载荷</button><strong id="load"></strong><button id="reset">复位相机</button><label><input type="checkbox" id="mesh">三角网格</label>
+<p>左右按左侧实际 q 精确配对；另一侧没有同 q 帧时留空。橙色为固定材料点。候选仅表示力 ≤10⁻⁷ 且有静态零厚度无交证据，不表示稳定，也不证明帧间路径安全。无接触响应，不展示深反折或接触。</p>
+<section><div class="panel"><canvas id="a"></canvas><pre id="ma"></pre></div><div class="panel"><canvas id="b"></canvas><pre id="mb"></pre></div></section>
+<label>材料点：角向比例 <input id="angle" type="range" min="0" max="100" value="50"> 径向比例 <input id="radius" type="range" min="0" max="100" value="100"></label><p>每侧独立选最近原始材料顶点；下方记录其 ID 与原始 XYZ。选点只用于回读，不产生插值坐标。</p><p><a href="README.md">中文说明与复算命令</a> · <a href="data/v1/figures/comparison.png">同相机整体实图</a> · <a href="data/v1/figures/detail.png">局部放大</a></p><p id="error"></p></main>
+<script type="module">
+const $=id=>document.getElementById(id),data=await fetch('data/v1/display.json').then(r=>{if(!r.ok)throw Error('请在仓库根启动本地 HTTP 服务');return r.json()}).catch(e=>{$('error').textContent=e.message;throw e});
+const runs=data.runs,selects=[$('left'),$('right')];for(const s of selects)for(const r of runs)s.add(new Option(r.id,r.id));
+$('left').value=runs.some(r=>r.id==='main')?'main':runs[0].id;$('right').value=runs.some(r=>r.id==='spread')?'spread':runs[0].id;
+let yaw=-1.10,pitch=.56,zoom=1,drag=null;
+const current=s=>runs.find(r=>r.id===s.value);
+function project(p,w,h){const x=p[0]-.15,y=p[1],z=p[2];const u=Math.cos(yaw)*x-Math.sin(yaw)*y,v=Math.sin(yaw)*x+Math.cos(yaw)*y;const scale=Math.min(w,h)*.29*zoom;return[w/2+scale*u,h/2-scale*(Math.cos(pitch)*z-Math.sin(pitch)*v),Math.sin(pitch)*z+Math.cos(pitch)*v]}
+function draw(canvas,label,run,q){const w=canvas.clientWidth,h=canvas.clientHeight,dpr=devicePixelRatio||1;canvas.width=w*dpr;canvas.height=h*dpr;const ctx=canvas.getContext('2d');ctx.scale(dpr,dpr);ctx.fillStyle='#fff';ctx.fillRect(0,0,w,h);const f=run.frames.find(f=>Math.abs(f.q-q)<1e-10);if(!f){label.textContent=`${run.id}: q=${q} 缺少实际帧，不比较`;return}
+ if(!f.candidate){label.textContent=`${run.id} · f${f.frame} q=${q}
+非候选，曲面不展示。${f.geometry.status}
+原始坐标留存 history.npz；无路径或接触结论。`;canvas.dataset.run=run.id;canvas.dataset.frame=f.frame;delete canvas.dataset.xyz;return}
+ const P=f.P,screen=P.map(p=>project(p,w,h));const faces=run.F.map(ids=>({ids,depth:ids.reduce((s,i)=>s+screen[i][2],0)/3})).sort((a,b)=>a.depth-b.depth);
+ for(const {ids} of faces){ctx.beginPath();ids.forEach((id,j)=>j?ctx.lineTo(...screen[id].slice(0,2)):ctx.moveTo(...screen[id].slice(0,2)));ctx.closePath();const z=ids.reduce((s,i)=>s+P[i][2],0)/3;ctx.fillStyle=`hsl(${170+65*z} 38% ${54+18*z}%)`;ctx.fill();if($('mesh').checked){ctx.strokeStyle='#163b3b35';ctx.lineWidth=.45;ctx.stroke()}}
+ function line(ids,color,width){ctx.beginPath();ids.forEach((id,j)=>j?ctx.lineTo(...screen[id].slice(0,2)):ctx.moveTo(...screen[id].slice(0,2)));ctx.strokeStyle=color;ctx.lineWidth=width;ctx.stroke()}line(run.free,'#163b3b',1);line(run.fixed,'#ce5735',3);
+ const angles=run.rim.map(i=>Math.atan2(run.X[i][1],run.X[i][0]));const theta=Math.min(...angles)+(Math.max(...angles)-Math.min(...angles))*Number($('angle').value)/100,s=Number($('radius').value)/100;
+ const rim=run.rim.reduce((a,b)=>Math.abs(Math.atan2(run.X[a][1],run.X[a][0])-theta)<=Math.abs(Math.atan2(run.X[b][1],run.X[b][0])-theta)?a:b),ray=Math.atan2(run.X[rim][1],run.X[rim][0]);
+ const ids=run.X.map((x,i)=>i).filter(i=>Math.abs(Math.atan2(run.X[i][1],run.X[i][0])-ray)<1e-10),radii=ids.map(i=>Math.hypot(...run.X[i])),want=Math.min(...radii)+s*(Math.max(...radii)-Math.min(...radii));
+ const best=ids.reduce((a,b)=>Math.abs(Math.hypot(...run.X[a])-want)<=Math.abs(Math.hypot(...run.X[b])-want)?a:b);
+
+ ctx.beginPath();ctx.arc(screen[best][0],screen[best][1],4,0,2*Math.PI);ctx.fillStyle='#e33e24';ctx.fill();
+ const m=f.measurement;label.textContent=`${run.id} · f${f.frame} · q=${f.q}\n${f.candidate?'展示候选':'诊断帧（不列为候选）'} · 力 ${f.force.toExponential(3)}\n${f.geometry.status} · 稳定性未评估\n高度跨度 ${m.z_span.toFixed(4)} · 边缘残差 RMS ${m.rim_residual_rms.toFixed(4)}\n原材料点 #${best} X=${JSON.stringify(run.X[best])}\n实际坐标 P=${JSON.stringify(P[best])}\n档案 SHA256 ${run.archive_sha256}`;
+ canvas.dataset.run=run.id;canvas.dataset.frame=f.frame;canvas.dataset.vertex=best;canvas.dataset.xyz=JSON.stringify(P[best]);}
+function render(){const left=current(selects[0]),i=Math.min(Number($('frame').value),left.frames.length-1);$('frame').max=left.frames.length-1;$('frame').value=i;const q=left.frames[i].q;$('load').textContent=`q=${q}`;draw($('a'),$('ma'),left,q);draw($('b'),$('mb'),current(selects[1]),q)}
+for(const id of ['left','right','frame','angle','radius','mesh'])$(id).addEventListener('input',render);
+$('prev').onclick=()=>{$('frame').value=Math.max(0,Number($('frame').value)-1);render()};$('next').onclick=()=>{$('frame').value=Math.min(Number($('frame').max),Number($('frame').value)+1);render()};$('reset').onclick=()=>{yaw=-1.10;pitch=.56;zoom=1;render()};
+for(const c of [$('a'),$('b')]){c.onpointerdown=e=>{drag=[e.clientX,e.clientY];c.setPointerCapture(e.pointerId)};c.onpointerup=()=>drag=null;c.onpointercancel=()=>drag=null;c.onpointermove=e=>{if(!drag)return;yaw+=(e.clientX-drag[0])*.008;pitch=Math.max(-1.5,Math.min(1.5,pitch+(e.clientY-drag[1])*.008));drag=[e.clientX,e.clientY];render()};c.addEventListener('wheel',e=>{e.preventDefault();zoom=Math.max(.4,Math.min(5,zoom*Math.exp(-e.deltaY*.001)));render()},{passive:false})}window.addEventListener('resize',render);render();
+</script></html>

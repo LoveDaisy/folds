@@ -1,0 +1,38 @@
+{
+  "schema": "folds.contact.manifest/1",
+  "source_sha256": {
+    "experiments/contact/__init__.py": "80ad553cd597c14ea6a16aa63a887ea60f11df2d23593aac203e3b2c416a447b",
+    "experiments/contact/audit.py": "acd6745039deefda00bca7d7a9a0a07dbc971130a15ecd1eaaa9c7060d7ba267",
+    "experiments/contact/conftest.py": "8272fc84154cd247177f2aa759df74e5b588f170036aaf8a3a06c67be93d4500",
+    "experiments/contact/edge.py": "07199b94f1cb5f4d45c456e475f3ac7ede666868ac3a1bce1ab30bc3683296da",
+    "experiments/contact/intersection.py": "d85c8f0cfe7a5084155eb0b9a2e116060032607a67c43fcd64329d2d0451fafd",
+    "experiments/contact/plot.py": "b084d37bba29740c70c2776eb7aaececc71594e831ec205e0f00a881a2f3a3ca",
+    "experiments/contact/run.py": "45f611849e21c2820fd929e4a4b0b010a316c45593258cf900ff27d5b40d6167",
+    "experiments/contact/seal.py": "47d3e474b83c7ee34ee67671a02f99c372e6f20a35ba7d10e3c966c109513fc5",
+    "experiments/contact/strip.py": "b186f188e564b94c90ef7e8fb6b37f4f4766eb3f6311b30b68334d44c33de42a",
+    "experiments/contact/test_strip.py": "f0e792b4036eb2eaec6308f683cb11ad3050c95ae2b9609d720015b3b8707b55",
+    "experiments/ear/collision.py": "9d411fb282c1a8d5bc8bdac3e8e6ed0e427e29b520f3971c8eab891938e444a1",
+    "pyproject.toml": "7faa9323c9304759d8a6faffc0147f9722ce047e570f736684dcd81f69199518",
+    "src/folds/contact.py": "b65084065cf9613f210a85f3a2fa3b253dea7ae404e5135aa7433cd029744179",
+    "src/folds/contact_geometry.py": "1897a3f701736914b3b92c6c24b460361210a4844471561ea749f39fba01e9f1",
+    "tests/test_contact.py": "880c59b400e2305ddd68a67d6e7586a377287851f45db8c906e3cb7f088be6b6",
+    "uv.lock": "c2bb6ee96d0cb7a210062729cfde5a09a90efa4abcc2c1c244688fb0b0b486b7"
+  },
+  "files": {
+    "audit.json": "76f89bcc939c5e70bdf9743d841f1d146c17aaf712bd2e4642b9410e4d14fc3c",
+    "config.json": "42882e51a40df32f666f06fe6b3f5ec7d99c8499a09ddd350cc639aa33f40603",
+    "edge.json": "09e23194e7507b5d10ec685c0af512b9b952680fb98f5f8a045fe77be4aa4462",
+    "figures/comparison.png": "49f7ccc1af581af785c292a469f70d7edb0d9786d46fdf9001f1e71b215ea8d1",
+    "figures/contact_detail.png": "456fc56ccc80a621f96a51001531a74300527d365fa9fd38809399d26b224b13",
+    "figures/diagnostics.png": "42c960606a92241295b887077ce6709cc49b7e8da85681c8e3107dc4f7caaeb7",
+    "figures/edge.png": "d5fda15e5b1ebf5d5a18ff45b8894440412b4bde90bc04f5a35eaeec03938353",
+    "figures/provenance.json": "10187b82fe4bf5f6b1eecdb2307d23c610dedc0ba6f1da847bbea4676bde76d1",
+    "figures/sequence.png": "a14b79778bbae9644fd69d6de5d76968d42df06a0308e3716718b8cd274fe302",
+    "guard_only/history.json": "c8769ba22fea69761edd5c305c065c48dc05e6210cb5e945b930946015870556",
+    "guard_only/history.npz": "1a1b76635ce715f83f81b22f38ffa2a4a0d163a1eb7127de7b20a87911825673",
+    "off/history.json": "f8b7129ea68677966abe4b4d74c54fa00b7ced44939397746c3b6ca27d5b7cc1",
+    "off/history.npz": "d7abcc43b5d97b2cdf9ce4e5915b29097948a12fc851f2c1444afad37e77e2bc",
+    "on/history.json": "c4ec6dedcdfd42b9f274303262f75b6361b362a6f9a472ff2d1bbee0575fec90",
+    "on/history.npz": "54d82a0342e91e5d8a72cca31674dae77012a0ebb3a8a67eb484cc2711f3eee5"
+  }
+}

@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <title>褶皱的诞生 · 万物成形</title>
+  <link rel="icon" href="fold.svg">
+  <link rel="stylesheet" href="story.css">
+  <script type="module" src="story.mjs"></script>
+<link rel="stylesheet" href="../site.css"><script type="module" src="../site.mjs"></script>
+</head>
+<body id="top">
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top"><img src="fold.svg" width="40" height="40" alt="">万物成形</a>
+      <nav aria-label="展览目录">
+        <a href="#free">第一幕<span> · 菌类</span></a>
+        <a href="#cage">第二幕<span> · 核桃</span></a>
+        <a href="#cortex">第三幕<span> · 大脑</span></a>
+        <a href="#lenses"><span>原理</span>透视镜</a>
+      </nav>
+    </div>
+  </header>
+<aside class="site-context" aria-label="作品与来源"><a data-wonderloom-return href="https://wonderloom.space/projects/folds/" hidden>← Wonderloom 项目</a><a href="https://wonderloom.space/writing/folds/">阅读系列文章</a><a href="../../studio/README.md">三幕工坊 · 模型与复算</a><a href="https://github.com/LoveDaisy/folds">源码</a></aside>
+  <main class="wrap">
+    <div class="opening grid">
+      <div class="invitation">
+        <h1>褶皱的诞生</h1>
+        <p>一朵木耳，一团绣球菌，一枚核桃仁，还有人脑。这些相似的沟与脊，遵循同一条生长规则吗？</p>
+        <a class="start" href="#free">走进第一幕 <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="pair">
+        <div class="split">
+          <img src="media/stage3/brain-top.webp" alt="俯视双半球大脑模型" width="1280" height="960" fetchpriority="high">
+          <img src="media/stage2/walnut-top.webp" alt="俯视核桃仁模型" width="1280" height="960" fetchpriority="high">
+          <input type="range" min="0" max="100" value="50" aria-label="左右拖动比较核桃仁和大脑，向右显示更多核桃仁" hidden>
+          <span class="seam" aria-hidden="true"><span>‹ ›</span></span>
+        </div>
+        <figcaption>核桃仁 <span>左右拖动对照</span> 大脑皮层</figcaption>
+      </figure>
+    </div>
+
+    <section id="free">
+      <div class="lead">
+        <h2>第一幕 · 放任自由</h2>
+        <p>给裙摆缝一条稍长的花边。针脚把内侧固定住，外侧多出来的长度，就变成了一道道波浪。让薄片的边缘比中间长得快，也会长出这样的花边。</p>
+      </div>
+      <p class="article-return"><a href="https://wonderloom.space/writing/articles/folds-1/#4-多出来的那一截">读原稿：多出来的长度，怎样变成花边？ ↗</a></p>
+      <div class="grid specimens">
+        <figure class="views">
+          <img loading="lazy" src="media/stage1/sparassis-hero.webp" width="1600" height="1200" data-view="侧面" alt="象牙白的绣球菌，层层薄片卷成一团">
+          <img loading="lazy" src="media/stage1/sparassis-top.webp" width="1280" height="960" data-view="俯视" alt="从上方看绣球菌的卷边向四周铺开">
+          <img loading="lazy" src="media/stage1/sparassis-split-wireframe.webp" width="1280" height="960" data-view="半边线框" alt="绣球菌前半边露出细密的三角网格">
+          <figcaption>绣球菌</figcaption>
+        </figure>
+        <div class="copy">
+          <h3>薄片面积长到 77 倍</h3>
+          <p>绣球菌的褶里还藏着褶。切到「半边线框」，就能看见支撑每一道弯的三角形。薄片越长越大，拉长的网格也随之细分，给新褶腾出弯曲的余地。</p>
+        </div>
+      </div>
+      <div class="grid ear">
+        <div class="copy">
+          <h3>换一处落脚</h3>
+          <p>把几片薄片的根部固定住，让耳缘朝外舒展。迎着光看，黑亮的耳片边缘透出一圈琥珀红。沿着亮边走一圈，就能看清它在哪里翻了面。</p>
+        </div>
+        <figure class="views">
+          <img loading="lazy" src="media/stage1/wood-ear-backlit.webp" width="1280" height="960" data-view="逆光" alt="逆光穿过黑木耳的红褐色薄边">
+          <img loading="lazy" src="media/stage1/wood-ear-hero.webp" width="1600" height="1200" data-view="正光" alt="黑褐色耳片相互错开，表面带着湿润的高光">
+          <figcaption>黑木耳</figcaption>
+        </figure>
+      </div>
+      <figure class="wide">
+        <h3>两道褶相遇，会怎样？</h3>
+        <a href="media/stage1/collision-compare.webp" aria-label="放大自碰撞对照原图">
+          <img loading="lazy" src="media/stage1/collision-compare.webp" width="1924" height="840" alt="左侧关掉自排斥，薄片穿插，右侧打开后褶片彼此避让">
+        </a>
+        <figcaption>同样的起点和生长规则。左边关掉自碰撞，薄片可以互相穿过。右边打开自碰撞，靠得太近的部分会彼此推开。看两团下缘，卷边走出了不同的路径。</figcaption>
+      </figure>
+      <div class="films">
+        <figure>
+          <video muted loop playsinline controls preload="none" poster="media/stage1/sparassis-hero.webp" src="media/stage1/sparassis-growth.mp4" aria-label="绣球菌生长过程"></video>
+          <figcaption>绣球菌 · 从一圈花边到层层叠叠</figcaption>
+        </figure>
+        <figure>
+          <video muted loop playsinline controls preload="none" poster="media/stage1/wood-ear-hero.webp" src="media/stage1/wood-ear-growth.mp4" aria-label="黑木耳生长过程"></video>
+          <figcaption>黑木耳 · 沿着光亮的边，看耳片翻卷</figcaption>
+        </figure>
+      </div>
+      <div class="lab">
+        <h3>涂一笔，让这里长快些</h3>
+        <p>选「涂生长」，沿薄片的一侧画一道弧。再切回「旋转」，从侧面看看刚才那一笔去了哪里。</p>
+        <a href="../toys/growth.html" target="_blank" rel="noopener">单独打开三维实验台 ↗</a>
+        <iframe loading="lazy" title="三维差异生长沙盒" src="../toys/growth.html?embed=1"></iframe>
+      </div>
+      <details>
+        <summary>模型与视觉说明</summary>
+        <p>绣球菌的网格从 331 个顶点长到 32,750 个，末态有 63,806 个三角面，面积为初始的 77.04 倍。黑木耳丛有 20,166 个三角面，面积为初始的 6.10 倍。排斥能减少穿插，仍可能有局部穿透。</p>
+        <p>褶皱由求解器算出。渲染时加上视觉厚度、表面纹理和次表面散射，让光能透过耳缘。短片回放模拟步骤，实验台则用更小的网格现场计算。</p>
+      </details>
+    </section>
+
+    <section id="cage">
+      <div class="grid chamber">
+        <div class="copy">
+          <h2>第二幕 · 关进牢笼</h2>
+          <p>剥开一枚核桃，仁的正中有一道笔直的深缝。刚才的薄片可以朝四面八方舒展。如果它长到一半，碰上一堵墙呢？</p>
+        </div>
+      <p class="article-return"><a href="https://wonderloom.space/writing/articles/folds-1/#2-剥核桃">读原稿：核桃壳和隔板各做了什么？ ↗</a></p>
+        <figure class="views">
+          <img loading="lazy" src="media/stage2/walnut-hero.webp" width="1600" height="1200" data-view="侧面" alt="金褐色核桃仁的两瓣沿中缝对合">
+          <img loading="lazy" src="media/stage2/walnut-top.webp" width="1280" height="960" data-view="俯视" alt="核桃仁中央纵缝笔直，两侧各有一道较短的横缝">
+          <figcaption>核桃仁</figcaption>
+        </figure>
+      </div>
+      <figure class="wide">
+        <h3>同一枚胚，加一副壳</h3>
+        <a href="media/stage2/walnut-cage-compare.webp" aria-label="放大有壳和无壳对照原图">
+          <img loading="lazy" src="media/stage2/walnut-cage-compare.webp" width="2200" height="960" alt="左边无壳的子叶向外铺展，右边有壳的子叶被隔板分开">
+        </a>
+        <figcaption>左边撤去外壳和隔板，子叶向外长成花团。右边保留腔室，长到隔板的地方只好折回。生长规则没变，中间却多了一道分界。</figcaption>
+      </figure>
+      <div class="grid shell">
+        <figure class="views">
+          <img loading="lazy" src="media/stage2/walnut-in-shell-wood.webp" width="1600" height="1200" data-view="真实核桃壳" alt="木质剖切壳和分心木托住两瓣核桃仁">
+          <img loading="lazy" src="media/stage2/walnut-in-shell-glass.webp" width="1600" height="1200" data-view="透明玻璃壳" alt="从玻璃壳外透视子叶与隔板">
+          <img loading="lazy" src="media/stage2/walnut-in-shell.webp" width="1600" height="1200" data-view="烟琥珀壳" alt="磨砂烟琥珀色半壳中的核桃仁">
+          <figcaption>剖开核桃</figcaption>
+        </figure>
+        <div class="copy">
+          <h3>看看缝里藏着什么</h3>
+          <p>把木壳换成玻璃，沿着那道缝往下看。竖在两瓣之间的薄隔板，正是剥核桃时常掉下来的分心木。两个方向的隔板把壳内分成四个相通的腔室。</p>
+        </div>
+      </div>
+      <div class="grid filling">
+        <div class="copy">
+          <h3>先折起来，再填满</h3>
+          <p>把短片拉回开头，留意子叶的边缘。它还有空处可去时就开始弯了。后来，隔板与壳壁才一步步限定了它能往哪儿长。</p>
+        </div>
+        <video muted loop playsinline controls preload="none" poster="media/stage2/walnut-in-shell.webp" src="media/stage2/walnut-growth.mp4" aria-label="核桃子叶在四腔内生长并逐渐填满空间"></video>
+      </div>
+      <figure class="wide">
+        <h3>什么时候变厚，也很重要</h3>
+        <p>1941 年，植物学家 Charlotte Nast 记录了核桃胚的发育。幼嫩的子叶很薄，边缘开始反折，后来才从靠近胚轴的地方明显增厚。要是从一开始就这么厚呢？</p>
+        <a href="media/stage2/walnut-thickness-compare.webp" aria-label="放大增厚过程对照原图">
+          <img loading="lazy" src="media/stage2/walnut-thickness-compare.webp" width="2200" height="960" alt="左图先薄后厚，细褶密布，右图从一开始就厚，褶宽而少">
+        </a>
+        <figcaption>模型里，左边先薄后厚，小弯得以留下。右边从一开始就厚，在同样的壳里只形成了几道宽褶。</figcaption>
+      </figure>
+      <details>
+        <summary>模型与视觉说明</summary>
+        <p>我们用卵形外壳和两组隔板近似核桃腔室。先薄后厚的样本在第 305 步首次触壁，当时面积为初始的 1.36 倍，末态达到 71.92 倍，共 71,998 个三角面。无壳组为 80.36 倍。</p>
+        <p>Nast 记录的是发育形态。触壁时刻来自本次模拟，增厚用更大的抗弯刚度和排斥距离近似。木质、玻璃、烟琥珀只改变壳的外观。</p>
+      </details>
+    </section>
+
+    <section id="cortex">
+      <div class="lead">
+        <h2>第三幕 · 机制大反转</h2>
+        <p>再看一眼开场那两半。核桃仁有核桃壳，人脑有颅骨。要是拿掉这层硬壳，大脑表面还会起皱吗？</p>
+      </div>
+      <p class="article-return"><a href="https://wonderloom.space/writing/articles/folds-1/#3-给大脑做个模子">读原稿：没有颅骨，大脑也会起皱吗？ ↗</a> · <a href="https://wonderloom.space/writing/articles/folds-4/#4-把大脑切成小方块">再问：内部每一小块怎样长？</a></p>
+      <div class="grid brain">
+        <video muted loop playsinline controls preload="none" poster="media/stage3/brain-hero.webp" src="media/stage3/brain-growth.mp4" aria-label="光滑双半球在没有颅骨的条件下长出沟回"></video>
+        <div class="copy">
+          <h3>颅骨压力为零</h3>
+          <p>这段模拟里，颅骨从未登场。把光滑的双半球分成 626,868 个小四面体，让外层沿表面长得比里面快。最初只有浅浅的凹陷，接着就出现了深沟。</p>
+        </div>
+      </div>
+      <div class="grid cut">
+        <div class="copy">
+          <h3>牵住它的，是里面</h3>
+          <p>沿着切面上那条粉红色的带子走。它是灰质皮层，紧贴着浅色的白质软核。外层想铺得更开，内层却跟不上。两层粘在一起，外层受压起伏，也把里面一起带弯了。</p>
+        </div>
+        <figure class="views">
+          <img loading="lazy" src="media/stage3/brain-cutaway.webp" width="1600" height="1200" data-view="冠状剖面" alt="冠状剖面上，深粉色薄带随脑沟向浅色软核深处折入">
+          <img loading="lazy" src="media/stage3/brain-hero.webp" width="1600" height="1200" data-view="侧面" alt="浅粉色大脑半球表面的凹沟和隆起">
+          <img loading="lazy" src="media/stage3/brain-top.webp" width="1280" height="960" data-view="俯视" alt="两半球的沟回在中缝两侧各自蜿蜒">
+          <figcaption>大脑皮层</figcaption>
+        </figure>
+      </div>
+      <figure class="wide">
+        <h3>两条沟之间，能隔多远？</h3>
+        <p>把双半球换成最简单的光滑椭球，保持同样的生长规则，只改变外层的厚度。从左往右看，沿着轮廓走同样一段路，要翻过几道山脊？</p>
+        <a href="media/stage3/brain-thickness-matrix.webp" aria-label="放大三档皮层厚度矩阵原图">
+          <img loading="lazy" src="media/stage3/brain-thickness-matrix.webp" width="2100" height="840" alt="三个纯椭球的皮层依次变薄，沟回从稀疏宽阔变得细密">
+        </a>
+        <figcaption>从左到右，厚、中、薄三档皮层。这里的起伏从宽到窄，相邻两道沟的间距，也就是褶皱的波长，随之缩短。</figcaption>
+      </figure>
+      <div class="lab">
+        <h3>亲手调一调皮层厚度</h3>
+        <p>先让厚皮层长完，再把「皮层厚度」拉到最左边。保持刚度比不变，等圆盘重新长出起伏，比较两次的沟距。</p>
+        <a href="../toys/cortex.html" target="_blank" rel="noopener">单独打开二维实验台 ↗</a>
+        <iframe loading="lazy" title="二维软核皮层折叠沙盒" src="../toys/cortex.html?embed=1"></iframe>
+      </div>
+      <details>
+        <summary>模型与视觉说明</summary>
+        <p>2016 年，Tallinen 等人用分层凝胶和三维数值模型研究皮层折叠。这里借用相对膨胀的思路，从理想化的光滑几何出发，展示没有颅骨压力也能起皱的一种机制。</p>
+        <p>双半球模型的相对厚度参数为 0.046。另三组椭球各有 661,444 个四面体，厚度参数依次为 0.125、0.070、0.044。剖面颜色用来区分层次。二维实验台用半径百分比设定厚度，便于观察趋势。</p>
+      </details>
+    </section>
+
+    <section id="lenses">
+      <div class="lead">
+        <h2>幕后与原理透视镜</h2>
+        <p>三幕里，总有一处长得更快。牵住它的，可能是同一张薄片上长得慢的部分，也可能是腔壁或粘连的软核。可要是按同一条规则再长一次，哪道褶会留在原地？</p>
+      </div>
+      <div class="links">
+        <a href="../#view=ring&amp;scenario=seeds&amp;beta=0.00005&amp;seed=19&amp;g=0.18">
+          <h3>四道波，还是三道？</h3>
+          <p>保持同一条生长规则，只换起初的微小扰动。转动两张圆环，看对称性如何打破。</p>
+          <span>第一轮 · 圆环重长 ↗</span>
+        </a>
+        <a href="../#view=ring&amp;scenario=flat&amp;beta=0.0008&amp;g=0.06">
+          <h3>停下来，就稳了吗？</h3>
+          <p>求解器停在近乎平坦的薄片上。顺着一个能让能量降低的方向轻推，平片就起伏了。</p>
+          <span>第一轮 · 假平衡 ↗</span>
+        </a>
+        <a href="../grow/#scene=fork&amp;compare=1&amp;frame=5&amp;trace=1">
+          <h3>大波上还能长小波吗？</h3>
+          <p>把生长集中到窄边。沿着金色的同一段材料数，窄边出现四个小峰，宽带只有一个。</p>
+          <span>第二轮 · 多尺度褶皱 ↗</span>
+        </a>
+        <a href="../grow/#scene=overfold&amp;pair=resolution&amp;compare=1&amp;frame=7">
+          <h3>最尖的折角去哪了？</h3>
+          <p>加密网格，点「看同一处」。原来尖锐的地方变圆了，别处却仍有急折。</p>
+          <span>第二轮 · 网格加密 ↗</span>
+        </a>
+      </div>
+      <p class="article-return"><a href="https://wonderloom.space/writing/articles/folds-2/#3-数波浪">读第二篇：数波浪</a> · <a href="https://wonderloom.space/writing/articles/folds-3/#4-找一条折痕">读第三篇：找一条折痕</a> · <a href="https://wonderloom.space/writing/articles/folds-4/#3-一块布有多大">读第四篇：一块布有多大</a></p>
+      <p class="credit">三幕中的褶皱几何全部由物理求解器算出，没有手工雕塑。视觉厚度、微纹理与次表面质感用于呈现。这里的标本展示形态如何产生，真实生物还有各自的生长历程。</p>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="#top"><img src="fold.svg" width="40" height="40" alt="">万物成形</a>
+    <a href="https://github.com/LoveDaisy/folds-notes">文章原稿与配图源码</a>
+    <a href="#top">回到开场 ↑</a>
+  </footer>
+</body>
+</html>

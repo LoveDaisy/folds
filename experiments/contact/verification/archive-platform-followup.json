@@ -1,0 +1,253 @@
+{
+  "schema": "folds.contact.platform-verification/1",
+  "tested_commit": "75dcb94c7d30a34a90edf5bec5e7c955e1536601",
+  "environment": {
+    "python": "3.12.11",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "original_archive": {
+    "independent_recheck": {
+      "mode": "archive",
+      "archive_manifest_sha256": "9df23fd6ae6508724206281952070342365cd5a015efc3a981fb251ed5ed9a56",
+      "verifier_source_sha256": {
+        "experiments/contact/__init__.py": "80ad553cd597c14ea6a16aa63a887ea60f11df2d23593aac203e3b2c416a447b",
+        "experiments/contact/audit.py": "348e452cde35488528eb1d964180fb7e6da30e4f6c77744f71f70b2091666b50",
+        "experiments/contact/conftest.py": "8272fc84154cd247177f2aa759df74e5b588f170036aaf8a3a06c67be93d4500",
+        "experiments/contact/edge.py": "07199b94f1cb5f4d45c456e475f3ac7ede666868ac3a1bce1ab30bc3683296da",
+        "experiments/contact/intersection.py": "d85c8f0cfe7a5084155eb0b9a2e116060032607a67c43fcd64329d2d0451fafd",
+        "experiments/contact/plot.py": "44098c971474b756d7b6e4feaab89abe313ecfbcb64162f70a585c8e7224fb3f",
+        "experiments/contact/run.py": "45f611849e21c2820fd929e4a4b0b010a316c45593258cf900ff27d5b40d6167",
+        "experiments/contact/seal.py": "1b61ea2d7dc976cf9ce77b5485a347787ba91f34cd5a07c9d8c980e728ea03a9",
+        "experiments/contact/strip.py": "b186f188e564b94c90ef7e8fb6b37f4f4766eb3f6311b30b68334d44c33de42a",
+        "experiments/contact/test_strip.py": "f0e792b4036eb2eaec6308f683cb11ad3050c95ae2b9609d720015b3b8707b55",
+        "experiments/ear/collision.py": "9d411fb282c1a8d5bc8bdac3e8e6ed0e427e29b520f3971c8eab891938e444a1",
+        "pyproject.toml": "7faa9323c9304759d8a6faffc0147f9722ce047e570f736684dcd81f69199518",
+        "src/folds/contact.py": "a57c89ccbb1578d878ab7aa5c19d993746765978faca6eac0f83809e65b6dbf3",
+        "src/folds/contact_geometry.py": "1897a3f701736914b3b92c6c24b460361210a4844471561ea749f39fba01e9f1",
+        "tests/test_contact.py": "0234879d415c666fe4f0c01b7e3b67c920c3c43a8c72f5d6b0a0f355f8bf3a02",
+        "tests/test_contact_verification.py": "780bc122afb28d768319a43f4baf0e89bd4d2160f65af5908f94f67840646f07",
+        "tests/test_contact_verification_portable.py": "6539d52f78af43600fd42206141f00f1ff17b5ba01dc6db0893e720562c8afc0",
+        "uv.lock": "c2bb6ee96d0cb7a210062729cfde5a09a90efa4abcc2c1c244688fb0b0b486b7"
+      },
+      "accepted_paths": "recertified_from_archived_XYZ",
+      "rejected_proposals": "reconstructed_from_archived_angles",
+      "strict_replay": "not_claimed_by_archive_mode",
+      "certificate_partition_replay": false,
+      "numeric_max_errors": {
+        "coordinates": 1.1102230246251565e-16,
+        "gap_lower_bound": 5.334274688628682e-17,
+        "minimum_gap_lower_bound": 0.0,
+        "force_norm": 3.469446951953614e-18,
+        "energy": 0.0,
+        "measured_minimum_gap": 0.0,
+        "barycentric": 0.0,
+        "minimum_path_gap_lower_bound": 0.0,
+        "contact_energy": 0.0,
+        "contact_force_norm": 3.469446951953614e-18,
+        "reduced_gradient_inf": 0.0,
+        "elastic_only_gradient_inf": 0.0,
+        "direction": 5.551115123125783e-17,
+        "derivative_on": 6.911286916399394e-17,
+        "derivative_off": 1.734723475976807e-18,
+        "elastic_energy_change": 0.0,
+        "total_energy_change": 9.75781955236954e-19
+      },
+      "unavailable": [
+        {
+          "location": "guard_only.trial[553]",
+          "reason": "certificate_partition_not_reproducible",
+          "archived": {
+            "status": "unknown",
+            "reason": "nonincident_gap_unresolved",
+            "nodes": 29,
+            "leaves": [
+              {
+                "t": [
+                  0.0,
+                  0.5
+                ],
+                "gap_lower_bound": 0.0020000001166902903
+              },
+              {
+                "t": [
+                  0.5,
+                  0.75
+                ],
+                "gap_lower_bound": 0.0020000001056733802
+              },
+              {
+                "t": [
+                  0.75,
+                  0.875
+                ],
+                "gap_lower_bound": 0.002000000100164925
+              },
+              {
+                "t": [
+                  0.875,
+                  0.876953125
+                ],
+                "gap_lower_bound": 0.0020000001000788554
+              },
+              {
+                "t": [
+                  0.876953125,
+                  0.8779296875
+                ],
+                "gap_lower_bound": 0.002000000100035821
+              },
+              {
+                "t": [
+                  0.8779296875,
+                  0.87841796875
+                ],
+                "gap_lower_bound": 0.0020000001000143033
+              },
+              {
+                "t": [
+                  0.87841796875,
+                  0.878662109375
+                ],
+                "gap_lower_bound": 0.0020000001000035445
+              },
+              {
+                "t": [
+                  0.878662109375,
+                  0.87872314453125
+                ],
+                "gap_lower_bound": 0.002000000100000855
+              },
+              {
+                "t": [
+                  0.87872314453125,
+                  0.8787384033203125
+                ],
+                "gap_lower_bound": 0.0020000001000001827
+              },
+              {
+                "t": [
+                  0.8787384033203125,
+                  0.8787422180175781
+                ],
+                "gap_lower_bound": 0.0020000001000000144
+              }
+            ],
+            "failed_interval": [
+              0.8787422180175781,
+              0.8787460327148438
+            ],
+            "minimum_gap_lower_bound": null,
+            "scope": "linear_vertex_path_nonincident_clearance_and_incident_zero_thickness"
+          },
+          "recomputed": {
+            "status": "unknown",
+            "reason": "nonincident_gap_unresolved",
+            "nodes": 28,
+            "leaves": [
+              {
+                "t": [
+                  0.0,
+                  0.5
+                ],
+                "gap_lower_bound": 0.0020000001166902764
+              },
+              {
+                "t": [
+                  0.5,
+                  0.75
+                ],
+                "gap_lower_bound": 0.0020000001056733594
+              },
+              {
+                "t": [
+                  0.75,
+                  0.875
+                ],
+                "gap_lower_bound": 0.0020000001001649007
+              },
+              {
+                "t": [
+                  0.875,
+                  0.876953125
+                ],
+                "gap_lower_bound": 0.002000000100078831
+              },
+              {
+                "t": [
+                  0.876953125,
+                  0.8779296875
+                ],
+                "gap_lower_bound": 0.0020000001000357965
+              },
+              {
+                "t": [
+                  0.8779296875,
+                  0.87841796875
+                ],
+                "gap_lower_bound": 0.002000000100014279
+              },
+              {
+                "t": [
+                  0.87841796875,
+                  0.878662109375
+                ],
+                "gap_lower_bound": 0.0020000001000035203
+              },
+              {
+                "t": [
+                  0.878662109375,
+                  0.87872314453125
+                ],
+                "gap_lower_bound": 0.0020000001000008306
+              },
+              {
+                "t": [
+                  0.87872314453125,
+                  0.8787384033203125
+                ],
+                "gap_lower_bound": 0.002000000100000158
+              }
+            ],
+            "failed_interval": [
+              0.8787384033203125,
+              0.8787422180175781
+            ],
+            "minimum_gap_lower_bound": null,
+            "scope": "linear_vertex_path_nonincident_clearance_and_incident_zero_thickness"
+          },
+          "unmatched_archived_intervals": [
+            [
+              0.8787384033203125,
+              0.8787422180175781
+            ]
+          ],
+          "unmatched_recomputed_intervals": []
+        }
+      ],
+      "numerical_comparison": "derived quantities only; atol=2e-14, rtol=0; coordinates: 2*(segments+4)*eps*length; hard thresholds exact"
+    },
+    "runs": [
+      {
+        "name": "on",
+        "states": 482,
+        "trials": 488,
+        "minimum_path_gap_lower_bound": 0.002220899426866984
+      },
+      {
+        "name": "guard_only",
+        "states": 384,
+        "trials": 646,
+        "minimum_path_gap_lower_bound": 0.0020000001002426454
+      },
+      {
+        "name": "off",
+        "states": 465,
+        "trials": 464,
+        "minimum_path_gap_lower_bound": null
+      }
+    ],
+    "readonly_seal_stdout": "verified 15 files and 18 sources"
+  },
+  "public_projection": "Numerical archive recheck only; machine identity, transport, commands, run logs and test transcripts omitted. This is an archived version receipt, not a new validation claim."
+}

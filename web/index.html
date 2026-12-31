@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="旋转、重放与比较真实求解的生长薄片。一个离线的中文形态实验。">
+  <title>万物成形 · 褶皱</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='none' stroke='white' stroke-width='3' d='M8 34Q16 4 25 25T43 25T56 34Q48 60 37 40T8 34Z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="./site.css"><script type="module" src="./site.mjs"></script>
+</head>
+<body>
+<header class="shell">
+  <a class="brand" href="#view=ring"><svg viewBox="0 0 40 32" aria-hidden="true"><path d="M2 18Q8 0 14 13T26 13T38 18Q32 34 24 23T2 18Z"/></svg><h1>万物成形 <span>· 褶皱</span></h1></a>
+  <a id="grow-entry" href="grow/">新作品 ↗</a>
+  <nav aria-label="探索内容"><a href="#view=ring" data-view="ring">圆环</a><a href="#view=edge" data-view="edge">边缘集中</a><a href="#view=ear" data-view="ear">木耳旧对照</a><a href="#view=attachment" data-view="attachment">拆开附着</a><a href="#view=map" data-view="map">形态地图</a><a href="#view=about" data-view="about">规则与证据</a><a href="#view=nature" data-view="nature">自然对照</a></nav>
+</header>
+<aside class="site-context" aria-label="作品与阅读"><a data-wonderloom-return href="https://wonderloom.space/projects/folds/" hidden>← Wonderloom 项目</a><a href="./story/">三幕展览</a><a data-article-context href="https://wonderloom.space/writing/articles/folds-2/#3-数波浪">读这一问的原稿 ↗</a></aside>
+<main>
+<div class="question-path" aria-label="按问题探索"><a href="#view=about">平片为何起皱？</a><a href="#view=edge&scenario=mixed&g=.06">什么改变尺度？</a><a href="#view=ring&scenario=seeds&beta=.00005&seed=19&g=.18">再长一次留下什么？</a><a href="#view=ring&scenario=stability&stabilityID=map-b50u-s7&g=.18">怎样判断局部稳定？</a><a href="#view=nature">离自然物还缺什么？</a></div>
+<div id="loading" role="status">正在读取本地真实样本…</div>
+<section id="experiment" hidden>
+  <div class="title-row"><div><h2 id="question">同一圈边缘再长一次，褶数会一样吗？</h2><p id="finding"></p></div><button id="again" class="primary">再长一次<span class="again-note">切换右侧已有样本</span></button></div>
+  <div class="toolbar">
+    <label>对照 <select id="scenario" aria-label="选择实验对照"></select></label>
+    <label id="stability-control" hidden>点名帧 <select id="stability-id" aria-label="选择局部稳定性案例"></select></label>
+    <label id="beta-label">弯起来的代价 β <select id="beta" aria-label="弯起来的代价 β"></select></label>
+    <label id="seed-label">右侧扰动 <select id="seed" aria-label="右侧预计算扰动种子"></select></label>
+  </div>
+  <div id="attachment-controls" hidden>
+    <p class="caption">左侧固定为 F=.5 / G=.5；右侧每次只改一个输入，就能沿四格走一圈。F 是实际钉住的整段宽度；G 决定生长距离的参考边，不是另一组固定点。</p>
+    <div class="toolbar">
+      <label>右侧固定范围 F <select id="fixed-range" aria-label="右侧固定范围 F"><option value="05">.5 · 5 个固定点</option><option value="10">1.0 · 9 个固定点</option></select></label>
+      <label>右侧生长分区 G <select id="growth-region" aria-label="右侧指定生长分区 G"><option value="05">.5 · 窄参考附着</option><option value="10">1.0 · 宽参考附着</option></select></label>
+      <label>网格连边 <select id="diagonal" aria-label="网格对角线"><option value="alternating">alternating · 交替</option><option value="backward">backward · 反向</option></select></label>
+      <label>匹配扰动 <select id="control" aria-label="附着匹配扰动"><option value="primary">seed 7</option><option value="seed43">seed 43</option><option value="mirror">seed 7 · 独立镜像</option></select></label>
+      <label>取数 <select id="source" aria-label="附着取数来源"><option value="selected">有效原帧 / 同载荷重启</option><option value="original">只看原始历程（保留失败）</option></select></label>
+    </div>
+  </div>
+  <p id="input-note" class="caption" hidden>当前显示原材料平片；下方指标与外缘曲线仍来自求解输出。高亮仅表示同一材料 ID。</p>
+  <div id="stage" class="stage">
+    <canvas id="surface" tabindex="0" aria-label="真实三维曲面对照。拖动或方向键同步旋转，减号加号缩放，Home 复位。"></canvas>
+    <div class="specimen" id="specimen-a"><div class="specimen-head"><span class="mark a">A</span><span class="sample-name"></span></div><div class="metrics"></div></div>
+    <div class="specimen" id="specimen-b"><div class="specimen-head"><span class="mark b">B</span><span class="sample-name"></span></div><div class="metrics"></div></div>
+    <p id="canvas-fallback" hidden>浏览器未启用 WebGL。可阅读指标，或打开<a href="../experiments/ring/data/v1/figures/seeds.png">真实样本静态图版</a>。</p>
+  </div>
+  <div class="stage-tools"><span>拖动两片同步旋转 · 同相机 · xyz 等尺度</span><div><button id="reset">复位视角</button><button id="zoom-out" aria-label="缩小">−</button><button id="zoom-in" aria-label="放大">＋</button><label><input type="checkbox" id="boundary">固定边</label><label><input type="checkbox" id="growth">输入增长区域</label><label><input type="checkbox" id="input">看原材料平片</label></div></div>
+  <div id="growth-key" hidden>灰 → 琥珀：逐面自然长度倍率 λ，从 1 到 2（超过 2 饱和）。颜色是指定输入；原材料平片不随 λ 扩张。</div>
+  <div class="playback"><button id="play" class="primary">重放预计算帧</button><button id="prev" aria-label="上一个实际载荷">上一步</button><input id="load" type="range" min="0" max="8" value="6" step="1" aria-label="准静态生长实际保存帧"><button id="next" aria-label="下一个实际载荷">下一步</button><output id="load-value"></output></div>
+  <p class="caption" id="load-caption">每一停格都是已保存的实际求解；浏览器只重放，不在线求解。载荷不是物理时间。</p>
+  <section class="rim-section"><div class="section-line"><h3 id="rim-title">沿外缘，找同一个材料点</h3><output id="point-label"></output></div><p class="caption" id="rim-help">在高度线上移动或拖动，曲面上的同一材料点会亮起。用下方滑杆也可以逐点走一圈。</p><svg id="rim-chart" viewBox="0 0 1000 170" role="img" aria-label="材料外缘高度曲线，A 琥珀实线，B 灰白实线"></svg><label class="point-control">材料点 <input id="point" type="range" min="0" max="79" value="0" step="1" aria-label="沿材料外缘逐点移动"></label></section>
+  <section id="attachment-detail" hidden>
+    <h3>先看输入：钉在哪里，增长分到哪里</h3>
+    <p class="caption">原材料平片，逐面 λ 使用当前 q 的指定输入。白实线：实际固定段 F；琥珀虚线：G 排除的参考段（不施加固定）；细琥珀线：用于计算距离的参考边。灰 → 琥珀为 λ=1…2，超过2饱和。所有面仍有指定增长，G 不是零生长掩膜。</p>
+    <div id="attachment-inputs"></div><p id="attachment-area" class="caption"></p>
+    <h3>同一载荷的四格，点一格放到右侧</h3>
+    <p class="caption">行改变固定范围 F，列改变指定生长分区 G。四格同 q、同 β、同扰动场、同相机与 xyz 等尺度；原始坐标，未逐片对齐。q=0 是平片校验。</p>
+    <div id="attachment-board"><canvas id="attachment-canvas" aria-label="附着交叉四格真实曲面"></canvas><div id="attachment-cells"></div></div>
+    <p id="attachment-finding" class="caption"></p>
+    <p class="caption">背景同号只是位移形态候选；外弧残差不是褶数。非平面二阶稳定性未评估。backward 只有 seed7，未计算的镜像或 seed43 不补造。新四格按全部材料点生成噪声再清零固定点；旧 ear 的同 seed 噪声不同，不能混做单因素比较。</p>
+    <div class="source-links"><a href="../experiments/attachment/README.md">附着复算</a><a href="../experiments/attachment/RESULTS.md">发现与边界</a><a href="../experiments/attachment/FORMAT.md">逐帧数据契约</a><a href="../experiments/attachment/comparison.json">同载荷取数表与等面积输入</a></div>
+  </section>
+  <section id="edge-detail" class="reading" hidden></section>
+  <details id="evidence"><summary>这两片从哪里来？ <span>参数、收敛、档案与复算</span></summary><div id="evidence-body"></div></details>
+  <section id="local-evidence" class="reading" hidden></section>
+  <p class="boundary-note">这些是离散薄片的数值形态。只有点名的四帧与实际修正坐标有局部二阶补充，其余非平面稳定性未评估；没有接触响应。静态零厚度无交证书不保证连续生长路径无穿透。</p>
+</section>
+<section id="map-view" hidden>
+  <div class="title-row"><div><h2>一张地图，多种长法</h2><p>7 档弯曲代价 × 9 个实际载荷。每格为 seed 7 的真实形态，同相机、同尺度。</p></div><button id="map-reset">复位地图视角</button></div>
+  <p class="caption">拖动曲面可同步转动整张地图；点选一格，回到它的输入与加载历程。手机可在表格内横向滑动。</p>
+  <p id="map-fallback" hidden>此浏览器未启用 WebGL，可打开<a href="../experiments/ring/data/v1/figures/map.png">同尺度真实形态静态图版</a>。下方格子仍可选择并回读数据。</p>
+  <div class="map-scroll"><div id="map-board"><div id="map-head"></div><div id="map-side"></div><canvas id="map-canvas" aria-label="7乘9真实求解形态地图"></canvas><div id="map-cells"></div></div></div>
+  <p class="caption">列：外缘想多长的输入 g（自然长度倍率 exp(g)）；行：离散 β。每格标注外缘最显著的波动（主模态 k），低幅帧写“近乎平坦”。额外 β 只有 seed 7；点选后只显示单样本，不构成独立重复。未采样种子不会补造。</p>
+</section>
+<section id="about-view" hidden>
+  <h2>相似的褶皱，相同的规则？</h2>
+  <p class="lead">一颗核桃仁、一片木耳、一道脑沟，都让人想到“长得太多，容不下了”。但外观相似，足以说明它们由同一条规则生成吗？</p>
+  <div class="reading-grid"><article><h3>把问题缩到一张薄片</h3><p>这里不模拟核桃、脑组织或真实木耳。我们只问：一张薄片的边缘比内部更想长大，固定住一部分，它会怎样离开平面？旋转的形态来自仓库中的实际求解，褶数没有写进输入。</p><p>圆环内半径 .4、初始外半径 1。内圈固定位置，法向自由。输入增长只取决于材料半径，绕一圈完全相同；求解的微小扰动和加载路径，才打破对称性。</p><p>局部附着实验改用实心半椭圆，直径中央固定，其余拓扑边界自由。窄带和宽带逐步匹配总自然面积，却分配到不同区域。原 ear 扩大附着同时改变自由边和生长分区，是联合干预。<a href="#view=attachment">拆开附着四格</a>将固定范围 F 与指定生长分区 G 独立改变，在等目标面积与逐点匹配扰动下对照，并保留 backward 连边反例。</p></article><article><h3>你看到的，分成六层</h3><dl><dt>指定输入</dt><dd>材料域、固定点、生长场、β 与加载序列。</dd><dt>数值引导</dt><dd>圆环按当前载荷的负曲率簇扰动；局部附着只在第一非零步加一次 iid 高斯噪声。种子不是自然材料的属性。</dd><dt>实际输出</dt><dd>原网格、原顶点、保存帧。小梯度只说明一阶条件；SciPy success 单列。</dd><dt>渲染处理</dt><dd>共享正交相机、统一 xyz 比例、双面光照与平均法向；只改光色，不改顶点，不加厚，不夸大高度。局部附着仅共同平移画面中心，原始实验室姿态保留。</dd><dt>自然物记录</dt><dd>木耳、核桃和脑的原文观察、定位及可反证问题见<a href="#view=nature">自然对照</a>；观察与机制推断分开。</dd><dt>未解决问题</dt><dd>其余帧的非平面二阶稳定性、三波软方向的最终符号、接触、厚度标定、重力、自然曲率及真实组织的各向异性。</dd></dl></article></div>
+  <article class="reading"><h3>一条局部规则，为什么会长出没有指定的波峰？</h3><p>圆环每个三角面只指定想要的自然长度 λ=exp(gρ³)。内外想长得不同，相邻材料点却必须连在一起；拉伸和弯曲的代价共同决定怎样离开平面。规则绕一圈完全相同，没有写入波峰位置或波数。当前载荷的负曲率扰动与松弛给出一条实际路径，不保证唯一答案或全局最低能。</p><p><a href="#view=ring&input=1&growth=1&boundary=1">看材料平片与输入</a> → <a href="#view=map">在地图选条件</a> → <a href="#view=edge&scenario=mixed&g=.06">改变生长集中度</a> → <a href="#view=ring&scenario=stability&stabilityID=map-b50u-s7">检验局部二阶曲率</a>。每个视图下方都有档案与复算入口；三维图不放大高度，动画只切实际求解帧。</p></article><article class="reading"><h3>几个值得亲手追问的反例</h3><p><a href="#view=ring&scenario=seeds&beta=0.00005&seed=19&g=0.18">同一圈再长一次</a>：seed 7 的四波与 seed 19 的三波，不能靠旋转抹平差别。种子只是有限采样，不是分支概率。</p><p><a href="#view=ring&scenario=step&g=0.18">只改加载步长</a>：同 β、同 seed，基准五波，细步三波。全路径步长都不同，不能只归因于首次加载。</p><p><a href="#view=ring&scenario=flat&beta=0.0008&g=0.06">看起来平，真的没事吗</a>：原型停机和面外负曲率并存。小 RMS、SciPy success、力容差、二阶曲率是四件事。</p><p><a href="#view=ear&scenario=mirror&g=0.4">把初始扰动反过来</a>：扩大附着候选的独立镜像也反向开口。当前对称模型没有选择“上侧”的机制。</p></article>
+  <article class="reading"><h3>证据与复算入口</h3><p>所有实验仅依赖本仓库。浏览器直接读取 ring 的 float32 展示包（最大坐标误差 &lt;10⁻⁶）及 ear / attachment 的完整精度 JSON；全精度档案与梯度在各自 history.npz 中。圆环 RMS 为外缘去均值高度，单位是初始外半径；低于 .001 不报告可见主模态。主模态是谱峰，混合波形不等于唯一褶数。β 是无几何权重的离散弯曲参数，没有厚度含义。</p><div class="source-links"><a href="../experiments/ring/README.md">圆环复算</a><a href="../experiments/ring/RESULTS.md">圆环结果</a><a href="../experiments/ring/FORMAT.md">圆环格式</a><a href="../experiments/attachment/README.md">附着交叉复算</a><a href="../experiments/attachment/RESULTS.md">附着交叉结果</a><a href="../experiments/attachment/FORMAT.md">附着交叉格式</a><a href="../experiments/ear/README.md">旧 ear 复算</a><a href="../experiments/ear/RESULTS.md">局部附着结果</a><a href="../experiments/ear/FORMAT.md">局部附着格式</a><a href="../experiments/ear/SOURCES.md">自然观察出处</a><a href="../docs/RESULTS.md">假平衡诊断</a><a href="../docs/EXPLORER.md">作品与验证说明</a></div><pre>uv sync --locked
+uv run --locked pytest -q tests experiments
+node web/check-data.mjs
+uv run --locked folds verify data/results/v1</pre></article>
+</section>
+<section id="nature-view" hidden>
+<h2>褶皱相似，解释还差哪一步？</h2>
+<p class="lead">先把自然物变成能被推翻的问题。下面是已核查的文献观察、本仓的简化实验与尚未实现的模型；本仓没有采集实物，也没有反演生物生长场。</p>
+<article class="reading"><h3>木耳：杯形与卷边，是否由同一件事控制？</h3><p>自然记录：Emberger 页面图3/4为同组个体雨前、雨后对照，许多褶皱在一天雨后消退；图6另记波浪或分叶边缘。作者不能确认所有照片都是同一物种。含水、吸胀、弹性和生长不能凭照片拆开。</p><p>本仓已做：<a href="#view=ear&scenario=area&g=.4">等目标面积改变生长带</a>，以及<a href="#view=attachment&fixedRange=05&growthRegion=10&g=.4">把固定范围 F 与生长分区 G 拆开</a>。同向背景只是二次拟合候选，backward 连边可使候选消失；<a href="#view=ear&scenario=mirror&g=.4">独立镜像会反向开口</a>，当前模型没有选定组织上侧的机制。</p><p>可检验对照：在同一个体、同样含水状态下标记材料点，分别测边缘与内部长度、背景杯深和边缘起伏。再转动基部或翻面，检查杯口是否始终锁定组织一侧。若是，当前上下反射对称模型不足；需要分别加入自然曲率、重力或组织不对称。本仓尚未做这些生物模型或实测。</p><div class="source-links"><a href="../docs/NATURE.md#木耳">出处与定位</a><a href="../experiments/ear/SOURCES.md">完整木耳来源</a><a href="#view=attachment&diagonal=backward&fixedRange=10&growthRegion=10&g=.4">亲手查网格反例</a></div></article>
+<article class="reading"><h3>核桃：先反折，再填满，不能倒置因果</h3><p>自然记录：Nast 1941 图6及邻文描述子叶边缘生长差异、反折与后续腔室填充。图示早期薄子叶先反折、再逐步填满上腔；m 处另有到达腔顶后的反曲，随后还向下腔生长，增厚从近胚轴区扩展。原图没有逐点接触距离，不能证明早期各处都未接触。不能把成熟核桃仁的深褶全归给“碰到硬壳才皱”，也不能从这段形态描述直接量出应力。</p><p>本仓已做的只有<a href="#view=edge&scenario=mixed&g=.06">径向差异生长薄片</a>；它说明没有角向波数输入也能有边缘起伏。尚无核桃的双子叶、分隔腔室、厚度增长、组织差异或接触模型。</p><p>可检验对照：按发育时序量首次反折、子叶到周围组织的间距与首次接触；在相同生长场下分别开关腔室接触，再比较先薄后厚和从始至终厚的路径。若反折已早于接触，接触不是早期反折的必要原因；若去掉腔室后晚期折叠位置、体积占据仍不变，“受限填充决定晚期形状”的解释就需重验。这里尚未执行这些干预，渲染加厚也不能代替它们。</p><div class="source-links"><a href="../docs/NATURE.md#核桃">Nast 图6、时序与页码</a><a href="#view=edge&scenario=unknown&g=.06">薄片证书边界</a></div></article>
+<article class="reading"><h3>大脑：表层相对软核心扩张，不是薄片自由边</h3><p>文献对照：Tallinen 等 2016 图1a是胎脑形态记录；图1b/c是由22孕周 MRI 初始几何制作的分层凝胶模型；图1d是带软核心的三维数值模型。表层相对核心膨胀或切向增长产生受压，初始几何是输入。凝胶吸溶剂的分钟与胎脑孕周不是同一种时钟。</p><p>本仓的圆环内圈钉住、外缘自由，既没有粘合的可变形核心，也没有皮层厚度。<a href="#view=ring&scenario=seeds&beta=.00005&seed=19&g=.18">再长一次改变波数</a>与<a href="#view=ring&scenario=stability&stabilityID=map-b50u-s19&g=.18">三波软方向未定</a>，只能检验这张离散薄片，不能解释脑沟定位。</p><p>可检验对照：固定同一初始几何与层厚，改变表层相对核心的增长以及二者刚度比，再改变几何而保持材料规则。比较起皱载荷、沟深、尺度与位置。若去掉相对扩张仍出现同样折叠，需要寻找其他驱动；若抹平初始几何后沟的位置仍不变，几何选择位置的解释就受挑战。本仓尚无分层实体求解器，不套用自由边波长为脑沟作预测。</p><div class="source-links"><a href="../docs/NATURE.md#大脑">Fig.1 分栏与正文定位</a><a href="#view=about">回到规则与证据</a><a href="#view=map">回到真实薄片地图</a></div></article>
+<p class="boundary-note">出处、核查日期、原文链接与定位均保存在仓内。离线阅读上述概述不依赖原站；外部原文需联网。不复制第三方图像，也不将文献模型算作本仓实测。</p>
+</section>
+<noscript><p>交互需要 JavaScript。仍可阅读<a href="../experiments/ring/RESULTS.md">圆环实验结果</a>、<a href="../experiments/ear/RESULTS.md">局部附着结果</a>和<a href="../experiments/ring/data/v1/figures/map.png">真实形态地图</a>。</p></noscript>
+<div id="error-slot"><div id="error" role="alert" hidden><span id="error-message"></span><button id="retry">重新读取</button></div></div>
+</main>
+<footer><span>万物成形 · 褶皱</span><span>本地预计算实验 / v1</span></footer>
+<script type="module" src="app.mjs"></script>
+</body></html>

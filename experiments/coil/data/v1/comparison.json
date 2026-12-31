@@ -1,0 +1,20 @@
+{
+  "backward": {
+    "common_curvature": 9,
+    "point_rms": 0.24721517057391434,
+    "max_vertex_difference": 0.3791215618939267,
+    "final_gap": 0.017988655223286985
+  },
+  "half_step": {
+    "common_curvature": 9,
+    "point_rms": 1.8888387536865646e-06,
+    "max_vertex_difference": 3.50014448499182e-06,
+    "final_gap": 0.017988756101937467
+  },
+  "skew_backward": {
+    "common_curvature": 13,
+    "point_rms": 0.2500165189278353,
+    "max_vertex_difference": 0.4183776926040267,
+    "final_gap": 0.017975376842375074
+  }
+}

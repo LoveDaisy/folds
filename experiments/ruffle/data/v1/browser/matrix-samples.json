@@ -1,0 +1,175 @@
+{
+  "samples": [
+    {
+      "id": 0,
+      "x": 367.7439024390244,
+      "y": 249.5,
+      "count": 41,
+      "width": 689,
+      "height": 450
+    },
+    {
+      "id": 36,
+      "x": 296.9594594594595,
+      "y": 236.90540540540542,
+      "count": 37,
+      "width": 689,
+      "height": 450
+    },
+    {
+      "id": 72,
+      "x": 321.2560975609756,
+      "y": 200.5,
+      "count": 41,
+      "width": 689,
+      "height": 450
+    },
+    {
+      "id": 108,
+      "x": 392.0405405405405,
+      "y": 213.09459459459458,
+      "count": 37,
+      "width": 689,
+      "height": 450
+    },
+    {
+      "id": 4608,
+      "x": 403.21794871794873,
+      "y": 296.3974358974359,
+      "count": 39,
+      "width": 689,
+      "height": 450
+    },
+    {
+      "id": 4620,
+      "x": 332.575,
+      "y": 301.7,
+      "count": 40,
+      "width": 689,
+      "height": 450
+    },
+    {
+      "id": 4632,
+      "x": 268.575,
+      "y": 273.7,
+      "count": 40,
+      "width": 689,
+      "height": 450
+    },
+    {
+      "id": 4644,
+      "x": 227.5,
+      "y": 242,
+      "count": 38,
+      "width": 689,
+      "height": 450
+    },
+    {
+      "id": 4656,
+      "x": 209.825,
+      "y": 228.5,
+      "count": 40,
+      "width": 689,
+      "height": 450
+    },
+    {
+      "id": 4668,
+      "x": 239.5,
+      "y": 197.5,
+      "count": 37,
+      "width": 689,
+      "height": 450
+    },
+    {
+      "id": 4680,
+      "x": 285.725,
+      "y": 153.675,
+      "count": 40,
+      "width": 689,
+      "height": 450
+    },
+    {
+      "id": 4692,
+      "x": 356.425,
+      "y": 148.3,
+      "count": 40,
+      "width": 689,
+      "height": 450
+    },
+    {
+      "id": 4704,
+      "x": 420.425,
+      "y": 176.3,
+      "count": 40,
+      "width": 689,
+      "height": 450
+    },
+    {
+      "id": 4716,
+      "x": 461.5,
+      "y": 208,
+      "count": 38,
+      "width": 689,
+      "height": 450
+    },
+    {
+      "id": 4728,
+      "x": 479.175,
+      "y": 221.5,
+      "count": 40,
+      "width": 689,
+      "height": 450
+    },
+    {
+      "id": 4740,
+      "x": 449.5,
+      "y": 252.5,
+      "count": 37,
+      "width": 689,
+      "height": 450
+    },
+    {
+      "id": 2322,
+      "x": 310.7439024390244,
+      "y": 268.5,
+      "count": 41,
+      "width": 689,
+      "height": 450
+    },
+    {
+      "id": 2358,
+      "x": 245.5,
+      "y": 207.2560975609756,
+      "count": 41,
+      "width": 689,
+      "height": 450
+    },
+    {
+      "id": 2394,
+      "x": 378.2560975609756,
+      "y": 181.5,
+      "count": 41,
+      "width": 689,
+      "height": 450
+    },
+    {
+      "id": 2430,
+      "x": 443.5,
+      "y": 242.7439024390244,
+      "count": 41,
+      "width": 689,
+      "height": 450
+    }
+  ],
+  "symmetry": {
+    "sameSize": true,
+    "differentChannelsOutsideMarker": 0
+  },
+  "errors": [],
+  "requests": [
+    "http://127.0.0.1:60007/experiments/ruffle/viewer.html?verification=cpu",
+    "http://127.0.0.1:60007/experiments/ruffle/data/v1/index.json",
+    "http://127.0.0.1:60007/experiments/ruffle/data/v1/geometry.bin"
+  ],
+  "render_context": "willReadFrequently forced only for this exact-raster symmetry test; production HTML unchanged"
+}

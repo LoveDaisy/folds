@@ -1,0 +1,9 @@
+{
+  "production_reported_seconds": 1011.0,
+  "threads": 1,
+  "full_replay_seconds": 1121.295242750086,
+  "independent_seconds": 93.93599237501621,
+  "comparison_seconds": 50.25245524989441,
+  "initial_comparison_seconds": 53.13788183312863,
+  "review01_verified_replot_seconds": 176.95441979076713
+}

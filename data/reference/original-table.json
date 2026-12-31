@@ -1,0 +1,10 @@
+{
+  "schema": "folds.reference/1",
+  "source": "Project note 2026-12-27 section 3.3, transcribed without modifying source; values rounded to 5 decimal places",
+  "environment": {"numpy": "2.3.5", "scipy": "1.17.0", "seed": 7},
+  "rows": [
+    {"beta": 0.00005, "g003_rms": 0.05008, "g006_rms": 0.07540, "g018_rms": 0.14085, "final_k": 4},
+    {"beta": 0.0002, "g003_rms": 0.00002, "g006_rms": 0.09267, "g018_rms": 0.18607, "final_k": 3},
+    {"beta": 0.0008, "g003_rms": 0.00001, "g006_rms": 0.00002, "g018_rms": 0.16078, "final_k": 3}
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "alignment": "ear proper Kabsch on fixed material core, rendering only",
+  "limits": [
+    [
+      -1.2761776065756893,
+      1.2761790128316965
+    ],
+    [
+      -0.8418266378186586,
+      1.7105299815887274
+    ],
+    [
+      -1.2713523779585798,
+      1.281004241448806
+    ]
+  ],
+  "camera": {
+    "elevation": 28,
+    "azimuth": -62,
+    "projection": "orthographic"
+  },
+  "thickness": 0,
+  "height_magnification": 1,
+  "smoothing": false,
+  "color": "coolwarm, same aligned z limits as geometry",
+  "panels": [
+    {
+      "title": "F05-G05 | original",
+      "directory": "v1",
+      "case": "F05-G05",
+      "frame": 1,
+      "area_excess": 0.05
+    },
+    {
+      "title": "F05-G05 | original",
+      "directory": "v1",
+      "case": "F05-G05",
+      "frame": 3,
+      "area_excess": 0.2
+    },
+    {
+      "title": "F05-G05 | original",
+      "directory": "v1",
+      "case": "F05-G05",
+      "frame": 5,
+      "area_excess": 0.4
+    },
+    {
+      "title": "F05-G10 | original",
+      "directory": "v1",
+      "case": "F05-G10",
+      "frame": 1,
+      "area_excess": 0.05
+    },
+    {
+      "title": "F05-G10 | original",
+      "directory": "v1",
+      "case": "F05-G10",
+      "frame": 3,
+      "area_excess": 0.2
+    },
+    {
+      "title": "F05-G10 | original",
+      "directory": "v1",
+      "case": "F05-G10",
+      "frame": 5,
+      "area_excess": 0.4
+    },
+    {
+      "title": "F10-G05 | restart",
+      "directory": "restarts-v1",
+      "case": "F10-G05",
+      "frame": 0,
+      "area_excess": 0.05
+    },
+    {
+      "title": "F10-G05 | restart",
+      "directory": "restarts-v1",
+      "case": "F10-G05",
+      "frame": 2,
+      "area_excess": 0.2
+    },
+    {
+      "title": "F10-G05 | restart",
+      "directory": "restarts-v1",
+      "case": "F10-G05",
+      "frame": 4,
+      "area_excess": 0.4
+    },
+    {
+      "title": "F10-G10 | original",
+      "directory": "v1",
+      "case": "F10-G10",
+      "frame": 1,
+      "area_excess": 0.05
+    },
+    {
+      "title": "F10-G10 | original",
+      "directory": "v1",
+      "case": "F10-G10",
+      "frame": 3,
+      "area_excess": 0.2
+    },
+    {
+      "title": "F10-G10 | original",
+      "directory": "v1",
+      "case": "F10-G10",
+      "frame": 5,
+      "area_excess": 0.4
+    },
+    {
+      "title": "F05-G05 | original",
+      "directory": "v1",
+      "case": "F05-G05",
+      "frame": 5,
+      "area_excess": 0.4
+    },
+    {
+      "title": "F05-G05-mirror | original",
+      "directory": "controls-v1",
+      "case": "F05-G05-mirror",
+      "frame": 5,
+      "area_excess": 0.4
+    },
+    {
+      "title": "F05-G05-seed43 | original",
+      "directory": "controls-v1",
+      "case": "F05-G05-seed43",
+      "frame": 5,
+      "area_excess": 0.4
+    },
+    {
+      "title": "F05-G05-diagonal | original",
+      "directory": "diagonal-v1",
+      "case": "F05-G05-diagonal",
+      "frame": 5,
+      "area_excess": 0.4
+    },
+    {
+      "title": "F05-G10 | original",
+      "directory": "v1",
+      "case": "F05-G10",
+      "frame": 5,
+      "area_excess": 0.4
+    },
+    {
+      "title": "F05-G10-mirror | original",
+      "directory": "controls-v1",
+      "case": "F05-G10-mirror",
+      "frame": 5,
+      "area_excess": 0.4
+    },
+    {
+      "title": "F05-G10-seed43 | original",
+      "directory": "controls-v1",
+      "case": "F05-G10-seed43",
+      "frame": 5,
+      "area_excess": 0.4
+    },
+    {
+      "title": "F05-G10-diagonal | original",
+      "directory": "diagonal-v1",
+      "case": "F05-G10-diagonal",
+      "frame": 5,
+      "area_excess": 0.4
+    },
+    {
+      "title": "F10-G05 | restart",
+      "directory": "restarts-v1",
+      "case": "F10-G05",
+      "frame": 4,
+      "area_excess": 0.4
+    },
+    {
+      "title": "F10-G05-mirror | restart",
+      "directory": "control-restarts-v1",
+      "case": "F10-G05-mirror",
+      "frame": 4,
+      "area_excess": 0.4
+    },
+    {
+      "title": "F10-G05-seed43 | original",
+      "directory": "controls-v1",
+      "case": "F10-G05-seed43",
+      "frame": 5,
+      "area_excess": 0.4
+    },
+    {
+      "title": "F10-G05-diagonal | original",
+      "directory": "diagonal-v1",
+      "case": "F10-G05-diagonal",
+      "frame": 5,
+      "area_excess": 0.4
+    },
+    {
+      "title": "F10-G10 | original",
+      "directory": "v1",
+      "case": "F10-G10",
+      "frame": 5,
+      "area_excess": 0.4
+    },
+    {
+      "title": "F10-G10-mirror | original",
+      "directory": "controls-v1",
+      "case": "F10-G10-mirror",
+      "frame": 5,
+      "area_excess": 0.4
+    },
+    {
+      "title": "F10-G10-seed43 | original",
+      "directory": "controls-v1",
+      "case": "F10-G10-seed43",
+      "frame": 5,
+      "area_excess": 0.4
+    },
+    {
+      "title": "F10-G10-diagonal | original",
+      "directory": "diagonal-v1",
+      "case": "F10-G10-diagonal",
+      "frame": 5,
+      "area_excess": 0.4
+    },
+    {
+      "title": "original | FAILURE RETAINED",
+      "directory": "v1",
+      "case": "F10-G05",
+      "frame": 1,
+      "area_excess": 0.05
+    },
+    {
+      "title": "same-load selected | restart",
+      "directory": "restarts-v1",
+      "case": "F10-G05",
+      "frame": 0,
+      "area_excess": 0.05
+    },
+    {
+      "title": "original | FAILURE RETAINED",
+      "directory": "controls-v1",
+      "case": "F10-G05-mirror",
+      "frame": 1,
+      "area_excess": 0.05
+    },
+    {
+      "title": "same-load selected | restart",
+      "directory": "control-restarts-v1",
+      "case": "F10-G05-mirror",
+      "frame": 0,
+      "area_excess": 0.05
+    },
+    {
+      "title": "ear v1 | original",
+      "directory": "ear/v1",
+      "case": "narrow",
+      "frame": 5,
+      "area_excess": 0.4
+    },
+    {
+      "title": "attachment | original",
+      "directory": "v1",
+      "case": "F05-G05",
+      "frame": 5,
+      "area_excess": 0.4
+    },
+    {
+      "title": "ear v1 | restart",
+      "directory": "ear/continuations-v1",
+      "case": "narrow-wide-base",
+      "frame": 4,
+      "area_excess": 0.4
+    },
+    {
+      "title": "attachment | original",
+      "directory": "v1",
+      "case": "F10-G10",
+      "frame": 5,
+      "area_excess": 0.4
+    },
+    {
+      "title": "ear v1 | original",
+      "directory": "ear/v1",
+      "case": "narrow-mirror",
+      "frame": 5,
+      "area_excess": 0.4
+    },
+    {
+      "title": "attachment | original",
+      "directory": "controls-v1",
+      "case": "F05-G05-mirror",
+      "frame": 5,
+      "area_excess": 0.4
+    },
+    {
+      "title": "ear v1 | restart",
+      "directory": "ear/intervention-continuations-v1",
+      "case": "narrow-wide-base-mirror",
+      "frame": 4,
+      "area_excess": 0.4
+    },
+    {
+      "title": "attachment | original",
+      "directory": "controls-v1",
+      "case": "F10-G10-mirror",
+      "frame": 5,
+      "area_excess": 0.4
+    },
+    {
+      "title": "ear v1 | original",
+      "directory": "ear/v1",
+      "case": "narrow-seed43",
+      "frame": 5,
+      "area_excess": 0.4
+    },
+    {
+      "title": "attachment | original",
+      "directory": "controls-v1",
+      "case": "F05-G05-seed43",
+      "frame": 5,
+      "area_excess": 0.4
+    },
+    {
+      "title": "ear v1 | original",
+      "directory": "ear/intervention-v1",
+      "case": "narrow-wide-base-seed43",
+      "frame": 5,
+      "area_excess": 0.4
+    },
+    {
+      "title": "attachment | original",
+      "directory": "controls-v1",
+      "case": "F10-G10-seed43",
+      "frame": 5,
+      "area_excess": 0.4
+    },
+    {
+      "title": "ear v1 | original",
+      "directory": "ear/v1",
+      "case": "narrow-diagonal",
+      "frame": 5,
+      "area_excess": 0.4
+    },
+    {
+      "title": "attachment | original",
+      "directory": "diagonal-v1",
+      "case": "F05-G05-diagonal",
+      "frame": 5,
+      "area_excess": 0.4
+    }
+  ]
+}

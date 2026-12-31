@@ -1,0 +1,19 @@
+{
+  "schema": "folds.coil.browser/1",
+  "checks": [
+    "Desktop default camera contains every GPU vertex of every converged frame",
+    "Every case/frame: real WebGL triangle XYZ equal original float32-converted sealed coordinates; failed frames upload no geometry; switching preserves camera",
+    "Real pointer drag changes camera, not coordinates",
+    "390px mobile viewport has no horizontal overflow",
+    "Default mobile camera contains the whole original flat sheet",
+    "Mobile default camera contains every GPU vertex of every converged frame",
+    "No runtime exceptions / external requests"
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "source_sha256": {
+    "experiments/coil/viewer.html": "ec852197d2720a3366daa76d58c0b762217ca1a3212e61307433c17f5667bdd1",
+    "experiments/coil/data/v1/display.json": "2ffd74e6e2899256a8bfdbc02fd4c69cc14410f47ac88f4aa95bf367c3f31915",
+    "experiments/coil/check-browser.mjs": "2f3234bb6ac6e016d0162f6cf41e87df409dc8e796c87ea93a841289923455a2"
+  }
+}

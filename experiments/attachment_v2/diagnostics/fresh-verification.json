@@ -1,0 +1,19 @@
+{
+  "runs": [
+    {
+      "name": "F05-G10-alt",
+      "frames": 6,
+      "failed_frames": 0,
+      "q_reached": 0.4,
+      "shallow_candidates": 3,
+      "max_directional_gradient_error": 5.453051494799902e-12,
+      "max_independent_energy_error": 6.071532165918825e-18,
+      "geometry_recomputed": true
+    }
+  ],
+  "frames": 6,
+  "failed_frames": 0,
+  "geometry_recomputed": true,
+  "stability": "not_assessed",
+  "path_contact": "not_checked"
+}

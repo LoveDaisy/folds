@@ -1,0 +1,676 @@
+{
+  "schema": "folds.history/1",
+  "config": {
+    "schema": "folds.attachment-v2.config/1",
+    "n": 40,
+    "m": 8,
+    "aspect": 0.85,
+    "attachment": 0.25,
+    "diagonal": "backward",
+    "width": 0.08,
+    "beta": 0.0002,
+    "seed": 7,
+    "noise_sigma": 0.002,
+    "mirror": 1,
+    "area_excess": [
+      0.0,
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.4
+    ],
+    "growth_attachment": 0.25,
+    "noise_policy": "all_material_vertices_then_mask/1",
+    "bending": "quadratic-patch-natural-v2",
+    "kappa": 0.000413788108396746
+  },
+  "frames": [
+    {
+      "load_index": 0,
+      "area_excess": 0.0,
+      "solver": {
+        "success": true,
+        "status": 0,
+        "message": "physical free gradient reached gtol",
+        "iterations": 0,
+        "evaluations": 1,
+        "energy_stretch": 3.926402291410214e-32,
+        "energy_bend": 0.0,
+        "free_gradient_inf": 1.5535878056060072e-16,
+        "force_converged": true,
+        "equilibrium_claim": "first_order_only",
+        "planar_constraint": false,
+        "options": {
+          "ftol": 0.0,
+          "gtol": 2e-08,
+          "maxiter": 24000,
+          "maxfun": 32000,
+          "maxls": 40,
+          "gradient_accept": 1e-07
+        },
+        "solver_version": "coordinate-block-gn-lbfgs-v3",
+        "retain_history": false,
+        "metric_updates": [],
+        "armijo_fallbacks": 0
+      },
+      "target_area": 1.333804627373365,
+      "growth_amplitude": 0.0,
+      "ear_observation": {
+        "cup_depth": 0.0,
+        "quadratic_eigenvalues": [
+          0.0,
+          0.0
+        ],
+        "bowl_same_sign": false,
+        "quadratic_residual_rms": 0.0,
+        "rim_residual_rms": 0.0,
+        "rim_dihedral_rms_deg": 0.0,
+        "interior_dihedral_rms_deg": 0.0,
+        "max_dihedral_deg": 0.0,
+        "core_nonplanarity_rms": 0.0,
+        "aligned_rim_height_mean": 0.0,
+        "rigid_fit_rotation_deg": 0.0,
+        "material_free_length": 4.4100031737667145,
+        "free_length_over_base_width": 8.820006347533429,
+        "base_width": 0.5,
+        "actual_area": 1.333804627373364,
+        "height_span_lab": 0.0,
+        "common_band_dihedral_rms_deg": 0.0,
+        "common_interior_dihedral_rms_deg": 0.0
+      },
+      "ear_geometry": {
+        "status": "certified_no_intersection",
+        "method": "injective_xy_projection_v2",
+        "relative_tolerance": 1e-12,
+        "projection_scale": 2.0,
+        "dtype": "float64",
+        "min_normalized_projected_double_area": 0.0002605087162838596,
+        "non_edge_pairs_checked": 4331,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "display_valid": true,
+      "stability": "not_assessed",
+      "invalid_reasons": [],
+      "observation": {
+        "rim_rms": null,
+        "visible_k": null,
+        "reason": "no_material_angle_rim"
+      },
+      "geometry": {
+        "status": "certified_no_intersection",
+        "method": "injective_xy_projection_v2",
+        "relative_tolerance": 1e-12,
+        "projection_scale": 2.0,
+        "dtype": "float64",
+        "min_normalized_projected_double_area": 0.0002605087162838597,
+        "non_edge_pairs_checked": 4331,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "validity": {
+        "finite": true,
+        "fixed_position_error": 0.0,
+        "stability": "not_assessed",
+        "contact": "not_modeled"
+      }
+    },
+    {
+      "load_index": 1,
+      "area_excess": 0.05,
+      "solver": {
+        "success": true,
+        "status": 0,
+        "message": "physical free gradient reached gtol",
+        "iterations": 110,
+        "evaluations": 174,
+        "energy_stretch": 0.0003023299441110682,
+        "energy_bend": 6.206132687746736e-05,
+        "free_gradient_inf": 1.974624090961769e-08,
+        "force_converged": true,
+        "equilibrium_claim": "first_order_only",
+        "planar_constraint": false,
+        "options": {
+          "ftol": 0.0,
+          "gtol": 2e-08,
+          "maxiter": 24000,
+          "maxfun": 32000,
+          "maxls": 40,
+          "gradient_accept": 1e-07
+        },
+        "solver_version": "coordinate-block-gn-lbfgs-v3",
+        "retain_history": false,
+        "metric_updates": [
+          {
+            "iteration": 0,
+            "ridge": 3.528823434116056e-08,
+            "nnz": 65052,
+            "factor_nnz": 161808,
+            "coordinate_blocks": 3
+          },
+          {
+            "iteration": 100,
+            "ridge": 3.5137197093818996e-08,
+            "nnz": 65052,
+            "factor_nnz": 161677,
+            "coordinate_blocks": 3
+          }
+        ],
+        "armijo_fallbacks": 0
+      },
+      "target_area": 1.4004948587420327,
+      "growth_amplitude": 0.10253454672348095,
+      "ear_observation": {
+        "cup_depth": 0.000397658146169706,
+        "quadratic_eigenvalues": [
+          -0.3614557399318885,
+          0.3754751381310532
+        ],
+        "bowl_same_sign": false,
+        "quadratic_residual_rms": 0.004870202509438896,
+        "rim_residual_rms": 0.009015952714192128,
+        "rim_dihedral_rms_deg": 1.7976870714922122,
+        "interior_dihedral_rms_deg": 1.8045369360468726,
+        "max_dihedral_deg": 4.644712770352205,
+        "core_nonplanarity_rms": 0.008348928499806691,
+        "aligned_rim_height_mean": 0.00013156343766079353,
+        "rigid_fit_rotation_deg": -0.3008443293831872,
+        "material_free_length": 4.4100031737667145,
+        "free_length_over_base_width": 9.14066329630586,
+        "base_width": 0.5,
+        "actual_area": 1.3987336356601225,
+        "height_span_lab": 0.366390864787298,
+        "common_band_dihedral_rms_deg": 1.7976870714922122,
+        "common_interior_dihedral_rms_deg": 1.8045369360468726
+      },
+      "ear_geometry": {
+        "status": "certified_no_intersection",
+        "method": "injective_xy_projection_v2",
+        "relative_tolerance": 1e-12,
+        "projection_scale": 2.055277992307964,
+        "dtype": "float64",
+        "min_normalized_projected_double_area": 0.00024776488117061486,
+        "non_edge_pairs_checked": 4324,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "display_valid": true,
+      "stability": "not_assessed",
+      "invalid_reasons": [],
+      "observation": {
+        "rim_rms": null,
+        "visible_k": null,
+        "reason": "no_material_angle_rim"
+      },
+      "geometry": {
+        "status": "certified_no_intersection",
+        "method": "injective_xy_projection_v2",
+        "relative_tolerance": 1e-12,
+        "projection_scale": 2.052017223277134,
+        "dtype": "float64",
+        "min_normalized_projected_double_area": 0.0002487438024977032,
+        "non_edge_pairs_checked": 4302,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "validity": {
+        "finite": true,
+        "fixed_position_error": 0.0,
+        "stability": "not_assessed",
+        "contact": "not_modeled"
+      }
+    },
+    {
+      "load_index": 2,
+      "area_excess": 0.1,
+      "solver": {
+        "success": true,
+        "status": 0,
+        "message": "physical free gradient reached gtol",
+        "iterations": 200,
+        "evaluations": 215,
+        "energy_stretch": 0.0007987362145211408,
+        "energy_bend": 0.00037412455295245453,
+        "free_gradient_inf": 1.993825855404265e-08,
+        "force_converged": true,
+        "equilibrium_claim": "first_order_only",
+        "planar_constraint": false,
+        "options": {
+          "ftol": 0.0,
+          "gtol": 2e-08,
+          "maxiter": 24000,
+          "maxfun": 32000,
+          "maxls": 40,
+          "gradient_accept": 1e-07
+        },
+        "solver_version": "coordinate-block-gn-lbfgs-v3",
+        "retain_history": false,
+        "metric_updates": [
+          {
+            "iteration": 0,
+            "ridge": 3.3103318391364206e-08,
+            "nnz": 65052,
+            "factor_nnz": 161683,
+            "coordinate_blocks": 3
+          },
+          {
+            "iteration": 100,
+            "ridge": 3.2843552480011476e-08,
+            "nnz": 65052,
+            "factor_nnz": 161672,
+            "coordinate_blocks": 3
+          }
+        ],
+        "armijo_fallbacks": 0
+      },
+      "target_area": 1.467185090110701,
+      "growth_amplitude": 0.1958361975828042,
+      "ear_observation": {
+        "cup_depth": -0.008531427787061669,
+        "quadratic_eigenvalues": [
+          -0.8523050687423745,
+          0.8849031561444879
+        ],
+        "bowl_same_sign": false,
+        "quadratic_residual_rms": 0.004732108990168877,
+        "rim_residual_rms": 0.010805558176989754,
+        "rim_dihedral_rms_deg": 4.130846842631766,
+        "interior_dihedral_rms_deg": 4.09503042527795,
+        "max_dihedral_deg": 7.920687490371146,
+        "core_nonplanarity_rms": 0.016753466121644037,
+        "aligned_rim_height_mean": -0.00906827532211456,
+        "rigid_fit_rotation_deg": -0.4908352527453117,
+        "material_free_length": 4.4100031737667145,
+        "free_length_over_base_width": 9.605063080914011,
+        "base_width": 0.5,
+        "actual_area": 1.4610545783992839,
+        "height_span_lab": 0.7626079451091607,
+        "common_band_dihedral_rms_deg": 4.130846842631766,
+        "common_interior_dihedral_rms_deg": 4.09503042527795
+      },
+      "ear_geometry": {
+        "status": "certified_no_intersection",
+        "method": "injective_xy_projection_v2",
+        "relative_tolerance": 1e-12,
+        "projection_scale": 2.110462302521312,
+        "dtype": "float64",
+        "min_normalized_projected_double_area": 0.00023245969093622118,
+        "non_edge_pairs_checked": 4329,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "display_valid": true,
+      "stability": "not_assessed",
+      "invalid_reasons": [],
+      "observation": {
+        "rim_rms": null,
+        "visible_k": null,
+        "reason": "no_material_angle_rim"
+      },
+      "geometry": {
+        "status": "certified_no_intersection",
+        "method": "injective_xy_projection_v2",
+        "relative_tolerance": 1e-12,
+        "projection_scale": 2.128111748077581,
+        "dtype": "float64",
+        "min_normalized_projected_double_area": 0.00022910686196319147,
+        "non_edge_pairs_checked": 4263,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "validity": {
+        "finite": true,
+        "fixed_position_error": 0.0,
+        "stability": "not_assessed",
+        "contact": "not_modeled"
+      }
+    },
+    {
+      "load_index": 3,
+      "area_excess": 0.2,
+      "solver": {
+        "success": true,
+        "status": 0,
+        "message": "physical free gradient reached gtol",
+        "iterations": 250,
+        "evaluations": 254,
+        "energy_stretch": 0.002200359547564373,
+        "energy_bend": 0.0012210418234007915,
+        "free_gradient_inf": 1.6898329791069453e-08,
+        "force_converged": true,
+        "equilibrium_claim": "first_order_only",
+        "planar_constraint": false,
+        "options": {
+          "ftol": 0.0,
+          "gtol": 2e-08,
+          "maxiter": 24000,
+          "maxfun": 32000,
+          "maxls": 40,
+          "gradient_accept": 1e-07
+        },
+        "solver_version": "coordinate-block-gn-lbfgs-v3",
+        "retain_history": false,
+        "metric_updates": [
+          {
+            "iteration": 0,
+            "ridge": 2.954553521834962e-08,
+            "nnz": 65052,
+            "factor_nnz": 161675,
+            "coordinate_blocks": 3
+          },
+          {
+            "iteration": 100,
+            "ridge": 2.939430010011643e-08,
+            "nnz": 65052,
+            "factor_nnz": 161666,
+            "coordinate_blocks": 3
+          },
+          {
+            "iteration": 200,
+            "ridge": 2.9371060469837352e-08,
+            "nnz": 65052,
+            "factor_nnz": 161663,
+            "coordinate_blocks": 3
+          }
+        ],
+        "armijo_fallbacks": 0
+      },
+      "target_area": 1.6005655528480371,
+      "growth_amplitude": 0.3600192223143166,
+      "ear_observation": {
+        "cup_depth": -0.013984154557282477,
+        "quadratic_eigenvalues": [
+          -1.3222874764437376,
+          1.3567634783301485
+        ],
+        "bowl_same_sign": false,
+        "quadratic_residual_rms": 0.008642513160135376,
+        "rim_residual_rms": 0.017696760836300326,
+        "rim_dihedral_rms_deg": 7.3475882677240305,
+        "interior_dihedral_rms_deg": 6.900797302976778,
+        "max_dihedral_deg": 15.458376486183894,
+        "core_nonplanarity_rms": 0.023082531073904223,
+        "aligned_rim_height_mean": -0.014678288449546831,
+        "rigid_fit_rotation_deg": -0.8989306735040198,
+        "material_free_length": 4.4100031737667145,
+        "free_length_over_base_width": 10.628109610204447,
+        "base_width": 0.5,
+        "actual_area": 1.5834937189108254,
+        "height_span_lab": 1.0372244475678762,
+        "common_band_dihedral_rms_deg": 7.3475882677240305,
+        "common_interior_dihedral_rms_deg": 6.900797302976778
+      },
+      "ear_geometry": {
+        "status": "certified_no_intersection",
+        "method": "injective_xy_projection_v2",
+        "relative_tolerance": 1e-12,
+        "projection_scale": 2.1017727423203576,
+        "dtype": "float64",
+        "min_normalized_projected_double_area": 0.00023465733592627623,
+        "non_edge_pairs_checked": 4656,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "display_valid": true,
+      "stability": "not_assessed",
+      "invalid_reasons": [],
+      "observation": {
+        "rim_rms": null,
+        "visible_k": null,
+        "reason": "no_material_angle_rim"
+      },
+      "geometry": {
+        "status": "certified_no_intersection",
+        "method": "injective_xy_projection_v2",
+        "relative_tolerance": 1e-12,
+        "projection_scale": 2.182396597337119,
+        "dtype": "float64",
+        "min_normalized_projected_double_area": 0.00021796779171602042,
+        "non_edge_pairs_checked": 4488,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "validity": {
+        "finite": true,
+        "fixed_position_error": 0.0,
+        "stability": "not_assessed",
+        "contact": "not_modeled"
+      }
+    },
+    {
+      "load_index": 4,
+      "area_excess": 0.3,
+      "solver": {
+        "success": true,
+        "status": 0,
+        "message": "physical free gradient reached gtol",
+        "iterations": 304,
+        "evaluations": 305,
+        "energy_stretch": 0.004285651711669368,
+        "energy_bend": 0.002004459362248937,
+        "free_gradient_inf": 6.516451775550485e-09,
+        "force_converged": true,
+        "equilibrium_claim": "first_order_only",
+        "planar_constraint": false,
+        "options": {
+          "ftol": 0.0,
+          "gtol": 2e-08,
+          "maxiter": 24000,
+          "maxfun": 32000,
+          "maxls": 40,
+          "gradient_accept": 1e-07
+        },
+        "solver_version": "coordinate-block-gn-lbfgs-v3",
+        "retain_history": false,
+        "metric_updates": [
+          {
+            "iteration": 0,
+            "ridge": 2.702209661980259e-08,
+            "nnz": 65052,
+            "factor_nnz": 161674,
+            "coordinate_blocks": 3
+          },
+          {
+            "iteration": 100,
+            "ridge": 2.6930203291469515e-08,
+            "nnz": 65052,
+            "factor_nnz": 161666,
+            "coordinate_blocks": 3
+          },
+          {
+            "iteration": 200,
+            "ridge": 2.69200017771473e-08,
+            "nnz": 65052,
+            "factor_nnz": 161666,
+            "coordinate_blocks": 3
+          },
+          {
+            "iteration": 300,
+            "ridge": 2.691973803906279e-08,
+            "nnz": 65052,
+            "factor_nnz": 161666,
+            "coordinate_blocks": 3
+          }
+        ],
+        "armijo_fallbacks": 0
+      },
+      "target_area": 1.7339460155853739,
+      "growth_amplitude": 0.5007204311886703,
+      "ear_observation": {
+        "cup_depth": -0.014069872896730343,
+        "quadratic_eigenvalues": [
+          -1.5401697655412068,
+          1.5556575272333037
+        ],
+        "bowl_same_sign": false,
+        "quadratic_residual_rms": 0.013482829022833888,
+        "rim_residual_rms": 0.028833341451222884,
+        "rim_dihedral_rms_deg": 9.423474347631116,
+        "interior_dihedral_rms_deg": 8.755990509225418,
+        "max_dihedral_deg": 21.44804424609763,
+        "core_nonplanarity_rms": 0.026551469869809437,
+        "aligned_rim_height_mean": -0.014395514028977837,
+        "rigid_fit_rotation_deg": -0.8786199513338844,
+        "material_free_length": 4.4100031737667145,
+        "free_length_over_base_width": 11.620294238420493,
+        "base_width": 0.5,
+        "actual_area": 1.7027980050867595,
+        "height_span_lab": 1.1520086641923364,
+        "common_band_dihedral_rms_deg": 9.423474347631116,
+        "common_interior_dihedral_rms_deg": 8.755990509225418
+      },
+      "ear_geometry": {
+        "status": "certified_no_intersection",
+        "method": "triangle_sat_3d_v1",
+        "relative_tolerance": 1e-10,
+        "candidate_pairs": 5135,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "display_valid": true,
+      "stability": "not_assessed",
+      "invalid_reasons": [],
+      "observation": {
+        "rim_rms": null,
+        "visible_k": null,
+        "reason": "no_material_angle_rim"
+      },
+      "geometry": {
+        "status": "unknown",
+        "reason": "projected_face_not_strictly_positive",
+        "min_normalized_projected_double_area": -0.0005432208180083658
+      },
+      "validity": {
+        "finite": true,
+        "fixed_position_error": 0.0,
+        "stability": "not_assessed",
+        "contact": "not_modeled"
+      }
+    },
+    {
+      "load_index": 5,
+      "area_excess": 0.4,
+      "solver": {
+        "success": true,
+        "status": 0,
+        "message": "physical free gradient reached gtol",
+        "iterations": 383,
+        "evaluations": 384,
+        "energy_stretch": 0.007017238195833728,
+        "energy_bend": 0.002687868589490267,
+        "free_gradient_inf": 1.9120710272636516e-08,
+        "force_converged": true,
+        "equilibrium_claim": "first_order_only",
+        "planar_constraint": false,
+        "options": {
+          "ftol": 0.0,
+          "gtol": 2e-08,
+          "maxiter": 24000,
+          "maxfun": 32000,
+          "maxls": 40,
+          "gradient_accept": 1e-07
+        },
+        "solver_version": "coordinate-block-gn-lbfgs-v3",
+        "retain_history": false,
+        "metric_updates": [
+          {
+            "iteration": 0,
+            "ridge": 2.5093517104794788e-08,
+            "nnz": 65052,
+            "factor_nnz": 161666,
+            "coordinate_blocks": 3
+          },
+          {
+            "iteration": 100,
+            "ridge": 2.5028525745174843e-08,
+            "nnz": 65052,
+            "factor_nnz": 161663,
+            "coordinate_blocks": 3
+          },
+          {
+            "iteration": 200,
+            "ridge": 2.502728733901756e-08,
+            "nnz": 65052,
+            "factor_nnz": 161663,
+            "coordinate_blocks": 3
+          },
+          {
+            "iteration": 300,
+            "ridge": 2.5027236558043873e-08,
+            "nnz": 65052,
+            "factor_nnz": 161663,
+            "coordinate_blocks": 3
+          }
+        ],
+        "armijo_fallbacks": 0
+      },
+      "target_area": 1.8673264783227095,
+      "growth_amplitude": 0.6234149178553451,
+      "ear_observation": {
+        "cup_depth": -0.022141768806372777,
+        "quadratic_eigenvalues": [
+          -1.663047145746792,
+          1.6508233727064976
+        ],
+        "bowl_same_sign": false,
+        "quadratic_residual_rms": 0.018640915917134453,
+        "rim_residual_rms": 0.04227044865305143,
+        "rim_dihedral_rms_deg": 10.890392315588773,
+        "interior_dihedral_rms_deg": 10.125617276556365,
+        "max_dihedral_deg": 26.75369590598762,
+        "core_nonplanarity_rms": 0.029093732034309167,
+        "aligned_rim_height_mean": -0.021781366393059214,
+        "rigid_fit_rotation_deg": -1.4919972492614744,
+        "material_free_length": 4.4100031737667145,
+        "free_length_over_base_width": 12.562046793609838,
+        "base_width": 0.5,
+        "actual_area": 1.819064592320435,
+        "height_span_lab": 1.2186532141409248,
+        "common_band_dihedral_rms_deg": 10.890392315588773,
+        "common_interior_dihedral_rms_deg": 10.125617276556365
+      },
+      "ear_geometry": {
+        "status": "certified_no_intersection",
+        "method": "triangle_sat_3d_v1",
+        "relative_tolerance": 1e-10,
+        "candidate_pairs": 5160,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "display_valid": true,
+      "stability": "not_assessed",
+      "invalid_reasons": [],
+      "observation": {
+        "rim_rms": null,
+        "visible_k": null,
+        "reason": "no_material_angle_rim"
+      },
+      "geometry": {
+        "status": "unknown",
+        "reason": "projected_face_not_strictly_positive",
+        "min_normalized_projected_double_area": -0.0015271780759892701
+      },
+      "validity": {
+        "finite": true,
+        "fixed_position_error": 0.0,
+        "stability": "not_assessed",
+        "contact": "not_modeled"
+      }
+    }
+  ],
+  "software": {
+    "folds": "0.1.0",
+    "python": "3.12.11",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "extra": {
+    "contract": "folds.attachment-v2/1",
+    "source": {},
+    "energy": "quadratic-patch-natural-v2",
+    "solver_options": {
+      "ftol": 0.0,
+      "gtol": 2e-08,
+      "maxiter": 24000,
+      "maxfun": 32000,
+      "maxls": 40,
+      "gradient_accept": 1e-07
+    },
+    "algorithm": "coordinate-block-gn-lbfgs-v3",
+    "seconds": 21.868909833021462,
+    "perturbation": "all_material_vertices_then_mask/1",
+    "path_contact": "not_checked",
+    "restart_policy": "at most once per original failed path; no new noise"
+  }
+}

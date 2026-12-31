@@ -1,0 +1,530 @@
+{
+  "schema": "edge.study/1",
+  "design": "Adaptive local experiment: p3/8/16 at beta5e-5, equal discrete target area; fixed-g controls; beta1e-5 neighbor; targeted concentration sensitivities. No angular growth tuning.",
+  "runs": [
+    {
+      "id": "area-p3-b10",
+      "group": "area",
+      "p": 3,
+      "control": "area_excess",
+      "loads": [
+        0,
+        0.02,
+        0.06,
+        0.12,
+        0.2
+      ],
+      "beta": 1e-05,
+      "seed": 7,
+      "perturb_free_rms": 0.01,
+      "mesh": {
+        "n": 72,
+        "m": 12,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      }
+    },
+    {
+      "id": "area-p16-b10",
+      "group": "area",
+      "p": 16,
+      "control": "area_excess",
+      "loads": [
+        0,
+        0.02,
+        0.06,
+        0.12,
+        0.2
+      ],
+      "beta": 1e-05,
+      "seed": 7,
+      "perturb_free_rms": 0.01,
+      "mesh": {
+        "n": 72,
+        "m": 12,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      }
+    },
+    {
+      "id": "area-p3",
+      "group": "area",
+      "p": 3,
+      "control": "area_excess",
+      "loads": [
+        0,
+        0.02,
+        0.06,
+        0.12,
+        0.2
+      ],
+      "beta": 5e-05,
+      "seed": 7,
+      "perturb_free_rms": 0.01,
+      "mesh": {
+        "n": 72,
+        "m": 12,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      }
+    },
+    {
+      "id": "area-p16",
+      "group": "area",
+      "p": 16,
+      "control": "area_excess",
+      "loads": [
+        0,
+        0.02,
+        0.06,
+        0.12,
+        0.2
+      ],
+      "beta": 5e-05,
+      "seed": 7,
+      "perturb_free_rms": 0.01,
+      "mesh": {
+        "n": 72,
+        "m": 12,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      }
+    },
+    {
+      "id": "area-p8",
+      "group": "area",
+      "p": 8,
+      "control": "area_excess",
+      "loads": [
+        0,
+        0.02,
+        0.06,
+        0.12,
+        0.2
+      ],
+      "beta": 5e-05,
+      "seed": 7,
+      "perturb_free_rms": 0.01,
+      "mesh": {
+        "n": 72,
+        "m": 12,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      }
+    },
+    {
+      "id": "g-p16",
+      "group": "fixed-g",
+      "p": 16,
+      "control": "g",
+      "loads": [
+        0,
+        0.03,
+        0.06,
+        0.12,
+        0.24,
+        0.4,
+        0.65
+      ],
+      "beta": 5e-05,
+      "seed": 7,
+      "perturb_free_rms": 0.01,
+      "mesh": {
+        "n": 72,
+        "m": 12,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      }
+    },
+    {
+      "id": "g-p3",
+      "group": "fixed-g",
+      "p": 3,
+      "control": "g",
+      "loads": [
+        0,
+        0.03,
+        0.06,
+        0.12,
+        0.24,
+        0.4,
+        0.65
+      ],
+      "beta": 5e-05,
+      "seed": 7,
+      "perturb_free_rms": 0.01,
+      "mesh": {
+        "n": 72,
+        "m": 12,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      }
+    },
+    {
+      "id": "p16-seed19",
+      "group": "sensitivity",
+      "p": 16,
+      "control": "area_excess",
+      "loads": [
+        0,
+        0.02,
+        0.06,
+        0.12,
+        0.2
+      ],
+      "beta": 5e-05,
+      "seed": 19,
+      "perturb_free_rms": 0.01,
+      "mesh": {
+        "n": 72,
+        "m": 12,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      }
+    },
+    {
+      "id": "p16-halfperturb",
+      "group": "sensitivity",
+      "p": 16,
+      "control": "area_excess",
+      "loads": [
+        0,
+        0.02,
+        0.06,
+        0.12,
+        0.2
+      ],
+      "beta": 5e-05,
+      "seed": 7,
+      "perturb_free_rms": 0.005,
+      "mesh": {
+        "n": 72,
+        "m": 12,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      }
+    },
+    {
+      "id": "p16-refined",
+      "group": "sensitivity",
+      "p": 16,
+      "control": "area_excess",
+      "loads": [
+        0,
+        0.02,
+        0.06,
+        0.12,
+        0.2
+      ],
+      "beta": 5e-05,
+      "seed": 7,
+      "perturb_free_rms": 0.01,
+      "mesh": {
+        "n": 96,
+        "m": 24,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      }
+    },
+    {
+      "id": "p16-forward",
+      "group": "sensitivity",
+      "p": 16,
+      "control": "area_excess",
+      "loads": [
+        0,
+        0.02,
+        0.06,
+        0.12,
+        0.2
+      ],
+      "beta": 5e-05,
+      "seed": 7,
+      "perturb_free_rms": 0.01,
+      "mesh": {
+        "n": 72,
+        "m": 12,
+        "r0": 0.4,
+        "diagonal": "forward"
+      }
+    },
+    {
+      "id": "p16-halfstep",
+      "group": "sensitivity",
+      "p": 16,
+      "control": "area_excess",
+      "loads": [
+        0,
+        0.01,
+        0.02,
+        0.04,
+        0.06,
+        0.09,
+        0.12,
+        0.16,
+        0.2
+      ],
+      "beta": 5e-05,
+      "seed": 7,
+      "perturb_free_rms": 0.01,
+      "mesh": {
+        "n": 72,
+        "m": 12,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      }
+    },
+    {
+      "id": "low-seed19",
+      "group": "sensitivity",
+      "p": 16,
+      "control": "area_excess",
+      "loads": [
+        0,
+        0.02,
+        0.06
+      ],
+      "beta": 1e-05,
+      "seed": 19,
+      "perturb_free_rms": 0.01,
+      "mesh": {
+        "n": 72,
+        "m": 12,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      }
+    },
+    {
+      "id": "low-smallperturb",
+      "group": "sensitivity",
+      "p": 16,
+      "control": "area_excess",
+      "loads": [
+        0,
+        0.02,
+        0.06
+      ],
+      "beta": 1e-05,
+      "seed": 7,
+      "perturb_free_rms": 0.00125,
+      "mesh": {
+        "n": 72,
+        "m": 12,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      }
+    },
+    {
+      "id": "low-refined",
+      "group": "sensitivity",
+      "p": 16,
+      "control": "area_excess",
+      "loads": [
+        0,
+        0.02,
+        0.06
+      ],
+      "beta": 1e-05,
+      "seed": 7,
+      "perturb_free_rms": 0.01,
+      "mesh": {
+        "n": 96,
+        "m": 24,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      }
+    },
+    {
+      "id": "low-halfstep",
+      "group": "sensitivity",
+      "p": 16,
+      "control": "area_excess",
+      "loads": [
+        0,
+        0.01,
+        0.02,
+        0.04,
+        0.06
+      ],
+      "beta": 1e-05,
+      "seed": 7,
+      "perturb_free_rms": 0.01,
+      "mesh": {
+        "n": 72,
+        "m": 12,
+        "r0": 0.4,
+        "diagonal": "alternating"
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "a": "area-p3",
+      "b": "area-p8",
+      "match": "area_excess",
+      "kind": "input"
+    },
+    {
+      "a": "area-p3",
+      "b": "area-p16",
+      "match": "area_excess",
+      "kind": "input"
+    },
+    {
+      "a": "area-p3",
+      "b": "area-p3-b10",
+      "match": "area_excess",
+      "kind": "input"
+    },
+    {
+      "a": "area-p3",
+      "b": "area-p16-b10",
+      "match": "area_excess",
+      "kind": "input"
+    },
+    {
+      "a": "g-p3",
+      "b": "g-p16",
+      "match": "g",
+      "kind": "same-g"
+    },
+    {
+      "a": "area-p3-b10",
+      "b": "area-p16-b10",
+      "match": "area_excess",
+      "kind": "concentration-low-beta"
+    },
+    {
+      "a": "area-p16",
+      "b": "p16-seed19",
+      "match": "area_excess",
+      "kind": "sensitivity"
+    },
+    {
+      "a": "area-p16",
+      "b": "p16-halfperturb",
+      "match": "area_excess",
+      "kind": "sensitivity"
+    },
+    {
+      "a": "area-p16",
+      "b": "p16-refined",
+      "match": "area_excess",
+      "kind": "sensitivity"
+    },
+    {
+      "a": "area-p16",
+      "b": "p16-forward",
+      "match": "area_excess",
+      "kind": "sensitivity"
+    },
+    {
+      "a": "area-p16",
+      "b": "p16-halfstep",
+      "match": "area_excess",
+      "kind": "sensitivity"
+    },
+    {
+      "a": "area-p16-b10",
+      "b": "low-seed19",
+      "match": "area_excess",
+      "kind": "mixed-rim-sensitivity"
+    },
+    {
+      "a": "area-p16-b10",
+      "b": "low-smallperturb",
+      "match": "area_excess",
+      "kind": "mixed-rim-sensitivity"
+    },
+    {
+      "a": "area-p16-b10",
+      "b": "low-refined",
+      "match": "area_excess",
+      "kind": "mixed-rim-sensitivity"
+    },
+    {
+      "a": "area-p16-b10",
+      "b": "low-halfstep",
+      "match": "area_excess",
+      "kind": "mixed-rim-sensitivity"
+    },
+    {
+      "a": "low-smallperturb",
+      "b": "low-refined",
+      "match": "area_excess",
+      "kind": "mesh-at-matched-accepted-amplitude"
+    }
+  ],
+  "plates": [
+    {
+      "run": "area-p3",
+      "frame": 2
+    },
+    {
+      "run": "area-p8",
+      "frame": 2
+    },
+    {
+      "run": "area-p16",
+      "frame": 2
+    },
+    {
+      "run": "area-p3-b10",
+      "frame": 2
+    },
+    {
+      "run": "area-p16-b10",
+      "frame": 1
+    },
+    {
+      "run": "area-p16-b10",
+      "frame": 2
+    },
+    {
+      "run": "low-refined",
+      "frame": 2
+    },
+    {
+      "run": "low-seed19",
+      "frame": 2
+    },
+    {
+      "run": "low-smallperturb",
+      "frame": 2
+    },
+    {
+      "run": "p16-refined",
+      "frame": 2
+    },
+    {
+      "run": "p16-forward",
+      "frame": 2
+    },
+    {
+      "run": "g-p16",
+      "frame": 6
+    }
+  ],
+  "rim_plate": [
+    {
+      "run": "area-p3-b10",
+      "frame": 2
+    },
+    {
+      "run": "area-p16-b10",
+      "frame": 2
+    },
+    {
+      "run": "low-refined",
+      "frame": 2
+    },
+    {
+      "run": "low-halfstep",
+      "frame": 2
+    }
+  ],
+  "radial_plate": {
+    "run": "area-p16-b10",
+    "frame": 2
+  }
+}

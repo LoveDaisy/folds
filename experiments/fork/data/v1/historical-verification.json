@@ -1,0 +1,78 @@
+{
+  "schema": "ruffle.audit/1",
+  "status": "passed",
+  "scope": "selected_runs",
+  "index_sha256": "e400039370c61643416e1301e48ecc1c63506fe7318c9a01b6bc12b5c2ee840d",
+  "geometry_sha256": "194595d20c979eb231db21e690e21728f952b34eee51c0e1a82dce83f87aa794",
+  "checker_sha256": "0eaf2f73c1e824f0bfb4dce373be109f7d54103f135f6ee044ed9430add077ba",
+  "selected_run_ids": [
+    "refined"
+  ],
+  "runs": [
+    {
+      "id": "refined",
+      "archive_sha256": {
+        "history.json": "d3c0bdd049634a32d07672312113e063faa499801dbb38d5659a298f6ea83be7",
+        "history.npz": "f0c54451909000407cfd4dcdff1088b72da6adf6db4ad712f7cf8c422065c367",
+        "preflight.npz": "eed2716f145783157a8108ad0d605d5a120090fea478779e856d7f1711a6703b",
+        "bending.npz": "30a1b18e5eed574427d06a7f4746e2d3f454d27f4559ac0724d5050bffaa76f8"
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "force": 2.687679826623098e-17,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 1,
+          "force": 1.8430188392626083e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": -0.005017839286686969
+        },
+        {
+          "frame": 2,
+          "force": 1.7711943957420265e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 3,
+          "force": 1.9914195324436854e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 4,
+          "force": 1.8923594889738417e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        },
+        {
+          "frame": 5,
+          "force": 1.746839479945461e-08,
+          "geometry": "certified_no_intersection",
+          "usable": true,
+          "preflight_minimum": null
+        }
+      ],
+      "historical_sources": [
+        "src/folds/ruffle_solver_v1.py",
+        "src/folds/ruffle_patch_v2.py",
+        "src/folds/ruffle_native_v1.py"
+      ],
+      "stencil": {
+        "max_stencil_condition": 753.5259065389058,
+        "max_rings": 2
+      }
+    }
+  ],
+  "total_frames": 6,
+  "criterion": "record consistency; no required wave number, sign of energy change, or geometry result",
+  "limitations": "Nonplanar complete spectrum not computed; separate witness probes do not assess stability. Static certificate only. Historical source snapshots are hash checked; physics is recomputed by the current implementation."
+}

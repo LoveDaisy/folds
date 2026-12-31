@@ -1,0 +1,61 @@
+{
+  "id": "narrow-probe",
+  "mesh": {
+    "n": 96,
+    "m": 28
+  },
+  "kappa": 3e-05,
+  "fields": {
+    "broad_width": 0.28,
+    "edge_width": 0.035,
+    "edge_ratio": 0.008,
+    "soft_width": 0.18
+  },
+  "seed": 7,
+  "perturb_rms": 0.00125,
+  "loads": [
+    0,
+    0.04,
+    0.06,
+    0.09,
+    0.12,
+    0.16,
+    0.2,
+    0.24
+  ],
+  "model": "quadratic-patch-natural-v2",
+  "backend": {
+    "backend": "serial-c11-v1",
+    "compiler": "Apple clang version 16.0.0 (clang-1600.0.26.6)",
+    "flags": [
+      "-O3",
+      "-std=c11",
+      "-shared",
+      "-fPIC"
+    ],
+    "source_sha256": "eb246688e49808b85f1c3a3f45e0cf8e557ceba8e5f3b4b96cbc02bff1be2006"
+  },
+  "solver": {
+    "ftol": 1e-13,
+    "gtol": 2e-08,
+    "maxiter": 16000,
+    "maxfun": 24000,
+    "maxls": 20,
+    "gradient_accept": 1e-07
+  },
+  "sources": {
+    "experiments/frond/study.py": "f56d2ce0bbf6811c23fdc7062ed1ef04d93ac3dc51d52babbcbd782f612d5ebb",
+    "src/folds/mesh.py": "8122ab14a0e8c0d39ae61f8c36d4654d1c72a625ac77e88f4b98fc901a9954bd",
+    "src/folds/energy.py": "13a9cf35f03fc35a5a1597f49c15d5c84c76de1a2ac5c0d8eea11416468e9483",
+    "src/folds/ruffle_patch_v2.py": "1b678b32f0c88970ce3272cf30089f490f61ddae311a8a029d1bc0758e67605f",
+    "src/folds/ruffle_solver_v1.py": "68690a7c37dae42a446c78f8bbe18affcd166f487908216c86008d0d69d5bb54",
+    "src/folds/ruffle_precondition_v1.py": "d462dfff0d6ccee8ea737ec52117f6d7cc61df2ac8e2cbfadd3ff29317a2ecdf",
+    "src/folds/ruffle_native_v1.py": "454b8bd8d27b31940b6099751a59168baecb05e7b969a436477d33754dea9aac",
+    "src/folds/ruffle_native_v1.c": "eb246688e49808b85f1c3a3f45e0cf8e557ceba8e5f3b4b96cbc02bff1be2006",
+    "src/folds/solver.py": "924a1ab92fd7b48778cd78ad253d4c60a822937c33df324a5471e7f08d7ce836",
+    "src/folds/stability.py": "bcb3756f639335c6e6cb116e9633f67924b3a51c379a118f5a95b39442af933d",
+    "src/folds/geometry.py": "79417a418ff07cc260bcc0dfbc18d2fafda371008263a52803cf5973cbab055f",
+    "uv.lock": "c2bb6ee96d0cb7a210062729cfde5a09a90efa4abcc2c1c244688fb0b0b486b7"
+  },
+  "schema": "frond/1"
+}

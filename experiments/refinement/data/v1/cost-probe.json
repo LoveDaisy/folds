@@ -1,0 +1,24 @@
+{
+  "threads": 1,
+  "rows": [
+    {
+      "n": 96,
+      "m": 28,
+      "vertices": 2813,
+      "faces": 5376,
+      "setup_seconds": 1.514969834126532,
+      "flat_trial_seconds": 0.031959833266834416,
+      "metric_seconds": 0.44583891704678535
+    },
+    {
+      "n": 144,
+      "m": 42,
+      "vertices": 6235,
+      "faces": 12096,
+      "setup_seconds": 3.4871916668489575,
+      "flat_trial_seconds": 0.09996191676085193,
+      "metric_seconds": 1.2837805417366326
+    }
+  ],
+  "limitation": "flat static trial only; folded guards and iteration count can cost more"
+}

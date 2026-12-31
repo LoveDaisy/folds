@@ -1,0 +1,120 @@
+{
+  "method": "full-force-central-difference-lobpcg-witness-v1",
+  "seed": 83,
+  "count": 4,
+  "maxiter": 80,
+  "fd_unit_direction_step": 2e-05,
+  "operator_evaluations": 672,
+  "metric": {
+    "ridge": 1.9931873541193282e-09,
+    "nnz": 1017792,
+    "factor_nnz": 13926342,
+    "coordinate_blocks": 3
+  },
+  "directions": [
+    {
+      "rayleigh": 1.0244167386776419e-06,
+      "residual": 1.5233275194685222e-05,
+      "energy_differences": [
+        {
+          "step": 0.001,
+          "plus_delta": 4.974514723754542e-13,
+          "minus_delta": 5.269838385113523e-13,
+          "curvature": 1.0244348772059375e-06
+        },
+        {
+          "step": 0.0003,
+          "plus_delta": 4.167846623381877e-14,
+          "minus_delta": 5.0525555961300483e-14,
+          "curvature": 1.024489135501325e-06
+        },
+        {
+          "step": 0.0001,
+          "plus_delta": 3.638148809992359e-15,
+          "minus_delta": 6.587612400021925e-15,
+          "curvature": 1.022532752914529e-06
+        }
+      ]
+    },
+    {
+      "rayleigh": 1.024913048952742e-06,
+      "residual": 1.6789674853569475e-05,
+      "energy_differences": [
+        {
+          "step": 0.001,
+          "plus_delta": 9.42718993146574e-13,
+          "minus_delta": 8.219076461091213e-14,
+          "curvature": 1.0249101914383552e-06
+        },
+        {
+          "step": 0.0003,
+          "plus_delta": 1.752005658606226e-13,
+          "minus_delta": -8.296618600467376e-14,
+          "curvature": 1.0248264428438762e-06
+        },
+        {
+          "step": 0.0001,
+          "plus_delta": 4.8158092097461136e-14,
+          "minus_delta": -3.7906743716176194e-14,
+          "curvature": 1.0251348381284942e-06
+        }
+      ]
+    },
+    {
+      "rayleigh": 1.0373022395534723e-06,
+      "residual": 1.4079085451065886e-05,
+      "energy_differences": [
+        {
+          "step": 0.001,
+          "plus_delta": 5.121172583222311e-13,
+          "minus_delta": 5.251949049267512e-13,
+          "curvature": 1.0373117295681133e-06
+        },
+        {
+          "step": 0.0003,
+          "plus_delta": 4.4727676423717e-14,
+          "minus_delta": 4.863297264900979e-14,
+          "curvature": 1.0373357265761978e-06
+        },
+        {
+          "step": 0.0001,
+          "plus_delta": 4.526760910561478e-15,
+          "minus_delta": 5.839946581875921e-15,
+          "curvature": 1.03667074924374e-06
+        }
+      ]
+    },
+    {
+      "rayleigh": 1.3256272561361356e-06,
+      "residual": 3.370258027319863e-05,
+      "energy_differences": [
+        {
+          "step": 0.001,
+          "plus_delta": 6.649095336819233e-13,
+          "minus_delta": 6.60739258445675e-13,
+          "curvature": 1.3256487921275983e-06
+        },
+        {
+          "step": 0.0003,
+          "plus_delta": 6.027860502411109e-14,
+          "minus_delta": 5.901919578055193e-14,
+          "curvature": 1.3255311200518114e-06
+        },
+        {
+          "step": 0.0001,
+          "plus_delta": 6.832642091003649e-15,
+          "minus_delta": 6.4041653924373776e-15,
+          "curvature": 1.3236807483441027e-06
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "Exited at iteration 80 with accuracies \n[1.52331340e-05 1.67898138e-05 1.40792057e-05 3.37025200e-05]\nnot reaching the requested tolerance 1e-07.\nUse iteration 81 instead with accuracy \n1.9951168386287518e-05.\n",
+    "Exited postprocessing with accuracies \n[1.52332783e-05 1.67897156e-05 1.40791000e-05 3.37025883e-05]\nnot reaching the requested tolerance 1e-07."
+  ],
+  "claim": "negative witnesses only; not a complete lowest spectrum or stability assessment",
+  "archive": "experiments/ruffle/data/v1/runs/resolved-v2",
+  "archive_sha256": "abb14407cabfe68afde58410d7f0e3cbd4ddcfe7b303dba1722396c613a237c1",
+  "frame": 5
+}

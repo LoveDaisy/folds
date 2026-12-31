@@ -1,0 +1,152 @@
+{
+  "commands": [
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 uv run --locked pytest -q experiments/attachment_v2/ tests/test_ruffle_model.py tests/test_ruffle_solver.py",
+      "exit_code": 0,
+      "result": "49 passed in 21.05s"
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 uv run --locked pytest -q experiments/attachment_v2/",
+      "exit_code": 0,
+      "result": "15 passed in 15.11s"
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 uv run --locked pytest -q experiments/attachment_v2/",
+      "exit_code": 0,
+      "result": "16 passed in 14.56s",
+      "reason": "final nested semantic comparison, source scope and registered case identity checks"
+    }
+  ],
+  "archive_verification": {
+    "scipy": {
+      "frames": 6,
+      "failed_frames": 3,
+      "max_directional_gradient_error": 5.0215295233177215e-12,
+      "max_independent_energy_error": 2.710505431213761e-19,
+      "geometry_recomputed": true
+    },
+    "metric": {
+      "frames": 160,
+      "failed_frames": 6,
+      "max_directional_gradient_error": 1.1753145702472563e-10,
+      "max_independent_energy_error": 1.214306433183765e-17,
+      "geometry_recomputed": true
+    },
+    "cross": {
+      "frames": 20,
+      "failed_frames": 0,
+      "max_directional_gradient_error": 7.763086151891368e-12,
+      "max_independent_energy_error": 7.806255641895632e-18,
+      "geometry_recomputed": true
+    }
+  },
+  "legacy": {
+    "attachment_frames": 98,
+    "ear_frames": 96,
+    "exit_code": 0
+  },
+  "fresh_representative": {
+    "frames": 6,
+    "exit_code": 0
+  },
+  "independent_energy": "shared dense-expanding-patch-v2; no production sparse operators",
+  "negative_checks": [
+    "P",
+    "initial",
+    "gradient",
+    "face_lambda",
+    "noise",
+    "reported_metric",
+    "reported_force",
+    "algorithm",
+    "source_metadata",
+    "source_hash",
+    "unknown_source_scope",
+    "manifest_changed_bytes",
+    "manifest_unlisted_files",
+    "python_optimized_mode",
+    "registered_case_label_rebinding"
+  ],
+  "review_01": {
+    "result": "26 passed in 18.02s",
+    "findings": "Both Major and both Minor accepted; original raw archives unchanged",
+    "negative_checks": [
+      "metric status/success/message/iterations/evaluations single-field changes",
+      "SciPy budget-stop success/status/message/iterations/evaluations",
+      "SciPy full reader success flip",
+      "old-alt/back cross-label exchange",
+      "new-alt/back cross-label exchange",
+      "empty selection no directory and no dispatch"
+    ],
+    "exit_force_separation": "both archived line-search-unresolved frames remain valid first-order force candidates"
+  },
+  "review_02": {
+    "result": "32 passed in 27.37s",
+    "finding": "Accepted: control-flow priority was underconstrained",
+    "negative_checks": [
+      "real SciPy maxiter message changed to ABNORMAL",
+      "real SciPy maxiter message changed to WARNING",
+      "real zero-step SciPy convergence message changed to relative reduction",
+      "real zero-step SciPy evaluations changed to 99999999",
+      "real zero-step metric evaluations changed to 99999999"
+    ],
+    "entry_point": "verify_run geometry=True without seal",
+    "budget_boundaries": "abnormal budget requires n<maxiter and evaluations>maxfun; maxiter takes precedence even when both budgets exhausted",
+    "raw_archives": "unchanged"
+  },
+  "review_03": {
+    "finding": "Accepted: iteration and exit verification must cover the full saved path, not only its endpoint",
+    "validation": [
+      {
+        "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 uv run --locked pytest -q experiments/attachment_v2/ tests/test_ruffle_solver.py tests/test_ruffle_model.py tests/test_mechanics.py",
+        "result": "118 passed in 55.61s"
+      },
+      {
+        "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 uv run --locked pytest -q experiments/attachment_v2/test_iteration_contract.py::test_new_run_binding_rejects_semantically_unrecoverable_byte_changes -k 'evaluations_within_bound or fallbacks_within_bound'",
+        "result": "2 passed, 5 deselected in 1.78s"
+      },
+      {
+        "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 uv run --locked pytest -q experiments/attachment_v2/test_iteration_contract.py::test_actual_metric_invalid_slope_can_fail_without_armijo",
+        "result": "1 passed in 1.39s",
+        "initial_test_setup_error": "First invocation omitted required options; TypeError before solver execution. Test call fixed and rerun successfully."
+      },
+      {
+        "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 uv run --locked pytest -q experiments/attachment_v2/ tests/test_ruffle_solver.py tests/test_ruffle_model.py tests/test_mechanics.py",
+        "result": "122 passed in 64.93s (0:01:04)",
+        "scope": "Final complete suite after all implementation and regression additions"
+      }
+    ],
+    "archive_verification": {
+      "frames": 186,
+      "geometry_recomputed": true,
+      "reports_unchanged": true,
+      "raw_archives_unchanged": true
+    },
+    "fresh_representative": {
+      "case": "F05-G10-alt",
+      "frames": 6,
+      "q_reached": 0.4,
+      "failed_frames": 0,
+      "geometry_recomputed": true,
+      "contract": "folds.attachment-v2/2",
+      "write_time_byte_binding_checked": true
+    },
+    "negative_checks": [
+      "actual nonterminal zero gradient",
+      "actual intermediate energy raised to 100",
+      "actual nonzero success and failed evaluations changed to 99999999",
+      "actual Armijo fallbacks changed to 99999999",
+      "metric update schedule including zero-step",
+      "initial energy and effective-gradient anchors",
+      "all eight metric failure records bounded independently",
+      "fresh run interior gradient and within-bound counts caught by write-time binding",
+      "missing receipt and contract downgrade",
+      "fresh restart rejects changed source bytes",
+      "fresh cross from old source remains valid",
+      "source contract marker changed to unknown cannot bypass original byte binding"
+    ],
+    "actual_control_flow": "Both solvers exercised with zero/nonzero success, iteration/evaluation budgets and unresolved search; SciPy zero-step degeneracy and last-valid-trial wrapper semantics; metric invalid slope with finite energy/gradient can fail without Armijo",
+    "counter_evidence_boundary": "Necessary invariants and conservative upper bounds only; no reconstruction of exact unsaved trial counts or Armijo/Wolfe inequalities",
+    "owner_probe": "Read-only original trace.py: baseline accepted, all four semantic single-field corruptions rejected"
+  }
+}

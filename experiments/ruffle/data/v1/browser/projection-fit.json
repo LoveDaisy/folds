@@ -1,0 +1,55 @@
+{
+  "status": "passed",
+  "checker_sha256": "35f6f70f6e3db9281755cc9e437e64cd2b7fe013a3de7fc76f1996681d8b1935",
+  "index_sha256": "e400039370c61643416e1301e48ecc1c63506fe7318c9a01b6bc12b5c2ee840d",
+  "functional_report_sha256": "7104eff330c8a2bf894bf69d7db94fae55ea6e3aedf83265d52bf8cf72a96225",
+  "material_point_readback": "passed",
+  "archive_sha256": "abb14407cabfe68afde58410d7f0e3cbd4ddcfe7b303dba1722396c613a237c1",
+  "sample_sha256": "6b77d5301950047f3d118a823354c730936b5c5f26fc8fd354b4127e4172e7f4",
+  "run": "resolved-v2",
+  "frame": 5,
+  "vertex_ids": [
+    0,
+    36,
+    72,
+    108,
+    4608,
+    4620,
+    4632,
+    4644,
+    4656,
+    4668,
+    4680,
+    4692,
+    4704,
+    4716,
+    4728,
+    4740,
+    2322,
+    2358,
+    2394,
+    2430
+  ],
+  "fitted_projection_matrix": [
+    [
+      58.01285485108563,
+      -119.06005924922273,
+      -0.15041634215459815
+    ],
+    [
+      61.28438421700419,
+      29.846988414122627,
+      -113.14887784135054
+    ]
+  ],
+  "singular_values_css_pixels_per_unit": [
+    132.45562090315602,
+    132.08182000428368
+  ],
+  "singular_value_ratio": 1.0028300707762825,
+  "normalized_row_dot": 0.001069867321504687,
+  "max_marker_fit_residual_css_pixels": 0.139912912637396,
+  "method": "fit raw NPZ 3D points to measured actual red-marker pixel centroids; no expected projection formula",
+  "tolerance": "1% singular ratio, .005 normalized row dot, .25 CSS-pixel marker residual",
+  "raster_note": "willReadFrequently forced only for this exact-raster symmetry test; production HTML unchanged"
+}

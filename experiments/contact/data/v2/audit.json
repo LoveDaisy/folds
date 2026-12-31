@@ -1,0 +1,1829 @@
+{
+  "schema": "folds.contact.audit/1",
+  "runs": [
+    {
+      "name": "on",
+      "states": 482,
+      "trials": 488,
+      "rejected_paths": 0,
+      "minimum_path_gap_lower_bound": 0.002220899426866984,
+      "frames": [
+        {
+          "proper_intersection_witness": null,
+          "curvature": 0.0,
+          "state": 0,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.034223748569720526,
+          "face_pair": [
+            43,
+            44
+          ],
+          "barycentric": [
+            [
+              0.6746486205101514,
+              0.32535137948984866,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 0.0,
+          "elastic_only_gradient_inf": 0.0,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 0.5,
+          "state": 29,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.03422249580863141,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.3373362195302093,
+              0.6626637804697907,
+              0.0
+            ],
+            [
+              0.6626637804668184,
+              0.0,
+              0.3373362195331816
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.9767239318735365e-07,
+          "elastic_only_gradient_inf": 1.9767239318735365e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 1.0,
+          "state": 58,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.03421873742438073,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.33737194570586926,
+              0.6626280542941307,
+              0.0
+            ],
+            [
+              0.6626280542943991,
+              0.0,
+              0.3373719457056009
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.9772900768710856e-07,
+          "elastic_only_gradient_inf": 1.9772900768710856e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 1.5,
+          "state": 87,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.03421247263086968,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.33743148840026194,
+              0.6625685115997381,
+              0.0
+            ],
+            [
+              0.6625685115997094,
+              0.0,
+              0.3374314884002906
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.977290159871359e-07,
+          "elastic_only_gradient_inf": 1.977290159871359e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 2.0,
+          "state": 116,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.03420370011804613,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.3375148469769863,
+              0.6624851530230137,
+              0.0
+            ],
+            [
+              0.6624851530228831,
+              0.0,
+              0.33751484697711687
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.977290159871359e-07,
+          "elastic_only_gradient_inf": 1.977290159871359e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 2.5,
+          "state": 145,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.034192418052334944,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.3376220205186349,
+              0.6623779794813651,
+              0.0
+            ],
+            [
+              0.6623779794813125,
+              0.0,
+              0.3376220205186875
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.977290159338452e-07,
+          "elastic_only_gradient_inf": 1.977290159338452e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 3.0,
+          "state": 174,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.03417862407708379,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.337753007805202,
+              0.662246992194798,
+              0.0
+            ],
+            [
+              0.6622469921948163,
+              0.0,
+              0.3377530078051837
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.977290159871359e-07,
+          "elastic_only_gradient_inf": 1.977290159871359e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 3.5,
+          "state": 203,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.03416231531316538,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.3379078072838412,
+              0.6620921927161588,
+              0.0
+            ],
+            [
+              0.6620921927161011,
+              0.0,
+              0.3379078072838989
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.977290159871359e-07,
+          "elastic_only_gradient_inf": 1.977290159871359e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 4.0,
+          "state": 232,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.0341434883597194,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.33808641703188624,
+              0.6619135829681138,
+              0.0
+            ],
+            [
+              0.6619135829680789,
+              0.0,
+              0.3380864170319211
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.977290159338452e-07,
+          "elastic_only_gradient_inf": 1.977290159338452e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 4.5,
+          "state": 261,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.03412213929503655,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.33828883471250815,
+              0.6617111652874919,
+              0.0
+            ],
+            [
+              0.6617111652874745,
+              0.0,
+              0.33828883471252547
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.977290159871359e-07,
+          "elastic_only_gradient_inf": 1.977290159871359e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 5.0,
+          "state": 290,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.034098263677590314,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.3385150575241026,
+              0.6614849424758974,
+              0.0
+            ],
+            [
+              0.6614849424759008,
+              0.0,
+              0.33851505752409916
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.9772901588055447e-07,
+          "elastic_only_gradient_inf": 1.9772901588055447e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 5.5,
+          "state": 319,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.0340718565472186,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.33876508214246603,
+              0.661234917857534,
+              0.0
+            ],
+            [
+              0.6612349178575337,
+              0.0,
+              0.33876508214246626
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.9772901598713591e-07,
+          "elastic_only_gradient_inf": 1.9772901598713591e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 6.0,
+          "state": 348,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.034042912426463075,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.33903890465613473,
+              0.6609610953438653,
+              0.0
+            ],
+            [
+              0.6609610953438666,
+              0.0,
+              0.3390389046561334
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.977290159871359e-07,
+          "elastic_only_gradient_inf": 1.977290159871359e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 6.5,
+          "state": 383,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.01941980607828784,
+          "face_pair": [
+            0,
+            46
+          ],
+          "barycentric": [
+            [
+              0.13719610831688478,
+              0.8628038916831152,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "active_pairs": 4,
+          "contact_energy": 5.051502290299295e-06,
+          "contact_force_norm": 0.017236226564407292,
+          "reduced_gradient_inf": 4.4279075519571866e-08,
+          "elastic_only_gradient_inf": 0.0007332245672251148,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 7.0,
+          "state": 416,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 120,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.019608208017210537,
+          "face_pair": [
+            4,
+            46
+          ],
+          "barycentric": [
+            [
+              0.4614992759445372,
+              0.5385007240554628,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "active_pairs": 9,
+          "contact_energy": 3.668071432099203e-06,
+          "contact_force_norm": 0.01579597152685773,
+          "reduced_gradient_inf": 8.182765017335962e-08,
+          "elastic_only_gradient_inf": 0.000980331313997276,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 7.5,
+          "state": 449,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 124,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.019474613828066298,
+          "face_pair": [
+            9,
+            46
+          ],
+          "barycentric": [
+            [
+              0.8319582428413275,
+              0.1680417571586726,
+              0.0
+            ],
+            [
+              0.0,
+              0.8319582428413275,
+              0.1680417571586726
+            ]
+          ],
+          "active_pairs": 9,
+          "contact_energy": 7.844764104417353e-06,
+          "contact_force_norm": 0.024665957183883484,
+          "reduced_gradient_inf": 1.1978082178551452e-07,
+          "elastic_only_gradient_inf": 0.0012619834096960505,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 8.0,
+          "state": 481,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 124,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.018960309882608082,
+          "face_pair": [
+            10,
+            46
+          ],
+          "barycentric": [
+            [
+              0.41957914839195254,
+              0.5804208516080475,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "active_pairs": 9,
+          "contact_energy": 2.2449837972301298e-05,
+          "contact_force_norm": 0.03738462068236687,
+          "reduced_gradient_inf": 1.7068906139200424e-08,
+          "elastic_only_gradient_inf": 0.001662436659308888,
+          "exit": "reduced_gradient_tolerance"
+        }
+      ],
+      "seconds": 4.8934764582663774
+    },
+    {
+      "name": "guard_only",
+      "states": 384,
+      "trials": 646,
+      "rejected_paths": 263,
+      "minimum_path_gap_lower_bound": 0.0020000001002426454,
+      "frames": [
+        {
+          "proper_intersection_witness": null,
+          "curvature": 0.0,
+          "state": 0,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.034223748569720526,
+          "face_pair": [
+            43,
+            44
+          ],
+          "barycentric": [
+            [
+              0.6746486205101514,
+              0.32535137948984866,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 0.0,
+          "elastic_only_gradient_inf": 0.0,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 0.5,
+          "state": 29,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.03422249580863141,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.3373362195302093,
+              0.6626637804697907,
+              0.0
+            ],
+            [
+              0.6626637804668184,
+              0.0,
+              0.3373362195331816
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.9767239318735365e-07,
+          "elastic_only_gradient_inf": 1.9767239318735365e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 1.0,
+          "state": 58,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.03421873742438073,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.33737194570586926,
+              0.6626280542941307,
+              0.0
+            ],
+            [
+              0.6626280542943991,
+              0.0,
+              0.3373719457056009
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.9772900768710856e-07,
+          "elastic_only_gradient_inf": 1.9772900768710856e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 1.5,
+          "state": 87,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.03421247263086968,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.33743148840026194,
+              0.6625685115997381,
+              0.0
+            ],
+            [
+              0.6625685115997094,
+              0.0,
+              0.3374314884002906
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.977290159871359e-07,
+          "elastic_only_gradient_inf": 1.977290159871359e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 2.0,
+          "state": 116,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.03420370011804613,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.3375148469769863,
+              0.6624851530230137,
+              0.0
+            ],
+            [
+              0.6624851530228831,
+              0.0,
+              0.33751484697711687
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.977290159871359e-07,
+          "elastic_only_gradient_inf": 1.977290159871359e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 2.5,
+          "state": 145,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.034192418052334944,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.3376220205186349,
+              0.6623779794813651,
+              0.0
+            ],
+            [
+              0.6623779794813125,
+              0.0,
+              0.3376220205186875
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.977290159338452e-07,
+          "elastic_only_gradient_inf": 1.977290159338452e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 3.0,
+          "state": 174,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.03417862407708379,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.337753007805202,
+              0.662246992194798,
+              0.0
+            ],
+            [
+              0.6622469921948163,
+              0.0,
+              0.3377530078051837
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.977290159871359e-07,
+          "elastic_only_gradient_inf": 1.977290159871359e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 3.5,
+          "state": 203,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.03416231531316538,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.3379078072838412,
+              0.6620921927161588,
+              0.0
+            ],
+            [
+              0.6620921927161011,
+              0.0,
+              0.3379078072838989
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.977290159871359e-07,
+          "elastic_only_gradient_inf": 1.977290159871359e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 4.0,
+          "state": 232,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.0341434883597194,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.33808641703188624,
+              0.6619135829681138,
+              0.0
+            ],
+            [
+              0.6619135829680789,
+              0.0,
+              0.3380864170319211
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.977290159338452e-07,
+          "elastic_only_gradient_inf": 1.977290159338452e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 4.5,
+          "state": 261,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.03412213929503655,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.33828883471250815,
+              0.6617111652874919,
+              0.0
+            ],
+            [
+              0.6617111652874745,
+              0.0,
+              0.33828883471252547
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.977290159871359e-07,
+          "elastic_only_gradient_inf": 1.977290159871359e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 5.0,
+          "state": 290,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.034098263677590314,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.3385150575241026,
+              0.6614849424758974,
+              0.0
+            ],
+            [
+              0.6614849424759008,
+              0.0,
+              0.33851505752409916
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.9772901588055447e-07,
+          "elastic_only_gradient_inf": 1.9772901588055447e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 5.5,
+          "state": 319,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.0340718565472186,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.33876508214246603,
+              0.661234917857534,
+              0.0
+            ],
+            [
+              0.6612349178575337,
+              0.0,
+              0.33876508214246626
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.9772901598713591e-07,
+          "elastic_only_gradient_inf": 1.9772901598713591e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 6.0,
+          "state": 348,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.034042912426463075,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.33903890465613473,
+              0.6609610953438653,
+              0.0
+            ],
+            [
+              0.6609610953438666,
+              0.0,
+              0.3390389046561334
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.977290159871359e-07,
+          "elastic_only_gradient_inf": 1.977290159871359e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 6.5,
+          "state": 383,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.0020000001002426467,
+          "face_pair": [
+            0,
+            46
+          ],
+          "barycentric": [
+            [
+              0.21313002496975364,
+              0.7868699750302464,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 0.002414854925672696,
+          "elastic_only_gradient_inf": 0.002414854925672696,
+          "exit": "line_search_failed"
+        }
+      ],
+      "seconds": 30.599317042157054
+    },
+    {
+      "name": "off",
+      "states": 465,
+      "trials": 464,
+      "rejected_paths": 0,
+      "minimum_path_gap_lower_bound": null,
+      "frames": [
+        {
+          "proper_intersection_witness": null,
+          "curvature": 0.0,
+          "state": 0,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.034223748569720526,
+          "face_pair": [
+            43,
+            44
+          ],
+          "barycentric": [
+            [
+              0.6746486205101514,
+              0.32535137948984866,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 0.0,
+          "elastic_only_gradient_inf": 0.0,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 0.5,
+          "state": 29,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.03422249580863141,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.3373362195302093,
+              0.6626637804697907,
+              0.0
+            ],
+            [
+              0.6626637804668184,
+              0.0,
+              0.3373362195331816
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.9767239318735365e-07,
+          "elastic_only_gradient_inf": 1.9767239318735365e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 1.0,
+          "state": 58,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.03421873742438073,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.33737194570586926,
+              0.6626280542941307,
+              0.0
+            ],
+            [
+              0.6626280542943991,
+              0.0,
+              0.3373719457056009
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.9772900768710856e-07,
+          "elastic_only_gradient_inf": 1.9772900768710856e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 1.5,
+          "state": 87,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.03421247263086968,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.33743148840026194,
+              0.6625685115997381,
+              0.0
+            ],
+            [
+              0.6625685115997094,
+              0.0,
+              0.3374314884002906
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.977290159871359e-07,
+          "elastic_only_gradient_inf": 1.977290159871359e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 2.0,
+          "state": 116,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.03420370011804613,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.3375148469769863,
+              0.6624851530230137,
+              0.0
+            ],
+            [
+              0.6624851530228831,
+              0.0,
+              0.33751484697711687
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.977290159871359e-07,
+          "elastic_only_gradient_inf": 1.977290159871359e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 2.5,
+          "state": 145,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.034192418052334944,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.3376220205186349,
+              0.6623779794813651,
+              0.0
+            ],
+            [
+              0.6623779794813125,
+              0.0,
+              0.3376220205186875
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.977290159338452e-07,
+          "elastic_only_gradient_inf": 1.977290159338452e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 3.0,
+          "state": 174,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.03417862407708379,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.337753007805202,
+              0.662246992194798,
+              0.0
+            ],
+            [
+              0.6622469921948163,
+              0.0,
+              0.3377530078051837
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.977290159871359e-07,
+          "elastic_only_gradient_inf": 1.977290159871359e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 3.5,
+          "state": 203,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.03416231531316538,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.3379078072838412,
+              0.6620921927161588,
+              0.0
+            ],
+            [
+              0.6620921927161011,
+              0.0,
+              0.3379078072838989
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.977290159871359e-07,
+          "elastic_only_gradient_inf": 1.977290159871359e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 4.0,
+          "state": 232,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.0341434883597194,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.33808641703188624,
+              0.6619135829681138,
+              0.0
+            ],
+            [
+              0.6619135829680789,
+              0.0,
+              0.3380864170319211
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.977290159338452e-07,
+          "elastic_only_gradient_inf": 1.977290159338452e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 4.5,
+          "state": 261,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.03412213929503655,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.33828883471250815,
+              0.6617111652874919,
+              0.0
+            ],
+            [
+              0.6617111652874745,
+              0.0,
+              0.33828883471252547
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.977290159871359e-07,
+          "elastic_only_gradient_inf": 1.977290159871359e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 5.0,
+          "state": 290,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.034098263677590314,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.3385150575241026,
+              0.6614849424758974,
+              0.0
+            ],
+            [
+              0.6614849424759008,
+              0.0,
+              0.33851505752409916
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.9772901588055447e-07,
+          "elastic_only_gradient_inf": 1.9772901588055447e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 5.5,
+          "state": 319,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.0340718565472186,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.33876508214246603,
+              0.661234917857534,
+              0.0
+            ],
+            [
+              0.6612349178575337,
+              0.0,
+              0.33876508214246626
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.9772901598713591e-07,
+          "elastic_only_gradient_inf": 1.9772901598713591e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": null,
+          "curvature": 6.0,
+          "state": 348,
+          "independent_static": {
+            "status": "certified_no_intersection",
+            "method": "triangle_sat_3d_v1",
+            "relative_tolerance": 1e-10,
+            "candidate_pairs": 116,
+            "scope": "static_piecewise_linear_zero_thickness_surface"
+          },
+          "measured_minimum_gap": 0.034042912426463075,
+          "face_pair": [
+            27,
+            28
+          ],
+          "barycentric": [
+            [
+              0.33903890465613473,
+              0.6609610953438653,
+              0.0
+            ],
+            [
+              0.6609610953438666,
+              0.0,
+              0.3390389046561334
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.977290159871359e-07,
+          "elastic_only_gradient_inf": 1.977290159871359e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": {
+            "kind": "proper_segment_triangle_piercing",
+            "swapped": false,
+            "edge": [
+              2,
+              0
+            ],
+            "segment_t": "10652573435703206601724351334/17779744964886823494286464159",
+            "face_barycentric": [
+              "86644954078589/216147330440187",
+              "3525373747997870778320417261/17779744964886823494286464159",
+              "7127171529183616892562112825/17779744964886823494286464159"
+            ],
+            "arithmetic": "exact rational on float64 inputs"
+          },
+          "curvature": 6.5,
+          "state": 377,
+          "independent_static": {
+            "status": "unknown",
+            "reason": "triangle_pair_not_separated",
+            "face_pair": [
+              0,
+              46
+            ]
+          },
+          "measured_minimum_gap": 0.0,
+          "face_pair": [
+            0,
+            46
+          ],
+          "barycentric": [
+            [
+              0.599140958250017,
+              0.400859041749983,
+              0.0
+            ],
+            [
+              0.40086062549158186,
+              0.5991393745084181,
+              0.0
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.9772901588055447e-07,
+          "elastic_only_gradient_inf": 1.9772901588055447e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": {
+            "kind": "proper_segment_triangle_piercing",
+            "swapped": false,
+            "edge": [
+              2,
+              0
+            ],
+            "segment_t": "5830086116981159570892217724662/7573379889927525854739223401261",
+            "face_barycentric": [
+              "870955045749841/3783663327613803",
+              "4086782641649854234980804989695/7573379889927525854739223401261",
+              "1743293772946366283847005676599/7573379889927525854739223401261"
+            ],
+            "arithmetic": "exact rational on float64 inputs"
+          },
+          "curvature": 7.0,
+          "state": 406,
+          "independent_static": {
+            "status": "unknown",
+            "reason": "triangle_pair_not_separated",
+            "face_pair": [
+              0,
+              42
+            ]
+          },
+          "measured_minimum_gap": 0.0,
+          "face_pair": [
+            0,
+            42
+          ],
+          "barycentric": [
+            [
+              0.7698129767311793,
+              0.2301870232688207,
+              0.0
+            ],
+            [
+              0.23018830438571702,
+              0.769811695614283,
+              0.0
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.977290159871359e-07,
+          "elastic_only_gradient_inf": 1.977290159871359e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": {
+            "kind": "proper_segment_triangle_piercing",
+            "swapped": false,
+            "edge": [
+              2,
+              0
+            ],
+            "segment_t": "20991719288786672212723938575/37980361821292065432558680697",
+            "face_barycentric": [
+              "356525793628423/796950104156502",
+              "8001440030844538273004939569/75960723642584130865117361394",
+              "16988642532505393219834742122/37980361821292065432558680697"
+            ],
+            "arithmetic": "exact rational on float64 inputs"
+          },
+          "curvature": 7.5,
+          "state": 435,
+          "independent_static": {
+            "status": "unknown",
+            "reason": "triangle_pair_not_separated",
+            "face_pair": [
+              0,
+              40
+            ]
+          },
+          "measured_minimum_gap": 0.0,
+          "face_pair": [
+            0,
+            40
+          ],
+          "barycentric": [
+            [
+              0.5526992972725858,
+              0.4473007027274142,
+              0.0
+            ],
+            [
+              0.4473627542915909,
+              0.5526372457084091,
+              0.0
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.977290159871359e-07,
+          "elastic_only_gradient_inf": 1.977290159871359e-07,
+          "exit": "reduced_gradient_tolerance"
+        },
+        {
+          "proper_intersection_witness": {
+            "kind": "proper_segment_triangle_piercing",
+            "swapped": false,
+            "edge": [
+              2,
+              0
+            ],
+            "segment_t": "18612227343187647892689840631703/20150207932906747042320471652413",
+            "face_barycentric": [
+              "256138702174031/3355683719714633",
+              "17074165791632810024353265637212/20150207932906747042320471652413",
+              "1537980589719099149630631020710/20150207932906747042320471652413"
+            ],
+            "arithmetic": "exact rational on float64 inputs"
+          },
+          "curvature": 8.0,
+          "state": 464,
+          "independent_static": {
+            "status": "unknown",
+            "reason": "triangle_pair_not_separated",
+            "face_pair": [
+              0,
+              36
+            ]
+          },
+          "measured_minimum_gap": 0.0,
+          "face_pair": [
+            0,
+            36
+          ],
+          "barycentric": [
+            [
+              0.9236742074900645,
+              0.07632579250993556,
+              0.0
+            ],
+            [
+              0.07632981042558207,
+              0.9236701895744179,
+              0.0
+            ]
+          ],
+          "active_pairs": 0,
+          "contact_energy": 0.0,
+          "contact_force_norm": 0.0,
+          "reduced_gradient_inf": 1.977290160937173e-07,
+          "elastic_only_gradient_inf": 1.977290160937173e-07,
+          "exit": "reduced_gradient_tolerance"
+        }
+      ],
+      "seconds": 0.582818416878581
+    }
+  ],
+  "max_independent_distance_error": 4.458239333260394e-15,
+  "max_contact_directional_difference_error": 1.8669440993157593e-12,
+  "intervention": {
+    "curvature": 8.0,
+    "state": 481,
+    "direction": [
+      -0.23093765607314182,
+      -0.19311528998637234,
+      -0.135568242789317,
+      -0.06457834005575203,
+      -0.1041614312537912,
+      -0.17635993991814414,
+      -0.07048700251529856,
+      0.041794279900827604,
+      0.15028461753235145,
+      0.24489587532707838,
+      0.31601020997194496,
+      0.35519038258925867,
+      0.35625890377151065,
+      0.31669084960851673,
+      0.23894663393821675,
+      0.13109469231246126,
+      0.0062461197212257,
+      -0.119419916642994,
+      -0.22957515171334344,
+      -0.08101760102042942,
+      -0.16665842038706957,
+      -0.23201238875275412,
+      -0.2700131886438054
+    ],
+    "step": 1e-06,
+    "derivative_on": -1.459882422589531e-08,
+    "derivative_off": -0.004666372241394151,
+    "elastic_energy_change": -4.666345974121272e-09,
+    "total_energy_change": 2.875916735659012e-13,
+    "certified_release_step": {
+      "status": "certified",
+      "reason": "all_intervals_separated",
+      "nodes": 1,
+      "leaves": [
+        {
+          "t": [
+            0.0,
+            1.0
+          ],
+          "gap_lower_bound": 0.005974852910804682
+        }
+      ],
+      "failed_interval": null,
+      "minimum_gap_lower_bound": 0.005974852910804682,
+      "scope": "linear_vertex_path_nonincident_clearance_and_incident_zero_thickness"
+    }
+  },
+  "seconds": 48.52099204203114
+}

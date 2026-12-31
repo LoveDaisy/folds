@@ -1,0 +1,29 @@
+{
+  "schema": "folds.attachment.study/1",
+  "matrices": [
+    {
+      "directory": "v1",
+      "matrix": "primary"
+    },
+    {
+      "directory": "restarts-v1",
+      "restart_of": "v1"
+    },
+    {
+      "directory": "controls-v1",
+      "matrix": "controls"
+    },
+    {
+      "directory": "control-restarts-v1",
+      "restart_of": "controls-v1"
+    },
+    {
+      "directory": "diagonal-v1",
+      "matrix": "diagonal"
+    },
+    {
+      "directory": "diagonal-restarts-v1",
+      "restart_of": "diagonal-v1"
+    }
+  ]
+}

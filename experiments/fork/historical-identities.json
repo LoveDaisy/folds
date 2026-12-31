@@ -1,0 +1,50 @@
+{
+  "fe6201c-v1": {
+    "kind": "fork",
+    "raw_sha256": {
+      "spec.json": "c7067b68354276f5ee27beb3b07d9ce231cc3b7df32059deea2ffea16a58fce0",
+      "sources.json": "848a672ce0726c2b28dd209d5a4c1aa74ab398fcfd7b4815f5fc4d00da2d2045",
+      "runs/broad/bending.npz": "30a1b18e5eed574427d06a7f4746e2d3f454d27f4559ac0724d5050bffaa76f8",
+      "runs/broad/history.json": "f7fe71aa116c81cf5e225468456e40022760085947a25e53ab095a7aae1ac92f",
+      "runs/broad/history.npz": "b8ebeb198f94130bf50efaa25b8df023ae24dca8abbafe568e58f29b829799b3",
+      "runs/broad/preflight.npz": "eed2716f145783157a8108ad0d605d5a120090fea478779e856d7f1711a6703b",
+      "runs/common/bending.npz": "30a1b18e5eed574427d06a7f4746e2d3f454d27f4559ac0724d5050bffaa76f8",
+      "runs/common/history.json": "034adb35438df1d4eb039d2d3cb8a2422ddb1cc29ec3d722d75bec57115c2b4c",
+      "runs/common/history.npz": "71ff270477f0408e6c9c90051d848e6720ed25df31fcc5a433016234988ff5bf",
+      "runs/common/preflight.npz": "eed2716f145783157a8108ad0d605d5a120090fea478779e856d7f1711a6703b",
+      "runs/edge/bending.npz": "30a1b18e5eed574427d06a7f4746e2d3f454d27f4559ac0724d5050bffaa76f8",
+      "runs/edge/history.json": "fc52c1c8e72e581e34bc3b9bde03d7054e390110d998af6dd89b2e03ca997fbf",
+      "runs/edge/history.npz": "f0c54451909000407cfd4dcdff1088b72da6adf6db4ad712f7cf8c422065c367",
+      "runs/edge/preflight.npz": "eed2716f145783157a8108ad0d605d5a120090fea478779e856d7f1711a6703b"
+    },
+    "origin": "fe6201c23a12120330cf765599afeb332de5c433; raw candidate recovered without merging branch; historical baseline, not retroactive production-time capture"
+  },
+  "fe6201c-dense-step": {
+    "kind": "fork",
+    "raw_sha256": {
+      "spec.json": "a563437877a7f0e3d6511c81cf024bd8bfe200cc2f6ed9da80766d2b031aed56",
+      "sources.json": "2e7c69676c4559344c58fdbd4378d8cc0d7f8f3065c5695c6c411c71ccc64a06",
+      "runs/broad/bending.npz": "30a1b18e5eed574427d06a7f4746e2d3f454d27f4559ac0724d5050bffaa76f8",
+      "runs/broad/history.json": "01c919abb4881bdf1e933f13fe82c97051fe1e4b1fcde059fa8df1e40583242b",
+      "runs/broad/history.npz": "979ffaa7eaa364b7c4a6f463df59309e476fac0ab967479483260984d2105e71",
+      "runs/broad/preflight.npz": "1cbc5e91f4d33b7cc878c6eaeeb6e1b94b3fc5fd15ef8378970eacd2a0424938",
+      "runs/common/bending.npz": "30a1b18e5eed574427d06a7f4746e2d3f454d27f4559ac0724d5050bffaa76f8",
+      "runs/common/history.json": "7f21f51444c4bb89ae726f6fa780809e3fd64e19736570d3c973d2bfc29b58c8",
+      "runs/common/history.npz": "34ea596605081100480ac2478003d76e10cd9f3ed722072895b4710c84a0884c",
+      "runs/common/preflight.npz": "1cbc5e91f4d33b7cc878c6eaeeb6e1b94b3fc5fd15ef8378970eacd2a0424938",
+      "runs/edge/bending.npz": "30a1b18e5eed574427d06a7f4746e2d3f454d27f4559ac0724d5050bffaa76f8",
+      "runs/edge/history.json": "3be80d6594f993fa38a9b5975fbecd08d330c980cbf5b354fb69b9b1bb5efd85",
+      "runs/edge/history.npz": "53373f27d920334c761fe2d11d3f15c1b9c62b92c98b94f8d24ada3bead7c6ea",
+      "runs/edge/preflight.npz": "1cbc5e91f4d33b7cc878c6eaeeb6e1b94b3fc5fd15ef8378970eacd2a0424938"
+    },
+    "origin": "fe6201c23a12120330cf765599afeb332de5c433; raw candidate recovered without merging branch; historical baseline, not retroactive production-time capture"
+  },
+  "fe6201c-planar-v1": {
+    "kind": "planar",
+    "raw_sha256": {
+      "diagnosis.json": "92fe47ee7c687ac1532c7e2f62d6111ae0bd064d294fb2054dfc28dbb52b77b7",
+      "diagnosis.npz": "8eca7b2903b401e0f66bb40a5091770eef7880c9f1fe1cd282602b0b65735bc5"
+    },
+    "origin": "fe6201c23a12120330cf765599afeb332de5c433; raw candidate recovered without merging branch; historical baseline, not retroactive production-time capture"
+  }
+}

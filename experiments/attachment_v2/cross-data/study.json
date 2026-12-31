@@ -1,0 +1,794 @@
+{
+  "schema": "folds.attachment-v2.study/1",
+  "calibration": {
+    "anchor": "P=(x,y,0.05*x^2), alternating 40x8, lambda=1, beta=0.0002",
+    "legacy_energy": 2.7526627044034343e-06,
+    "unit_patch_energy": 0.006652348505298614,
+    "independent_quadratic_formula": 0.006652348505298616,
+    "kappa": 0.000413788108396746,
+    "rule": "kappa=legacy_energy/unit_patch_energy; same scalar for every run"
+  },
+  "runs": [
+    {
+      "name": "F05-G10-alt-cross-old-alt",
+      "config": {
+        "schema": "folds.attachment-v2.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.25,
+        "diagonal": "alternating",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1",
+        "bending": "quadratic-patch-natural-v2",
+        "kappa": 0.000413788108396746
+      },
+      "source": {
+        "scope": "repository",
+        "path": "experiments/attachment/data/v1/F05-G10",
+        "frame": 5,
+        "mode": "cross",
+        "sha256": {
+          "history.npz": "a66813738260e70b7506390ce611186861e0b4e58aaa4f0d33b278b09540d560",
+          "history.json": "621a04789000596c86575138b17958814fde86a93de4e535e450df13ce636395"
+        }
+      },
+      "algorithm": "coordinate-block-gn-lbfgs-v3"
+    },
+    {
+      "name": "F05-G10-alt-legacy-cross-old-alt",
+      "config": {
+        "schema": "folds.attachment-v2.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.25,
+        "diagonal": "alternating",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1",
+        "bending": "legacy-unweighted-beta",
+        "kappa": 0.000413788108396746
+      },
+      "source": {
+        "scope": "repository",
+        "path": "experiments/attachment/data/v1/F05-G10",
+        "frame": 5,
+        "mode": "cross",
+        "sha256": {
+          "history.npz": "a66813738260e70b7506390ce611186861e0b4e58aaa4f0d33b278b09540d560",
+          "history.json": "621a04789000596c86575138b17958814fde86a93de4e535e450df13ce636395"
+        }
+      },
+      "algorithm": "coordinate-block-gn-lbfgs-v3"
+    },
+    {
+      "name": "F05-G10-alt-cross-old-back",
+      "config": {
+        "schema": "folds.attachment-v2.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.25,
+        "diagonal": "alternating",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1",
+        "bending": "quadratic-patch-natural-v2",
+        "kappa": 0.000413788108396746
+      },
+      "source": {
+        "scope": "repository",
+        "path": "experiments/attachment/data/diagonal-v1/F05-G10-diagonal",
+        "frame": 5,
+        "mode": "cross",
+        "sha256": {
+          "history.npz": "ba2c722484dbb3aae122bffb58e01e3b9ecadd90cee8353c02b422219fed7162",
+          "history.json": "2d91e8204edeb8c9ef1ea9bc5192f9c267fa67f73064460c053ac8186f7a3b62"
+        }
+      },
+      "algorithm": "coordinate-block-gn-lbfgs-v3"
+    },
+    {
+      "name": "F05-G10-alt-cross-new-alt",
+      "config": {
+        "schema": "folds.attachment-v2.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.25,
+        "diagonal": "alternating",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1",
+        "bending": "quadratic-patch-natural-v2",
+        "kappa": 0.000413788108396746
+      },
+      "source": {
+        "scope": "repository",
+        "path": "experiments/attachment_v2/metric-data/F05-G10-alt",
+        "frame": 5,
+        "mode": "cross",
+        "sha256": {
+          "history.npz": "9c836b461e2462c4911fb34644488586d8480b7d9b76eda4dd253609e205778b",
+          "history.json": "25f7a80665095f52bfa5296f3e56c54c45381cdb3c70ecf06deeb367a32575f1"
+        }
+      },
+      "algorithm": "coordinate-block-gn-lbfgs-v3"
+    },
+    {
+      "name": "F05-G10-alt-cross-new-back",
+      "config": {
+        "schema": "folds.attachment-v2.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.25,
+        "diagonal": "alternating",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1",
+        "bending": "quadratic-patch-natural-v2",
+        "kappa": 0.000413788108396746
+      },
+      "source": {
+        "scope": "repository",
+        "path": "experiments/attachment_v2/metric-data/F05-G10-back",
+        "frame": 5,
+        "mode": "cross",
+        "sha256": {
+          "history.npz": "e2469c5db3ae30d11d7f01b3ca2db8c99525b4878b36b31e17f293e3f0322c01",
+          "history.json": "66503628419902e8ca027c17e396955e1279fdd5c14dc70836bb7323c7fa6a24"
+        }
+      },
+      "algorithm": "coordinate-block-gn-lbfgs-v3"
+    },
+    {
+      "name": "F10-G10-alt-cross-old-alt",
+      "config": {
+        "schema": "folds.attachment-v2.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.5,
+        "diagonal": "alternating",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1",
+        "bending": "quadratic-patch-natural-v2",
+        "kappa": 0.000413788108396746
+      },
+      "source": {
+        "scope": "repository",
+        "path": "experiments/attachment/data/v1/F10-G10",
+        "frame": 5,
+        "mode": "cross",
+        "sha256": {
+          "history.npz": "acab5b29d301c89e5bf1c0f2ae581b2a7cb65e5e1fcc01bd23e386be4ef76875",
+          "history.json": "321fa9c1e0b636558309e9ae195b3441aad56d53c940400b9ac47a7ab19ca692"
+        }
+      },
+      "algorithm": "coordinate-block-gn-lbfgs-v3"
+    },
+    {
+      "name": "F10-G10-alt-legacy-cross-old-alt",
+      "config": {
+        "schema": "folds.attachment-v2.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.5,
+        "diagonal": "alternating",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1",
+        "bending": "legacy-unweighted-beta",
+        "kappa": 0.000413788108396746
+      },
+      "source": {
+        "scope": "repository",
+        "path": "experiments/attachment/data/v1/F10-G10",
+        "frame": 5,
+        "mode": "cross",
+        "sha256": {
+          "history.npz": "acab5b29d301c89e5bf1c0f2ae581b2a7cb65e5e1fcc01bd23e386be4ef76875",
+          "history.json": "321fa9c1e0b636558309e9ae195b3441aad56d53c940400b9ac47a7ab19ca692"
+        }
+      },
+      "algorithm": "coordinate-block-gn-lbfgs-v3"
+    },
+    {
+      "name": "F10-G10-alt-cross-old-back",
+      "config": {
+        "schema": "folds.attachment-v2.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.5,
+        "diagonal": "alternating",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1",
+        "bending": "quadratic-patch-natural-v2",
+        "kappa": 0.000413788108396746
+      },
+      "source": {
+        "scope": "repository",
+        "path": "experiments/attachment/data/diagonal-v1/F10-G10-diagonal",
+        "frame": 5,
+        "mode": "cross",
+        "sha256": {
+          "history.npz": "2a244185808cfcac11b4d72f4efe20c625f5bed6cf41be5caa1575d70a8cc705",
+          "history.json": "3888dd9c412dd9ccc04cdc9ee2ef017efaff5a68a733c8729537973ad24b3f30"
+        }
+      },
+      "algorithm": "coordinate-block-gn-lbfgs-v3"
+    },
+    {
+      "name": "F10-G10-alt-cross-new-alt",
+      "config": {
+        "schema": "folds.attachment-v2.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.5,
+        "diagonal": "alternating",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1",
+        "bending": "quadratic-patch-natural-v2",
+        "kappa": 0.000413788108396746
+      },
+      "source": {
+        "scope": "repository",
+        "path": "experiments/attachment_v2/metric-data/F10-G10-alt",
+        "frame": 5,
+        "mode": "cross",
+        "sha256": {
+          "history.npz": "3d5fcc9e218acef0a5f2959f67eb3cd97cd05cf65a7ad68a23591bb8d2279e9a",
+          "history.json": "ca7f61ff8d3adfd83e3812f306852ea78458d6a2792165700186bc1afe475a67"
+        }
+      },
+      "algorithm": "coordinate-block-gn-lbfgs-v3"
+    },
+    {
+      "name": "F10-G10-alt-cross-new-back",
+      "config": {
+        "schema": "folds.attachment-v2.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.5,
+        "diagonal": "alternating",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1",
+        "bending": "quadratic-patch-natural-v2",
+        "kappa": 0.000413788108396746
+      },
+      "source": {
+        "scope": "repository",
+        "path": "experiments/attachment_v2/metric-data/F10-G10-back",
+        "frame": 5,
+        "mode": "cross",
+        "sha256": {
+          "history.npz": "1ab0231ff448dfefeb0b8898d5b0bfd86d0fb201a1d7c5f4ae49b9ceee5dd60e",
+          "history.json": "1a0ac97ba23774f0afb8fc9d4ada29b339b46fbff27fa8d0822a4530fdcecf58"
+        }
+      },
+      "algorithm": "coordinate-block-gn-lbfgs-v3"
+    },
+    {
+      "name": "F05-G10-back-cross-old-alt",
+      "config": {
+        "schema": "folds.attachment-v2.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.25,
+        "diagonal": "backward",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1",
+        "bending": "quadratic-patch-natural-v2",
+        "kappa": 0.000413788108396746
+      },
+      "source": {
+        "scope": "repository",
+        "path": "experiments/attachment/data/v1/F05-G10",
+        "frame": 5,
+        "mode": "cross",
+        "sha256": {
+          "history.npz": "a66813738260e70b7506390ce611186861e0b4e58aaa4f0d33b278b09540d560",
+          "history.json": "621a04789000596c86575138b17958814fde86a93de4e535e450df13ce636395"
+        }
+      },
+      "algorithm": "coordinate-block-gn-lbfgs-v3"
+    },
+    {
+      "name": "F05-G10-back-cross-old-back",
+      "config": {
+        "schema": "folds.attachment-v2.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.25,
+        "diagonal": "backward",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1",
+        "bending": "quadratic-patch-natural-v2",
+        "kappa": 0.000413788108396746
+      },
+      "source": {
+        "scope": "repository",
+        "path": "experiments/attachment/data/diagonal-v1/F05-G10-diagonal",
+        "frame": 5,
+        "mode": "cross",
+        "sha256": {
+          "history.npz": "ba2c722484dbb3aae122bffb58e01e3b9ecadd90cee8353c02b422219fed7162",
+          "history.json": "2d91e8204edeb8c9ef1ea9bc5192f9c267fa67f73064460c053ac8186f7a3b62"
+        }
+      },
+      "algorithm": "coordinate-block-gn-lbfgs-v3"
+    },
+    {
+      "name": "F05-G10-back-legacy-cross-old-back",
+      "config": {
+        "schema": "folds.attachment-v2.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.25,
+        "diagonal": "backward",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1",
+        "bending": "legacy-unweighted-beta",
+        "kappa": 0.000413788108396746
+      },
+      "source": {
+        "scope": "repository",
+        "path": "experiments/attachment/data/diagonal-v1/F05-G10-diagonal",
+        "frame": 5,
+        "mode": "cross",
+        "sha256": {
+          "history.npz": "ba2c722484dbb3aae122bffb58e01e3b9ecadd90cee8353c02b422219fed7162",
+          "history.json": "2d91e8204edeb8c9ef1ea9bc5192f9c267fa67f73064460c053ac8186f7a3b62"
+        }
+      },
+      "algorithm": "coordinate-block-gn-lbfgs-v3"
+    },
+    {
+      "name": "F05-G10-back-cross-new-back",
+      "config": {
+        "schema": "folds.attachment-v2.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.25,
+        "diagonal": "backward",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1",
+        "bending": "quadratic-patch-natural-v2",
+        "kappa": 0.000413788108396746
+      },
+      "source": {
+        "scope": "repository",
+        "path": "experiments/attachment_v2/metric-data/F05-G10-back",
+        "frame": 5,
+        "mode": "cross",
+        "sha256": {
+          "history.npz": "e2469c5db3ae30d11d7f01b3ca2db8c99525b4878b36b31e17f293e3f0322c01",
+          "history.json": "66503628419902e8ca027c17e396955e1279fdd5c14dc70836bb7323c7fa6a24"
+        }
+      },
+      "algorithm": "coordinate-block-gn-lbfgs-v3"
+    },
+    {
+      "name": "F05-G10-back-cross-new-alt",
+      "config": {
+        "schema": "folds.attachment-v2.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.25,
+        "diagonal": "backward",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1",
+        "bending": "quadratic-patch-natural-v2",
+        "kappa": 0.000413788108396746
+      },
+      "source": {
+        "scope": "repository",
+        "path": "experiments/attachment_v2/metric-data/F05-G10-alt",
+        "frame": 5,
+        "mode": "cross",
+        "sha256": {
+          "history.npz": "9c836b461e2462c4911fb34644488586d8480b7d9b76eda4dd253609e205778b",
+          "history.json": "25f7a80665095f52bfa5296f3e56c54c45381cdb3c70ecf06deeb367a32575f1"
+        }
+      },
+      "algorithm": "coordinate-block-gn-lbfgs-v3"
+    },
+    {
+      "name": "F10-G10-back-cross-old-alt",
+      "config": {
+        "schema": "folds.attachment-v2.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.5,
+        "diagonal": "backward",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1",
+        "bending": "quadratic-patch-natural-v2",
+        "kappa": 0.000413788108396746
+      },
+      "source": {
+        "scope": "repository",
+        "path": "experiments/attachment/data/v1/F10-G10",
+        "frame": 5,
+        "mode": "cross",
+        "sha256": {
+          "history.npz": "acab5b29d301c89e5bf1c0f2ae581b2a7cb65e5e1fcc01bd23e386be4ef76875",
+          "history.json": "321fa9c1e0b636558309e9ae195b3441aad56d53c940400b9ac47a7ab19ca692"
+        }
+      },
+      "algorithm": "coordinate-block-gn-lbfgs-v3"
+    },
+    {
+      "name": "F10-G10-back-cross-old-back",
+      "config": {
+        "schema": "folds.attachment-v2.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.5,
+        "diagonal": "backward",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1",
+        "bending": "quadratic-patch-natural-v2",
+        "kappa": 0.000413788108396746
+      },
+      "source": {
+        "scope": "repository",
+        "path": "experiments/attachment/data/diagonal-v1/F10-G10-diagonal",
+        "frame": 5,
+        "mode": "cross",
+        "sha256": {
+          "history.npz": "2a244185808cfcac11b4d72f4efe20c625f5bed6cf41be5caa1575d70a8cc705",
+          "history.json": "3888dd9c412dd9ccc04cdc9ee2ef017efaff5a68a733c8729537973ad24b3f30"
+        }
+      },
+      "algorithm": "coordinate-block-gn-lbfgs-v3"
+    },
+    {
+      "name": "F10-G10-back-legacy-cross-old-back",
+      "config": {
+        "schema": "folds.attachment-v2.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.5,
+        "diagonal": "backward",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1",
+        "bending": "legacy-unweighted-beta",
+        "kappa": 0.000413788108396746
+      },
+      "source": {
+        "scope": "repository",
+        "path": "experiments/attachment/data/diagonal-v1/F10-G10-diagonal",
+        "frame": 5,
+        "mode": "cross",
+        "sha256": {
+          "history.npz": "2a244185808cfcac11b4d72f4efe20c625f5bed6cf41be5caa1575d70a8cc705",
+          "history.json": "3888dd9c412dd9ccc04cdc9ee2ef017efaff5a68a733c8729537973ad24b3f30"
+        }
+      },
+      "algorithm": "coordinate-block-gn-lbfgs-v3"
+    },
+    {
+      "name": "F10-G10-back-cross-new-back",
+      "config": {
+        "schema": "folds.attachment-v2.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.5,
+        "diagonal": "backward",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1",
+        "bending": "quadratic-patch-natural-v2",
+        "kappa": 0.000413788108396746
+      },
+      "source": {
+        "scope": "repository",
+        "path": "experiments/attachment_v2/metric-data/F10-G10-back",
+        "frame": 5,
+        "mode": "cross",
+        "sha256": {
+          "history.npz": "1ab0231ff448dfefeb0b8898d5b0bfd86d0fb201a1d7c5f4ae49b9ceee5dd60e",
+          "history.json": "1a0ac97ba23774f0afb8fc9d4ada29b339b46fbff27fa8d0822a4530fdcecf58"
+        }
+      },
+      "algorithm": "coordinate-block-gn-lbfgs-v3"
+    },
+    {
+      "name": "F10-G10-back-cross-new-alt",
+      "config": {
+        "schema": "folds.attachment-v2.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.5,
+        "diagonal": "backward",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1",
+        "bending": "quadratic-patch-natural-v2",
+        "kappa": 0.000413788108396746
+      },
+      "source": {
+        "scope": "repository",
+        "path": "experiments/attachment_v2/metric-data/F10-G10-alt",
+        "frame": 5,
+        "mode": "cross",
+        "sha256": {
+          "history.npz": "3d5fcc9e218acef0a5f2959f67eb3cd97cd05cf65a7ad68a23591bb8d2279e9a",
+          "history.json": "ca7f61ff8d3adfd83e3812f306852ea78458d6a2792165700186bc1afe475a67"
+        }
+      },
+      "algorithm": "coordinate-block-gn-lbfgs-v3"
+    }
+  ],
+  "bounded_restart": false
+}

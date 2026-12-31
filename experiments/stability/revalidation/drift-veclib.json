@@ -1,0 +1,665 @@
+{
+  "software": {
+    "python": "3.12.11",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "threads": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "producer_manifest_sha256": "a9f29f4d5a04af139ed816cad3f48f06f4df292836a5e88a8edcbbe48d2dc44b",
+  "cases": [
+    {
+      "case": "map-b200u-s7",
+      "stage": "source",
+      "matrix_sha256": "1fd0c3125e5618865f864b646d56e1c946925605b4feea88c7a70cab0dba8d2b",
+      "eigenvalue_max_delta": 1.3049457348035531e-15,
+      "archived_vector_residual": 5.7620166353184374e-15,
+      "sign_aligned_column_distances": [
+        2.3459398941233824e-11,
+        6.3545989303479275e-06,
+        6.354598930949505e-06,
+        1.106137984900162e-05,
+        1.1061379848589416e-05,
+        3.707823275159588e-08,
+        3.70782591484283e-08,
+        2.199285838371051e-05,
+        2.1992858383883567e-05,
+        1.0473663986225413e-11,
+        3.7158230482346483e-06,
+        3.7158230482252903e-06
+      ],
+      "subspace_distance": 1.1157793866918693e-12,
+      "roundoff_clusters": [],
+      "old_comparator_failures": [
+        {
+          "path": "/phase_overlap/1",
+          "fresh": 7.109119979434309e-07,
+          "archived": 7.109072491691404e-07
+        },
+        {
+          "path": "/phase_overlap/2",
+          "fresh": 8.45278065222943e-07,
+          "archived": 8.45285098222126e-07
+        },
+        {
+          "path": "/phase_overlap/3",
+          "fresh": 5.145827325084978e-06,
+          "archived": 5.145864732859773e-06
+        },
+        {
+          "path": "/phase_overlap/4",
+          "fresh": 2.26670797049593e-06,
+          "archived": 2.2666366018028565e-06
+        },
+        {
+          "path": "/phase_overlap/6",
+          "fresh": 9.240739062832404e-07,
+          "archived": 9.240870696425318e-07
+        },
+        {
+          "path": "/phase_overlap/7",
+          "fresh": 2.1000304625037186e-07,
+          "archived": 2.100103714984189e-07
+        },
+        {
+          "path": "/phase_overlap/8",
+          "fresh": 3.579247092677998e-07,
+          "archived": 3.5792132015242256e-07
+        },
+        {
+          "path": "/phase_overlap/9",
+          "fresh": 7.752254157639138e-07,
+          "archived": 7.752273721711722e-07
+        },
+        {
+          "path": "/independent_curvature/0/steps/5/energy_curvature",
+          "fresh": -3.480288973678469e-08,
+          "archived": -3.478120569333498e-08
+        },
+        {
+          "path": "/independent_curvature/1/steps/5/hvp_error_l2",
+          "fresh": 3.189088942490664e-11,
+          "archived": 2.9172791288622835e-11
+        }
+      ],
+      "archived_basis_replay": "passed"
+    },
+    {
+      "case": "map-b200u-s7",
+      "stage": "final",
+      "matrix_sha256": "33f0dafcedc2b821982b1e7cf1231800b24579e7d482e6c45abd25060e243591",
+      "eigenvalue_max_delta": 1.4430730915782064e-15,
+      "archived_vector_residual": 5.89926910487736e-15,
+      "sign_aligned_column_distances": [
+        3.4865050888175835e-11,
+        0.8210380283784838,
+        0.8210380283784843,
+        0.373615752963944,
+        0.37361575296394384,
+        0.1085195058396025,
+        0.10851950583960243,
+        1.052277336335793,
+        1.0522773363357925,
+        6.6588357523621575e-12,
+        1.265012053812716,
+        1.2650120538127165
+      ],
+      "subspace_distance": 3.915836544058268e-12,
+      "roundoff_clusters": [
+        {
+          "indices": [
+            1,
+            2
+          ],
+          "archived_projection": 1.694647692964536e-11,
+          "fresh_projection": 1.9251578672128887e-11
+        },
+        {
+          "indices": [
+            3,
+            4
+          ],
+          "archived_projection": 8.59786386669519e-12,
+          "fresh_projection": 7.780107266946987e-12
+        },
+        {
+          "indices": [
+            5,
+            6
+          ],
+          "archived_projection": 7.318530851796507e-12,
+          "fresh_projection": 1.016152406780297e-11
+        },
+        {
+          "indices": [
+            7,
+            8
+          ],
+          "archived_projection": 6.379102343154701e-12,
+          "fresh_projection": 3.6079445399601525e-12
+        },
+        {
+          "indices": [
+            10,
+            11
+          ],
+          "archived_projection": 5.794968654481525e-14,
+          "fresh_projection": 6.01835567895747e-14
+        }
+      ],
+      "old_comparator_failures": [
+        {
+          "path": "/phase_overlap/1",
+          "fresh": 1.2726319997824476e-11,
+          "archived": 1.5860111834964385e-11
+        },
+        {
+          "path": "/phase_overlap/2",
+          "fresh": 1.4445208917912566e-11,
+          "archived": 5.969919003590007e-12
+        },
+        {
+          "path": "/phase_overlap/3",
+          "fresh": 7.539241475042202e-12,
+          "archived": 1.7899867785914347e-12
+        },
+        {
+          "path": "/phase_overlap/4",
+          "fresh": 1.9209130813768738e-12,
+          "archived": 8.409471469877916e-12
+        },
+        {
+          "path": "/phase_overlap/5",
+          "fresh": 8.985624744273224e-12,
+          "archived": 4.097808897762789e-12
+        },
+        {
+          "path": "/phase_overlap/6",
+          "fresh": 4.745009940521072e-12,
+          "archived": 6.063732849170833e-12
+        },
+        {
+          "path": "/phase_overlap/7",
+          "fresh": 3.038564625607032e-12,
+          "archived": 3.704155038253276e-13
+        },
+        {
+          "path": "/phase_overlap/8",
+          "fresh": 1.945350564663828e-12,
+          "archived": 6.368338799009332e-12
+        },
+        {
+          "path": "/phase_overlap/9",
+          "fresh": 5.892855647893214e-14,
+          "archived": 8.088425762498019e-13
+        },
+        {
+          "path": "/independent_curvature/0/steps/5/energy_curvature",
+          "fresh": 1.3810567273120355e-07,
+          "archived": 1.3806230464430413e-07
+        },
+        {
+          "path": "/independent_curvature/0/steps/5/hvp_error_l2",
+          "fresh": 1.1233854046122335e-10,
+          "archived": 1.1257773099910395e-10
+        },
+        {
+          "path": "/independent_curvature/1/steps/5/energy_curvature",
+          "fresh": 6.325972731757723e-06,
+          "archived": 6.325951047714273e-06
+        },
+        {
+          "path": "/independent_curvature/1/steps/5/hvp_error_l2",
+          "fresh": 3.107777498678319e-11,
+          "archived": 3.0386061716686465e-11
+        }
+      ],
+      "archived_basis_replay": "passed"
+    },
+    {
+      "case": "sensitivity-halfstep",
+      "stage": "source",
+      "matrix_sha256": "b95d28f885ed431b52409238aa1ed2ef1015c352435948d5eba746abc4d7a12e",
+      "eigenvalue_max_delta": 1.2685165418080402e-15,
+      "archived_vector_residual": 6.548823388471484e-15,
+      "sign_aligned_column_distances": [
+        1.5119235275626677e-11,
+        1.0456464775627332e-08,
+        1.0456491394788845e-08,
+        2.1726181404001916e-06,
+        2.17261814076836e-06,
+        8.684589980559953e-11,
+        1.942269877257115e-08,
+        1.9422698707213957e-08,
+        1.228485785541492e-08,
+        1.2284856847035173e-08,
+        4.691919082170562e-12,
+        3.279050386187029e-13
+      ],
+      "subspace_distance": 3.8354950409547096e-13,
+      "roundoff_clusters": [],
+      "old_comparator_failures": [
+        {
+          "path": "/phase_overlap/1",
+          "fresh": 1.625238987557065e-07,
+          "archived": 1.6251677165124434e-07
+        },
+        {
+          "path": "/phase_overlap/2",
+          "fresh": 3.192358767611925e-08,
+          "archived": 3.191310107841794e-08
+        },
+        {
+          "path": "/phase_overlap/3",
+          "fresh": 1.3783125736872154e-06,
+          "archived": 1.3783431636327226e-06
+        },
+        {
+          "path": "/phase_overlap/5",
+          "fresh": 1.2751608062869235e-07,
+          "archived": 1.275104855071041e-07
+        },
+        {
+          "path": "/independent_curvature/0/steps/5/energy_curvature",
+          "fresh": -3.903127820947816e-09,
+          "archived": -3.881443777498106e-09
+        },
+        {
+          "path": "/independent_curvature/0/steps/5/hvp_error_l2",
+          "fresh": 3.8953322709966163e-11,
+          "archived": 3.843263149937818e-11
+        },
+        {
+          "path": "/independent_curvature/1/steps/5/hvp_error_l2",
+          "fresh": 3.816696270049115e-11,
+          "archived": 3.7858689470744995e-11
+        }
+      ],
+      "archived_basis_replay": "passed"
+    },
+    {
+      "case": "sensitivity-halfstep",
+      "stage": "final",
+      "matrix_sha256": "de12f5ed7b416aa66df27fababefc6f872dd7df538a0faec0ebaf44c8eb9979b",
+      "eigenvalue_max_delta": 1.3723831099321515e-15,
+      "archived_vector_residual": 6.7435039868953986e-15,
+      "sign_aligned_column_distances": [
+        1.0188444282867354e-11,
+        1.1187896747738866e-07,
+        1.118789661616441e-07,
+        8.865391439733511e-07,
+        8.86539151797078e-07,
+        1.761803639994377e-10,
+        2.618348004414657e-08,
+        2.618347991961588e-08,
+        2.153524038510919e-07,
+        2.153524039299656e-07,
+        4.531401680503115e-12,
+        6.765066545308781e-13
+      ],
+      "subspace_distance": 5.768204846279154e-13,
+      "roundoff_clusters": [],
+      "old_comparator_failures": [
+        {
+          "path": "/phase_overlap/1",
+          "fresh": 1.3972989432176064e-12,
+          "archived": 9.51677625593561e-12
+        },
+        {
+          "path": "/phase_overlap/2",
+          "fresh": 1.0093065272442914e-11,
+          "archived": 4.282865728733043e-12
+        },
+        {
+          "path": "/phase_overlap/3",
+          "fresh": 1.5131203790399311e-06,
+          "archived": 1.5131048779412626e-06
+        },
+        {
+          "path": "/phase_overlap/5",
+          "fresh": 1.764276225113548e-12,
+          "archived": 1.9807072648703183e-13
+        },
+        {
+          "path": "/independent_curvature/0/steps/3/energy_curvature",
+          "fresh": 8.424250880212369e-10,
+          "archived": 8.422082475867398e-10
+        },
+        {
+          "path": "/independent_curvature/0/steps/4/energy_curvature",
+          "fresh": 8.432683563776147e-11,
+          "archived": 8.191749747668257e-11
+        },
+        {
+          "path": "/independent_curvature/0/steps/5/hvp_error_l2",
+          "fresh": 3.9857678455302765e-11,
+          "archived": 4.0214114016135236e-11
+        }
+      ],
+      "archived_basis_replay": "passed"
+    },
+    {
+      "case": "map-b50u-s7",
+      "stage": "source",
+      "matrix_sha256": "05a726c54f2af90582253b7005153e13ac7e291b413bbb3ab5eaac348318e4d2",
+      "eigenvalue_max_delta": 8.288183507565439e-16,
+      "archived_vector_residual": 5.826976852995154e-15,
+      "sign_aligned_column_distances": [
+        5.639188594650777e-11,
+        4.136630997312564e-07,
+        4.136631048158983e-07,
+        3.9869310260975907e-10,
+        2.169347325809027e-06,
+        2.1693473372504907e-06,
+        5.357789752624733e-08,
+        5.357787393250236e-08,
+        1.6192008272570649e-09,
+        1.6192024981231126e-09,
+        1.3395140442781139e-09,
+        1.3394868418548174e-09
+      ],
+      "subspace_distance": 9.665289564228787e-12,
+      "roundoff_clusters": [],
+      "old_comparator_failures": [
+        {
+          "path": "/phase_overlap/3",
+          "fresh": 3.655522964503277e-06,
+          "archived": 3.655531076614954e-06
+        },
+        {
+          "path": "/phase_overlap/5",
+          "fresh": 1.9042881806714818e-05,
+          "archived": 1.9042811413693544e-05
+        },
+        {
+          "path": "/independent_curvature/0/steps/4/energy_curvature",
+          "fresh": 5.213819827265543e-07,
+          "archived": 5.213843920647154e-07
+        },
+        {
+          "path": "/independent_curvature/0/steps/5/hvp_error_l2",
+          "fresh": 7.540884241829668e-11,
+          "archived": 7.562665477945647e-11
+        },
+        {
+          "path": "/independent_curvature/1/steps/5/energy_curvature",
+          "fresh": 5.012852112573629e-06,
+          "archived": 5.012819586508455e-06
+        },
+        {
+          "path": "/independent_curvature/1/steps/5/hvp_error_l2",
+          "fresh": 8.432581887296379e-11,
+          "archived": 8.410263559763736e-11
+        }
+      ],
+      "archived_basis_replay": "passed"
+    },
+    {
+      "case": "map-b50u-s7",
+      "stage": "final",
+      "matrix_sha256": "523d645f047ddfdbb5332bdc111d4f90aa9020b8c83d339357efbe06201fb5e7",
+      "eigenvalue_max_delta": 8.686831093861203e-16,
+      "archived_vector_residual": 5.958386969159272e-15,
+      "sign_aligned_column_distances": [
+        6.755398553516132e-11,
+        0.00211523820840091,
+        0.0021152382084008666,
+        2.576691136428876e-10,
+        0.009501718346583508,
+        0.009501718346583513,
+        0.36474725061241847,
+        0.3647472506124186,
+        3.611889816349239e-05,
+        3.611889816363587e-05,
+        0.004178974740114277,
+        0.004178974740114201
+      ],
+      "subspace_distance": 5.874145013856199e-12,
+      "roundoff_clusters": [
+        {
+          "indices": [
+            1,
+            2
+          ],
+          "archived_projection": 5.7079278109674806e-08,
+          "fresh_projection": 5.708314731266466e-08
+        },
+        {
+          "indices": [
+            4,
+            5
+          ],
+          "archived_projection": 1.7669396382398778e-10,
+          "fresh_projection": 1.6870373530878183e-10
+        },
+        {
+          "indices": [
+            6,
+            7
+          ],
+          "archived_projection": 2.2607788056887748e-09,
+          "fresh_projection": 2.2748734327696437e-09
+        },
+        {
+          "indices": [
+            8,
+            9
+          ],
+          "archived_projection": 7.408531305227424e-11,
+          "fresh_projection": 7.445452829499249e-11
+        },
+        {
+          "indices": [
+            10,
+            11
+          ],
+          "archived_projection": 8.199191765605892e-12,
+          "fresh_projection": 8.40001490144952e-12
+        }
+      ],
+      "old_comparator_failures": [
+        {
+          "path": "/phase_overlap/1",
+          "fresh": 1.10107719469843e-09,
+          "archived": 1.039825330007016e-09
+        },
+        {
+          "path": "/phase_overlap/2",
+          "fresh": 5.707252698217147e-08,
+          "archived": 5.706980596431599e-08
+        },
+        {
+          "path": "/phase_overlap/3",
+          "fresh": 5.88931039352536e-11,
+          "archived": 5.0848660351765496e-11
+        },
+        {
+          "path": "/phase_overlap/4",
+          "fresh": 9.953965082742933e-11,
+          "archived": 1.0819197274192227e-10
+        },
+        {
+          "path": "/phase_overlap/5",
+          "fresh": 1.3620869362962473e-10,
+          "archived": 1.3969700743410307e-10
+        },
+        {
+          "path": "/phase_overlap/6",
+          "fresh": 8.596401888938399e-11,
+          "archived": 7.064146167437731e-10
+        },
+        {
+          "path": "/phase_overlap/7",
+          "fresh": 2.2732486275323094e-09,
+          "archived": 2.1475798465953044e-09
+        },
+        {
+          "path": "/phase_overlap/9",
+          "fresh": 4.3738398319836946e-11,
+          "archived": 4.3282450540305106e-11
+        },
+        {
+          "path": "/phase_overlap/10",
+          "fresh": 5.645473671878065e-12,
+          "archived": 5.255348239918689e-12
+        },
+        {
+          "path": "/independent_curvature/0/steps/5/energy_curvature",
+          "fresh": 5.372221764665674e-07,
+          "archived": 5.372438605100172e-07
+        },
+        {
+          "path": "/independent_curvature/0/steps/5/hvp_error_l2",
+          "fresh": 7.506055262542046e-11,
+          "archived": 7.55352511793172e-11
+        },
+        {
+          "path": "/independent_curvature/1/steps/5/energy_curvature",
+          "fresh": 5.02587338066518e-06,
+          "archived": 5.025862538643455e-06
+        }
+      ],
+      "archived_basis_replay": "passed"
+    },
+    {
+      "case": "map-b50u-s19",
+      "stage": "source",
+      "matrix_sha256": "fa17a23e360d8f048b1280b3e7ed719025e79ab0639b1d200b9e034adf994f52",
+      "eigenvalue_max_delta": 1.0491824423142226e-15,
+      "archived_vector_residual": 6.02823460033798e-15,
+      "sign_aligned_column_distances": [
+        5.785158440465533e-11,
+        1.3912140264409238e-10,
+        7.799581956704358e-10,
+        6.772618017383804e-10,
+        9.203523109295119e-09,
+        9.212869851713111e-09,
+        6.404343974582181e-11,
+        6.455724605726856e-11,
+        1.1817444577516338e-11,
+        1.385312593313126e-10,
+        1.3866855147856557e-10,
+        1.5053319827075528e-12
+      ],
+      "subspace_distance": 5.5425548176796e-13,
+      "roundoff_clusters": [],
+      "old_comparator_failures": [
+        {
+          "path": "/phase_overlap/1",
+          "fresh": 8.522260441859442e-06,
+          "archived": 8.522239364601447e-06
+        },
+        {
+          "path": "/phase_overlap/3",
+          "fresh": 2.296658741513316e-05,
+          "archived": 2.2966539100780642e-05
+        },
+        {
+          "path": "/independent_curvature/0/steps/4/energy_curvature",
+          "fresh": -8.818177669548771e-10,
+          "archived": -8.806130978743376e-10
+        },
+        {
+          "path": "/independent_curvature/0/steps/5/energy_curvature",
+          "fresh": -9.75781955236954e-10,
+          "archived": -9.54097911787244e-10
+        },
+        {
+          "path": "/independent_curvature/0/steps/5/hvp_error_l2",
+          "fresh": 5.0170494361886975e-11,
+          "archived": 5.058048827394984e-11
+        },
+        {
+          "path": "/independent_curvature/1/steps/4/hvp_error_l2",
+          "fresh": 3.400931156733731e-11,
+          "archived": 3.426513015326766e-11
+        },
+        {
+          "path": "/independent_curvature/1/steps/5/energy_curvature",
+          "fresh": 3.3379874385397468e-06,
+          "archived": 3.3379982805614716e-06
+        },
+        {
+          "path": "/independent_curvature/1/steps/5/hvp_error_l2",
+          "fresh": 2.803883615980044e-11,
+          "archived": 2.7524224810913086e-11
+        }
+      ],
+      "archived_basis_replay": "passed"
+    },
+    {
+      "case": "map-b50u-s19",
+      "stage": "final",
+      "matrix_sha256": "ce80a11101735d0e836a604797e414a8b5e8a2bdfe3071a3620baa96284a9fed",
+      "eigenvalue_max_delta": 1.5366397390637054e-15,
+      "archived_vector_residual": 5.854392206111605e-15,
+      "sign_aligned_column_distances": [
+        4.9449834936604267e-11,
+        1.5801643758211638e-10,
+        6.028546142172027e-10,
+        6.838159754020244e-10,
+        9.905022469909178e-09,
+        9.908828899328473e-09,
+        1.761367782312934e-10,
+        1.7603226985059887e-10,
+        6.142838739885582e-11,
+        6.017784077062689e-10,
+        6.036558379117277e-10,
+        2.196868266425003e-12
+      ],
+      "subspace_distance": 5.429180497972001e-13,
+      "roundoff_clusters": [],
+      "old_comparator_failures": [
+        {
+          "path": "/phase_overlap/1",
+          "fresh": 1.282128285484685e-09,
+          "archived": 1.270739336672877e-09
+        },
+        {
+          "path": "/phase_overlap/2",
+          "fresh": 3.797369585445409e-09,
+          "archived": 3.775485368784359e-09
+        },
+        {
+          "path": "/phase_overlap/3",
+          "fresh": 1.2078574529450492e-09,
+          "archived": 1.1724135794144441e-09
+        },
+        {
+          "path": "/phase_overlap/9",
+          "fresh": 6.023037624203198e-11,
+          "archived": 5.98047306121785e-11
+        },
+        {
+          "path": "/independent_curvature/0/steps/4/energy_curvature",
+          "fresh": 9.998753368477431e-11,
+          "archived": 9.878286460423487e-11
+        },
+        {
+          "path": "/independent_curvature/0/steps/5/energy_curvature",
+          "fresh": -1.0842021724855044e-11,
+          "archived": 0.0
+        },
+        {
+          "path": "/independent_curvature/0/steps/5/hvp_error_l2",
+          "fresh": 4.988342118341545e-11,
+          "archived": 5.024205775644564e-11
+        },
+        {
+          "path": "/independent_curvature/1/steps/5/energy_curvature",
+          "fresh": 3.336317767194119e-06,
+          "archived": 3.3362960831506694e-06
+        },
+        {
+          "path": "/independent_curvature/1/steps/5/hvp_error_l2",
+          "fresh": 2.901902652650155e-11,
+          "archived": 2.8180567888684558e-11
+        }
+      ],
+      "archived_basis_replay": "passed"
+    }
+  ]
+}

@@ -1,0 +1,588 @@
+{
+  "schema": "overfold-audit/1",
+  "frames": [
+    {
+      "q": 0.0,
+      "force": 3.977466947196989e-17,
+      "candidate": true,
+      "z_span": 0.0,
+      "down_faces": 0,
+      "down_reference_fraction": 0.0,
+      "down_components": [],
+      "isolated_down_faces": 0,
+      "adjacent_angle_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_angle_pair": [
+        0,
+        1
+      ],
+      "max_angle_material_centers": [
+        [
+          -0.07152371805406578,
+          -0.11263052418207649
+        ],
+        [
+          -0.07687566502976666,
+          -0.1251896097492
+        ]
+      ],
+      "max_angle_face_quality": [
+        0.22597298780997382,
+        0.29992568701396716
+      ],
+      "face_quality_min": 0.17313211935049128,
+      "singular_value_over_lambda_min_max": [
+        0.9999999999999992,
+        1.0000000000000009
+      ],
+      "down_quality_min": null,
+      "gaps": {
+        "search_cutoff": 0.008,
+        "minimum_lower_bound": 0.005029172955734704,
+        "minimum": {
+          "face_pair": [
+            4994,
+            5184
+          ],
+          "lower": 0.005029172955734704,
+          "upper": 0.005029172955734713,
+          "material_vertex_distance": 0.005146391261956041,
+          "remote": false
+        },
+        "candidate_pairs": 12333,
+        "remote_below_cutoff": 0,
+        "remote_definition": "minimum pairwise material vertex distance > .15",
+        "maximum_primal_dual_difference": 1.1796119636642288e-16
+      }
+    },
+    {
+      "q": 0.04,
+      "force": 1.979249351986387e-08,
+      "candidate": true,
+      "z_span": 0.42579626150602823,
+      "down_faces": 0,
+      "down_reference_fraction": 0.0,
+      "down_components": [],
+      "isolated_down_faces": 0,
+      "adjacent_angle_deg": [
+        1.7980593347743257,
+        2.6438561887635137,
+        8.318618214977375
+      ],
+      "max_angle_pair": [
+        186,
+        187
+      ],
+      "max_angle_material_centers": [
+        [
+          -0.06907474952060716,
+          0.13890946479684882
+        ],
+        [
+          -0.06311640183150796,
+          0.12224778392249724
+        ]
+      ],
+      "max_angle_face_quality": [
+        0.2503750429343647,
+        0.17386441823263493
+      ],
+      "face_quality_min": 0.1732516050974119,
+      "singular_value_over_lambda_min_max": [
+        0.9932369859689345,
+        1.007195664607678
+      ],
+      "down_quality_min": null,
+      "gaps": {
+        "search_cutoff": 0.008,
+        "minimum_lower_bound": 0.005211980370340542,
+        "minimum": {
+          "face_pair": [
+            4994,
+            5184
+          ],
+          "lower": 0.005211980370340542,
+          "upper": 0.005211980370340543,
+          "material_vertex_distance": 0.005146391261956041,
+          "remote": false
+        },
+        "candidate_pairs": 11807,
+        "remote_below_cutoff": 0,
+        "remote_definition": "minimum pairwise material vertex distance > .15",
+        "maximum_primal_dual_difference": 2.6593310886724453e-15
+      }
+    },
+    {
+      "q": 0.06,
+      "force": 1.7405843904392645e-08,
+      "candidate": true,
+      "z_span": 0.5428712910898678,
+      "down_faces": 0,
+      "down_reference_fraction": 0.0,
+      "down_components": [],
+      "isolated_down_faces": 0,
+      "adjacent_angle_deg": [
+        2.3246577393070793,
+        3.4013050574408816,
+        11.536562811972187
+      ],
+      "max_angle_pair": [
+        186,
+        187
+      ],
+      "max_angle_material_centers": [
+        [
+          -0.06907474952060716,
+          0.13890946479684882
+        ],
+        [
+          -0.06311640183150796,
+          0.12224778392249724
+        ]
+      ],
+      "max_angle_face_quality": [
+        0.25097205739056533,
+        0.17387113053387002
+      ],
+      "face_quality_min": 0.1731825549377424,
+      "singular_value_over_lambda_min_max": [
+        0.9916217166600289,
+        1.0090104224033563
+      ],
+      "down_quality_min": null,
+      "gaps": {
+        "search_cutoff": 0.008,
+        "minimum_lower_bound": 0.005302222014753417,
+        "minimum": {
+          "face_pair": [
+            4994,
+            5184
+          ],
+          "lower": 0.005302222014753417,
+          "upper": 0.005302222014753505,
+          "material_vertex_distance": 0.005146391261956041,
+          "remote": false
+        },
+        "candidate_pairs": 11596,
+        "remote_below_cutoff": 0,
+        "remote_definition": "minimum pairwise material vertex distance > .15",
+        "maximum_primal_dual_difference": 6.1287780406260595e-15
+      }
+    },
+    {
+      "q": 0.09,
+      "force": 1.890647127521637e-08,
+      "candidate": true,
+      "z_span": 0.6774786692755246,
+      "down_faces": 0,
+      "down_reference_fraction": 0.0,
+      "down_components": [],
+      "isolated_down_faces": 0,
+      "adjacent_angle_deg": [
+        3.009421839978562,
+        4.620924742765572,
+        15.607749011647462
+      ],
+      "max_angle_pair": [
+        182,
+        183
+      ],
+      "max_angle_material_centers": [
+        [
+          -0.05630519437618495,
+          0.1443676677346474
+        ],
+        [
+          -0.05189212883387646,
+          0.12732270249159594
+        ]
+      ],
+      "max_angle_face_quality": [
+        0.2523980231347366,
+        0.1746189752562007
+      ],
+      "face_quality_min": 0.17304563899986183,
+      "singular_value_over_lambda_min_max": [
+        0.9889513162148128,
+        1.012590376137681
+      ],
+      "down_quality_min": null,
+      "gaps": {
+        "search_cutoff": 0.008,
+        "minimum_lower_bound": 0.005374550685141615,
+        "minimum": {
+          "face_pair": [
+            187,
+            191
+          ],
+          "lower": 0.005374550685141615,
+          "upper": 0.005374550685141616,
+          "material_vertex_distance": 0.005374550685141616,
+          "remote": false
+        },
+        "candidate_pairs": 11219,
+        "remote_below_cutoff": 0,
+        "remote_definition": "minimum pairwise material vertex distance > .15",
+        "maximum_primal_dual_difference": 4.361094818605693e-15
+      }
+    },
+    {
+      "q": 0.12,
+      "force": 1.9980552122606234e-08,
+      "candidate": true,
+      "z_span": 0.7806012140729748,
+      "down_faces": 0,
+      "down_reference_fraction": 0.0,
+      "down_components": [],
+      "isolated_down_faces": 0,
+      "adjacent_angle_deg": [
+        3.5886839448963004,
+        5.74059061734983,
+        18.720645464058837
+      ],
+      "max_angle_pair": [
+        182,
+        183
+      ],
+      "max_angle_material_centers": [
+        [
+          -0.05630519437618495,
+          0.1443676677346474
+        ],
+        [
+          -0.05189212883387646,
+          0.12732270249159594
+        ]
+      ],
+      "max_angle_face_quality": [
+        0.25323970659980455,
+        0.1746748002413768
+      ],
+      "face_quality_min": 0.1728474188755053,
+      "singular_value_over_lambda_min_max": [
+        0.9861847697982796,
+        1.0159047599620807
+      ],
+      "down_quality_min": null,
+      "gaps": {
+        "search_cutoff": 0.008,
+        "minimum_lower_bound": 0.005374499823459649,
+        "minimum": {
+          "face_pair": [
+            171,
+            175
+          ],
+          "lower": 0.005374499823459649,
+          "upper": 0.00537449982345965,
+          "material_vertex_distance": 0.005374550685141717,
+          "remote": false
+        },
+        "candidate_pairs": 10911,
+        "remote_below_cutoff": 0,
+        "remote_definition": "minimum pairwise material vertex distance > .15",
+        "maximum_primal_dual_difference": 2.8744367996935694e-15
+      }
+    },
+    {
+      "q": 0.16,
+      "force": 1.7809973247927794e-08,
+      "candidate": true,
+      "z_span": 0.8887840061015986,
+      "down_faces": 0,
+      "down_reference_fraction": 0.0,
+      "down_components": [],
+      "isolated_down_faces": 0,
+      "adjacent_angle_deg": [
+        4.22547093251843,
+        6.937505255168154,
+        21.597658090515175
+      ],
+      "max_angle_pair": [
+        182,
+        183
+      ],
+      "max_angle_material_centers": [
+        [
+          -0.05630519437618495,
+          0.1443676677346474
+        ],
+        [
+          -0.05189212883387646,
+          0.12732270249159594
+        ]
+      ],
+      "max_angle_face_quality": [
+        0.2542029855094323,
+        0.17465893068500968
+      ],
+      "face_quality_min": 0.17252032538054035,
+      "singular_value_over_lambda_min_max": [
+        0.9829272785526573,
+        1.019946989967689
+      ],
+      "down_quality_min": null,
+      "gaps": {
+        "search_cutoff": 0.008,
+        "minimum_lower_bound": 0.0053742393845551285,
+        "minimum": {
+          "face_pair": [
+            169,
+            172
+          ],
+          "lower": 0.0053742393845551285,
+          "upper": 0.005374239384555129,
+          "material_vertex_distance": 0.0053745506851417164,
+          "remote": false
+        },
+        "candidate_pairs": 10569,
+        "remote_below_cutoff": 0,
+        "remote_definition": "minimum pairwise material vertex distance > .15",
+        "maximum_primal_dual_difference": 4.225786387479502e-15
+      }
+    },
+    {
+      "q": 0.2,
+      "force": 1.6905023005864494e-08,
+      "candidate": true,
+      "z_span": 0.9726007600821666,
+      "down_faces": 0,
+      "down_reference_fraction": 0.0,
+      "down_components": [],
+      "isolated_down_faces": 0,
+      "adjacent_angle_deg": [
+        4.772530116500901,
+        7.9657059434488895,
+        24.387219706396966
+      ],
+      "max_angle_pair": [
+        178,
+        179
+      ],
+      "max_angle_material_centers": [
+        [
+          -0.04311350810839415,
+          0.1486563970786131
+        ],
+        [
+          -0.0402662730557834,
+          0.1313703515568233
+        ]
+      ],
+      "max_angle_face_quality": [
+        0.2557737271493842,
+        0.1755783701708264
+      ],
+      "face_quality_min": 0.17215703954008116,
+      "singular_value_over_lambda_min_max": [
+        0.9796914032305293,
+        1.0235948310498897
+      ],
+      "down_quality_min": null,
+      "gaps": {
+        "search_cutoff": 0.008,
+        "minimum_lower_bound": 0.005373834950686743,
+        "minimum": {
+          "face_pair": [
+            169,
+            172
+          ],
+          "lower": 0.005373834950686743,
+          "upper": 0.005373834950686744,
+          "material_vertex_distance": 0.0053745506851417164,
+          "remote": false
+        },
+        "candidate_pairs": 10269,
+        "remote_below_cutoff": 0,
+        "remote_definition": "minimum pairwise material vertex distance > .15",
+        "maximum_primal_dual_difference": 4.489464355827977e-15
+      }
+    },
+    {
+      "q": 0.24,
+      "force": 1.6623813692644266e-08,
+      "candidate": true,
+      "z_span": 1.0389796146324843,
+      "down_faces": 95,
+      "down_reference_fraction": 0.018763085847506192,
+      "down_components": [
+        {
+          "faces": 84,
+          "reference_area": 0.03278249364840619,
+          "reference_fraction": 0.015400649528638668
+        },
+        {
+          "faces": 9,
+          "reference_area": 0.005867554410890549,
+          "reference_fraction": 0.0027564757593337187
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.0006581383108132313,
+          "reference_fraction": 0.00030918201570970537
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.0006317357400936058,
+          "reference_fraction": 0.0002967785438240998
+        }
+      ],
+      "isolated_down_faces": 2,
+      "adjacent_angle_deg": [
+        5.323851471035173,
+        9.203595468686371,
+        27.001452742100845
+      ],
+      "max_angle_pair": [
+        178,
+        179
+      ],
+      "max_angle_material_centers": [
+        [
+          -0.04311350810839415,
+          0.1486563970786131
+        ],
+        [
+          -0.0402662730557834,
+          0.1313703515568233
+        ]
+      ],
+      "max_angle_face_quality": [
+        0.25663917900157823,
+        0.17562276662709986
+      ],
+      "face_quality_min": 0.1717762076885687,
+      "singular_value_over_lambda_min_max": [
+        0.9766224464337313,
+        1.027062259681633
+      ],
+      "down_quality_min": 0.22642345836730718,
+      "gaps": {
+        "search_cutoff": 0.008,
+        "minimum_lower_bound": 0.005373342536026941,
+        "minimum": {
+          "face_pair": [
+            165,
+            168
+          ],
+          "lower": 0.005373342536026941,
+          "upper": 0.00537334253602694,
+          "material_vertex_distance": 0.005374550685141716,
+          "remote": false
+        },
+        "candidate_pairs": 10098,
+        "remote_below_cutoff": 0,
+        "remote_definition": "minimum pairwise material vertex distance > .15",
+        "maximum_primal_dual_difference": 2.7651492207070305e-15
+      }
+    }
+  ],
+  "events": 10643,
+  "active": 0,
+  "path_rejections": 0,
+  "evidence": {
+    "files": {
+      "config.json": "1125194b1a82604a6d48c453545ccc1ad884b98aac06dccdc82b9e52d407e06c",
+      "history.json": "79ec50e0b8492f736b5f59bfbee025af00f76a60525f5f67b871f4776a8bcdac",
+      "history.npz": "042c9b04b11a21007a910c7f883178a0e8d991fe17199c7dd9e32f77e0ba3db4",
+      "trials.jsonl": "743fd81b6bb5fd0f0ec563d63a46e40290497219ffa845675f4ae0d7e0ee847f",
+      "binding.json": "ed29dd0f2c5f3d793d20767c865c50b63d2738f09e8891f44a1cab0409519b68"
+    },
+    "replay_sha256": "cf194efd6f35496a7120cb4ed6f45b69915932ac987bce87d469dfe6391f9e12",
+    "sources": {
+      "experiments/frond/study.py": "f56d2ce0bbf6811c23fdc7062ed1ef04d93ac3dc51d52babbcbd782f612d5ebb",
+      "src/folds/ruffle_patch_v2.py": "1b678b32f0c88970ce3272cf30089f490f61ddae311a8a029d1bc0758e67605f",
+      "src/folds/ruffle_native_v1.py": "454b8bd8d27b31940b6099751a59168baecb05e7b969a436477d33754dea9aac",
+      "src/folds/ruffle_native_v1.c": "eb246688e49808b85f1c3a3f45e0cf8e557ceba8e5f3b4b96cbc02bff1be2006",
+      "src/folds/ruffle_solver_v1.py": "68690a7c37dae42a446c78f8bbe18affcd166f487908216c86008d0d69d5bb54",
+      "src/folds/ruffle_precondition_v1.py": "d462dfff0d6ccee8ea737ec52117f6d7cc61df2ac8e2cbfadd3ff29317a2ecdf",
+      "src/folds/mesh.py": "8122ab14a0e8c0d39ae61f8c36d4654d1c72a625ac77e88f4b98fc901a9954bd",
+      "src/folds/energy.py": "13a9cf35f03fc35a5a1597f49c15d5c84c76de1a2ac5c0d8eea11416468e9483",
+      "src/folds/contact.py": "a57c89ccbb1578d878ab7aa5c19d993746765978faca6eac0f83809e65b6dbf3",
+      "src/folds/contact_geometry.py": "1897a3f701736914b3b92c6c24b460361210a4844471561ea749f39fba01e9f1",
+      "uv.lock": "c2bb6ee96d0cb7a210062729cfde5a09a90efa4abcc2c1c244688fb0b0b486b7",
+      "experiments/overfold/study.py": "ed88fc6c26267fd9df8a74025f65785f14e6661b31612bc23dd75350b09edefc",
+      "experiments/overfold/solver.py": "b04295f8a07847e98a40253e145f5b246b14f1145b697978b41fe550db6bf7d3",
+      "experiments/overfold/guard.py": "71871d4c20a285a2700dfff7d16af1d33acdc9fa20c2ca99e6f39dfcd47c8c3d",
+      "experiments/overfold/guard.c": "439a2d17dd770deedeaac1ec91e5c5ba1a8c85f9f6a5874315fe0d4bd75bbc65",
+      "experiments/overfold/policy.py": "808e31409e4dcc09d8d25502d24fbbea5891a94766efb1626a8c313c3980b113"
+    },
+    "verification_sources": {
+      "src/folds/stability.py": "bcb3756f639335c6e6cb116e9633f67924b3a51c379a118f5a95b39442af933d",
+      "src/folds/solver.py": "924a1ab92fd7b48778cd78ad253d4c60a822937c33df324a5471e7f08d7ce836",
+      "src/folds/geometry.py": "79417a418ff07cc260bcc0dfbc18d2fafda371008263a52803cf5973cbab055f",
+      "src/folds/ruffle_check_v1.py": "4e2a49d926b5413538ef541fc0189557ce35b75b0b8937cc2800fd681cd2a8ef",
+      "experiments/ear/collision.py": "9d411fb282c1a8d5bc8bdac3e8e6ed0e427e29b520f3971c8eab891938e444a1",
+      "experiments/overfold/audit.py": "5b72a73f83c22d3d57ae1b9925af50378755dba2a67607c511967a1f92363c58",
+      "experiments/overfold/measure.py": "39a465c915d18c99aa723aa686575ac25cd6c4a583b5864ab279e46dfcc68429"
+    }
+  },
+  "independent_static": [
+    {
+      "frame": 0,
+      "certificate": {
+        "status": "certified_no_intersection",
+        "method": "triangle_sat_3d_v1",
+        "relative_tolerance": 1e-10,
+        "candidate_pairs": 40064,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      }
+    },
+    {
+      "frame": 7,
+      "certificate": {
+        "status": "certified_no_intersection",
+        "method": "triangle_sat_3d_v1",
+        "relative_tolerance": 1e-10,
+        "candidate_pairs": 39337,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      }
+    }
+  ],
+  "independent_planar_spectrum": [
+    {
+      "frame": 1,
+      "lowest_values": [
+        -0.027619453919015605,
+        -0.024403655885219602,
+        -0.02140776150068474,
+        -0.01993668957582185,
+        -0.01859420295780333,
+        -0.017304760682933663,
+        -0.016472529303399402,
+        -0.016150018719997345,
+        -0.015402504369997624,
+        -0.014916719307976254,
+        -0.013647820256432998,
+        -0.013607959169119338,
+        -0.013133052389866895,
+        -0.012711657504937121,
+        -0.012645275281927626,
+        -0.012444813600023169
+      ],
+      "orthogonality_error": 2.886579864025407e-15
+    }
+  ],
+  "independent_energy_force": [
+    {
+      "frame": 0,
+      "dense_energy": [
+        1.0311387583805052e-32,
+        0.0
+      ],
+      "force_directional": 0.000637120764859627,
+      "analytic": 0.0006371207643277308
+    },
+    {
+      "frame": 7,
+      "dense_energy": [
+        9.656228640759714e-05,
+        0.00011890875355604534
+      ],
+      "force_directional": 0.0006498516173016619,
+      "analytic": 0.0006498516169559118
+    }
+  ]
+}

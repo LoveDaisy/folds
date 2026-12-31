@@ -1,0 +1,33 @@
+{
+  "schema": "ring.replay/1",
+  "run": "map-b200u-s7",
+  "frames": 9,
+  "same_host": true,
+  "config_and_metadata_equal": true,
+  "max_absolute_array_errors": {
+    "X": 0.0,
+    "F": 0.0,
+    "fixed": 0.0,
+    "fixed_positions": 0.0,
+    "P": 0.0,
+    "initial": 0.0,
+    "face_lambda": 0.0,
+    "gradient": 0.0,
+    "material_angles": 0.0,
+    "boundary_inner": 0.0,
+    "boundary_outer": 0.0,
+    "iteration_trace_0": 0.0,
+    "iteration_trace_1": 0.0,
+    "iteration_trace_2": 0.0,
+    "iteration_trace_3": 0.0,
+    "iteration_trace_4": 0.0,
+    "iteration_trace_5": 0.0,
+    "iteration_trace_6": 0.0,
+    "iteration_trace_7": 0.0,
+    "iteration_trace_8": 0.0
+  },
+  "preflights": 2,
+  "max_lowest_spectrum_error": 1.0928757898653885e-15,
+  "max_energy_difference_error": 4.898318003380281e-11,
+  "note": "Independent trajectory rerun into a fresh directory on the same host; not a cross-platform guarantee."
+}

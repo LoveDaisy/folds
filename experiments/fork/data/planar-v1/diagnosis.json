@@ -1,0 +1,807 @@
+{
+  "schema": "fork.planar/1",
+  "config": {
+    "id": "common",
+    "mesh": {
+      "n": 192,
+      "m": 40,
+      "r0": 0.4,
+      "diagonal": "alternating",
+      "grading": 1.5
+    },
+    "model": "quadratic-patch-natural-v2",
+    "coefficient": 3e-05,
+    "seed": 7,
+    "perturb_rms": 0.005,
+    "growth": {
+      "broad_q": 0.06,
+      "broad_p": 3,
+      "edge_p": 32
+    },
+    "loads": [
+      0,
+      0.01,
+      0.02,
+      0.03,
+      0.04,
+      0.05,
+      0.06
+    ],
+    "bending_field": {
+      "edge_ratio": 0.02,
+      "width": 0.2
+    },
+    "retain_history": true
+  },
+  "probes": [
+    {
+      "q": 0,
+      "loading": {
+        "load": 0.0,
+        "broad_q": 0.0,
+        "g_broad": 0.0,
+        "g_edge": 0.0,
+        "target_area": 2.6384668387480286,
+        "reference_area": 2.638466838748028,
+        "area_excess": 2.220446049250313e-16
+      },
+      "solver": {
+        "success": true,
+        "status": 0,
+        "message": "physical free gradient reached gtol",
+        "iterations": 0,
+        "evaluations": 1,
+        "energy_stretch": 4.1487705245400445e-32,
+        "energy_bend": 0.0,
+        "free_gradient_inf": 3.080830866726118e-17,
+        "force_converged": true,
+        "equilibrium_claim": "first_order_only",
+        "planar_constraint": true,
+        "options": {
+          "ftol": 2e-15,
+          "gtol": 2e-08,
+          "maxiter": 24000,
+          "maxfun": 30000,
+          "maxls": 40,
+          "gradient_accept": 1e-07
+        },
+        "solver_version": "coordinate-block-gn-lbfgs-v3",
+        "retain_history": true,
+        "metric_updates": [],
+        "armijo_fallbacks": 0
+      },
+      "projected_force": 5.6498522136611006e-14,
+      "symmetry_projection_max": 2.4424906541753444e-15,
+      "average_minimum": 1.2123344999119128e-07,
+      "remainder_inf_bound": 2.456885389579e-12,
+      "minimum_interval": [
+        1.212309931058017e-07,
+        1.2123590687658086e-07
+      ],
+      "angular_cell_mode": 0,
+      "rayleigh": 1.2123344960296728e-07,
+      "residual": 1.3136183623113324e-15,
+      "state": "positive_height_curvature",
+      "independent_energy": [
+        {
+          "step": 0.001,
+          "plus_delta": 6.061693136797845e-14,
+          "minus_delta": 6.061693136797845e-14,
+          "curvature": 1.212338627359569e-07
+        },
+        {
+          "step": 0.0003,
+          "plus_delta": 5.4555069142015536e-15,
+          "minus_delta": 5.4555069142015536e-15,
+          "curvature": 1.2123348698225675e-07
+        },
+        {
+          "step": 0.0001,
+          "plus_delta": 6.061672697448355e-16,
+          "minus_delta": 6.061672697448355e-16,
+          "curvature": 1.212334539489671e-07
+        }
+      ]
+    },
+    {
+      "q": 0.01,
+      "loading": {
+        "load": 0.01,
+        "broad_q": 0.01,
+        "g_broad": 0.015772008148820064,
+        "g_edge": 0.0,
+        "target_area": 2.66485150713551,
+        "reference_area": 2.638466838748028,
+        "area_excess": 0.010000000000000675
+      },
+      "solver": {
+        "success": true,
+        "status": 0,
+        "message": "physical free gradient reached gtol",
+        "iterations": 8,
+        "evaluations": 9,
+        "energy_stretch": 3.8618546382854666e-05,
+        "energy_bend": 0.0,
+        "free_gradient_inf": 6.644737855763359e-09,
+        "force_converged": true,
+        "equilibrium_claim": "first_order_only",
+        "planar_constraint": true,
+        "options": {
+          "ftol": 2e-15,
+          "gtol": 2e-08,
+          "maxiter": 24000,
+          "maxfun": 30000,
+          "maxls": 40,
+          "gradient_accept": 1e-07
+        },
+        "solver_version": "coordinate-block-gn-lbfgs-v3",
+        "retain_history": true,
+        "metric_updates": [
+          {
+            "iteration": 0,
+            "ridge": 2.0739432283100176e-09,
+            "nnz": 105984,
+            "factor_nnz": 1221788,
+            "coordinate_blocks": 2
+          }
+        ],
+        "armijo_fallbacks": 0
+      },
+      "projected_force": 1.4470993923760526e-09,
+      "symmetry_projection_max": 2.8038612986946987e-08,
+      "average_minimum": -0.00029200058736891923,
+      "remainder_inf_bound": 2.7338603115264343e-12,
+      "minimum_interval": [
+        -0.0002920005901027795,
+        -0.00029200058463505895
+      ],
+      "angular_cell_mode": 77,
+      "rayleigh": -0.00029200058736860324,
+      "residual": 6.710415641833023e-15,
+      "state": "negative_height_curvature",
+      "independent_energy": [
+        {
+          "step": 0.001,
+          "plus_delta": -1.4599745632554954e-10,
+          "minus_delta": -1.4599745632554954e-10,
+          "curvature": -0.00029199491265109907
+        },
+        {
+          "step": 0.0003,
+          "plus_delta": -1.3140003523464967e-11,
+          "minus_delta": -1.3140003523464967e-11,
+          "curvature": -0.00029200007829922154
+        },
+        {
+          "step": 0.0001,
+          "plus_delta": -1.460003030474312e-12,
+          "minus_delta": -1.460003030474312e-12,
+          "curvature": -0.0002920006060948624
+        }
+      ]
+    },
+    {
+      "q": 0.005,
+      "loading": {
+        "load": 0.005,
+        "broad_q": 0.005,
+        "g_broad": 0.007923393418261723,
+        "g_edge": 0.0,
+        "target_area": 2.651659172941767,
+        "reference_area": 2.638466838748028,
+        "area_excess": 0.004999999999999671
+      },
+      "solver": {
+        "success": true,
+        "status": 0,
+        "message": "physical free gradient reached gtol",
+        "iterations": 7,
+        "evaluations": 8,
+        "energy_stretch": 9.721029352707868e-06,
+        "energy_bend": 0.0,
+        "free_gradient_inf": 1.2386280437073526e-08,
+        "force_converged": true,
+        "equilibrium_claim": "first_order_only",
+        "planar_constraint": true,
+        "options": {
+          "ftol": 2e-15,
+          "gtol": 2e-08,
+          "maxiter": 24000,
+          "maxfun": 30000,
+          "maxls": 40,
+          "gradient_accept": 1e-07
+        },
+        "solver_version": "coordinate-block-gn-lbfgs-v3",
+        "retain_history": true,
+        "metric_updates": [
+          {
+            "iteration": 0,
+            "ridge": 2.1063469646969073e-09,
+            "nnz": 105984,
+            "factor_nnz": 1221788,
+            "coordinate_blocks": 2
+          }
+        ],
+        "armijo_fallbacks": 0
+      },
+      "projected_force": 7.123659881685419e-10,
+      "symmetry_projection_max": 3.7888232745642014e-08,
+      "average_minimum": -4.576711429363382e-05,
+      "remainder_inf_bound": 3.287158261924437e-12,
+      "minimum_interval": [
+        -4.576711758079208e-05,
+        -4.576711100647556e-05
+      ],
+      "angular_cell_mode": 12,
+      "rayleigh": -4.5767114293853133e-05,
+      "residual": 6.76777286222062e-15,
+      "state": "negative_height_curvature",
+      "independent_energy": [
+        {
+          "step": 0.001,
+          "plus_delta": -2.288299640783786e-11,
+          "minus_delta": -2.288299640783786e-11,
+          "curvature": -4.576599281567572e-05
+        },
+        {
+          "step": 0.0003,
+          "plus_delta": -2.059515603306146e-12,
+          "minus_delta": -2.059515603306146e-12,
+          "curvature": -4.576701340680325e-05
+        },
+        {
+          "step": 0.0001,
+          "plus_delta": -2.288355221730532e-13,
+          "minus_delta": -2.288355221730532e-13,
+          "curvature": -4.576710443461064e-05
+        }
+      ]
+    },
+    {
+      "q": 0.0025,
+      "loading": {
+        "load": 0.0025,
+        "broad_q": 0.0025,
+        "g_broad": 0.003971124497314228,
+        "g_edge": 0.0,
+        "target_area": 2.6450630058449,
+        "reference_area": 2.638466838748028,
+        "area_excess": 0.002500000000000613
+      },
+      "solver": {
+        "success": true,
+        "status": 0,
+        "message": "physical free gradient reached gtol",
+        "iterations": 6,
+        "evaluations": 7,
+        "energy_stretch": 2.438642573371533e-06,
+        "energy_bend": 0.0,
+        "free_gradient_inf": 1.2686618850247282e-08,
+        "force_converged": true,
+        "equilibrium_claim": "first_order_only",
+        "planar_constraint": true,
+        "options": {
+          "ftol": 2e-15,
+          "gtol": 2e-08,
+          "maxiter": 24000,
+          "maxfun": 30000,
+          "maxls": 40,
+          "gradient_accept": 1e-07
+        },
+        "solver_version": "coordinate-block-gn-lbfgs-v3",
+        "retain_history": true,
+        "metric_updates": [
+          {
+            "iteration": 0,
+            "ridge": 2.1228554671644196e-09,
+            "nnz": 105984,
+            "factor_nnz": 1221788,
+            "coordinate_blocks": 2
+          }
+        ],
+        "armijo_fallbacks": 0
+      },
+      "projected_force": 3.912789700788208e-09,
+      "symmetry_projection_max": 1.1030217184071489e-07,
+      "average_minimum": -4.979910632822252e-06,
+      "remainder_inf_bound": 2.1978804681192093e-12,
+      "minimum_interval": [
+        -4.97991283070272e-06,
+        -4.979908434941784e-06
+      ],
+      "angular_cell_mode": 90,
+      "rayleigh": -4.979910632892543e-06,
+      "residual": 3.703379497022981e-15,
+      "state": "negative_height_curvature",
+      "independent_energy": [
+        {
+          "step": 0.001,
+          "plus_delta": -2.4899244136712575e-12,
+          "minus_delta": -2.4899244136712575e-12,
+          "curvature": -4.979848827342515e-06
+        },
+        {
+          "step": 0.0003,
+          "plus_delta": -2.2409571257098302e-13,
+          "minus_delta": -2.2409571257098302e-13,
+          "curvature": -4.9799047237996235e-06
+        },
+        {
+          "step": 0.0001,
+          "plus_delta": -2.489953891264855e-14,
+          "minus_delta": -2.489953891264855e-14,
+          "curvature": -4.97990778252971e-06
+        }
+      ]
+    },
+    {
+      "q": 0.00125,
+      "loading": {
+        "load": 0.00125,
+        "broad_q": 0.00125,
+        "g_broad": 0.001987929359688748,
+        "g_edge": 0.0,
+        "target_area": 2.6417649222964665,
+        "reference_area": 2.638466838748028,
+        "area_excess": 0.0012500000000013056
+      },
+      "solver": {
+        "success": true,
+        "status": 0,
+        "message": "physical free gradient reached gtol",
+        "iterations": 6,
+        "evaluations": 7,
+        "energy_stretch": 6.107142299962127e-07,
+        "energy_bend": 0.0,
+        "free_gradient_inf": 6.584276962903663e-09,
+        "force_converged": true,
+        "equilibrium_claim": "first_order_only",
+        "planar_constraint": true,
+        "options": {
+          "ftol": 2e-15,
+          "gtol": 2e-08,
+          "maxiter": 24000,
+          "maxfun": 30000,
+          "maxls": 40,
+          "gradient_accept": 1e-07
+        },
+        "solver_version": "coordinate-block-gn-lbfgs-v3",
+        "retain_history": true,
+        "metric_updates": [
+          {
+            "iteration": 0,
+            "ridge": 2.1311879038365833e-09,
+            "nnz": 105984,
+            "factor_nnz": 1221788,
+            "coordinate_blocks": 2
+          }
+        ],
+        "armijo_fallbacks": 0
+      },
+      "projected_force": 1.9237815834924498e-09,
+      "symmetry_projection_max": 5.495578858649708e-08,
+      "average_minimum": -3.726850468070591e-07,
+      "remainder_inf_bound": 2.6589764935756703e-12,
+      "minimum_interval": [
+        -3.7268770578355267e-07,
+        -3.726823878305655e-07
+      ],
+      "angular_cell_mode": 3,
+      "rayleigh": -3.726850468350125e-07,
+      "residual": 1.8363731938330504e-15,
+      "state": "negative_height_curvature",
+      "independent_energy": [
+        {
+          "step": 0.001,
+          "plus_delta": -1.8634013342506826e-13,
+          "minus_delta": -1.8634013342506826e-13,
+          "curvature": -3.726802668501365e-07
+        },
+        {
+          "step": 0.0003,
+          "plus_delta": -1.677080681630489e-14,
+          "minus_delta": -1.677080681630489e-14,
+          "curvature": -3.7268459591788653e-07
+        },
+        {
+          "step": 0.0001,
+          "plus_delta": -1.8634209208287966e-15,
+          "minus_delta": -1.8634209208287966e-15,
+          "curvature": -3.7268418416575933e-07
+        }
+      ]
+    },
+    {
+      "q": 0.000625,
+      "loading": {
+        "load": 0.000625,
+        "broad_q": 0.000625,
+        "g_broad": 0.0009945577348949007,
+        "g_edge": 0.0,
+        "target_area": 2.640115880522247,
+        "reference_area": 2.638466838748028,
+        "area_excess": 0.0006250000000005418
+      },
+      "solver": {
+        "success": true,
+        "status": 0,
+        "message": "physical free gradient reached gtol",
+        "iterations": 5,
+        "evaluations": 6,
+        "energy_stretch": 1.5281082549739887e-07,
+        "energy_bend": 0.0,
+        "free_gradient_inf": 1.7062785370584762e-08,
+        "force_converged": true,
+        "equilibrium_claim": "first_order_only",
+        "planar_constraint": true,
+        "options": {
+          "ftol": 2e-15,
+          "gtol": 2e-08,
+          "maxiter": 24000,
+          "maxfun": 30000,
+          "maxls": 40,
+          "gradient_accept": 1e-07
+        },
+        "solver_version": "coordinate-block-gn-lbfgs-v3",
+        "retain_history": true,
+        "metric_updates": [
+          {
+            "iteration": 0,
+            "ridge": 2.1353738632079115e-09,
+            "nnz": 105984,
+            "factor_nnz": 1221788,
+            "coordinate_blocks": 2
+          }
+        ],
+        "armijo_fallbacks": 0
+      },
+      "projected_force": 3.992338751272473e-09,
+      "symmetry_projection_max": 1.9908168696902706e-07,
+      "average_minimum": 2.1793494076987253e-07,
+      "remainder_inf_bound": 2.3044695356610675e-12,
+      "minimum_interval": [
+        2.1793263630033687e-07,
+        2.179372452394082e-07
+      ],
+      "angular_cell_mode": 2,
+      "rayleigh": 2.1793494096417265e-07,
+      "residual": 1.7592870540793725e-15,
+      "state": "positive_height_curvature",
+      "independent_energy": [
+        {
+          "step": 0.001,
+          "plus_delta": 1.0896828920238729e-13,
+          "minus_delta": 1.0896828920238729e-13,
+          "curvature": 2.1793657840477458e-07
+        },
+        {
+          "step": 0.0003,
+          "plus_delta": 9.807079203403367e-15,
+          "minus_delta": 9.807079203403367e-15,
+          "curvature": 2.1793509340896375e-07
+        },
+        {
+          "step": 0.0001,
+          "plus_delta": 1.0896749847066125e-15,
+          "minus_delta": 1.0896749847066125e-15,
+          "curvature": 2.179349969413225e-07
+        }
+      ]
+    },
+    {
+      "q": 0.0009375,
+      "loading": {
+        "load": 0.0009375,
+        "broad_q": 0.0009375,
+        "g_broad": 0.0014913916510866157,
+        "g_edge": 0.0,
+        "target_area": 2.6409404014093543,
+        "reference_area": 2.638466838748028,
+        "area_excess": 0.0009375000000000355
+      },
+      "solver": {
+        "success": true,
+        "status": 0,
+        "message": "physical free gradient reached gtol",
+        "iterations": 6,
+        "evaluations": 7,
+        "energy_stretch": 3.436752355639494e-07,
+        "energy_bend": 0.0,
+        "free_gradient_inf": 4.980940720191091e-09,
+        "force_converged": true,
+        "equilibrium_claim": "first_order_only",
+        "planar_constraint": true,
+        "options": {
+          "ftol": 2e-15,
+          "gtol": 2e-08,
+          "maxiter": 24000,
+          "maxfun": 30000,
+          "maxls": 40,
+          "gradient_accept": 1e-07
+        },
+        "solver_version": "coordinate-block-gn-lbfgs-v3",
+        "retain_history": true,
+        "metric_updates": [
+          {
+            "iteration": 0,
+            "ridge": 2.1332792325919324e-09,
+            "nnz": 105984,
+            "factor_nnz": 1221788,
+            "coordinate_blocks": 2
+          }
+        ],
+        "armijo_fallbacks": 0
+      },
+      "projected_force": 1.4375840162606308e-09,
+      "symmetry_projection_max": 4.116982776913858e-08,
+      "average_minimum": 6.711358584473732e-08,
+      "remainder_inf_bound": 2.6749907153168946e-12,
+      "minimum_interval": [
+        6.7110910854022e-08,
+        6.711626083545264e-08
+      ],
+      "angular_cell_mode": 94,
+      "rayleigh": 6.711358592444663e-08,
+      "residual": 2.6626832247312843e-15,
+      "state": "positive_height_curvature",
+      "independent_energy": [
+        {
+          "step": 0.001,
+          "plus_delta": 3.35576122850384e-14,
+          "minus_delta": 3.35576122850384e-14,
+          "curvature": 6.71152245700768e-08
+        },
+        {
+          "step": 0.0003,
+          "plus_delta": 3.0201179962918365e-15,
+          "minus_delta": 3.0201179962918365e-15,
+          "curvature": 6.711373325092971e-08
+        },
+        {
+          "step": 0.0001,
+          "plus_delta": 3.3556724276872325e-16,
+          "minus_delta": 3.3556724276872325e-16,
+          "curvature": 6.711344855374465e-08
+        }
+      ]
+    },
+    {
+      "q": 0.00109375,
+      "loading": {
+        "load": 0.00109375,
+        "broad_q": 0.00109375,
+        "g_broad": 0.0017396975113658393,
+        "g_edge": 0.0,
+        "target_area": 2.6413526618529053,
+        "reference_area": 2.638466838748028,
+        "area_excess": 0.0010937499999987832
+      },
+      "solver": {
+        "success": true,
+        "status": 0,
+        "message": "physical free gradient reached gtol",
+        "iterations": 6,
+        "evaluations": 7,
+        "energy_stretch": 4.6767911018224276e-07,
+        "energy_bend": 0.0,
+        "free_gradient_inf": 5.7863100767916985e-09,
+        "force_converged": true,
+        "equilibrium_claim": "first_order_only",
+        "planar_constraint": true,
+        "options": {
+          "ftol": 2e-15,
+          "gtol": 2e-08,
+          "maxiter": 24000,
+          "maxfun": 30000,
+          "maxls": 40,
+          "gradient_accept": 1e-07
+        },
+        "solver_version": "coordinate-block-gn-lbfgs-v3",
+        "retain_history": true,
+        "metric_updates": [
+          {
+            "iteration": 0,
+            "ridge": 2.1322331559213012e-09,
+            "nnz": 105984,
+            "factor_nnz": 1221788,
+            "coordinate_blocks": 2
+          }
+        ],
+        "armijo_fallbacks": 0
+      },
+      "projected_force": 1.6802094366082676e-09,
+      "symmetry_projection_max": 4.805948949915262e-08,
+      "average_minimum": -1.2533814252708702e-07,
+      "remainder_inf_bound": 2.594553180157791e-12,
+      "minimum_interval": [
+        -1.2534073708026718e-07,
+        -1.2533554797390687e-07
+      ],
+      "angular_cell_mode": 93,
+      "rayleigh": -1.253381422867579e-07,
+      "residual": 3.106565225498623e-15,
+      "state": "negative_height_curvature",
+      "independent_energy": [
+        {
+          "step": 0.001,
+          "plus_delta": -6.266668365818335e-14,
+          "minus_delta": -6.266668365818335e-14,
+          "curvature": -1.253333673163667e-07
+        },
+        {
+          "step": 0.0003,
+          "plus_delta": -5.640196254699537e-15,
+          "minus_delta": -5.640196254699537e-15,
+          "curvature": -1.2533769454887863e-07
+        },
+        {
+          "step": 0.0001,
+          "plus_delta": -6.266897668225069e-16,
+          "minus_delta": -6.266897668225069e-16,
+          "curvature": -1.2533795336450138e-07
+        }
+      ]
+    },
+    {
+      "q": 0.001015625,
+      "loading": {
+        "load": 0.001015625,
+        "broad_q": 0.001015625,
+        "g_broad": 0.0016155538352166578,
+        "g_edge": 0.0,
+        "target_area": 2.641146531631131,
+        "reference_area": 2.638466838748028,
+        "area_excess": 0.0010156249999997424
+      },
+      "solver": {
+        "success": true,
+        "status": 0,
+        "message": "physical free gradient reached gtol",
+        "iterations": 6,
+        "evaluations": 7,
+        "energy_stretch": 4.0329749614138074e-07,
+        "energy_bend": 0.0,
+        "free_gradient_inf": 5.384543353063583e-09,
+        "force_converged": true,
+        "equilibrium_claim": "first_order_only",
+        "planar_constraint": true,
+        "options": {
+          "ftol": 2e-15,
+          "gtol": 2e-08,
+          "maxiter": 24000,
+          "maxfun": 30000,
+          "maxls": 40,
+          "gradient_accept": 1e-07
+        },
+        "solver_version": "coordinate-block-gn-lbfgs-v3",
+        "retain_history": true,
+        "metric_updates": [
+          {
+            "iteration": 0,
+            "ridge": 2.132756091128466e-09,
+            "nnz": 105984,
+            "factor_nnz": 1221788,
+            "coordinate_blocks": 2
+          }
+        ],
+        "armijo_fallbacks": 0
+      },
+      "projected_force": 1.558790247437053e-09,
+      "symmetry_projection_max": 4.4613796879033885e-08,
+      "average_minimum": -1.6387602057121717e-09,
+      "remainder_inf_bound": 2.9833755637361653e-12,
+      "minimum_interval": [
+        -1.6417435812759079e-09,
+        -1.6357768301484355e-09
+      ],
+      "angular_cell_mode": 93,
+      "rayleigh": -1.63875999207065e-09,
+      "residual": 3.15506493845349e-15,
+      "state": "negative_height_curvature",
+      "independent_energy": [
+        {
+          "step": 0.001,
+          "plus_delta": -8.169945119667027e-16,
+          "minus_delta": -8.169945119667027e-16,
+          "curvature": -1.6339890239334054e-09
+        },
+        {
+          "step": 0.0003,
+          "plus_delta": -7.37256947894551e-17,
+          "minus_delta": -7.37256947894551e-17,
+          "curvature": -1.6383487730990025e-09
+        },
+        {
+          "step": 0.0001,
+          "plus_delta": -8.194620248211729e-18,
+          "minus_delta": -8.194620248211729e-18,
+          "curvature": -1.6389240496423457e-09
+        }
+      ]
+    },
+    {
+      "q": 0.0009765625,
+      "loading": {
+        "load": 0.0009765625,
+        "broad_q": 0.0009765625,
+        "g_broad": 0.0015534750569600312,
+        "g_edge": 0.0,
+        "target_area": 2.64104346652024,
+        "reference_area": 2.638466838748028,
+        "area_excess": 0.0009765624999988898
+      },
+      "solver": {
+        "success": true,
+        "status": 0,
+        "message": "physical free gradient reached gtol",
+        "iterations": 6,
+        "evaluations": 7,
+        "energy_stretch": 3.72891350247316e-07,
+        "energy_bend": 0.0,
+        "free_gradient_inf": 5.182970493037786e-09,
+        "force_converged": true,
+        "equilibrium_claim": "first_order_only",
+        "planar_constraint": true,
+        "options": {
+          "ftol": 2e-15,
+          "gtol": 2e-08,
+          "maxiter": 24000,
+          "maxfun": 30000,
+          "maxls": 40,
+          "gradient_accept": 1e-07
+        },
+        "solver_version": "coordinate-block-gn-lbfgs-v3",
+        "retain_history": true,
+        "metric_updates": [
+          {
+            "iteration": 0,
+            "ridge": 2.1330176360712995e-09,
+            "nnz": 105984,
+            "factor_nnz": 1221788,
+            "coordinate_blocks": 2
+          }
+        ],
+        "armijo_fallbacks": 0
+      },
+      "projected_force": 1.4981622528376133e-09,
+      "symmetry_projection_max": 4.2891592499927356e-08,
+      "average_minimum": 4.830642695822001e-08,
+      "remainder_inf_bound": 2.360497431200259e-12,
+      "minimum_interval": [
+        4.830406646078881e-08,
+        4.830878745565121e-08
+      ],
+      "angular_cell_mode": 94,
+      "rayleigh": 4.830642726739214e-08,
+      "residual": 2.5487558224821094e-15,
+      "state": "positive_height_curvature",
+      "independent_energy": [
+        {
+          "step": 0.001,
+          "plus_delta": 2.4154034404946583e-14,
+          "minus_delta": 2.4154034404946583e-14,
+          "curvature": 4.8308068809893166e-08
+        },
+        {
+          "step": 0.0003,
+          "plus_delta": 2.1737954449824865e-15,
+          "minus_delta": 2.1737954449824865e-15,
+          "curvature": 4.830656544405526e-08
+        },
+        {
+          "step": 0.0001,
+          "plus_delta": 2.4153350955237267e-16,
+          "minus_delta": 2.4153350955237267e-16,
+          "curvature": 4.8306701910474535e-08
+        }
+      ]
+    }
+  ],
+  "method": "all two-vertex angular blocks of cyclic average + Weyl infinity-norm bound",
+  "claim": "discrete relaxed planar branch only; no continuous critical load, no nonplanar stability",
+  "bracket": [
+    0.0009765625,
+    0.001015625
+  ],
+  "source_sha256": "8e2ac78419442073229a8fe317940499228a40d1b03fcc30b7fbcef8c3986fc3"
+}

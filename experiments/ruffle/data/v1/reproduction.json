@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "run": "resolved-v2",
+  "same_host": true,
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "files": {
+    "history.npz": {
+      "archive": "abb14407cabfe68afde58410d7f0e3cbd4ddcfe7b303dba1722396c613a237c1",
+      "replay": "abb14407cabfe68afde58410d7f0e3cbd4ddcfe7b303dba1722396c613a237c1"
+    },
+    "preflight.npz": {
+      "archive": "b03a15afb3a683930ba4d5aef87fe3d632d51a305189e50fdc85ed319111941c",
+      "replay": "b03a15afb3a683930ba4d5aef87fe3d632d51a305189e50fdc85ed319111941c"
+    },
+    "history.json": {
+      "archive": "3a02c77081909f48f49ec103daca579b3f0d2d5d88466a622f9a82ac603a1371",
+      "replay": "3a02c77081909f48f49ec103daca579b3f0d2d5d88466a622f9a82ac603a1371"
+    },
+    "bending.npz": {
+      "archive": "acca0623587cfe8176fabe9e90c04c6beef9f7a82a2c88ecd71dafe130663ab6",
+      "replay": "acca0623587cfe8176fabe9e90c04c6beef9f7a82a2c88ecd71dafe130663ab6"
+    }
+  },
+  "scope": "exact same-source same-host replay, with historical source snapshots; compatible current default changes source-hash metadata only",
+  "final_source_replay": {
+    "status": "passed",
+    "files": {
+      "history.npz": {
+        "archive": "abb14407cabfe68afde58410d7f0e3cbd4ddcfe7b303dba1722396c613a237c1",
+        "replay": "abb14407cabfe68afde58410d7f0e3cbd4ddcfe7b303dba1722396c613a237c1"
+      },
+      "preflight.npz": {
+        "archive": "b03a15afb3a683930ba4d5aef87fe3d632d51a305189e50fdc85ed319111941c",
+        "replay": "b03a15afb3a683930ba4d5aef87fe3d632d51a305189e50fdc85ed319111941c"
+      },
+      "bending.npz": {
+        "archive": "acca0623587cfe8176fabe9e90c04c6beef9f7a82a2c88ecd71dafe130663ab6",
+        "replay": "acca0623587cfe8176fabe9e90c04c6beef9f7a82a2c88ecd71dafe130663ab6"
+      }
+    },
+    "metadata_equal_except_code_sha256": true,
+    "updated_source_paths": [
+      "src/folds/ruffle_solver_v1.py",
+      "src/folds/ruffle_patch_v2.py",
+      "experiments/ruffle/study.py"
+    ],
+    "runtime": "final delivered source and unchanged serial C backend; same host, one BLAS thread"
+  }
+}

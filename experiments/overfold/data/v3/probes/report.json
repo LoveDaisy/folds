@@ -1,0 +1,467 @@
+{
+  "guard": {
+    "clearance": 0.002,
+    "length_epsilon": 1e-10,
+    "double_area_floor": 1e-12,
+    "max_depth": 12,
+    "max_nodes": 256
+  },
+  "endpoints": [
+    {
+      "status": "certified",
+      "reason": 0,
+      "nodes": 1,
+      "leaves": [
+        {
+          "t": [
+            0.0,
+            1.0
+          ],
+          "gap_lower_bound": 0.09999999999999995,
+          "checked_pairs": 0
+        }
+      ],
+      "failed_interval": null,
+      "failed_pair": null,
+      "minimum_gap_lower_bound": 0.09999999999999995
+    },
+    {
+      "status": "certified",
+      "reason": 0,
+      "nodes": 1,
+      "leaves": [
+        {
+          "t": [
+            0.0,
+            1.0
+          ],
+          "gap_lower_bound": 0.09999999999999995,
+          "checked_pairs": 0
+        }
+      ],
+      "failed_interval": null,
+      "failed_pair": null,
+      "minimum_gap_lower_bound": 0.09999999999999995
+    }
+  ],
+  "crossing": {
+    "status": "unknown",
+    "reason": 4,
+    "nodes": 22,
+    "leaves": [
+      {
+        "t": [
+          0.0,
+          0.25
+        ],
+        "gap_lower_bound": 0.04999999999999996,
+        "checked_pairs": 0
+      },
+      {
+        "t": [
+          0.25,
+          0.375
+        ],
+        "gap_lower_bound": 0.024999999999999967,
+        "checked_pairs": 0
+      },
+      {
+        "t": [
+          0.375,
+          0.4375
+        ],
+        "gap_lower_bound": 0.012499999999999973,
+        "checked_pairs": 0
+      },
+      {
+        "t": [
+          0.4375,
+          0.46875
+        ],
+        "gap_lower_bound": 0.006249999999999976,
+        "checked_pairs": 0
+      },
+      {
+        "t": [
+          0.46875,
+          0.484375
+        ],
+        "gap_lower_bound": 0.003124999999999974,
+        "checked_pairs": 0
+      },
+      {
+        "t": [
+          0.484375,
+          0.48828125
+        ],
+        "gap_lower_bound": 0.002343749999999977,
+        "checked_pairs": 0
+      },
+      {
+        "t": [
+          0.48828125,
+          0.4892578125
+        ],
+        "gap_lower_bound": 0.002148437499999974,
+        "checked_pairs": 0
+      },
+      {
+        "t": [
+          0.4892578125,
+          0.48974609375
+        ],
+        "gap_lower_bound": 0.0020507812499999728,
+        "checked_pairs": 0
+      },
+      {
+        "t": [
+          0.48974609375,
+          0.489990234375
+        ],
+        "gap_lower_bound": 0.0020019531249999755,
+        "checked_pairs": 0
+      }
+    ],
+    "failed_interval": [
+      0.489990234375,
+      0.490234375
+    ],
+    "failed_pair": [
+      0,
+      1
+    ],
+    "minimum_gap_lower_bound": null
+  },
+  "reference_crossing": {
+    "status": "unknown",
+    "reason": "nonincident_gap_unresolved",
+    "nodes": 22,
+    "leaves": [
+      {
+        "t": [
+          0.0,
+          0.25
+        ],
+        "gap_lower_bound": 0.049999999999999975
+      },
+      {
+        "t": [
+          0.25,
+          0.375
+        ],
+        "gap_lower_bound": 0.024999999999999974
+      },
+      {
+        "t": [
+          0.375,
+          0.4375
+        ],
+        "gap_lower_bound": 0.01249999999999998
+      },
+      {
+        "t": [
+          0.4375,
+          0.46875
+        ],
+        "gap_lower_bound": 0.00624999999999999
+      },
+      {
+        "t": [
+          0.46875,
+          0.484375
+        ],
+        "gap_lower_bound": 0.003124999999999988
+      },
+      {
+        "t": [
+          0.484375,
+          0.48828125
+        ],
+        "gap_lower_bound": 0.002343749999999991
+      },
+      {
+        "t": [
+          0.48828125,
+          0.4892578125
+        ],
+        "gap_lower_bound": 0.002148437499999988
+      },
+      {
+        "t": [
+          0.4892578125,
+          0.48974609375
+        ],
+        "gap_lower_bound": 0.0020507812499999797
+      },
+      {
+        "t": [
+          0.48974609375,
+          0.489990234375
+        ],
+        "gap_lower_bound": 0.0020019531249999825
+      }
+    ],
+    "failed_interval": [
+      0.489990234375,
+      0.490234375
+    ],
+    "minimum_gap_lower_bound": null,
+    "scope": "linear_vertex_path_nonincident_clearance_and_incident_zero_thickness"
+  },
+  "response": {
+    "energy": 0.00031999999999999986,
+    "info": {
+      "active_pairs": 1,
+      "force_norm": 0.09599999999999999,
+      "energy": 0.00031999999999999986
+    },
+    "analytic_direction": -0.07999999999999999,
+    "finite_difference": -0.07999999999993147,
+    "off_energy": 0.0
+  },
+  "risk_rejected": true,
+  "unsafe_objective_calls": 0,
+  "incident_and_degenerate": [
+    {
+      "name": "edge",
+      "path": {
+        "status": "unknown",
+        "reason": 1,
+        "nodes": 19,
+        "leaves": [
+          {
+            "t": [
+              0.0,
+              0.5
+            ],
+            "gap_lower_bound": null,
+            "checked_pairs": 1
+          },
+          {
+            "t": [
+              0.5,
+              0.625
+            ],
+            "gap_lower_bound": null,
+            "checked_pairs": 1
+          },
+          {
+            "t": [
+              0.625,
+              0.65625
+            ],
+            "gap_lower_bound": null,
+            "checked_pairs": 1
+          },
+          {
+            "t": [
+              0.65625,
+              0.6640625
+            ],
+            "gap_lower_bound": null,
+            "checked_pairs": 1
+          },
+          {
+            "t": [
+              0.6640625,
+              0.666015625
+            ],
+            "gap_lower_bound": null,
+            "checked_pairs": 1
+          },
+          {
+            "t": [
+              0.666015625,
+              0.66650390625
+            ],
+            "gap_lower_bound": null,
+            "checked_pairs": 1
+          }
+        ],
+        "failed_interval": [
+          0.66650390625,
+          0.666748046875
+        ],
+        "failed_pair": [
+          1,
+          -1
+        ],
+        "minimum_gap_lower_bound": null
+      }
+    },
+    {
+      "name": "vertex",
+      "path": {
+        "status": "unknown",
+        "reason": 1,
+        "nodes": 19,
+        "leaves": [
+          {
+            "t": [
+              0.0,
+              0.5
+            ],
+            "gap_lower_bound": null,
+            "checked_pairs": 1
+          },
+          {
+            "t": [
+              0.5,
+              0.625
+            ],
+            "gap_lower_bound": null,
+            "checked_pairs": 1
+          },
+          {
+            "t": [
+              0.625,
+              0.65625
+            ],
+            "gap_lower_bound": null,
+            "checked_pairs": 1
+          },
+          {
+            "t": [
+              0.65625,
+              0.6640625
+            ],
+            "gap_lower_bound": null,
+            "checked_pairs": 1
+          },
+          {
+            "t": [
+              0.6640625,
+              0.666015625
+            ],
+            "gap_lower_bound": null,
+            "checked_pairs": 1
+          },
+          {
+            "t": [
+              0.666015625,
+              0.66650390625
+            ],
+            "gap_lower_bound": null,
+            "checked_pairs": 1
+          }
+        ],
+        "failed_interval": [
+          0.66650390625,
+          0.666748046875
+        ],
+        "failed_pair": [
+          1,
+          -1
+        ],
+        "minimum_gap_lower_bound": null
+      }
+    },
+    {
+      "name": "degenerate",
+      "path": {
+        "status": "unknown",
+        "reason": 1,
+        "nodes": 24,
+        "leaves": [
+          {
+            "t": [
+              0.0,
+              0.25
+            ],
+            "gap_lower_bound": null,
+            "checked_pairs": 0
+          },
+          {
+            "t": [
+              0.25,
+              0.375
+            ],
+            "gap_lower_bound": null,
+            "checked_pairs": 0
+          },
+          {
+            "t": [
+              0.375,
+              0.4375
+            ],
+            "gap_lower_bound": null,
+            "checked_pairs": 0
+          },
+          {
+            "t": [
+              0.4375,
+              0.46875
+            ],
+            "gap_lower_bound": null,
+            "checked_pairs": 0
+          },
+          {
+            "t": [
+              0.46875,
+              0.484375
+            ],
+            "gap_lower_bound": null,
+            "checked_pairs": 0
+          },
+          {
+            "t": [
+              0.484375,
+              0.4921875
+            ],
+            "gap_lower_bound": null,
+            "checked_pairs": 0
+          },
+          {
+            "t": [
+              0.4921875,
+              0.49609375
+            ],
+            "gap_lower_bound": null,
+            "checked_pairs": 0
+          },
+          {
+            "t": [
+              0.49609375,
+              0.498046875
+            ],
+            "gap_lower_bound": null,
+            "checked_pairs": 0
+          },
+          {
+            "t": [
+              0.498046875,
+              0.4990234375
+            ],
+            "gap_lower_bound": null,
+            "checked_pairs": 0
+          },
+          {
+            "t": [
+              0.4990234375,
+              0.49951171875
+            ],
+            "gap_lower_bound": null,
+            "checked_pairs": 0
+          },
+          {
+            "t": [
+              0.49951171875,
+              0.499755859375
+            ],
+            "gap_lower_bound": null,
+            "checked_pairs": 0
+          }
+        ],
+        "failed_interval": [
+          0.499755859375,
+          0.5
+        ],
+        "failed_pair": [
+          0,
+          -1
+        ],
+        "minimum_gap_lower_bound": null
+      }
+    }
+  ]
+}

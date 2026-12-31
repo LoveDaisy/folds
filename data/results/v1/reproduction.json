@@ -1,0 +1,24 @@
+{
+  "independent_checkout": "passed",
+  "tests": 18,
+  "total_frames": 116,
+  "max_coordinate_difference_vs_delivery": 0.0,
+  "all_nine_reference_values_match_rounding": true,
+  "legacy_final_k": [
+    4,
+    3,
+    3
+  ],
+  "commands": [
+    "uv sync --locked",
+    "pytest",
+    "baseline",
+    "compare",
+    "diagnose",
+    "improved",
+    "verify",
+    "plot"
+  ],
+  "tested_code_commit": "0271d0cdba34e3e932009b2011bc8a3211d17363",
+  "scope": "same-host fresh no-hardlink git clone and fresh uv environment; no cross-platform bitwise guarantee"
+}

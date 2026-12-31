@@ -1,0 +1,574 @@
+{
+  "schema": "folds.ear.comparison/1",
+  "rows": [
+    {
+      "case": "narrow",
+      "area_excess": 0.05,
+      "source": "original",
+      "display_valid": true,
+      "cup_depth": -0.0649060830274993,
+      "quadratic_eigenvalues": [
+        -0.3335191077710923,
+        1.1046413962482178
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.04908189564455019,
+      "rim_dihedral_rms_deg": 1.7527875358660379,
+      "free_length_over_base_width": 9.230262641642577,
+      "rigid_fit_rotation_deg": -9.799983844418714,
+      "force_inf": 1.7815869421945155e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "narrow",
+      "area_excess": 0.4,
+      "source": "original",
+      "display_valid": true,
+      "cup_depth": -0.2629259058939219,
+      "quadratic_eigenvalues": [
+        -1.265776377261903,
+        2.4709735971817732
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.10311338446615555,
+      "rim_dihedral_rms_deg": 7.998837420341812,
+      "free_length_over_base_width": 12.711893509675384,
+      "rigid_fit_rotation_deg": -27.123234577215378,
+      "force_inf": 1.9021773667695155e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "narrow-mirror",
+      "area_excess": 0.05,
+      "source": "original",
+      "display_valid": true,
+      "cup_depth": 0.0649060830274993,
+      "quadratic_eigenvalues": [
+        -1.1046413962482178,
+        0.3335191077710923
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.04908189564455019,
+      "rim_dihedral_rms_deg": 1.7527875358660379,
+      "free_length_over_base_width": 9.230262641642577,
+      "rigid_fit_rotation_deg": 9.799983844418714,
+      "force_inf": 1.7815869421945155e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "narrow-mirror",
+      "area_excess": 0.4,
+      "source": "original",
+      "display_valid": true,
+      "cup_depth": 0.2629259058939219,
+      "quadratic_eigenvalues": [
+        -2.4709735971817732,
+        1.265776377261903
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.10311338446615555,
+      "rim_dihedral_rms_deg": 7.998837420341812,
+      "free_length_over_base_width": 12.711893509675384,
+      "rigid_fit_rotation_deg": 27.123234577215378,
+      "force_inf": 1.9021773667695155e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "narrow-seed19",
+      "area_excess": 0.05,
+      "source": "restart",
+      "display_valid": true,
+      "cup_depth": -0.06468099109431596,
+      "quadratic_eigenvalues": [
+        -0.3343532831073353,
+        1.10269381922341
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.048997131530531514,
+      "rim_dihedral_rms_deg": 1.7517327451915303,
+      "free_length_over_base_width": 9.230173800267284,
+      "rigid_fit_rotation_deg": -9.753857058704952,
+      "force_inf": 1.9805287380047186e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "narrow-seed19",
+      "area_excess": 0.4,
+      "source": "restart",
+      "display_valid": true,
+      "cup_depth": -0.2629241560720524,
+      "quadratic_eigenvalues": [
+        -1.2657670663959917,
+        2.470981963299159
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.10311414373190318,
+      "rim_dihedral_rms_deg": 7.99886354254747,
+      "free_length_over_base_width": 12.711891065421376,
+      "rigid_fit_rotation_deg": -27.123256419118757,
+      "force_inf": 1.2369737289151528e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "narrow-seed43",
+      "area_excess": 0.05,
+      "source": "original",
+      "display_valid": true,
+      "cup_depth": 0.06483835457593166,
+      "quadratic_eigenvalues": [
+        -1.1040457702698427,
+        0.3337930510862277
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.04905385414717177,
+      "rim_dihedral_rms_deg": 1.7524758134953493,
+      "free_length_over_base_width": 9.230236659473295,
+      "rigid_fit_rotation_deg": 9.848718248173505,
+      "force_inf": 1.6985206312217108e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "narrow-seed43",
+      "area_excess": 0.4,
+      "source": "original",
+      "display_valid": true,
+      "cup_depth": 0.26292778504194164,
+      "quadratic_eigenvalues": [
+        -2.4709757502094365,
+        1.2657992057838894
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.10310945728046615,
+      "rim_dihedral_rms_deg": 7.998791843906063,
+      "free_length_over_base_width": 12.711893350867598,
+      "rigid_fit_rotation_deg": 27.20026237353678,
+      "force_inf": 1.6052095183887588e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "narrow-wide-base",
+      "area_excess": 0.05,
+      "source": "restart",
+      "display_valid": true,
+      "cup_depth": -0.05040743377901406,
+      "quadratic_eigenvalues": [
+        -0.2750526783227423,
+        1.0285758554729392
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.04878702049133135,
+      "rim_dihedral_rms_deg": 1.9825329552161282,
+      "free_length_over_base_width": 4.117838065485902,
+      "rigid_fit_rotation_deg": -8.04285957640137,
+      "force_inf": 1.9718718485550125e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "narrow-wide-base",
+      "area_excess": 0.4,
+      "source": "restart",
+      "display_valid": true,
+      "cup_depth": 0.11694882174225836,
+      "quadratic_eigenvalues": [
+        0.0988142059343462,
+        0.4854163799449801
+      ],
+      "bowl_same_sign": true,
+      "rim_residual_rms": 0.1717704060458055,
+      "rim_dihedral_rms_deg": 10.782056890952902,
+      "free_length_over_base_width": 5.865175081198009,
+      "rigid_fit_rotation_deg": 8.918845989647604,
+      "force_inf": 1.6522447081725525e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "narrow-refined",
+      "area_excess": 0.05,
+      "source": "original",
+      "display_valid": false,
+      "cup_depth": -0.062043179030501376,
+      "quadratic_eigenvalues": [
+        -0.35861528972549855,
+        1.1914325930315286
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.05098087468478691,
+      "rim_dihedral_rms_deg": 1.3730083758059437,
+      "free_length_over_base_width": 9.254597483787027,
+      "rigid_fit_rotation_deg": -8.191973656457986,
+      "force_inf": 2.357105419053835e-07,
+      "invalid_reasons": [
+        "force_not_converged"
+      ]
+    },
+    {
+      "case": "narrow-refined",
+      "area_excess": 0.4,
+      "source": null,
+      "display_valid": false,
+      "invalid_reasons": [
+        "no_frame_at_this_load"
+      ]
+    },
+    {
+      "case": "narrow-diagonal",
+      "area_excess": 0.05,
+      "source": "original",
+      "display_valid": true,
+      "cup_depth": 0.008996503149095454,
+      "quadratic_eigenvalues": [
+        -0.6209512956819367,
+        0.6423683171549994
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.02080607275468995,
+      "rim_dihedral_rms_deg": 1.3608419960980216,
+      "free_length_over_base_width": 9.189133199116819,
+      "rigid_fit_rotation_deg": 1.7306213625993991,
+      "force_inf": 1.991625113754395e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "narrow-diagonal",
+      "area_excess": 0.4,
+      "source": "original",
+      "display_valid": true,
+      "cup_depth": 0.05464673505322998,
+      "quadratic_eigenvalues": [
+        -0.055291951962822945,
+        0.6705342854585172
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.20913160327583563,
+      "rim_dihedral_rms_deg": 9.046146152525873,
+      "free_length_over_base_width": 12.740019750934641,
+      "rigid_fit_rotation_deg": 5.851478022476969,
+      "force_inf": 1.770319373820689e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "broad",
+      "area_excess": 0.05,
+      "source": "original",
+      "display_valid": true,
+      "cup_depth": -1.7467863967658345e-05,
+      "quadratic_eigenvalues": [
+        -0.0002783178678531077,
+        0.0004525671254294709
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 2.0244884236575712e-05,
+      "rim_dihedral_rms_deg": 0.0005688175142186914,
+      "free_length_over_base_width": 9.070699198448102,
+      "rigid_fit_rotation_deg": 0.02263088606135738,
+      "force_inf": 1.712281734766452e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "broad",
+      "area_excess": 0.4,
+      "source": "original",
+      "display_valid": true,
+      "cup_depth": 3.828942872586189e-06,
+      "quadratic_eigenvalues": [
+        -1.2695087017949898,
+        1.2694798198050397
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.055172746516548625,
+      "rim_dihedral_rms_deg": 3.122125731064884,
+      "free_length_over_base_width": 11.027224323068372,
+      "rigid_fit_rotation_deg": 0.117946700570613,
+      "force_inf": 1.953477046207861e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "broad-mirror",
+      "area_excess": 0.05,
+      "source": "original",
+      "display_valid": true,
+      "cup_depth": 1.7467863967658345e-05,
+      "quadratic_eigenvalues": [
+        -0.0004525671254294709,
+        0.0002783178678531077
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 2.0244884236575712e-05,
+      "rim_dihedral_rms_deg": 0.0005688175142186914,
+      "free_length_over_base_width": 9.070699198448102,
+      "rigid_fit_rotation_deg": -0.02263088606135738,
+      "force_inf": 1.712281734766452e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "broad-mirror",
+      "area_excess": 0.4,
+      "source": "original",
+      "display_valid": true,
+      "cup_depth": -3.828942872586189e-06,
+      "quadratic_eigenvalues": [
+        -1.2694798198050397,
+        1.2695087017949898
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.055172746516548625,
+      "rim_dihedral_rms_deg": 3.122125731064884,
+      "free_length_over_base_width": 11.027224323068372,
+      "rigid_fit_rotation_deg": -0.117946700570613,
+      "force_inf": 1.953477046207861e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "broad-seed19",
+      "area_excess": 0.05,
+      "source": "original",
+      "display_valid": true,
+      "cup_depth": -2.033542480945258e-06,
+      "quadratic_eigenvalues": [
+        -0.1629066331406039,
+        0.1629321501894004
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.006134157044608548,
+      "rim_dihedral_rms_deg": 0.232244013034842,
+      "free_length_over_base_width": 9.073941077219786,
+      "rigid_fit_rotation_deg": -0.005129538339398653,
+      "force_inf": 1.8251779864442005e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "broad-seed19",
+      "area_excess": 0.4,
+      "source": "original",
+      "display_valid": true,
+      "cup_depth": 3.5663780360440242e-09,
+      "quadratic_eigenvalues": [
+        -1.2694902239447392,
+        1.2694902145252533
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.05516869328641636,
+      "rim_dihedral_rms_deg": 3.1220627657009787,
+      "free_length_over_base_width": 11.027223627143368,
+      "rigid_fit_rotation_deg": -0.0047291632794531965,
+      "force_inf": 1.9474416163174895e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "broad-seed43",
+      "area_excess": 0.05,
+      "source": "original",
+      "display_valid": true,
+      "cup_depth": -6.0057681604083655e-06,
+      "quadratic_eigenvalues": [
+        -0.00016365245237065046,
+        0.0001766839209478138
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 7.6139554723794705e-06,
+      "rim_dihedral_rms_deg": 0.0002524041410394363,
+      "free_length_over_base_width": 9.07069943337913,
+      "rigid_fit_rotation_deg": -0.016506259937424852,
+      "force_inf": 1.9816678445099e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "broad-seed43",
+      "area_excess": 0.4,
+      "source": "original",
+      "display_valid": true,
+      "cup_depth": -7.4827894097720525e-06,
+      "quadratic_eigenvalues": [
+        -1.2694659200596408,
+        1.269523671508578
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.055173860372254475,
+      "rim_dihedral_rms_deg": 3.1223215850524553,
+      "free_length_over_base_width": 11.027222258175822,
+      "rigid_fit_rotation_deg": 0.1473543329167911,
+      "force_inf": 1.8380835923518905e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "broad-wide-base",
+      "area_excess": 0.05,
+      "source": "original",
+      "display_valid": true,
+      "cup_depth": -3.6553674475858837e-06,
+      "quadratic_eigenvalues": [
+        -0.3043508372212564,
+        0.3043704370900823
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.012944437929676537,
+      "rim_dihedral_rms_deg": 0.4603853714285477,
+      "free_length_over_base_width": 4.040077344864629,
+      "rigid_fit_rotation_deg": 0.10190873945053408,
+      "force_inf": 1.8112891363770316e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "broad-wide-base",
+      "area_excess": 0.4,
+      "source": "original",
+      "display_valid": true,
+      "cup_depth": -7.081390696356659e-07,
+      "quadratic_eigenvalues": [
+        -1.1097888743345148,
+        1.1098014314913907
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.05875308138896898,
+      "rim_dihedral_rms_deg": 3.336969025407268,
+      "free_length_over_base_width": 4.959512771998682,
+      "rigid_fit_rotation_deg": 0.10234154590717073,
+      "force_inf": 1.804823698652036e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "broad-refined",
+      "area_excess": 0.05,
+      "source": "original",
+      "display_valid": true,
+      "cup_depth": 1.223513321961781e-06,
+      "quadratic_eigenvalues": [
+        -0.0005493651774262501,
+        0.0005575893928891491
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 2.280927663538887e-05,
+      "rim_dihedral_rms_deg": 0.0005636323485352666,
+      "free_length_over_base_width": 9.072399868878652,
+      "rigid_fit_rotation_deg": 0.027133258029991662,
+      "force_inf": 1.8747158967995254e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "broad-refined",
+      "area_excess": 0.4,
+      "source": "original",
+      "display_valid": true,
+      "cup_depth": 8.422005612776076e-06,
+      "quadratic_eigenvalues": [
+        -1.3146497651968263,
+        1.314560968046213
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.06092050247845115,
+      "rim_dihedral_rms_deg": 2.3051275794535075,
+      "free_length_over_base_width": 11.104342188466859,
+      "rigid_fit_rotation_deg": 0.0267419690304672,
+      "force_inf": 1.9082626237856837e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "broad-diagonal",
+      "area_excess": 0.05,
+      "source": "original",
+      "display_valid": true,
+      "cup_depth": -6.447589402648769e-06,
+      "quadratic_eigenvalues": [
+        -0.00020318323471906093,
+        0.00011764553229533406
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 5.8677195516402706e-06,
+      "rim_dihedral_rms_deg": 0.0003202085270850123,
+      "free_length_over_base_width": 9.070625392211337,
+      "rigid_fit_rotation_deg": 0.025170367191694985,
+      "force_inf": 1.923945858962183e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "broad-diagonal",
+      "area_excess": 0.4,
+      "source": "original",
+      "display_valid": true,
+      "cup_depth": -0.09275898497069483,
+      "quadratic_eigenvalues": [
+        -0.46682920917394166,
+        2.016438850060728
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.09574078399772656,
+      "rim_dihedral_rms_deg": 3.441102926482242,
+      "free_length_over_base_width": 11.034479056563757,
+      "rigid_fit_rotation_deg": -17.261351568613307,
+      "force_inf": 1.8973342050254693e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "narrow-wide-base-mirror",
+      "area_excess": 0.05,
+      "source": "restart",
+      "display_valid": true,
+      "cup_depth": 0.05040743377901406,
+      "quadratic_eigenvalues": [
+        -1.0285758554729392,
+        0.2750526783227423
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.04878702049133135,
+      "rim_dihedral_rms_deg": 1.9825329552161282,
+      "free_length_over_base_width": 4.117838065485902,
+      "rigid_fit_rotation_deg": 8.04285957640137,
+      "force_inf": 1.9718718485550125e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "narrow-wide-base-mirror",
+      "area_excess": 0.4,
+      "source": "restart",
+      "display_valid": true,
+      "cup_depth": -0.11694882174225836,
+      "quadratic_eigenvalues": [
+        -0.4854163799449801,
+        -0.0988142059343462
+      ],
+      "bowl_same_sign": true,
+      "rim_residual_rms": 0.1717704060458055,
+      "rim_dihedral_rms_deg": 10.782056890952902,
+      "free_length_over_base_width": 5.865175081198009,
+      "rigid_fit_rotation_deg": -8.918845989647604,
+      "force_inf": 1.6522447081725525e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "narrow-wide-base-seed43",
+      "area_excess": 0.05,
+      "source": "original",
+      "display_valid": true,
+      "cup_depth": -0.05040814184680482,
+      "quadratic_eigenvalues": [
+        -0.2750495552481872,
+        1.0285901053857378
+      ],
+      "bowl_same_sign": false,
+      "rim_residual_rms": 0.048789494637096274,
+      "rim_dihedral_rms_deg": 1.9825860652077032,
+      "free_length_over_base_width": 4.1178400228104834,
+      "rigid_fit_rotation_deg": -8.047558209553323,
+      "force_inf": 1.8202954523445622e-08,
+      "invalid_reasons": []
+    },
+    {
+      "case": "narrow-wide-base-seed43",
+      "area_excess": 0.4,
+      "source": "original",
+      "display_valid": true,
+      "cup_depth": 0.11694660486322946,
+      "quadratic_eigenvalues": [
+        0.09878544823934123,
+        0.4854137381739668
+      ],
+      "bowl_same_sign": true,
+      "rim_residual_rms": 0.1717702873227806,
+      "rim_dihedral_rms_deg": 10.782052272309768,
+      "free_length_over_base_width": 5.865174591872309,
+      "rigid_fit_rotation_deg": 8.904250676351962,
+      "force_inf": 1.786614965373261e-08,
+      "invalid_reasons": []
+    }
+  ]
+}

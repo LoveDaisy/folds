@@ -1,0 +1,56 @@
+{
+  "schema": "fork.audit/1",
+  "status": "passed",
+  "deep": true,
+  "runs": [
+    {
+      "id": "common",
+      "frames": 3,
+      "force_max": 1.8430188371949433e-08
+    },
+    {
+      "id": "edge",
+      "frames": 6,
+      "force_max": 1.991419524620943e-08
+    },
+    {
+      "id": "broad",
+      "frames": 6,
+      "force_max": 1.9458154855838884e-08
+    }
+  ],
+  "index_sha256": "92948a51aba40dfd88ec70c4bc52793e1f219a4416ea67f4f49634bbe551a27f",
+  "production_sha256": "0a35364c80b6eec3785274656e4ea21a1d80aec8ae0a095fe27f79d75b10c1df",
+  "input_sha256": {
+    "spec.json": "c7067b68354276f5ee27beb3b07d9ce231cc3b7df32059deea2ffea16a58fce0",
+    "historical.json": "1f4ba665867fe0b24eb5935afd7ace131cd6649ae9e385949bbaede638794fec",
+    "index.json": "92948a51aba40dfd88ec70c4bc52793e1f219a4416ea67f4f49634bbe551a27f",
+    "geometry.bin": "ca0374c82e05bd62fd1de5fd3db6423ebcb96dff668b6c1f0a5ff2be5ccfb3c9",
+    "production.json": "0a35364c80b6eec3785274656e4ea21a1d80aec8ae0a095fe27f79d75b10c1df",
+    "runs/common/history.json": "034adb35438df1d4eb039d2d3cb8a2422ddb1cc29ec3d722d75bec57115c2b4c",
+    "runs/common/history.npz": "71ff270477f0408e6c9c90051d848e6720ed25df31fcc5a433016234988ff5bf",
+    "runs/common/bending.npz": "30a1b18e5eed574427d06a7f4746e2d3f454d27f4559ac0724d5050bffaa76f8",
+    "runs/common/preflight.npz": "eed2716f145783157a8108ad0d605d5a120090fea478779e856d7f1711a6703b",
+    "runs/edge/history.json": "fc52c1c8e72e581e34bc3b9bde03d7054e390110d998af6dd89b2e03ca997fbf",
+    "runs/edge/history.npz": "f0c54451909000407cfd4dcdff1088b72da6adf6db4ad712f7cf8c422065c367",
+    "runs/edge/bending.npz": "30a1b18e5eed574427d06a7f4746e2d3f454d27f4559ac0724d5050bffaa76f8",
+    "runs/edge/preflight.npz": "eed2716f145783157a8108ad0d605d5a120090fea478779e856d7f1711a6703b",
+    "runs/broad/history.json": "f7fe71aa116c81cf5e225468456e40022760085947a25e53ab095a7aae1ac92f",
+    "runs/broad/history.npz": "b8ebeb198f94130bf50efaa25b8df023ae24dca8abbafe568e58f29b829799b3",
+    "runs/broad/bending.npz": "30a1b18e5eed574427d06a7f4746e2d3f454d27f4559ac0724d5050bffaa76f8",
+    "runs/broad/preflight.npz": "eed2716f145783157a8108ad0d605d5a120090fea478779e856d7f1711a6703b"
+  },
+  "geometry_sha256": "ca0374c82e05bd62fd1de5fd3db6423ebcb96dff668b6c1f0a5ff2be5ccfb3c9",
+  "checker_sha256": "3103759484c79c7305bb1b0708c0b574487165b65f76fbb00683e8ac51847905",
+  "verification_code_sha256": {
+    "audit.py": "3103759484c79c7305bb1b0708c0b574487165b65f76fbb00683e8ac51847905",
+    "contracts.py": "54583f9e9f52f04f34bf6327ce9b7fcafa09d45a4d23753adc37243de277f908",
+    "production.py": "2825de2ca55eb6fd8093fb3f7bce82f4a936af01fa9f9466f5abf0a73fb35baf",
+    "isolation.py": "d598995b87a06624ea2425a7467319d4f2e2e117520baa2e38a2961263ee9a4d",
+    "report.py": "9728da5521bdd7806351170ca0f14972fa9bda73ea934180802e3d9b87d7edd0",
+    "run.py": "18b043fc814e965c4d5cd91b1d66427292f63ff8f8eb5a0f48a0f53746cb09a9",
+    "planar.py": "8e2ac78419442073229a8fe317940499228a40d1b03fcc30b7fbcef8c3986fc3",
+    "historical-identities.json": "eea949c2d9fb418aef028471d57802fabeeb5a2ae90096419dab48e8516dd703"
+  },
+  "limitations": "Static zero thickness only; no contact/path certificate; nonplanar stability not assessed. No required spectrum, energy sign or peak count."
+}

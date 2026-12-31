@@ -1,0 +1,170 @@
+[
+  {
+    "id": "unloaded-positive",
+    "g": 0.0,
+    "solver": {
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "iterations": 0,
+      "evaluations": 1,
+      "energy_stretch": 2.590806544005803e-32,
+      "energy_bend": 0.0,
+      "free_gradient_inf": 5.1120872577647896e-17,
+      "force_converged": true,
+      "equilibrium_claim": "first_order_only",
+      "planar_constraint": true,
+      "options": {
+        "ftol": 0.0,
+        "gtol": 2e-12,
+        "maxiter": 12000,
+        "maxfun": 16000,
+        "maxls": 40,
+        "gradient_accept": 1e-10
+      }
+    },
+    "eigenvalues": [
+      0.00013755249355712078,
+      0.00018230900687986567,
+      0.00018230900687986567,
+      0.000581256465667641,
+      0.000581256465667641,
+      0.0019528364272840709,
+      0.0019528364272840709,
+      0.004354042196893481,
+      0.005238434821924957,
+      0.006249605768149811,
+      0.007693231798457989,
+      0.007693231798457989
+    ],
+    "height_block_error_inf": 6.591949208711867e-17,
+    "independent_curvature": [
+      {
+        "rayleigh": 0.00013755249355719315,
+        "directional_gradient": 2.566905997792348e-32,
+        "steps": [
+          {
+            "h": 0.001,
+            "plus_delta": 6.878124109672465e-11,
+            "minus_delta": 6.878124109672465e-11,
+            "energy_curvature": 0.00013756248219344932,
+            "gradient_curvature": 0.00013757247082970468,
+            "hvp_error_l2": 4.192542874735597e-08,
+            "energy_roundoff_scale": 4.887201121784177e-19
+          },
+          {
+            "h": 0.0003,
+            "plus_delta": 6.189902664050355e-12,
+            "minus_delta": 6.1899026640503554e-12,
+            "energy_curvature": 0.00013755339253445235,
+            "gradient_curvature": 0.0001375542915117149,
+            "hvp_error_l2": 3.773288587932543e-09,
+            "energy_roundoff_scale": 4.886878192225637e-19
+          },
+          {
+            "h": 0.0001,
+            "plus_delta": 6.877629672177687e-13,
+            "minus_delta": 6.877629672177687e-13,
+            "energy_curvature": 0.00013755259344355372,
+            "gradient_curvature": 0.00013755269332991625,
+            "hvp_error_l2": 4.192542894186894e-10,
+            "energy_roundoff_scale": 4.886849802813974e-19
+          },
+          {
+            "h": 3e-05,
+            "plus_delta": 6.189862614613607e-14,
+            "minus_delta": 6.189862614613607e-14,
+            "energy_curvature": 0.00013755250254696903,
+            "gradient_curvature": 0.00013755251153674164,
+            "hvp_error_l2": 3.773289443062471e-11,
+            "energy_roundoff_scale": 4.886846573518576e-19
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "grown-planar-negative",
+    "g": 0.18,
+    "solver": {
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 19,
+      "evaluations": 77,
+      "energy_stretch": 0.003677173407703695,
+      "energy_bend": 0.0,
+      "free_gradient_inf": 2.620400129521583e-10,
+      "force_converged": false,
+      "equilibrium_claim": "unverified",
+      "planar_constraint": true,
+      "options": {
+        "ftol": 0.0,
+        "gtol": 2e-12,
+        "maxiter": 12000,
+        "maxfun": 16000,
+        "maxls": 40,
+        "gradient_accept": 1e-10
+      }
+    },
+    "eigenvalues": [
+      -0.047358517595462155,
+      -0.04605472184323549,
+      -0.04605472184323549,
+      -0.04209752630973436,
+      -0.04209752630973436,
+      -0.03541506779428226,
+      -0.03541506779428094,
+      -0.026848673584960677,
+      -0.025408206349216752,
+      -0.015239858030884863,
+      -0.015239858030883536,
+      -0.004943955584775538
+    ],
+    "height_block_error_inf": 9.107298248878237e-17,
+    "independent_curvature": [
+      {
+        "rayleigh": -0.04735851759546245,
+        "directional_gradient": -1.0437079453327578e-26,
+        "steps": [
+          {
+            "h": 0.001,
+            "plus_delta": -2.3679105313253318e-08,
+            "minus_delta": -2.3679105313253318e-08,
+            "energy_curvature": -0.047358210626506636,
+            "gradient_curvature": -0.04735790366026027,
+            "hvp_error_l2": 6.697295291554148e-07,
+            "energy_roundoff_scale": 2.612788852974074e-11
+          },
+          {
+            "h": 0.0003,
+            "plus_delta": -2.1311320486105956e-09,
+            "minus_delta": -2.1311320486105956e-09,
+            "energy_curvature": -0.047358489969124354,
+            "gradient_curvature": -0.04735846234129759,
+            "hvp_error_l2": 6.027565387192804e-08,
+            "energy_roundoff_scale": 2.903098725526749e-10
+          },
+          {
+            "h": 0.0001,
+            "plus_delta": -2.3679257426384437e-10,
+            "minus_delta": -2.3679257426384437e-10,
+            "energy_curvature": -0.047358514852768874,
+            "gradient_curvature": -0.04735851145611083,
+            "hvp_error_l2": 6.6972948482461215e-09,
+            "energy_roundoff_scale": 2.6127888529740738e-09
+          },
+          {
+            "h": 3e-05,
+            "plus_delta": -2.1311331605683437e-11,
+            "minus_delta": -2.1311331605683437e-11,
+            "energy_curvature": -0.047358514679296526,
+            "gradient_curvature": -0.04735851704292082,
+            "hvp_error_l2": 6.027565193005631e-10,
+            "energy_roundoff_scale": 2.9030987255267487e-08
+          }
+        ]
+      }
+    ]
+  }
+]

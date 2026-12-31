@@ -1,0 +1,45 @@
+{
+  "frames_checked": 83,
+  "run_count": 13,
+  "coordinateText": "ID 4700 · X=(-0.642788, -0.766044) · P=(-0.608128, -0.724326, -0.200577)",
+  "dragBothChanged": true,
+  "missing": {
+    "text": "resolved-v2：缺少此实际帧，不替代或插值。",
+    "coordinates": "该侧此帧缺失，不回读旧帧"
+  },
+  "mobile": {
+    "width": 390,
+    "scrollWidth": 390,
+    "canvases": [
+      {
+        "left": 24,
+        "right": 366,
+        "width": 342
+      },
+      {
+        "left": 24,
+        "right": 366,
+        "width": 342
+      }
+    ]
+  },
+  "errors": [],
+  "requests": [
+    "http://127.0.0.1:60007/experiments/ruffle/viewer.html?verification=cpu",
+    "http://127.0.0.1:60007/experiments/ruffle/data/v1/index.json",
+    "http://127.0.0.1:60007/experiments/ruffle/data/v1/geometry.bin",
+    "http://127.0.0.1:60007/experiments/ruffle/data/v1/index.json"
+  ],
+  "production_smoke": {
+    "initial": "resolved-v2 · 实际帧 0 · q=0.0000\n外缘 RMS=0.00000 · 谱峰 k=—（低振幅） · 峰值占比=—\n自由力∞=4.095e-17 · 力与静态几何均通过\n几何：certified_no_intersection / injective_xy_projection_v2\n第二阶稳定性：not_assessed",
+    "final": "resolved-v2 · 实际帧 5 · q=0.1200\n外缘 RMS=0.10885 · 谱峰 k=9 · 峰值占比=0.746\n自由力∞=1.918e-8 · 力与静态几何均通过\n几何：certified_no_intersection / triangle_sat_3d_v1\n第二阶稳定性：not_assessed",
+    "coordinateText": "ID 4700 · X=(-0.642788, -0.766044) · P=(-0.608128, -0.724326, -0.200577)",
+    "errors": [],
+    "requests": [
+      "http://127.0.0.1:60007/experiments/ruffle/viewer.html?production-smoke=final",
+      "http://127.0.0.1:60007/experiments/ruffle/data/v1/index.json",
+      "http://127.0.0.1:60007/experiments/ruffle/data/v1/geometry.bin"
+    ],
+    "context": "ordinary production page; no context instrumentation"
+  }
+}

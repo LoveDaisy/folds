@@ -1,0 +1,91 @@
+{
+  "status": "passed",
+  "method": "all sparse explicit Fourier basis restrictions + independent evx; group average by permutation",
+  "diagnosis_json_sha256": "92fe47ee7c687ac1532c7e2f62d6111ae0bd064d294fb2054dfc28dbb52b77b7",
+  "diagnosis_npz_sha256": "8eca7b2903b401e0f66bb40a5091770eef7880c9f1fe1cd282602b0b65735bc5",
+  "probes": [
+    {
+      "q": 0,
+      "state": "positive_height_curvature",
+      "force": 5.6500269940427895e-14,
+      "average_minimum": 1.2123344967791189e-07,
+      "error_bound": 2.4567972981524855e-12
+    },
+    {
+      "q": 0.01,
+      "state": "negative_height_curvature",
+      "force": 1.4470993937754821e-09,
+      "average_minimum": -0.00029200058736799956,
+      "error_bound": 2.734573838528674e-12
+    },
+    {
+      "q": 0.005,
+      "state": "negative_height_curvature",
+      "force": 7.123659889334592e-10,
+      "average_minimum": -4.5767114293079914e-05,
+      "error_bound": 3.2876508081951337e-12
+    },
+    {
+      "q": 0.0025,
+      "state": "negative_height_curvature",
+      "force": 3.912789708748961e-09,
+      "average_minimum": -4.979910632848587e-06,
+      "error_bound": 2.196381687364756e-12
+    },
+    {
+      "q": 0.00125,
+      "state": "negative_height_curvature",
+      "force": 1.923781588154098e-09,
+      "average_minimum": -3.7268504686360034e-07,
+      "error_bound": 2.659060966477434e-12
+    },
+    {
+      "q": 0.000625,
+      "state": "positive_height_curvature",
+      "force": 3.992338748892738e-09,
+      "average_minimum": 2.179349408125867e-07,
+      "error_bound": 2.3049029996896273e-12
+    },
+    {
+      "q": 0.0009375,
+      "state": "positive_height_curvature",
+      "force": 1.4375840158875674e-09,
+      "average_minimum": 6.711358647179109e-08,
+      "error_bound": 2.673775941321524e-12
+    },
+    {
+      "q": 0.00109375,
+      "state": "negative_height_curvature",
+      "force": 1.68020943065186e-09,
+      "average_minimum": -1.2533814210747534e-07,
+      "error_bound": 2.5963616971441325e-12
+    },
+    {
+      "q": 0.001015625,
+      "state": "negative_height_curvature",
+      "force": 1.558790247632513e-09,
+      "average_minimum": -1.6387602126779968e-09,
+      "error_bound": 2.9847438675354235e-12
+    },
+    {
+      "q": 0.0009765625,
+      "state": "positive_height_curvature",
+      "force": 1.4981622535780103e-09,
+      "average_minimum": 4.830642702186109e-08,
+      "error_bound": 2.3597247745220373e-12
+    }
+  ],
+  "production_sha256": "21b3e6b20324ebb55e9f2345c8102f882cfa91f7922336ef39d3ad5781fdc464",
+  "checker_sha256": "3741105ac532bac481c9caff300cfc1b29990f6fb154e02b8a360658234cfc50",
+  "verification_code_sha256": {
+    "audit.py": "3103759484c79c7305bb1b0708c0b574487165b65f76fbb00683e8ac51847905",
+    "contracts.py": "54583f9e9f52f04f34bf6327ce9b7fcafa09d45a4d23753adc37243de277f908",
+    "production.py": "2825de2ca55eb6fd8093fb3f7bce82f4a936af01fa9f9466f5abf0a73fb35baf",
+    "isolation.py": "d598995b87a06624ea2425a7467319d4f2e2e117520baa2e38a2961263ee9a4d",
+    "report.py": "9728da5521bdd7806351170ca0f14972fa9bda73ea934180802e3d9b87d7edd0",
+    "run.py": "18b043fc814e965c4d5cd91b1d66427292f63ff8f8eb5a0f48a0f53746cb09a9",
+    "planar.py": "8e2ac78419442073229a8fe317940499228a40d1b03fcc30b7fbcef8c3986fc3",
+    "historical-identities.json": "eea949c2d9fb418aef028471d57802fabeeb5a2ae90096419dab48e8516dd703",
+    "audit_planar.py": "3741105ac532bac481c9caff300cfc1b29990f6fb154e02b8a360658234cfc50"
+  }
+}

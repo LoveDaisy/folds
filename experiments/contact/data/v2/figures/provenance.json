@@ -1,0 +1,142 @@
+{
+  "camera": {
+    "elev": 16,
+    "azim": -76,
+    "projection": "ortho"
+  },
+  "xyz_limits": [
+    [
+      -0.25,
+      1.05
+    ],
+    [
+      -0.65,
+      0.65
+    ],
+    [
+      -0.4,
+      0.9
+    ]
+  ],
+  "box_aspect": [
+    1,
+    1,
+    1
+  ],
+  "coordinate_transform": "none",
+  "detail_xyz_limits": [
+    [
+      -0.18,
+      0.32
+    ],
+    [
+      -0.25,
+      0.25
+    ],
+    [
+      -0.1,
+      0.4
+    ]
+  ],
+  "selections": [
+    {
+      "figure": "sequence.png",
+      "name": "on",
+      "curvature": 0,
+      "state": 0
+    },
+    {
+      "figure": "sequence.png",
+      "name": "on",
+      "curvature": 2.0,
+      "state": 116
+    },
+    {
+      "figure": "sequence.png",
+      "name": "on",
+      "curvature": 4.0,
+      "state": 232
+    },
+    {
+      "figure": "sequence.png",
+      "name": "on",
+      "curvature": 6.0,
+      "state": 348
+    },
+    {
+      "figure": "sequence.png",
+      "name": "on",
+      "curvature": 6.5,
+      "state": 383
+    },
+    {
+      "figure": "sequence.png",
+      "name": "on",
+      "curvature": 8.0,
+      "state": 481
+    },
+    {
+      "figure": "contact_detail.png",
+      "name": "on",
+      "curvature": 8.0,
+      "state": 481
+    },
+    {
+      "figure": "contact_detail.png",
+      "name": "guard_only",
+      "curvature": 6.5,
+      "state": 383
+    },
+    {
+      "figure": "contact_detail.png",
+      "name": "off",
+      "curvature": 8.0,
+      "state": 464
+    },
+    {
+      "figure": "comparison.png",
+      "name": "on",
+      "curvature": 8.0,
+      "state": 481
+    },
+    {
+      "figure": "comparison.png",
+      "name": "guard_only",
+      "curvature": 6.5,
+      "state": 383
+    },
+    {
+      "figure": "comparison.png",
+      "name": "off",
+      "curvature": 8.0,
+      "state": 464
+    }
+  ],
+  "archives": {
+    "on": "54d82a0342e91e5d8a72cca31674dae77012a0ebb3a8a67eb484cc2711f3eee5",
+    "guard_only": "1a1b76635ce715f83f81b22f38ffa2a4a0d163a1eb7127de7b20a87911825673",
+    "off": "d7abcc43b5d97b2cdf9ce4e5915b29097948a12fc851f2c1444afad37e77e2bc"
+  },
+  "edge_archive": "22f8f2de3d1540144dfa476d7e01cbee464c7cef8eecd8b9a1cbd9ebf1ae0a47",
+  "edge_xyz_limits": [
+    [
+      -1.4,
+      1.4
+    ],
+    [
+      -1.4,
+      1.4
+    ],
+    [
+      -1.4,
+      1.4
+    ]
+  ],
+  "figures": {
+    "comparison.png": "b1408c4fd3e02a5d2f48fd163c2047891667c836cbcd56a98f122f8213c45a97",
+    "contact_detail.png": "456fc56ccc80a621f96a51001531a74300527d365fa9fd38809399d26b224b13",
+    "diagnostics.png": "42c960606a92241295b887077ce6709cc49b7e8da85681c8e3107dc4f7caaeb7",
+    "edge.png": "d5fda15e5b1ebf5d5a18ff45b8894440412b4bde90bc04f5a35eaeec03938353",
+    "sequence.png": "a14b79778bbae9644fd69d6de5d76968d42df06a0308e3716718b8cd274fe302"
+  }
+}

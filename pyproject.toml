@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling==1.28.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "folds"
+version = "0.1.0"
+description = "Recomputable discrete growing sheets and planar stability diagnostics"
+requires-python = "==3.12.*"
+dependencies = ["numpy==2.3.5", "scipy==1.17.0"]
+
+[dependency-groups]
+dev = ["pytest==9.0.2"]
+
+[project.scripts]
+folds = "folds.cli:main"
+
+[project.optional-dependencies]
+plot = [
+    "matplotlib==3.10.8",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

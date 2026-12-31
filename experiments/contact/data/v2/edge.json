@@ -1,0 +1,121 @@
+{
+  "source": "experiments/edge/data/v1/runs/area-p16-b10",
+  "sha256": "22f8f2de3d1540144dfa476d7e01cbee464c7cef8eecd8b9a1cbd9ebf1ae0a47",
+  "checker_sha256": "9d411fb282c1a8d5bc8bdac3e8e6ed0e427e29b520f3971c8eab891938e444a1",
+  "frames": [
+    {
+      "frame": 2,
+      "q": 0.06,
+      "downward_face_ids": [],
+      "static_certificate": {
+        "status": "certified_no_intersection",
+        "method": "triangle_sat_3d_v1",
+        "relative_tolerance": 1e-10,
+        "candidate_pairs": 11524,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "measured_minimum_gap": 0.03018604076504789,
+      "face_pair": [
+        62,
+        204
+      ],
+      "barycentric": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.6137334340176253,
+          0.0,
+          0.38626656598237474
+        ]
+      ],
+      "seconds": 6.94767970778048,
+      "interpretation": "static_no_intersection",
+      "path_status": "not_assessed",
+      "physical_contact": "not_modeled"
+    },
+    {
+      "frame": 3,
+      "q": 0.12,
+      "downward_face_ids": [
+        1621
+      ],
+      "static_certificate": {
+        "status": "certified_no_intersection",
+        "method": "triangle_sat_3d_v1",
+        "relative_tolerance": 1e-10,
+        "candidate_pairs": 11529,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "measured_minimum_gap": 0.03015882418289896,
+      "face_pair": [
+        73,
+        219
+      ],
+      "barycentric": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.6135443990623208,
+          0.38645560093767917,
+          0.0
+        ]
+      ],
+      "seconds": 6.686706458218396,
+      "interpretation": "static_no_intersection",
+      "path_status": "not_assessed",
+      "physical_contact": "not_modeled"
+    },
+    {
+      "frame": 4,
+      "q": 0.2,
+      "downward_face_ids": [
+        1331,
+        1475,
+        1476,
+        1477,
+        1478,
+        1479,
+        1480,
+        1619,
+        1621,
+        1622,
+        1641,
+        1642
+      ],
+      "static_certificate": {
+        "status": "certified_no_intersection",
+        "method": "triangle_sat_3d_v1",
+        "relative_tolerance": 1e-10,
+        "candidate_pairs": 11543,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "measured_minimum_gap": 0.030103394194629877,
+      "face_pair": [
+        73,
+        219
+      ],
+      "barycentric": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.6137607643690433,
+          0.3862392356309567,
+          0.0
+        ]
+      ],
+      "seconds": 6.819184250198305,
+      "interpretation": "static_no_intersection",
+      "path_status": "not_assessed",
+      "physical_contact": "not_modeled"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "selections": [
+    {
+      "run": "spread",
+      "frame": 0,
+      "q": 0.0,
+      "label": "spread",
+      "files": {
+        "config.json": "fcd846d36358799e5b381e93ea47e01b7ee95a23775836885711a0327cc82415",
+        "history.json": "79ec50e0b8492f736b5f59bfbee025af00f76a60525f5f67b871f4776a8bcdac",
+        "history.npz": "042c9b04b11a21007a910c7f883178a0e8d991fe17199c7dd9e32f77e0ba3db4",
+        "trials.jsonl": "743fd81b6bb5fd0f0ec563d63a46e40290497219ffa845675f4ae0d7e0ee847f",
+        "binding.json": "6ec249af62b3b0250a1bcf66fe607c5a2e47dbc8f04f790895f891d27a170d5c"
+      },
+      "replay_sha256": "11caae64ea1c7545283362af6b93c6f9c25c2b5b09737e4ae519bb34f4bc9910",
+      "faces": "all"
+    },
+    {
+      "run": "spread",
+      "frame": 1,
+      "q": 0.04,
+      "label": "spread",
+      "files": {
+        "config.json": "fcd846d36358799e5b381e93ea47e01b7ee95a23775836885711a0327cc82415",
+        "history.json": "79ec50e0b8492f736b5f59bfbee025af00f76a60525f5f67b871f4776a8bcdac",
+        "history.npz": "042c9b04b11a21007a910c7f883178a0e8d991fe17199c7dd9e32f77e0ba3db4",
+        "trials.jsonl": "743fd81b6bb5fd0f0ec563d63a46e40290497219ffa845675f4ae0d7e0ee847f",
+        "binding.json": "6ec249af62b3b0250a1bcf66fe607c5a2e47dbc8f04f790895f891d27a170d5c"
+      },
+      "replay_sha256": "11caae64ea1c7545283362af6b93c6f9c25c2b5b09737e4ae519bb34f4bc9910",
+      "faces": "all"
+    },
+    {
+      "run": "spread",
+      "frame": 2,
+      "q": 0.06,
+      "label": "spread",
+      "files": {
+        "config.json": "fcd846d36358799e5b381e93ea47e01b7ee95a23775836885711a0327cc82415",
+        "history.json": "79ec50e0b8492f736b5f59bfbee025af00f76a60525f5f67b871f4776a8bcdac",
+        "history.npz": "042c9b04b11a21007a910c7f883178a0e8d991fe17199c7dd9e32f77e0ba3db4",
+        "trials.jsonl": "743fd81b6bb5fd0f0ec563d63a46e40290497219ffa845675f4ae0d7e0ee847f",
+        "binding.json": "6ec249af62b3b0250a1bcf66fe607c5a2e47dbc8f04f790895f891d27a170d5c"
+      },
+      "replay_sha256": "11caae64ea1c7545283362af6b93c6f9c25c2b5b09737e4ae519bb34f4bc9910",
+      "faces": "all"
+    },
+    {
+      "run": "spread",
+      "frame": 3,
+      "q": 0.09,
+      "label": "spread",
+      "files": {
+        "config.json": "fcd846d36358799e5b381e93ea47e01b7ee95a23775836885711a0327cc82415",
+        "history.json": "79ec50e0b8492f736b5f59bfbee025af00f76a60525f5f67b871f4776a8bcdac",
+        "history.npz": "042c9b04b11a21007a910c7f883178a0e8d991fe17199c7dd9e32f77e0ba3db4",
+        "trials.jsonl": "743fd81b6bb5fd0f0ec563d63a46e40290497219ffa845675f4ae0d7e0ee847f",
+        "binding.json": "6ec249af62b3b0250a1bcf66fe607c5a2e47dbc8f04f790895f891d27a170d5c"
+      },
+      "replay_sha256": "11caae64ea1c7545283362af6b93c6f9c25c2b5b09737e4ae519bb34f4bc9910",
+      "faces": "all"
+    },
+    {
+      "run": "spread",
+      "frame": 4,
+      "q": 0.12,
+      "label": "spread",
+      "files": {
+        "config.json": "fcd846d36358799e5b381e93ea47e01b7ee95a23775836885711a0327cc82415",
+        "history.json": "79ec50e0b8492f736b5f59bfbee025af00f76a60525f5f67b871f4776a8bcdac",
+        "history.npz": "042c9b04b11a21007a910c7f883178a0e8d991fe17199c7dd9e32f77e0ba3db4",
+        "trials.jsonl": "743fd81b6bb5fd0f0ec563d63a46e40290497219ffa845675f4ae0d7e0ee847f",
+        "binding.json": "6ec249af62b3b0250a1bcf66fe607c5a2e47dbc8f04f790895f891d27a170d5c"
+      },
+      "replay_sha256": "11caae64ea1c7545283362af6b93c6f9c25c2b5b09737e4ae519bb34f4bc9910",
+      "faces": "all"
+    },
+    {
+      "run": "spread",
+      "frame": 5,
+      "q": 0.16,
+      "label": "spread",
+      "files": {
+        "config.json": "fcd846d36358799e5b381e93ea47e01b7ee95a23775836885711a0327cc82415",
+        "history.json": "79ec50e0b8492f736b5f59bfbee025af00f76a60525f5f67b871f4776a8bcdac",
+        "history.npz": "042c9b04b11a21007a910c7f883178a0e8d991fe17199c7dd9e32f77e0ba3db4",
+        "trials.jsonl": "743fd81b6bb5fd0f0ec563d63a46e40290497219ffa845675f4ae0d7e0ee847f",
+        "binding.json": "6ec249af62b3b0250a1bcf66fe607c5a2e47dbc8f04f790895f891d27a170d5c"
+      },
+      "replay_sha256": "11caae64ea1c7545283362af6b93c6f9c25c2b5b09737e4ae519bb34f4bc9910",
+      "faces": "all"
+    },
+    {
+      "run": "spread",
+      "frame": 6,
+      "q": 0.2,
+      "label": "spread",
+      "files": {
+        "config.json": "fcd846d36358799e5b381e93ea47e01b7ee95a23775836885711a0327cc82415",
+        "history.json": "79ec50e0b8492f736b5f59bfbee025af00f76a60525f5f67b871f4776a8bcdac",
+        "history.npz": "042c9b04b11a21007a910c7f883178a0e8d991fe17199c7dd9e32f77e0ba3db4",
+        "trials.jsonl": "743fd81b6bb5fd0f0ec563d63a46e40290497219ffa845675f4ae0d7e0ee847f",
+        "binding.json": "6ec249af62b3b0250a1bcf66fe607c5a2e47dbc8f04f790895f891d27a170d5c"
+      },
+      "replay_sha256": "11caae64ea1c7545283362af6b93c6f9c25c2b5b09737e4ae519bb34f4bc9910",
+      "faces": "all"
+    },
+    {
+      "run": "spread",
+      "frame": 7,
+      "q": 0.24,
+      "label": "spread",
+      "files": {
+        "config.json": "fcd846d36358799e5b381e93ea47e01b7ee95a23775836885711a0327cc82415",
+        "history.json": "79ec50e0b8492f736b5f59bfbee025af00f76a60525f5f67b871f4776a8bcdac",
+        "history.npz": "042c9b04b11a21007a910c7f883178a0e8d991fe17199c7dd9e32f77e0ba3db4",
+        "trials.jsonl": "743fd81b6bb5fd0f0ec563d63a46e40290497219ffa845675f4ae0d7e0ee847f",
+        "binding.json": "6ec249af62b3b0250a1bcf66fe607c5a2e47dbc8f04f790895f891d27a170d5c"
+      },
+      "replay_sha256": "11caae64ea1c7545283362af6b93c6f9c25c2b5b09737e4ae519bb34f4bc9910",
+      "faces": "all"
+    }
+  ],
+  "camera": [
+    28,
+    -63
+  ],
+  "limits": [
+    [
+      -0.9522185988683344,
+      1.340672527087555
+    ],
+    [
+      -1.0600694507531592,
+      1.2328216752027301
+    ],
+    [
+      -1.4743766056585417,
+      0.8185145202973476
+    ]
+  ],
+  "equal_xyz": true,
+  "coloring": "coral = actual face normal z < 0; other faces = actual z",
+  "geometry": "raw vertices/triangles; local view selects whole actual faces"
+}

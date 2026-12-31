@@ -1,0 +1,20 @@
+{
+  "schema": "frond.historical-sources/1",
+  "archive_manifest_sha256": "004efd6db6458b5d92122617588c844d49c9591b8cf709020497f50725814d73",
+  "sources": {
+    "experiments/frond/README.md": "e8c41bf25916c3b35945cc8d8bd8e1e9929ce264727464fd88b05d37bb3d5919",
+    "experiments/frond/RESULTS.md": "ccd2329677e531bb6ccc54b3674e15e5e8165c55b22df5f239150f84989cf206",
+    "experiments/frond/__init__.py": "297cb9286efee7487383571c88d7976761f5a2bb2d760f512097ec76c5afcd79",
+    "experiments/frond/audit.py": "445c8c74e343cbfa840b6eff8b538eae46d858c26f767220a3238b7915c288aa",
+    "experiments/frond/check-browser.mjs": "e63a608f2989d1fab627ab61aeb47186b7259429c8aaee3803168a09c4d4b4d0",
+    "experiments/frond/compare.py": "2af865fbf655179516a361758b194f43bf406d729130425e6e7fc9e4f18e5ab8",
+    "experiments/frond/conftest.py": "d458fbad5738c363aca4932183d39b8ed52d8a811494d59b65c1944c2a737fa7",
+    "experiments/frond/plot.py": "3a314a3cdd0607d5468503c8ccb4e5f3eb87feb1247b745243cc2e8294d6dcf2",
+    "experiments/frond/report.py": "76a823481ac242482f96d432dc162b38db8a26f709661551f380f0fc56cca7ec",
+    "experiments/frond/seal.py": "3eac5c8a465887babeea52700f442c870b8b221327cb9f6ade7769f8b79750f5",
+    "experiments/frond/spec.json": "3a8bd97f1b80acf3e3b44d564adc40b24d58d21f567bfee8c1df2f09bd89feb0",
+    "experiments/frond/study.py": "f56d2ce0bbf6811c23fdc7062ed1ef04d93ac3dc51d52babbcbd782f612d5ebb",
+    "experiments/frond/test_frond.py": "ce0ee0f619549014282a50478b696d434bf4e33d5a6605da435b94d54949679b",
+    "experiments/frond/viewer.html": "04e3f0813e993305f4a8eb79951a8419797cfe6d323f231bb247fe5e20bd46c2"
+  }
+}

@@ -1,0 +1,903 @@
+{
+  "schema": "overfold-audit/1",
+  "frames": [
+    {
+      "q": 0.0,
+      "force": 3.977466947196989e-17,
+      "candidate": true,
+      "z_span": 0.0,
+      "down_faces": 0,
+      "down_reference_fraction": 0.0,
+      "down_components": [],
+      "isolated_down_faces": 0,
+      "adjacent_angle_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_angle_pair": [
+        0,
+        1
+      ],
+      "max_angle_material_centers": [
+        [
+          -0.07152371805406578,
+          -0.11263052418207649
+        ],
+        [
+          -0.07687566502976666,
+          -0.1251896097492
+        ]
+      ],
+      "max_angle_face_quality": [
+        0.22597298780997382,
+        0.29992568701396716
+      ],
+      "face_quality_min": 0.17313211935049128,
+      "singular_value_over_lambda_min_max": [
+        0.9999999999999992,
+        1.0000000000000009
+      ],
+      "down_quality_min": null,
+      "gaps": {
+        "search_cutoff": 0.008,
+        "minimum_lower_bound": 0.005029172955734704,
+        "minimum": {
+          "face_pair": [
+            4994,
+            5184
+          ],
+          "lower": 0.005029172955734704,
+          "upper": 0.005029172955734713,
+          "material_vertex_distance": 0.005146391261956041,
+          "remote": false
+        },
+        "candidate_pairs": 12333,
+        "remote_below_cutoff": 0,
+        "remote_definition": "minimum pairwise material vertex distance > .15",
+        "maximum_primal_dual_difference": 1.1796119636642288e-16
+      }
+    },
+    {
+      "q": 0.04,
+      "force": 1.979249351986387e-08,
+      "candidate": true,
+      "z_span": 0.42579626150602823,
+      "down_faces": 0,
+      "down_reference_fraction": 0.0,
+      "down_components": [],
+      "isolated_down_faces": 0,
+      "adjacent_angle_deg": [
+        1.7980593347743257,
+        2.6438561887635137,
+        8.318618214977375
+      ],
+      "max_angle_pair": [
+        186,
+        187
+      ],
+      "max_angle_material_centers": [
+        [
+          -0.06907474952060716,
+          0.13890946479684882
+        ],
+        [
+          -0.06311640183150796,
+          0.12224778392249724
+        ]
+      ],
+      "max_angle_face_quality": [
+        0.2503750429343647,
+        0.17386441823263493
+      ],
+      "face_quality_min": 0.1732516050974119,
+      "singular_value_over_lambda_min_max": [
+        0.9932369859689345,
+        1.007195664607678
+      ],
+      "down_quality_min": null,
+      "gaps": {
+        "search_cutoff": 0.008,
+        "minimum_lower_bound": 0.005211980370340542,
+        "minimum": {
+          "face_pair": [
+            4994,
+            5184
+          ],
+          "lower": 0.005211980370340542,
+          "upper": 0.005211980370340543,
+          "material_vertex_distance": 0.005146391261956041,
+          "remote": false
+        },
+        "candidate_pairs": 11807,
+        "remote_below_cutoff": 0,
+        "remote_definition": "minimum pairwise material vertex distance > .15",
+        "maximum_primal_dual_difference": 2.6593310886724453e-15
+      }
+    },
+    {
+      "q": 0.06,
+      "force": 1.7405843904392645e-08,
+      "candidate": true,
+      "z_span": 0.5428712910898678,
+      "down_faces": 0,
+      "down_reference_fraction": 0.0,
+      "down_components": [],
+      "isolated_down_faces": 0,
+      "adjacent_angle_deg": [
+        2.3246577393070793,
+        3.4013050574408816,
+        11.536562811972187
+      ],
+      "max_angle_pair": [
+        186,
+        187
+      ],
+      "max_angle_material_centers": [
+        [
+          -0.06907474952060716,
+          0.13890946479684882
+        ],
+        [
+          -0.06311640183150796,
+          0.12224778392249724
+        ]
+      ],
+      "max_angle_face_quality": [
+        0.25097205739056533,
+        0.17387113053387002
+      ],
+      "face_quality_min": 0.1731825549377424,
+      "singular_value_over_lambda_min_max": [
+        0.9916217166600289,
+        1.0090104224033563
+      ],
+      "down_quality_min": null,
+      "gaps": {
+        "search_cutoff": 0.008,
+        "minimum_lower_bound": 0.005302222014753417,
+        "minimum": {
+          "face_pair": [
+            4994,
+            5184
+          ],
+          "lower": 0.005302222014753417,
+          "upper": 0.005302222014753505,
+          "material_vertex_distance": 0.005146391261956041,
+          "remote": false
+        },
+        "candidate_pairs": 11596,
+        "remote_below_cutoff": 0,
+        "remote_definition": "minimum pairwise material vertex distance > .15",
+        "maximum_primal_dual_difference": 6.1287780406260595e-15
+      }
+    },
+    {
+      "q": 0.09,
+      "force": 1.5556472261807516e-08,
+      "candidate": true,
+      "z_span": 0.535849175676456,
+      "down_faces": 0,
+      "down_reference_fraction": 0.0,
+      "down_components": [],
+      "isolated_down_faces": 0,
+      "adjacent_angle_deg": [
+        14.505989853223893,
+        25.220998308402393,
+        56.80013239488071
+      ],
+      "max_angle_pair": [
+        2687,
+        2879
+      ],
+      "max_angle_material_centers": [
+        [
+          -0.40249853982205525,
+          0.636267817847128
+        ],
+        [
+          -0.41631846693472835,
+          0.6573982066567399
+        ]
+      ],
+      "max_angle_face_quality": [
+        0.9009574807414436,
+        0.848461889652536
+      ],
+      "face_quality_min": 0.17272238194574532,
+      "singular_value_over_lambda_min_max": [
+        0.9551161325248831,
+        1.0448480648102305
+      ],
+      "down_quality_min": null,
+      "gaps": {
+        "search_cutoff": 0.008,
+        "minimum_lower_bound": 0.005374550685141615,
+        "minimum": {
+          "face_pair": [
+            187,
+            190
+          ],
+          "lower": 0.005374550685141615,
+          "upper": 0.005374550685141616,
+          "material_vertex_distance": 0.005374550685141616,
+          "remote": false
+        },
+        "candidate_pairs": 11090,
+        "remote_below_cutoff": 0,
+        "remote_definition": "minimum pairwise material vertex distance > .15",
+        "maximum_primal_dual_difference": 9.43689570931383e-16
+      }
+    },
+    {
+      "q": 0.12,
+      "force": 1.829825800227802e-08,
+      "candidate": true,
+      "z_span": 0.5572903706260914,
+      "down_faces": 0,
+      "down_reference_fraction": 0.0,
+      "down_components": [],
+      "isolated_down_faces": 0,
+      "adjacent_angle_deg": [
+        21.115554012379736,
+        37.05234592434369,
+        75.73231174677338
+      ],
+      "max_angle_pair": [
+        3455,
+        3647
+      ],
+      "max_angle_material_centers": [
+        [
+          -0.4784072709742979,
+          0.756142018350621
+        ],
+        [
+          -0.49008485021795173,
+          0.7739968006343263
+        ]
+      ],
+      "max_angle_face_quality": [
+        0.8972860044573371,
+        0.8353195293802885
+      ],
+      "face_quality_min": 0.1715200908812236,
+      "singular_value_over_lambda_min_max": [
+        0.9205863474052738,
+        1.0803098281525938
+      ],
+      "down_quality_min": null,
+      "gaps": {
+        "search_cutoff": 0.008,
+        "minimum_lower_bound": 0.005374550685141615,
+        "minimum": {
+          "face_pair": [
+            187,
+            191
+          ],
+          "lower": 0.005374550685141615,
+          "upper": 0.005374550685141616,
+          "material_vertex_distance": 0.005374550685141616,
+          "remote": false
+        },
+        "candidate_pairs": 10946,
+        "remote_below_cutoff": 0,
+        "remote_definition": "minimum pairwise material vertex distance > .15",
+        "maximum_primal_dual_difference": 3.7470027081099033e-16
+      }
+    },
+    {
+      "q": 0.16,
+      "force": 1.7640820784001574e-08,
+      "candidate": true,
+      "z_span": 0.5895680957090769,
+      "down_faces": 38,
+      "down_reference_fraction": 0.005958933379202051,
+      "down_components": [
+        {
+          "faces": 8,
+          "reference_area": 0.0030913175399857654,
+          "reference_fraction": 0.0014522476089114968
+        },
+        {
+          "faces": 8,
+          "reference_area": 0.0030819751812575366,
+          "reference_fraction": 0.0014478587300761228
+        },
+        {
+          "faces": 4,
+          "reference_area": 0.0013258300666929102,
+          "reference_fraction": 0.0006228520749720895
+        },
+        {
+          "faces": 2,
+          "reference_area": 0.0008863240831017285,
+          "reference_fraction": 0.00041637975191998134
+        },
+        {
+          "faces": 4,
+          "reference_area": 0.0007338595571691503,
+          "reference_fraction": 0.0003447545499258727
+        },
+        {
+          "faces": 2,
+          "reference_area": 0.000673424607744439,
+          "reference_fraction": 0.0003163632540911755
+        },
+        {
+          "faces": 2,
+          "reference_area": 0.0004436551635582872,
+          "reference_fraction": 0.00020842153616536216
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.000367397795595991,
+          "reference_fraction": 0.00017259714127461964
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.00036191477776262494,
+          "reference_fraction": 0.00017002131416041073
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.0003560056890967872,
+          "reference_fraction": 0.00016724532632518872
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.00035047588828260887,
+          "reference_fraction": 0.00016464752137429898
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.0003103294437602548,
+          "reference_fraction": 0.000145787414863159
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.00030680925836868485,
+          "reference_fraction": 0.0001441336925419457
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.0002327991515576297,
+          "reference_fraction": 0.00010936502214125491
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.0001623270392159803,
+          "reference_fraction": 7.625844045907224e-05
+        }
+      ],
+      "isolated_down_faces": 8,
+      "adjacent_angle_deg": [
+        26.629669447861325,
+        48.11529147936651,
+        87.97388978016812
+      ],
+      "max_angle_pair": [
+        3455,
+        3647
+      ],
+      "max_angle_material_centers": [
+        [
+          -0.4784072709742979,
+          0.756142018350621
+        ],
+        [
+          -0.49008485021795173,
+          0.7739968006343263
+        ]
+      ],
+      "max_angle_face_quality": [
+        0.9082409600880509,
+        0.8493862696125921
+      ],
+      "face_quality_min": 0.17031488688097676,
+      "singular_value_over_lambda_min_max": [
+        0.8818646832207545,
+        1.1131805329193718
+      ],
+      "down_quality_min": 0.2412015770112867,
+      "gaps": {
+        "search_cutoff": 0.008,
+        "minimum_lower_bound": 0.005374550685141615,
+        "minimum": {
+          "face_pair": [
+            187,
+            191
+          ],
+          "lower": 0.005374550685141615,
+          "upper": 0.005374550685141616,
+          "material_vertex_distance": 0.005374550685141616,
+          "remote": false
+        },
+        "candidate_pairs": 10935,
+        "remote_below_cutoff": 0,
+        "remote_definition": "minimum pairwise material vertex distance > .15",
+        "maximum_primal_dual_difference": 5.377642775528102e-16
+      }
+    },
+    {
+      "q": 0.2,
+      "force": 1.9129669888089802e-08,
+      "candidate": true,
+      "z_span": 0.6573613570920424,
+      "down_faces": 113,
+      "down_reference_fraction": 0.015115693981328173,
+      "down_components": [
+        {
+          "faces": 18,
+          "reference_area": 0.0069373854040947645,
+          "reference_fraction": 0.0032590638893863137
+        },
+        {
+          "faces": 22,
+          "reference_area": 0.004987080915171074,
+          "reference_fraction": 0.002342844512355952
+        },
+        {
+          "faces": 12,
+          "reference_area": 0.0044623448001796595,
+          "reference_fraction": 0.002096332545064071
+        },
+        {
+          "faces": 13,
+          "reference_area": 0.004206336635084033,
+          "reference_fraction": 0.0019760643290646055
+        },
+        {
+          "faces": 12,
+          "reference_area": 0.002420851412589513,
+          "reference_fraction": 0.00113727419780995
+        },
+        {
+          "faces": 7,
+          "reference_area": 0.0016934110763589549,
+          "reference_fraction": 0.0007955352870536427
+        },
+        {
+          "faces": 6,
+          "reference_area": 0.001459715825300188,
+          "reference_fraction": 0.0006857492928378467
+        },
+        {
+          "faces": 2,
+          "reference_area": 0.0008695155422593705,
+          "reference_fraction": 0.0004084833896304839
+        },
+        {
+          "faces": 4,
+          "reference_area": 0.000773865693128713,
+          "reference_fraction": 0.0003635487418966305
+        },
+        {
+          "faces": 2,
+          "reference_area": 0.0006833750097815914,
+          "reference_fraction": 0.000321037781175258
+        },
+        {
+          "faces": 2,
+          "reference_area": 0.0006082995962231828,
+          "reference_fraction": 0.0002857686480571045
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.00037820034167955057,
+          "reference_fraction": 0.00017767199091949884
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.00037511530421162424,
+          "reference_fraction": 0.0001762226935800159
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.00036191477776262494,
+          "reference_fraction": 0.00017002131416041073
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.0003373502917362662,
+          "reference_fraction": 0.00015848134272930254
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.0003014488048678074,
+          "reference_fraction": 0.00014161544403507557
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.0002418127886953625,
+          "reference_fraction": 0.00011359947324876832
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.00021607608994060753,
+          "reference_fraction": 0.00010150881651602758
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.00016886221495764984,
+          "reference_fraction": 7.932855319317193e-05
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.000165677632246028,
+          "reference_fraction": 7.783249121684225e-05
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.00014410660828411014,
+          "reference_fraction": 6.769879658170228e-05
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.00013464307585378397,
+          "reference_fraction": 6.325299243313822e-05
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.0001283538484542792,
+          "reference_fraction": 6.029842198390719e-05
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.00012018116500123236,
+          "reference_fraction": 5.6459036398454694e-05
+        }
+      ],
+      "isolated_down_faces": 13,
+      "adjacent_angle_deg": [
+        30.471050498614822,
+        57.13841336764561,
+        116.42850566119287
+      ],
+      "max_angle_pair": [
+        2687,
+        2879
+      ],
+      "max_angle_material_centers": [
+        [
+          -0.40249853982205525,
+          0.636267817847128
+        ],
+        [
+          -0.41631846693472835,
+          0.6573982066567399
+        ]
+      ],
+      "max_angle_face_quality": [
+        0.9292209853055896,
+        0.887268372987833
+      ],
+      "face_quality_min": 0.16936506829588513,
+      "singular_value_over_lambda_min_max": [
+        0.8495383315827277,
+        1.1424434168434165
+      ],
+      "down_quality_min": 0.2319336185404865,
+      "gaps": {
+        "search_cutoff": 0.008,
+        "minimum_lower_bound": 0.005374547984841904,
+        "minimum": {
+          "face_pair": [
+            185,
+            188
+          ],
+          "lower": 0.005374547984841904,
+          "upper": 0.005374547984841904,
+          "material_vertex_distance": 0.005374550685141727,
+          "remote": false
+        },
+        "candidate_pairs": 10946,
+        "remote_below_cutoff": 0,
+        "remote_definition": "minimum pairwise material vertex distance > .15",
+        "maximum_primal_dual_difference": 6.036837696399289e-16
+      }
+    },
+    {
+      "q": 0.24,
+      "force": 1.991418122406594e-08,
+      "candidate": true,
+      "z_span": 0.674455862819813,
+      "down_faces": 178,
+      "down_reference_fraction": 0.02351022802771308,
+      "down_components": [
+        {
+          "faces": 21,
+          "reference_area": 0.008008099505442892,
+          "reference_fraction": 0.0037620668883981204
+        },
+        {
+          "faces": 16,
+          "reference_area": 0.006014889685817422,
+          "reference_fraction": 0.002825691327761495
+        },
+        {
+          "faces": 25,
+          "reference_area": 0.0056741873784506465,
+          "reference_fraction": 0.002665635265961287
+        },
+        {
+          "faces": 18,
+          "reference_area": 0.00558172991300061,
+          "reference_fraction": 0.0026222003449643152
+        },
+        {
+          "faces": 22,
+          "reference_area": 0.004937214974028906,
+          "reference_fraction": 0.00231941835413923
+        },
+        {
+          "faces": 8,
+          "reference_area": 0.0019756564336904066,
+          "reference_fraction": 0.0009281292829822716
+        },
+        {
+          "faces": 8,
+          "reference_area": 0.00192113078869905,
+          "reference_fraction": 0.0009025140763466507
+        },
+        {
+          "faces": 5,
+          "reference_area": 0.0013164875690653802,
+          "reference_fraction": 0.000618463130884222
+        },
+        {
+          "faces": 3,
+          "reference_area": 0.0013131023544743646,
+          "reference_fraction": 0.000616872815514848
+        },
+        {
+          "faces": 3,
+          "reference_area": 0.0012097175586439843,
+          "reference_fraction": 0.0005683044233647603
+        },
+        {
+          "faces": 5,
+          "reference_area": 0.0010299592242387797,
+          "reference_fraction": 0.00048385706137584156
+        },
+        {
+          "faces": 4,
+          "reference_area": 0.0010054571503302753,
+          "reference_fraction": 0.00047234641008016065
+        },
+        {
+          "faces": 4,
+          "reference_area": 0.0009698682836005985,
+          "reference_fraction": 0.0004556273749297694
+        },
+        {
+          "faces": 4,
+          "reference_area": 0.0008715405119128801,
+          "reference_fraction": 0.00040943468541274807
+        },
+        {
+          "faces": 2,
+          "reference_area": 0.0008446033345287452,
+          "reference_fraction": 0.0003967800645461014
+        },
+        {
+          "faces": 2,
+          "reference_area": 0.000787877666310747,
+          "reference_fraction": 0.00037013132498184617
+        },
+        {
+          "faces": 2,
+          "reference_area": 0.000785448285398796,
+          "reference_fraction": 0.0003689900437724974
+        },
+        {
+          "faces": 2,
+          "reference_area": 0.0006119661321095289,
+          "reference_fraction": 0.0002874911233140329
+        },
+        {
+          "faces": 2,
+          "reference_area": 0.0006082995962231828,
+          "reference_fraction": 0.0002857686480571045
+        },
+        {
+          "faces": 2,
+          "reference_area": 0.0006045915338448094,
+          "reference_fraction": 0.0002840266643711735
+        },
+        {
+          "faces": 2,
+          "reference_area": 0.0005943768492965699,
+          "reference_fraction": 0.0002792279819262008
+        },
+        {
+          "faces": 2,
+          "reference_area": 0.00046844264012343474,
+          "reference_fraction": 0.0002200662647016778
+        },
+        {
+          "faces": 2,
+          "reference_area": 0.000428547737357682,
+          "reference_fraction": 0.0002013243281649389
+        },
+        {
+          "faces": 2,
+          "reference_area": 0.00038082812790409123,
+          "reference_fraction": 0.00017890647951924888
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.00037511530421162424,
+          "reference_fraction": 0.0001762226935800159
+        },
+        {
+          "faces": 2,
+          "reference_area": 0.00036303950653364777,
+          "reference_fraction": 0.00017054969231867633
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.00022837223497489958,
+          "reference_fraction": 0.00010728533316108302
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.00022209893000888989,
+          "reference_fraction": 0.00010433824279620833
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.00016886221495764984,
+          "reference_fraction": 7.932855319317193e-05
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.000165677632246028,
+          "reference_fraction": 7.783249121684225e-05
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.0001312270960199405,
+          "reference_fraction": 6.164822408384339e-05
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.00012018116500123236,
+          "reference_fraction": 5.6459036398454694e-05
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.00011352300719669485,
+          "reference_fraction": 5.333114881449607e-05
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.00010893088374150869,
+          "reference_fraction": 5.1173848497929035e-05
+        },
+        {
+          "faces": 1,
+          "reference_area": 0.00010384459568167345,
+          "reference_fraction": 4.878439818181404e-05
+        }
+      ],
+      "isolated_down_faces": 10,
+      "adjacent_angle_deg": [
+        33.96467192213126,
+        63.07492044592289,
+        135.6641296601303
+      ],
+      "max_angle_pair": [
+        4798,
+        4799
+      ],
+      "max_angle_material_centers": [
+        [
+          -0.562319161906762,
+          0.9182968671601582
+        ],
+        [
+          -0.5730265461311093,
+          0.9051497441986059
+        ]
+      ],
+      "max_angle_face_quality": [
+        0.4903946704590075,
+        0.6294085222649534
+      ],
+      "face_quality_min": 0.16856320913627384,
+      "singular_value_over_lambda_min_max": [
+        0.821535196178297,
+        1.1669480548867024
+      ],
+      "down_quality_min": 0.23437108089179173,
+      "gaps": {
+        "search_cutoff": 0.008,
+        "minimum_lower_bound": 0.0024456493222642134,
+        "minimum": {
+          "face_pair": [
+            4799,
+            5183
+          ],
+          "lower": 0.0024456493222642134,
+          "upper": 0.0024456493222643565,
+          "material_vertex_distance": 0.015980643651325448,
+          "remote": false
+        },
+        "candidate_pairs": 10944,
+        "remote_below_cutoff": 0,
+        "remote_definition": "minimum pairwise material vertex distance > .15",
+        "maximum_primal_dual_difference": 4.0939474033052647e-16
+      }
+    }
+  ],
+  "events": 12715,
+  "active": 0,
+  "path_rejections": 3,
+  "independent_static": [
+    {
+      "frame": 0,
+      "certificate": {
+        "status": "certified_no_intersection",
+        "method": "triangle_sat_3d_v1",
+        "relative_tolerance": 1e-10,
+        "candidate_pairs": 40064,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      }
+    },
+    {
+      "frame": 7,
+      "certificate": {
+        "status": "certified_no_intersection",
+        "method": "triangle_sat_3d_v1",
+        "relative_tolerance": 1e-10,
+        "candidate_pairs": 39190,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      }
+    }
+  ],
+  "independent_planar_spectrum": [
+    {
+      "frame": 1,
+      "lowest_values": [
+        -0.027619453919015605,
+        -0.024403655885219602,
+        -0.02140776150068474,
+        -0.01993668957582185,
+        -0.01859420295780333,
+        -0.017304760682933663,
+        -0.016472529303399402,
+        -0.016150018719997345,
+        -0.015402504369997624,
+        -0.014916719307976254,
+        -0.013647820256432998,
+        -0.013607959169119338,
+        -0.013133052389866895,
+        -0.012711657504937121,
+        -0.012645275281927626,
+        -0.012444813600023169
+      ],
+      "orthogonality_error": 2.886579864025407e-15
+    }
+  ],
+  "independent_energy_force": [
+    {
+      "frame": 0,
+      "dense_energy": [
+        1.0311387583805052e-32,
+        0.0
+      ],
+      "force_directional": 0.000637120764859627,
+      "analytic": 0.0006371207643277308
+    },
+    {
+      "frame": 7,
+      "dense_energy": [
+        0.006896278240481052,
+        0.00022744273703082077
+      ],
+      "force_directional": 0.0006305763816921023,
+      "analytic": 0.0006305763843508015
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "specified fields on unchanged material triangles; not deformed geometry",
+  "frames": [
+    7,
+    7
+  ],
+  "files": {
+    "narrow": {
+      "config.json": "727ec7ce57156ce6fbb4f36df116b6f92de33a3f473af782a08f11b0dcb337a2",
+      "history.json": "276971c059c23026c6458a882e8f672f801f15dee563ede341c3e3af46563e6a",
+      "history.npz": "4b1cc852f855b7a97a9ae401d0d56ce8063a4cd8b9ae759cfce1433d309272db",
+      "trials.jsonl": "2a76f59ea931d589231c688cc39086d4cbe232b50942e3e06da05c046f32fa28",
+      "binding.json": "f1b54763697be90a60b650b4737f3fa21afa433795b98c011c6ee6b2d063260d"
+    },
+    "spread": {
+      "config.json": "fcd846d36358799e5b381e93ea47e01b7ee95a23775836885711a0327cc82415",
+      "history.json": "79ec50e0b8492f736b5f59bfbee025af00f76a60525f5f67b871f4776a8bcdac",
+      "history.npz": "042c9b04b11a21007a910c7f883178a0e8d991fe17199c7dd9e32f77e0ba3db4",
+      "trials.jsonl": "743fd81b6bb5fd0f0ec563d63a46e40290497219ffa845675f4ae0d7e0ee847f",
+      "binding.json": "6ec249af62b3b0250a1bcf66fe607c5a2e47dbc8f04f790895f891d27a170d5c"
+    }
+  }
+}

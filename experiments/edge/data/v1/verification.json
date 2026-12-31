@@ -1,0 +1,486 @@
+{
+  "schema": "edge.audit/1",
+  "numerical_audit": "passed",
+  "figure_provenance_audit": "passed",
+  "total_frames": 82,
+  "runs": [
+    {
+      "id": "area-p3-b10",
+      "frames": 5,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "preflights": 2,
+      "max_preflight_eigenvalue_error": 4.5102810375396984e-17,
+      "max_preflight_energy_difference_error": 1.2572298316998465e-08,
+      "max_area_reconstruction_error": 2.914335439641036e-16,
+      "accepted_perturbations": [
+        {
+          "frame": 1,
+          "actual_free_height_rms": 0.0025,
+          "backtracks": 2,
+          "cluster_size": 31
+        }
+      ],
+      "preflight_spectrum_sizes": [
+        16,
+        32
+      ]
+    },
+    {
+      "id": "area-p16-b10",
+      "frames": 5,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [
+        {
+          "frame": 3,
+          "g": 0.5970869278920757,
+          "kind": "intersection_certificate_unavailable"
+        },
+        {
+          "frame": 4,
+          "g": 0.8626118170914907,
+          "kind": "intersection_certificate_unavailable"
+        }
+      ],
+      "preflights": 2,
+      "max_preflight_eigenvalue_error": 4.85722573273506e-17,
+      "max_preflight_energy_difference_error": 1.5469556156888498e-08,
+      "max_area_reconstruction_error": 1.3877787807814457e-16,
+      "accepted_perturbations": [
+        {
+          "frame": 1,
+          "actual_free_height_rms": 0.0025,
+          "backtracks": 2,
+          "cluster_size": 13
+        }
+      ],
+      "preflight_spectrum_sizes": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "area-p3",
+      "frames": 5,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "preflights": 2,
+      "max_preflight_eigenvalue_error": 2.7269039890726043e-16,
+      "max_preflight_energy_difference_error": 3.4463555793895484e-10,
+      "max_area_reconstruction_error": 2.914335439641036e-16,
+      "accepted_perturbations": [
+        {
+          "frame": 1,
+          "actual_free_height_rms": 0.005,
+          "backtracks": 1,
+          "cluster_size": 4
+        }
+      ],
+      "preflight_spectrum_sizes": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "area-p16",
+      "frames": 5,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [
+        {
+          "frame": 3,
+          "g": 0.5970869278920757,
+          "kind": "intersection_certificate_unavailable"
+        },
+        {
+          "frame": 4,
+          "g": 0.8626118170914907,
+          "kind": "intersection_certificate_unavailable"
+        }
+      ],
+      "preflights": 2,
+      "max_preflight_eigenvalue_error": 2.7269039890726043e-16,
+      "max_preflight_energy_difference_error": 5.020372818853591e-09,
+      "max_area_reconstruction_error": 1.3877787807814457e-16,
+      "accepted_perturbations": [
+        {
+          "frame": 1,
+          "actual_free_height_rms": 0.0025,
+          "backtracks": 2,
+          "cluster_size": 9
+        }
+      ],
+      "preflight_spectrum_sizes": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "area-p8",
+      "frames": 5,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [
+        {
+          "frame": 4,
+          "g": 0.5142039094620947,
+          "kind": "intersection_certificate_unavailable"
+        }
+      ],
+      "preflights": 2,
+      "max_preflight_eigenvalue_error": 2.7269039890726043e-16,
+      "max_preflight_energy_difference_error": 1.6392940425241642e-09,
+      "max_area_reconstruction_error": 3.608224830031759e-16,
+      "accepted_perturbations": [
+        {
+          "frame": 1,
+          "actual_free_height_rms": 0.0024999999999999996,
+          "backtracks": 2,
+          "cluster_size": 6
+        }
+      ],
+      "preflight_spectrum_sizes": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "g-p16",
+      "frames": 7,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [
+        {
+          "frame": 6,
+          "g": 0.65,
+          "kind": "intersection_certificate_unavailable"
+        }
+      ],
+      "preflights": 2,
+      "max_preflight_eigenvalue_error": 2.7269039890726043e-16,
+      "max_preflight_energy_difference_error": 4.8045834102677584e-11,
+      "max_area_reconstruction_error": 2.498001805406602e-16,
+      "accepted_perturbations": [
+        {
+          "frame": 1,
+          "actual_free_height_rms": 0.005,
+          "backtracks": 1,
+          "cluster_size": 2
+        }
+      ],
+      "preflight_spectrum_sizes": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "g-p3",
+      "frames": 7,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "preflights": 2,
+      "max_preflight_eigenvalue_error": 2.7269039890726043e-16,
+      "max_preflight_energy_difference_error": 3.4633181457237316e-10,
+      "max_area_reconstruction_error": 3.0531133177191805e-16,
+      "accepted_perturbations": [
+        {
+          "frame": 1,
+          "actual_free_height_rms": 0.005,
+          "backtracks": 1,
+          "cluster_size": 4
+        }
+      ],
+      "preflight_spectrum_sizes": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "p16-seed19",
+      "frames": 5,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [
+        {
+          "frame": 3,
+          "g": 0.5970869278920757,
+          "kind": "intersection_certificate_unavailable"
+        },
+        {
+          "frame": 4,
+          "g": 0.8626118170914907,
+          "kind": "intersection_certificate_unavailable"
+        }
+      ],
+      "preflights": 2,
+      "max_preflight_eigenvalue_error": 2.7269039890726043e-16,
+      "max_preflight_energy_difference_error": 5.020372818853591e-09,
+      "max_area_reconstruction_error": 1.3877787807814457e-16,
+      "accepted_perturbations": [
+        {
+          "frame": 1,
+          "actual_free_height_rms": 0.0025,
+          "backtracks": 2,
+          "cluster_size": 9
+        }
+      ],
+      "preflight_spectrum_sizes": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "p16-halfperturb",
+      "frames": 5,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [
+        {
+          "frame": 3,
+          "g": 0.5970869278920757,
+          "kind": "intersection_certificate_unavailable"
+        },
+        {
+          "frame": 4,
+          "g": 0.8626118170914907,
+          "kind": "intersection_certificate_unavailable"
+        }
+      ],
+      "preflights": 2,
+      "max_preflight_eigenvalue_error": 2.7269039890726043e-16,
+      "max_preflight_energy_difference_error": 5.020372818853591e-09,
+      "max_area_reconstruction_error": 1.3877787807814457e-16,
+      "accepted_perturbations": [
+        {
+          "frame": 1,
+          "actual_free_height_rms": 0.0025,
+          "backtracks": 1,
+          "cluster_size": 9
+        }
+      ],
+      "preflight_spectrum_sizes": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "p16-refined",
+      "frames": 5,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [
+        {
+          "frame": 3,
+          "g": 0.5582167210154273,
+          "kind": "intersection_certificate_unavailable"
+        },
+        {
+          "frame": 4,
+          "g": 0.7998610240595203,
+          "kind": "intersection_certificate_unavailable"
+        }
+      ],
+      "preflights": 2,
+      "max_preflight_eigenvalue_error": 7.678319785542342e-16,
+      "max_preflight_energy_difference_error": 2.833061962109751e-10,
+      "max_area_reconstruction_error": 1.6653345369377348e-16,
+      "accepted_perturbations": [
+        {
+          "frame": 1,
+          "actual_free_height_rms": 0.005,
+          "backtracks": 1,
+          "cluster_size": 4
+        }
+      ],
+      "preflight_spectrum_sizes": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "p16-forward",
+      "frames": 5,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [
+        {
+          "frame": 3,
+          "g": 0.5970869278920757,
+          "kind": "intersection_certificate_unavailable"
+        },
+        {
+          "frame": 4,
+          "g": 0.8626118170914905,
+          "kind": "intersection_certificate_unavailable"
+        }
+      ],
+      "preflights": 2,
+      "max_preflight_eigenvalue_error": 2.2898349882893854e-16,
+      "max_preflight_energy_difference_error": 3.3570370754076873e-09,
+      "max_area_reconstruction_error": 2.498001805406602e-16,
+      "accepted_perturbations": [
+        {
+          "frame": 1,
+          "actual_free_height_rms": 0.0025,
+          "backtracks": 2,
+          "cluster_size": 8
+        }
+      ],
+      "preflight_spectrum_sizes": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "p16-halfstep",
+      "frames": 9,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [
+        {
+          "frame": 4,
+          "g": 0.33982882133209835,
+          "kind": "intersection_certificate_unavailable"
+        },
+        {
+          "frame": 5,
+          "g": 0.4763872235731357,
+          "kind": "intersection_certificate_unavailable"
+        },
+        {
+          "frame": 6,
+          "g": 0.5970869278920757,
+          "kind": "intersection_certificate_unavailable"
+        },
+        {
+          "frame": 7,
+          "g": 0.7386006001542226,
+          "kind": "intersection_certificate_unavailable"
+        },
+        {
+          "frame": 8,
+          "g": 0.8626118170914907,
+          "kind": "intersection_certificate_unavailable"
+        }
+      ],
+      "preflights": 2,
+      "max_preflight_eigenvalue_error": 2.7269039890726043e-16,
+      "max_preflight_energy_difference_error": 5.050126627645368e-10,
+      "max_area_reconstruction_error": 2.498001805406602e-16,
+      "accepted_perturbations": [
+        {
+          "frame": 1,
+          "actual_free_height_rms": 0.005,
+          "backtracks": 1,
+          "cluster_size": 4
+        }
+      ],
+      "preflight_spectrum_sizes": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "low-seed19",
+      "frames": 3,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "preflights": 2,
+      "max_preflight_eigenvalue_error": 4.85722573273506e-17,
+      "max_preflight_energy_difference_error": 1.5469556156888498e-08,
+      "max_area_reconstruction_error": 5.551115123125783e-17,
+      "accepted_perturbations": [
+        {
+          "frame": 1,
+          "actual_free_height_rms": 0.0024999999999999996,
+          "backtracks": 2,
+          "cluster_size": 13
+        }
+      ],
+      "preflight_spectrum_sizes": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "low-smallperturb",
+      "frames": 3,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "preflights": 2,
+      "max_preflight_eigenvalue_error": 4.85722573273506e-17,
+      "max_preflight_energy_difference_error": 1.5469556156888498e-08,
+      "max_area_reconstruction_error": 5.551115123125783e-17,
+      "accepted_perturbations": [
+        {
+          "frame": 1,
+          "actual_free_height_rms": 0.00125,
+          "backtracks": 0,
+          "cluster_size": 13
+        }
+      ],
+      "preflight_spectrum_sizes": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "low-refined",
+      "frames": 3,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "preflights": 2,
+      "max_preflight_eigenvalue_error": 2.1510571102112408e-16,
+      "max_preflight_energy_difference_error": 1.5833583243141103e-08,
+      "max_area_reconstruction_error": 5.551115123125783e-17,
+      "accepted_perturbations": [
+        {
+          "frame": 1,
+          "actual_free_height_rms": 0.0012499999999999998,
+          "backtracks": 3,
+          "cluster_size": 33
+        }
+      ],
+      "preflight_spectrum_sizes": [
+        16,
+        64
+      ]
+    },
+    {
+      "id": "low-halfstep",
+      "frames": 5,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "preflights": 2,
+      "max_preflight_eigenvalue_error": 5.204170427930421e-17,
+      "max_preflight_energy_difference_error": 1.664149815866489e-08,
+      "max_area_reconstruction_error": 2.498001805406602e-16,
+      "accepted_perturbations": [
+        {
+          "frame": 1,
+          "actual_free_height_rms": 0.0025,
+          "backtracks": 2,
+          "cluster_size": 19
+        }
+      ],
+      "preflight_spectrum_sizes": [
+        16,
+        32
+      ]
+    }
+  ],
+  "artifact_sha256": {
+    "index.json": "c6e8dc37502cfd29990b3c903e4de1d9fbda08170998711a8e8e51cf4d5df938",
+    "geometry.bin": "91ac0b106f6f0447df4fe90eefc52c3481e36b243ac2efc94331dedb6d911349",
+    "manifest.json": "aeb8c7cec05c8625577ec19819cc5ebd046ae17af919e9708266526d0b2354d8"
+  },
+  "note": "Consistency audit; negative findings remain data. No nonplanar stability, continuous collision or contact claim."
+}

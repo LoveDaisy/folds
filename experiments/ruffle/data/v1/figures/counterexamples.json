@@ -1,0 +1,85 @@
+{
+  "selections": [
+    {
+      "archive": "experiments/ruffle/data/v1/runs/coarse",
+      "frame": 5,
+      "label": "coarse",
+      "sha256": "abfa0f23ba5ccb330a2f4fc064221b28be0391ac74a0f3e8ee2202188e22d1fd",
+      "metadata_sha256": "378f59ec251ebbad2fc4a76e7c42914d4690dd981b3baa1e398ef309c93ea646",
+      "camera": [
+        31,
+        -64
+      ],
+      "force_inf": 1.9838784150654577e-08,
+      "geometry": {
+        "status": "certified_no_intersection",
+        "method": "triangle_sat_3d_v1",
+        "relative_tolerance": 1e-10,
+        "candidate_pairs": 27196,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "sector": false
+    },
+    {
+      "archive": "experiments/ruffle/data/v1/runs/softer",
+      "frame": 5,
+      "label": "softer",
+      "sha256": "0dbbd2563e6c0db7c8d1f1fa30ce92e9340b2d647f4ba7ebc38f1edf564e6243",
+      "metadata_sha256": "5912e6fd68fdac3425443a2a79ce46ebd23103ffee0a16e5d69f26a23fc47f4b",
+      "camera": [
+        31,
+        -64
+      ],
+      "force_inf": 1.7327860621262598e-08,
+      "geometry": {
+        "status": "certified_no_intersection",
+        "method": "triangle_sat_3d_v1",
+        "relative_tolerance": 1e-10,
+        "candidate_pairs": 67192,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "sector": false
+    },
+    {
+      "archive": "experiments/ruffle/data/v1/runs/single",
+      "frame": 5,
+      "label": "single",
+      "sha256": "330b8449716622590985cdc4579100b3b3ff38a5de1e0a88315d24758162ece4",
+      "metadata_sha256": "16f4b336e69cf52b2a03c8b13929f9467f36304cb0c777967ad2192ff8ac0d7e",
+      "camera": [
+        31,
+        -64
+      ],
+      "force_inf": 1.976220016166534e-08,
+      "geometry": {
+        "status": "certified_no_intersection",
+        "method": "triangle_sat_3d_v1",
+        "relative_tolerance": 1e-10,
+        "candidate_pairs": 66808,
+        "scope": "static_piecewise_linear_zero_thickness_surface"
+      },
+      "sector": false
+    }
+  ],
+  "limits": [
+    [
+      -1.4,
+      1.4
+    ],
+    [
+      -1.4,
+      1.4
+    ],
+    [
+      -0.55,
+      0.55
+    ]
+  ],
+  "box_aspect": [
+    2.8,
+    2.8,
+    1.1
+  ],
+  "processing": "raw original triangles; no interpolation, smoothing or height gain",
+  "sector_definition": null
+}

@@ -1,0 +1,95 @@
+{
+  "schema": "overfold/1",
+  "model": "quadratic-patch-natural-v2",
+  "path_version": "swept-bvh-bernstein-interval-v1",
+  "solver_version": "accepted-anchor-patch-lbfgs-v1",
+  "run": {
+    "id": "narrow",
+    "mesh": {
+      "n": 144,
+      "m": 42,
+      "skew": 0.12
+    },
+    "kappa": 3e-05,
+    "fields": {
+      "broad_width": 0.28,
+      "edge_width": 0.035,
+      "edge_ratio": 0.008,
+      "soft_width": 0.18
+    },
+    "growth": {
+      "spread": false
+    },
+    "seed": 7,
+    "perturb_rms": 0.00125,
+    "loads": [
+      0.0,
+      0.04,
+      0.06,
+      0.09,
+      0.12,
+      0.16,
+      0.2,
+      0.24
+    ],
+    "solver": {
+      "gtol": 2e-08,
+      "gradient_accept": 1e-07,
+      "maxiter": 16000,
+      "maxfun": 24000
+    }
+  },
+  "backend": {
+    "backend": "serial-c11-v1",
+    "compiler": "Apple clang version 16.0.0 (clang-1600.0.26.6)",
+    "flags": [
+      "-O3",
+      "-std=c11",
+      "-shared",
+      "-fPIC"
+    ],
+    "source_sha256": "eb246688e49808b85f1c3a3f45e0cf8e557ceba8e5f3b4b96cbc02bff1be2006"
+  },
+  "guard_backend": {
+    "version": "swept-bvh-bernstein-interval-v1",
+    "compiler": "Apple clang version 16.0.0 (clang-1600.0.26.6)",
+    "flags": [
+      "-O3",
+      "-std=c11",
+      "-shared",
+      "-fPIC",
+      "-ffp-contract=off"
+    ],
+    "source_sha256": "439a2d17dd770deedeaac1ec91e5c5ba1a8c85f9f6a5874315fe0d4bd75bbc65"
+  },
+  "safety_contract": "overfold-safety-display/1",
+  "guard": {
+    "clearance": 2e-05,
+    "length_epsilon": 1e-10,
+    "double_area_floor": 1e-12,
+    "max_depth": 12,
+    "max_nodes": 256
+  },
+  "certified_clearance": 4e-05,
+  "activation": 3e-05,
+  "stiffness": 10.0,
+  "physical_thickness": null,
+  "sources": {
+    "experiments/frond/study.py": "f56d2ce0bbf6811c23fdc7062ed1ef04d93ac3dc51d52babbcbd782f612d5ebb",
+    "src/folds/ruffle_patch_v2.py": "1b678b32f0c88970ce3272cf30089f490f61ddae311a8a029d1bc0758e67605f",
+    "src/folds/ruffle_native_v1.py": "454b8bd8d27b31940b6099751a59168baecb05e7b969a436477d33754dea9aac",
+    "src/folds/ruffle_native_v1.c": "eb246688e49808b85f1c3a3f45e0cf8e557ceba8e5f3b4b96cbc02bff1be2006",
+    "src/folds/ruffle_solver_v1.py": "68690a7c37dae42a446c78f8bbe18affcd166f487908216c86008d0d69d5bb54",
+    "src/folds/ruffle_precondition_v1.py": "d462dfff0d6ccee8ea737ec52117f6d7cc61df2ac8e2cbfadd3ff29317a2ecdf",
+    "src/folds/mesh.py": "8122ab14a0e8c0d39ae61f8c36d4654d1c72a625ac77e88f4b98fc901a9954bd",
+    "src/folds/energy.py": "13a9cf35f03fc35a5a1597f49c15d5c84c76de1a2ac5c0d8eea11416468e9483",
+    "src/folds/contact.py": "a57c89ccbb1578d878ab7aa5c19d993746765978faca6eac0f83809e65b6dbf3",
+    "src/folds/contact_geometry.py": "1897a3f701736914b3b92c6c24b460361210a4844471561ea749f39fba01e9f1",
+    "uv.lock": "c2bb6ee96d0cb7a210062729cfde5a09a90efa4abcc2c1c244688fb0b0b486b7",
+    "experiments/overfold/study.py": "ed88fc6c26267fd9df8a74025f65785f14e6661b31612bc23dd75350b09edefc",
+    "experiments/overfold/solver.py": "b04295f8a07847e98a40253e145f5b246b14f1145b697978b41fe550db6bf7d3",
+    "experiments/overfold/guard.py": "71871d4c20a285a2700dfff7d16af1d33acdc9fa20c2ca99e6f39dfcd47c8c3d",
+    "experiments/overfold/guard.c": "439a2d17dd770deedeaac1ec91e5c5ba1a8c85f9f6a5874315fe0d4bd75bbc65",
+    "experiments/overfold/policy.py": "808e31409e4dcc09d8d25502d24fbbea5891a94766efb1626a8c313c3980b113"
+  }
+}

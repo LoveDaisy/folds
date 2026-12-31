@@ -1,0 +1,297 @@
+{
+  "schema": "ring.audit/1",
+  "numerical_audit": "passed",
+  "runs": [
+    {
+      "frames": 9,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "id": "map-b20u-s7",
+      "preflights": 2,
+      "max_lowest_spectrum_error": 8.673617379884035e-17,
+      "max_energy_difference_error": 9.115808302651018e-09
+    },
+    {
+      "frames": 9,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "id": "map-b50u-s7",
+      "preflights": 2,
+      "max_lowest_spectrum_error": 2.8940066489069327e-16,
+      "max_energy_difference_error": 1.3238832322071126e-09
+    },
+    {
+      "frames": 9,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "id": "map-b50u-s19",
+      "preflights": 2,
+      "max_lowest_spectrum_error": 2.8940066489069327e-16,
+      "max_energy_difference_error": 1.3238832322071126e-09
+    },
+    {
+      "frames": 9,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "id": "map-b50u-s41",
+      "preflights": 2,
+      "max_lowest_spectrum_error": 2.8940066489069327e-16,
+      "max_energy_difference_error": 1.3238832322071126e-09
+    },
+    {
+      "frames": 9,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "id": "map-b100u-s7",
+      "preflights": 2,
+      "max_lowest_spectrum_error": 5.788013297813865e-16,
+      "max_energy_difference_error": 2.4853692888460177e-10
+    },
+    {
+      "frames": 9,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "id": "map-b200u-s7",
+      "preflights": 2,
+      "max_lowest_spectrum_error": 1.0928757898653885e-15,
+      "max_energy_difference_error": 4.898318003380281e-11
+    },
+    {
+      "frames": 9,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "id": "map-b200u-s19",
+      "preflights": 2,
+      "max_lowest_spectrum_error": 1.0928757898653885e-15,
+      "max_energy_difference_error": 4.898318003380281e-11
+    },
+    {
+      "frames": 9,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "id": "map-b200u-s41",
+      "preflights": 2,
+      "max_lowest_spectrum_error": 1.0928757898653885e-15,
+      "max_energy_difference_error": 4.898318003380281e-11
+    },
+    {
+      "frames": 9,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "id": "map-b400u-s7",
+      "preflights": 2,
+      "max_lowest_spectrum_error": 2.0326215753943555e-15,
+      "max_energy_difference_error": 9.449911990075388e-12
+    },
+    {
+      "frames": 9,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "id": "map-b800u-s7",
+      "preflights": 3,
+      "max_lowest_spectrum_error": 4.399746626054801e-15,
+      "max_energy_difference_error": 2.5823174219612166e-11
+    },
+    {
+      "frames": 9,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "id": "map-b800u-s19",
+      "preflights": 3,
+      "max_lowest_spectrum_error": 4.399746626054801e-15,
+      "max_energy_difference_error": 2.5823174219612166e-11
+    },
+    {
+      "frames": 9,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "id": "map-b800u-s41",
+      "preflights": 3,
+      "max_lowest_spectrum_error": 4.399746626054801e-15,
+      "max_energy_difference_error": 2.5823174219612166e-11
+    },
+    {
+      "frames": 9,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "id": "map-b1600u-s7",
+      "preflights": 5,
+      "max_lowest_spectrum_error": 8.798165104448308e-15,
+      "max_energy_difference_error": 1.083031641799237e-10
+    },
+    {
+      "frames": 9,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "id": "sensitivity-coarse",
+      "preflights": 2,
+      "max_lowest_spectrum_error": 4.438723694155655e-16,
+      "max_energy_difference_error": 1.0199579982689277e-10
+    },
+    {
+      "frames": 9,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "id": "sensitivity-fine",
+      "preflights": 2,
+      "max_lowest_spectrum_error": 1.7394939655357433e-15,
+      "max_energy_difference_error": 1.1052111862416142e-11
+    },
+    {
+      "frames": 9,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "id": "sensitivity-forward",
+      "preflights": 2,
+      "max_lowest_spectrum_error": 6.509549843602969e-16,
+      "max_energy_difference_error": 3.918900962204472e-11
+    },
+    {
+      "frames": 9,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "id": "sensitivity-backward",
+      "preflights": 2,
+      "max_lowest_spectrum_error": 8.175155431083825e-16,
+      "max_energy_difference_error": 4.9766677649547286e-11
+    },
+    {
+      "frames": 21,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "id": "sensitivity-halfstep",
+      "preflights": 2,
+      "max_lowest_spectrum_error": 1.1511652091636404e-15,
+      "max_energy_difference_error": 7.274031034356764e-12
+    },
+    {
+      "frames": 9,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "id": "sensitivity-halfperturb",
+      "preflights": 2,
+      "max_lowest_spectrum_error": 1.0928757898653885e-15,
+      "max_energy_difference_error": 4.898318003380281e-11
+    },
+    {
+      "frames": 9,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "id": "sensitivity-doubleperturb",
+      "preflights": 2,
+      "max_lowest_spectrum_error": 1.0928757898653885e-15,
+      "max_energy_difference_error": 4.898318003380281e-11
+    },
+    {
+      "frames": 9,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "id": "sensitivity-quarterperturb",
+      "preflights": 2,
+      "max_lowest_spectrum_error": 1.0928757898653885e-15,
+      "max_energy_difference_error": 4.898318003380281e-11
+    },
+    {
+      "frames": 6,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "id": "legacy-b50u-s7",
+      "preflights": 0,
+      "source": "immutable_v1_reference"
+    },
+    {
+      "frames": 6,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "id": "legacy-b200u-s7",
+      "preflights": 0,
+      "source": "immutable_v1_reference"
+    },
+    {
+      "frames": 6,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [
+        {
+          "frame": 1,
+          "g": 0.06,
+          "kind": "force_not_converged"
+        },
+        {
+          "frame": 2,
+          "g": 0.09,
+          "kind": "force_not_converged"
+        },
+        {
+          "frame": 4,
+          "g": 0.15,
+          "kind": "force_not_converged"
+        }
+      ],
+      "id": "legacy-b800u-s7",
+      "preflights": 0,
+      "source": "immutable_v1_reference"
+    },
+    {
+      "frames": 6,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "id": "improved-b50u-s7",
+      "preflights": 0,
+      "source": "immutable_v1_reference"
+    },
+    {
+      "frames": 6,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "id": "improved-b200u-s7",
+      "preflights": 0,
+      "source": "immutable_v1_reference"
+    },
+    {
+      "frames": 6,
+      "max_energy_curvature_error": null,
+      "max_low_spectrum_error": null,
+      "known_limitations": [],
+      "id": "improved-b800u-s7",
+      "preflights": 0,
+      "source": "immutable_v1_reference"
+    }
+  ],
+  "total_histories": 27,
+  "total_frames": 237,
+  "total_preflights": 48,
+  "browser_bytes": 2473280,
+  "max_position_quantization_error": 5.959350413142772e-08,
+  "artifact_sha256": {
+    "map.json": "bc1a409f89caf93a751b21bb32c69764323c684132b263a4e225fa96429c1075",
+    "geometry.bin": "96adcd1e5ba9eafb88417b7fa02e9d2ba0e10203662bd7c477b1e5f1032b3d4e",
+    "manifest.json": "61c0a54fafdfd40a51748f9490fab09534e7b9d62ddce0689d83052de95eed7a"
+  },
+  "limitations": "nonplanar stability not assessed; static zero-thickness certificates; no contact or continuous collision check"
+}

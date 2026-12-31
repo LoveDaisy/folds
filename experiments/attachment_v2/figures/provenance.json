@@ -1,0 +1,457 @@
+{
+  "camera": {
+    "elevation": 28,
+    "azimuth": -62,
+    "projection": "orthographic"
+  },
+  "limits": [
+    [
+      -1.1169171116124026,
+      1.1177416283157557
+    ],
+    [
+      -0.698782934147984,
+      1.5358758057801745
+    ],
+    [
+      -1.0819713951403422,
+      1.152687344787816
+    ]
+  ],
+  "xyz_scale": "identical geometry units; height magnification 1",
+  "alignment": "proper core Kabsch only; raw coordinates unchanged",
+  "panels": [
+    {
+      "path": "experiments/attachment/data/v1/F05-G05",
+      "frame": 1,
+      "q": 0.05,
+      "energy": "folds.energy.Sheet; unweighted beta; no contact/gravity/natural curvature",
+      "algorithm": "scipy-lbfgsb",
+      "sha256": {
+        "history.npz": "1205813b63d8bede45880ce09cc4ba9ea6ef7aa58cf079a5517a256dbaa41b4b",
+        "history.json": "ccf3a016975e47a6e157857e9de09fd2f077095a765412c7017f819d3dbf9257"
+      },
+      "shallow": {
+        "shallow_candidate": true,
+        "max_core_aligned_face_tilt_deg": 32.013439417465676,
+        "aligned_projection": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0691284628964426,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 0.000230485736481895,
+          "non_edge_pairs_checked": 4654,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "limit": "tilt<=60deg, adjacent dihedral<=45deg, injective aligned projection; static zero thickness only"
+      },
+      "label": "F05-G05 / old / alt"
+    },
+    {
+      "path": "experiments/attachment_v2/metric-data/F05-G05-alt",
+      "frame": 1,
+      "q": 0.05,
+      "energy": "quadratic-patch-natural-v2",
+      "algorithm": "coordinate-block-gn-lbfgs-v3",
+      "sha256": {
+        "history.npz": "43ac54f90da5455692f5a2b21732c0a4028b029e83318dc44ce649a88c713a38",
+        "history.json": "92ad9a8424221c05ecf6620c1e7f6c1e45f89aa796bec544a9e2b890064c145b"
+      },
+      "shallow": {
+        "shallow_candidate": true,
+        "max_core_aligned_face_tilt_deg": 15.306678126577214,
+        "aligned_projection": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0550753319004462,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 0.0002482163397557674,
+          "non_edge_pairs_checked": 4650,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "limit": "tilt<=60deg, adjacent dihedral<=45deg, injective aligned projection; static zero thickness only"
+      },
+      "label": "F05-G05 / new / alt"
+    },
+    {
+      "path": "experiments/attachment/data/diagonal-v1/F05-G05-diagonal",
+      "frame": 1,
+      "q": 0.05,
+      "energy": "folds.energy.Sheet; unweighted beta; no contact/gravity/natural curvature",
+      "algorithm": "scipy-lbfgsb",
+      "sha256": {
+        "history.npz": "2782c2899488cf7cfdac83ba457199162381e4ce4a2adb769ebbc6004ea81bd9",
+        "history.json": "0440552d7dfbd9634791de9a47d1417458680262b0e682e5b90b057c77cc336c"
+      },
+      "shallow": {
+        "shallow_candidate": true,
+        "max_core_aligned_face_tilt_deg": 33.42218474264631,
+        "aligned_projection": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.064584195117888,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 0.0002273876470028659,
+          "non_edge_pairs_checked": 4312,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "limit": "tilt<=60deg, adjacent dihedral<=45deg, injective aligned projection; static zero thickness only"
+      },
+      "label": "F05-G05 / old / back"
+    },
+    {
+      "path": "experiments/attachment_v2/metric-data/F05-G05-back",
+      "frame": 1,
+      "q": 0.05,
+      "energy": "quadratic-patch-natural-v2",
+      "algorithm": "coordinate-block-gn-lbfgs-v3",
+      "sha256": {
+        "history.npz": "161a3c287207735110694a0cec3576867e0acff7abdf3343f681239cfbe101fa",
+        "history.json": "2250942ab899b790771ebba127385376689a0ed81f736495a0a4b5bdec0ab8d5"
+      },
+      "shallow": {
+        "shallow_candidate": true,
+        "max_core_aligned_face_tilt_deg": 16.355194810214403,
+        "aligned_projection": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.055277992307964,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 0.00024776488117061486,
+          "non_edge_pairs_checked": 4324,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "limit": "tilt<=60deg, adjacent dihedral<=45deg, injective aligned projection; static zero thickness only"
+      },
+      "label": "F05-G05 / new / back"
+    },
+    {
+      "path": "experiments/attachment/data/v1/F05-G10",
+      "frame": 1,
+      "q": 0.05,
+      "energy": "folds.energy.Sheet; unweighted beta; no contact/gravity/natural curvature",
+      "algorithm": "scipy-lbfgsb",
+      "sha256": {
+        "history.npz": "a66813738260e70b7506390ce611186861e0b4e58aaa4f0d33b278b09540d560",
+        "history.json": "621a04789000596c86575138b17958814fde86a93de4e535e450df13ce636395"
+      },
+      "shallow": {
+        "shallow_candidate": true,
+        "max_core_aligned_face_tilt_deg": 28.55590983681426,
+        "aligned_projection": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0613547639363174,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 0.00023409263318347192,
+          "non_edge_pairs_checked": 4651,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "limit": "tilt<=60deg, adjacent dihedral<=45deg, injective aligned projection; static zero thickness only"
+      },
+      "label": "F05-G10 / old / alt"
+    },
+    {
+      "path": "experiments/attachment_v2/metric-data/F05-G10-alt",
+      "frame": 1,
+      "q": 0.05,
+      "energy": "quadratic-patch-natural-v2",
+      "algorithm": "coordinate-block-gn-lbfgs-v3",
+      "sha256": {
+        "history.npz": "9c836b461e2462c4911fb34644488586d8480b7d9b76eda4dd253609e205778b",
+        "history.json": "25f7a80665095f52bfa5296f3e56c54c45381cdb3c70ecf06deeb367a32575f1"
+      },
+      "shallow": {
+        "shallow_candidate": true,
+        "max_core_aligned_face_tilt_deg": 12.08953635054928,
+        "aligned_projection": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0445496036216833,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 0.00024882433486451044,
+          "non_edge_pairs_checked": 4620,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "limit": "tilt<=60deg, adjacent dihedral<=45deg, injective aligned projection; static zero thickness only"
+      },
+      "label": "F05-G10 / new / alt"
+    },
+    {
+      "path": "experiments/attachment/data/diagonal-v1/F05-G10-diagonal",
+      "frame": 1,
+      "q": 0.05,
+      "energy": "folds.energy.Sheet; unweighted beta; no contact/gravity/natural curvature",
+      "algorithm": "scipy-lbfgsb",
+      "sha256": {
+        "history.npz": "ba2c722484dbb3aae122bffb58e01e3b9ecadd90cee8353c02b422219fed7162",
+        "history.json": "2d91e8204edeb8c9ef1ea9bc5192f9c267fa67f73064460c053ac8186f7a3b62"
+      },
+      "shallow": {
+        "shallow_candidate": true,
+        "max_core_aligned_face_tilt_deg": 27.25242476885532,
+        "aligned_projection": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.056340612722434,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 0.00023085918184121245,
+          "non_edge_pairs_checked": 4302,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "limit": "tilt<=60deg, adjacent dihedral<=45deg, injective aligned projection; static zero thickness only"
+      },
+      "label": "F05-G10 / old / back"
+    },
+    {
+      "path": "experiments/attachment_v2/metric-data/F05-G10-back",
+      "frame": 1,
+      "q": 0.05,
+      "energy": "quadratic-patch-natural-v2",
+      "algorithm": "coordinate-block-gn-lbfgs-v3",
+      "sha256": {
+        "history.npz": "e2469c5db3ae30d11d7f01b3ca2db8c99525b4878b36b31e17f293e3f0322c01",
+        "history.json": "66503628419902e8ca027c17e396955e1279fdd5c14dc70836bb7323c7fa6a24"
+      },
+      "shallow": {
+        "shallow_candidate": true,
+        "max_core_aligned_face_tilt_deg": 13.498058821856096,
+        "aligned_projection": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0450208877179077,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 0.0002483385646766604,
+          "non_edge_pairs_checked": 4295,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "limit": "tilt<=60deg, adjacent dihedral<=45deg, injective aligned projection; static zero thickness only"
+      },
+      "label": "F05-G10 / new / back"
+    },
+    {
+      "path": "experiments/attachment/data/restarts-v1/F10-G05",
+      "frame": 0,
+      "q": 0.05,
+      "energy": "folds.energy.Sheet; unweighted beta; no contact/gravity/natural curvature",
+      "algorithm": "scipy-lbfgsb",
+      "sha256": {
+        "history.npz": "3d0d6790471de8241b0bb88c25b335efa3a6b74266e7185d6e23ccc1c1bbc05d",
+        "history.json": "a31b5498b6db319d4bdd71955e3c7ab0173e87517e4242d13991873c2021e2e2"
+      },
+      "shallow": {
+        "shallow_candidate": true,
+        "max_core_aligned_face_tilt_deg": 25.520699009687824,
+        "aligned_projection": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0378931702788203,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 0.00024353985795922772,
+          "non_edge_pairs_checked": 4653,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "limit": "tilt<=60deg, adjacent dihedral<=45deg, injective aligned projection; static zero thickness only"
+      },
+      "label": "F10-G05 / old / alt"
+    },
+    {
+      "path": "experiments/attachment_v2/metric-data/F10-G05-alt",
+      "frame": 1,
+      "q": 0.05,
+      "energy": "quadratic-patch-natural-v2",
+      "algorithm": "coordinate-block-gn-lbfgs-v3",
+      "sha256": {
+        "history.npz": "ae49638f34aad112f577d5843e804736fa7aeb530caedc4858ab7a64cfec33e3",
+        "history.json": "c999ff288d7c1648fb49701411662b477222ee55da4dd26483dbb19b115d279c"
+      },
+      "shallow": {
+        "shallow_candidate": true,
+        "max_core_aligned_face_tilt_deg": 14.365285269057622,
+        "aligned_projection": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0421568569061748,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 0.00025171625208034605,
+          "non_edge_pairs_checked": 4644,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "limit": "tilt<=60deg, adjacent dihedral<=45deg, injective aligned projection; static zero thickness only"
+      },
+      "label": "F10-G05 / new / alt"
+    },
+    {
+      "path": "experiments/attachment/data/diagonal-v1/F10-G05-diagonal",
+      "frame": 1,
+      "q": 0.05,
+      "energy": "folds.energy.Sheet; unweighted beta; no contact/gravity/natural curvature",
+      "algorithm": "scipy-lbfgsb",
+      "sha256": {
+        "history.npz": "fa192103077c2c1007b6ab3cb38287180a234be601b497db51d939f3cc8e9279",
+        "history.json": "7fb046c3bf7810a7b2ac5dab9b652d03968d973ff62d543a23de81a72129487a"
+      },
+      "shallow": {
+        "shallow_candidate": true,
+        "max_core_aligned_face_tilt_deg": 20.65422780006662,
+        "aligned_projection": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.031333410733333,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 0.0002479414071396033,
+          "non_edge_pairs_checked": 4343,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "limit": "tilt<=60deg, adjacent dihedral<=45deg, injective aligned projection; static zero thickness only"
+      },
+      "label": "F10-G05 / old / back"
+    },
+    {
+      "path": "experiments/attachment_v2/metric-data/F10-G05-back",
+      "frame": 1,
+      "q": 0.05,
+      "energy": "quadratic-patch-natural-v2",
+      "algorithm": "coordinate-block-gn-lbfgs-v3",
+      "sha256": {
+        "history.npz": "2850c7fa699369fedd1eace0c5b36f825ecfb853a313ab98dac828ff9aaa0978",
+        "history.json": "c3d65af91e88d9fc0c4a8b17e195332ff1c90daaf08cf38ad9cac8c538024f20"
+      },
+      "shallow": {
+        "shallow_candidate": true,
+        "max_core_aligned_face_tilt_deg": 14.618593661664349,
+        "aligned_projection": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0424463904863654,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 0.00025144345199957775,
+          "non_edge_pairs_checked": 4320,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "limit": "tilt<=60deg, adjacent dihedral<=45deg, injective aligned projection; static zero thickness only"
+      },
+      "label": "F10-G05 / new / back"
+    },
+    {
+      "path": "experiments/attachment/data/v1/F10-G10",
+      "frame": 1,
+      "q": 0.05,
+      "energy": "folds.energy.Sheet; unweighted beta; no contact/gravity/natural curvature",
+      "algorithm": "scipy-lbfgsb",
+      "sha256": {
+        "history.npz": "acab5b29d301c89e5bf1c0f2ae581b2a7cb65e5e1fcc01bd23e386be4ef76875",
+        "history.json": "321fa9c1e0b636558309e9ae195b3441aad56d53c940400b9ac47a7ab19ca692"
+      },
+      "shallow": {
+        "shallow_candidate": true,
+        "max_core_aligned_face_tilt_deg": 27.925053745115648,
+        "aligned_projection": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0568963966280718,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 0.00023444131167742963,
+          "non_edge_pairs_checked": 4650,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "limit": "tilt<=60deg, adjacent dihedral<=45deg, injective aligned projection; static zero thickness only"
+      },
+      "label": "F10-G10 / old / alt"
+    },
+    {
+      "path": "experiments/attachment_v2/metric-data/F10-G10-alt",
+      "frame": 1,
+      "q": 0.05,
+      "energy": "quadratic-patch-natural-v2",
+      "algorithm": "coordinate-block-gn-lbfgs-v3",
+      "sha256": {
+        "history.npz": "3d5fcc9e218acef0a5f2959f67eb3cd97cd05cf65a7ad68a23591bb8d2279e9a",
+        "history.json": "ca7f61ff8d3adfd83e3812f306852ea78458d6a2792165700186bc1afe475a67"
+      },
+      "shallow": {
+        "shallow_candidate": true,
+        "max_core_aligned_face_tilt_deg": 20.090871376237672,
+        "aligned_projection": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0449690956584203,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 0.0002477383255419948,
+          "non_edge_pairs_checked": 4655,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "limit": "tilt<=60deg, adjacent dihedral<=45deg, injective aligned projection; static zero thickness only"
+      },
+      "label": "F10-G10 / new / alt"
+    },
+    {
+      "path": "experiments/attachment/data/diagonal-v1/F10-G10-diagonal",
+      "frame": 1,
+      "q": 0.05,
+      "energy": "folds.energy.Sheet; unweighted beta; no contact/gravity/natural curvature",
+      "algorithm": "scipy-lbfgsb",
+      "sha256": {
+        "history.npz": "2a244185808cfcac11b4d72f4efe20c625f5bed6cf41be5caa1575d70a8cc705",
+        "history.json": "3888dd9c412dd9ccc04cdc9ee2ef017efaff5a68a733c8729537973ad24b3f30"
+      },
+      "shallow": {
+        "shallow_candidate": true,
+        "max_core_aligned_face_tilt_deg": 28.416072049037616,
+        "aligned_projection": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0538013242359856,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 0.00023334170695286477,
+          "non_edge_pairs_checked": 4303,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "limit": "tilt<=60deg, adjacent dihedral<=45deg, injective aligned projection; static zero thickness only"
+      },
+      "label": "F10-G10 / old / back"
+    },
+    {
+      "path": "experiments/attachment_v2/metric-data/F10-G10-back",
+      "frame": 1,
+      "q": 0.05,
+      "energy": "quadratic-patch-natural-v2",
+      "algorithm": "coordinate-block-gn-lbfgs-v3",
+      "sha256": {
+        "history.npz": "1ab0231ff448dfefeb0b8898d5b0bfd86d0fb201a1d7c5f4ae49b9ceee5dd60e",
+        "history.json": "1a0ac97ba23774f0afb8fc9d4ada29b339b46fbff27fa8d0822a4530fdcecf58"
+      },
+      "shallow": {
+        "shallow_candidate": true,
+        "max_core_aligned_face_tilt_deg": 20.384228144891654,
+        "aligned_projection": {
+          "status": "certified_no_intersection",
+          "method": "injective_xy_projection_v2",
+          "relative_tolerance": 1e-12,
+          "projection_scale": 2.0452108781698213,
+          "dtype": "float64",
+          "min_normalized_projected_double_area": 0.00024762910253685273,
+          "non_edge_pairs_checked": 4318,
+          "scope": "static_piecewise_linear_zero_thickness_surface"
+        },
+        "limit": "tilt<=60deg, adjacent dihedral<=45deg, injective aligned projection; static zero thickness only"
+      },
+      "label": "F10-G10 / new / back"
+    }
+  ]
+}

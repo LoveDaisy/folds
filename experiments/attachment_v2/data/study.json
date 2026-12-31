@@ -1,0 +1,98 @@
+{
+  "schema": "folds.attachment-v2.study/1",
+  "calibration": {
+    "anchor": "P=(x,y,0.05*x^2), alternating 40x8, lambda=1, beta=0.0002",
+    "legacy_energy": 2.7526627044034343e-06,
+    "unit_patch_energy": 0.006652348505298614,
+    "independent_quadratic_formula": 0.006652348505298616,
+    "kappa": 0.000413788108396746,
+    "rule": "kappa=legacy_energy/unit_patch_energy; same scalar for every run"
+  },
+  "runs": [
+    {
+      "name": "F05-G05-alt",
+      "config": {
+        "schema": "folds.attachment-v2.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.25,
+        "diagonal": "alternating",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.25,
+        "noise_policy": "all_material_vertices_then_mask/1",
+        "bending": "quadratic-patch-natural-v2",
+        "kappa": 0.000413788108396746
+      }
+    },
+    {
+      "name": "F05-G05-back",
+      "config": {
+        "schema": "folds.attachment-v2.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.25,
+        "diagonal": "backward",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.25,
+        "noise_policy": "all_material_vertices_then_mask/1",
+        "bending": "quadratic-patch-natural-v2",
+        "kappa": 0.000413788108396746
+      }
+    },
+    {
+      "name": "F05-G10-alt",
+      "config": {
+        "schema": "folds.attachment-v2.config/1",
+        "n": 40,
+        "m": 8,
+        "aspect": 0.85,
+        "attachment": 0.25,
+        "diagonal": "alternating",
+        "width": 0.08,
+        "beta": 0.0002,
+        "seed": 7,
+        "noise_sigma": 0.002,
+        "mirror": 1,
+        "area_excess": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "growth_attachment": 0.5,
+        "noise_policy": "all_material_vertices_then_mask/1",
+        "bending": "quadratic-patch-natural-v2",
+        "kappa": 0.000413788108396746
+      }
+    }
+  ],
+  "bounded_restart": false
+}
