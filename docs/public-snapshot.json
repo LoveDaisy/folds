@@ -9538,8 +9538,8 @@
       "origin": "added",
       "source_blob": null,
       "source_sha256": null,
-      "bytes": 6000,
-      "sha256": "7c2298085401118b10db796933e76ef825a41a54478153d5a41db7cdbe462368"
+      "bytes": 7001,
+      "sha256": "3396584167a92408ac0e24ccf5076c7e8bfa87d17f5fd7289b3ecdb5302b5040"
     },
     "tests/test_toys.py": {
       "bytes": 4550,
@@ -9585,8 +9585,8 @@
       "origin": "added",
       "source_blob": null,
       "source_sha256": null,
-      "bytes": 17863,
-      "sha256": "5ca6d6b2f624808cfe1cd75c0dfd2458862f483eb0b78fec9bcccc27126dc940"
+      "bytes": 19698,
+      "sha256": "d96737168b6219c58b8ff69a1dded26c7bb764eeebd888bfbe11534bdc167c6f"
     },
     "tools/site-files.json": {
       "origin": "added",
@@ -9599,8 +9599,8 @@
       "origin": "added",
       "source_blob": null,
       "source_sha256": null,
-      "bytes": 7902,
-      "sha256": "48b79e36e71156b6ea54f2faf965c78b88b6a2eaf5e5a095ab94ccd6251fca75"
+      "bytes": 8100,
+      "sha256": "98372e02167834f289bf048d28f658d33ae67ab88f2bab3e220f1d5409afe0f9"
     },
     "uv.lock": {
       "bytes": 36960,
@@ -10807,8 +10807,8 @@
       "source_sha256": "7c61650f24c2f4d76690d78cda43064fc3b4c747fe3f7c750398d719a254e0d5"
     },
     "web/story/index.html": {
-      "bytes": 22348,
-      "sha256": "57d6e0e945ccd8bf8c2b8c92f0b26f079918f582b039e788d98a93581f1a14e0",
+      "bytes": 22046,
+      "sha256": "368f500d4edc1e4963ae4206847b0bd57aeb0291de3ad0c51b9be74a083b2fd6",
       "origin": "modified",
       "source_blob": "931aff142ef1277608e440525021314062bf8b0f",
       "source_sha256": "4fd559f5aabfa7967838a7488949b076f0ba69d64f12eba4d23713165897b15b"
@@ -10961,8 +10961,8 @@
       "source_sha256": "67c947426706d1de554b406e32ba74d68cd3d354c2fb9bab72e02112f27c6415"
     },
     "web/story/story.css": {
-      "bytes": 9826,
-      "sha256": "5523780b54ad8d43638f4721dc4c15df1c61472a0f8c81b664f9d0862dc3e91a",
+      "bytes": 9811,
+      "sha256": "d0683ad1d0f9059cc764ad8277bd0515c899fa0ac8e049ffef6bb9ab94d0ceff",
       "origin": "modified",
       "source_blob": "a149bf9ea2bc5e07d4f029d0145575bbca10804f",
       "source_sha256": "cb1f3b057ce3d18bd9ffee8b1285826b05b5b01397f372c596d829e842ac899f"

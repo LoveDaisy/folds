@@ -142,3 +142,28 @@ def test_display_artifact_damage_rejected(display_fixture, damage):
         (out/'web/story/media/stage1/fixture.webp').write_bytes(b'changed')
     with pytest.raises((ValueError, FileNotFoundError)):
         media.check_media(out, root)
+
+
+def test_display_namespace_collisions_rejected():
+    from story_media import variants
+    record = dict(widths=[360], sources={
+        'web/story/media/stage1/same.webp':[800,600],
+        'web/story/media/stage2/same.webp':[800,600],
+    })
+    with pytest.raises(ValueError, match='collision'):
+        variants(record)
+
+
+@pytest.mark.parametrize('label', ['A & B', 'literal &amp; marker', '"quoted" <detail>'])
+def test_display_attribute_entities_round_trip(label):
+    from html import escape
+    from html.parser import HTMLParser
+    from story_media import story_html
+    record = dict(widths=[360], sources={'web/story/media/stage1/sample.webp':[800,600]})
+    rendered = story_html(record, '<img src="media/stage1/sample.webp" alt="'+escape(label, quote=True)+'">')
+    class AttributeReader(HTMLParser):
+        def handle_starttag(self, tag, attrs):
+            self.values = dict(attrs)
+    reader = AttributeReader()
+    reader.feed(rendered)
+    assert reader.values['alt'] == label

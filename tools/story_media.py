@@ -12,9 +12,10 @@ from check_snapshot import ROOT
 STORY = 'web/story/index.html'
 GENERATED = 'web/story/media/display'
 MANIFEST = GENERATED+'/manifest.json'
-# CSS slots in story.css: wrap, 12-column grid, mobile figure cap, wide bleed.
+# Opening cover uses intrinsic width = frame height * 4/3 (1.18 / 1.12 frame ratios).
+# Other CSS slots in story.css: wrap, 12-column grid, mobile figure cap, wide bleed.
 SIZES = {
-    'opening': '(max-width: 800px) min(91vw, 540px), (max-width: 1050px) min(53.083333vw, 85svh), min(50.75vw, 840px, 85svh)',
+    'opening': '(max-width: 800px) min(102.824859vw, 610.169492px), (max-width: 1050px) min(63.194444vw, 101.190476svh), min(60.416667vw, 1000px, 101.190476svh)',
     'large': '(max-width: 800px) min(91vw, 560px), (max-width: 1050px) 53.083333vw, min(50.75vw, 840px)',
     'half': '(max-width: 800px) min(91vw, 560px), (max-width: 1050px) 45.5vw, min(43.5vw, 720px)',
     'wide': '(max-width: 580px) 99vw, (max-width: 1050px) 91vw, min(87vw, 1120px)',
@@ -22,14 +23,15 @@ SIZES = {
 
 
 def policy(root=ROOT):
-    record = json.loads((root/'tools/site-files.json').read_text())['story_media']
+    allowlist = json.loads((root/'tools/site-files.json').read_text())
+    record = allowlist['story_media']
     widths, sources = record['widths'], record['sources']
-    if widths != sorted(set(widths)) or not widths or not all(isinstance(w, int) and 0 < w <= 2200 for w in widths):
+    if widths != sorted(set(widths)) or not widths or not all(type(w) is int and 0 < w <= 2200 for w in widths):
         raise ValueError('invalid display widths')
-    if len(sources) != 17 or not set(sources) <= set(json.loads((root/'tools/site-files.json').read_text())['files']):
+    if len(sources) != 17 or not set(sources) <= set(allowlist['files']):
         raise ValueError('story sources must be 17 allowlisted originals')
     for name, dimensions in sources.items():
-        if not re.fullmatch(r'web/story/media/stage[123]/[a-z-]+\.webp', name) or len(dimensions) != 2 or not all(isinstance(n, int) and n > 0 for n in dimensions):
+        if not re.fullmatch(r'web/story/media/stage[123]/[a-z-]+\.webp', name) or len(dimensions) != 2 or not all(type(n) is int and n > 0 for n in dimensions):
             raise ValueError('invalid story source: '+name)
     return record
 
@@ -41,6 +43,8 @@ def variants(record):
         # used by opening, view and poster maps to the same physical files.
         for w in sorted({min(w, width) for w in record['widths']}):
             name = f'{GENERATED}/{Path(source).stem}-{w}.webp'
+            if name in result:
+                raise ValueError('display path collision: '+name)
             result[name] = (source, w, round(height*w/width))
     return result
 

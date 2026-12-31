@@ -108,14 +108,23 @@ try {
       record.opening=await evaluate(`({boxes:Array.from(document.querySelectorAll('.split img'),${box}),images:Array.from(document.querySelectorAll('.split img'),i=>({src:i.currentSrc,sizes:i.sizes,fit:getComputedStyle(i).objectFit,inset:getComputedStyle(i).inset})),scroll:scrollY,posters:Array.from(document.querySelectorAll('video'),v=>v.getAttribute('poster'))})`);
       assert.deepEqual(record.opening.boxes[0],record.opening.boxes[1]);
       assert.equal(record.opening.scroll,0);assert.ok(record.opening.posters.every(p=>p===null));
-      assert.ok(record.opening.images.every(i=>i.fit==='contain'&&i.inset==='0px'));
+      assert.ok(record.opening.images.every(i=>i.fit==='cover'&&i.inset==='0px'));
       await evaluate(`(()=>{const s=document.querySelector('.split input');s.value=72;s.dispatchEvent(new Event('input'));})()`);
       assert.equal(await evaluate(`getComputedStyle(document.querySelector('.split')).getPropertyValue('--seam')`),'72%');
       await evaluate(`(()=>{const s=document.querySelector('.split input');s.value=50;s.dispatchEvent(new Event('input'));})()`);
       await shot(`${prefix? 'folds':'root'}-${width}-opening`);
+      record.scriptedLayout=await evaluate(`Array.from(document.querySelectorAll('.views'),p=>({fallbacks:Array.from(p.querySelectorAll('noscript'),n=>getComputedStyle(n).display),text:p.innerText,height:p.getBoundingClientRect().height,imageHeight:p.querySelector('img').getBoundingClientRect().height,captionHeight:p.querySelector('figcaption').getBoundingClientRect().height}))`);
+      assert.equal(record.scriptedLayout.length,5);
+      for(const p of record.scriptedLayout) {
+        assert.ok(p.fallbacks.every(d=>d==='none'),'JS-enabled noscript must stay hidden');
+        assert.ok(!/<(?:a|img)\\b|srcset=|data-fallback-view=/.test(p.text),'no rendered fallback markup');
+        assert.ok(p.height<=p.imageHeight+p.captionHeight+24,'figure only contains image and caption rows');
+      }
       const ear=`document.querySelector('.ear .views')`;
       await evaluate(`${ear}.scrollIntoView({block:'center',behavior:'instant'})`);
       await wait(`${ear}.querySelector('img.selected').complete&&${ear}.querySelector('img.selected').naturalWidth>0`);
+      record.earLayout=await evaluate(`({image:(${box})(${ear}.querySelector('img.selected')),caption:(${box})(${ear}.querySelector('figcaption')),viewport:innerHeight,text:${ear}.innerText})`);
+      assert.ok(record.earLayout.image.y>=60&&record.earLayout.image.y+record.earLayout.image.height<=844,'whole specimen visible after centering');
       record.earBefore=await evaluate(`Array.from(${ear}.querySelectorAll(':scope>img'),i=>({label:i.dataset.view,src:i.getAttribute('src'),original:i.dataset.original}))`);
       assert.deepEqual(record.earBefore.map(i=>i.label),['看透光','看光泽']);
       assert.equal(record.earBefore[1].src,null,'hidden view remains inert until intent');
@@ -180,18 +189,23 @@ try {
       await wait(`location.pathname===${JSON.stringify(prefix+'/web/story/')}&&location.search==='?probe=1'&&location.hash==='#cage'&&document.readyState==='complete'`);
       record.rootDeepLink=await evaluate('location.pathname+location.search+location.hash');
     }
+    for(const noJSWidth of [390,1440]) {
     // No JS: all original-order views, responsive fallback stills, native video.
     await freshPage();
-    await send('Emulation.setDeviceMetricsOverride',{width:1440,height:844,deviceScaleFactor:1,mobile:false});
+    await send('Emulation.setDeviceMetricsOverride',{width:noJSWidth,height:844,deviceScaleFactor:1,mobile:noJSWidth===390});
     await send('Emulation.setScriptExecutionDisabled',{value:true});
     await go(base+'web/story/');
     await evaluate(`document.querySelector('.ear').scrollIntoView({block:'center',behavior:'instant'})`);
     await wait(`Array.from(document.querySelectorAll('.ear noscript img')).every(i=>i.complete&&i.naturalWidth>0)`);
     const fallback=await evaluate(`({views:Array.from(document.querySelectorAll('.ear noscript img'),i=>({label:i.dataset.fallbackView,naturalWidth:i.naturalWidth,display:getComputedStyle(i).display,src:i.currentSrc||i.src})),hidden:Array.from(document.querySelectorAll('img[data-src]'),i=>getComputedStyle(i).display),controls:Array.from(document.querySelectorAll('video'),v=>v.controls),slider:document.querySelector('.split input').hidden})`);
     assert.deepEqual(fallback.views.map(i=>i.label),['看透光','看光泽']);assert.ok(fallback.views.every(i=>i.display!=='none'&&i.src.includes('/display/')));assert.ok(fallback.hidden.every(d=>d==='none'));assert.ok(fallback.controls.every(Boolean));assert.equal(fallback.slider,true);
-    report.cases.push({base:prefix||'/',noJS:fallback});
-    await shot(`${prefix? 'folds':'root'}-nojs`);
+    fallback.wide=await evaluate(`Array.from(document.querySelectorAll('.wide'),f=>({links:f.querySelectorAll('a').length,nested:f.querySelectorAll('a a').length,fallbackImages:f.querySelectorAll('a > noscript > img').length,fallbackLinks:f.querySelectorAll('noscript a').length,linkedOriginal:f.querySelector('a').getAttribute('href')===f.querySelector('noscript img').dataset.original}))`);
+    assert.equal(fallback.wide.length,4);
+    assert.ok(fallback.wide.every(f=>f.links===1&&f.nested===0&&f.fallbackImages===1&&f.fallbackLinks===0&&f.linkedOriginal),'one valid original link per no-JS comparison');
+    report.cases.push({base:prefix||'/',noJSWidth,noJS:fallback});
+    await shot(`${prefix? 'folds':'root'}-${noJSWidth}-nojs`);
     await send('Emulation.setScriptExecutionDisabled',{value:false});
+    }
     await go('about:blank');server.closeAllConnections();await new Promise(r=>server.close(r));server=null;
   }
   assert.deepEqual(report.errors,[]);assert.deepEqual(report.responses,[]);assert.deepEqual(report.external,[]);
