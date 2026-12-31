@@ -17,6 +17,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Install pinned display-image encoder (build only)
+        run: python3 -m pip install --only-binary=:all: Pillow==13.0.0
       - name: Build reviewed static files
         run: python3 tools/build_site.py
       - name: Check artifact links and publication boundary

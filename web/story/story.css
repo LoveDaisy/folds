@@ -69,7 +69,9 @@ h1 + p { margin-top: clamp(24px, 2.6vw, 42px); max-width: 22em }
 .split img {
   position: absolute;
   height: 100%;
-  object-fit: cover;
+  inset: 0;
+  width: 100%;
+  object-fit: contain;
   pointer-events: none;
   user-select: none;
 }
@@ -137,8 +139,12 @@ section > * + * { margin-top: var(--space) }
 figcaption { color: var(--caption); line-height: 1.7 }
 .views { display: grid; grid-template-columns: minmax(0,1fr) }
 .views figcaption { gap: 10px; flex-wrap: wrap; margin: 1rem 4% 0 }
+.views > noscript { display: contents }
+.views.ready { grid-template-rows: auto auto }
 .views.ready img { grid-area: 1/1; opacity: 0 }
-.views.ready img.selected { opacity: 1 }
+.views.ready img.selected { opacity: 1; z-index: 1 }
+.views.ready figcaption { grid-area: 2/1 }
+.original { font-size: 13px; text-decoration: underline; text-underline-offset: 3px }
 .choices { gap: 4px; padding: 4px; background: var(--panel); border-radius: 40px }
 .choices button { padding: 8px 16px; border-radius: inherit }
 .choices button:hover { color: var(--paper); background: var(--hover) }

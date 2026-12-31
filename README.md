@@ -21,7 +21,7 @@ python3 explore.py --no-open --port 0
 | `/`、`/web/grow/` | 生长、深折、同一材料区的网格挑战、自由卷带相遇 |
 | `/web/` | 首版研究浏览器：圆环、局部附着、集中生长和点名稳定性证据 |
 | `/web/story/` | 三幕展览及最终图像、无声视频 |
-| `/web/toys/growth.html`、`/web/toys/cortex.html` | 两个独立二维实验台 |
+| `/web/toys/growth.html`、`/web/toys/cortex.html` | 三维薄片生长和二维皮层截面实验台 |
 | `/experiments/ruffle/viewer.html` 等 | 各研究实验自身的查看器，见对应 README |
 
 先试 `/web/grow/#scene=overfold&pair=resolution&compare=1&frame=7`，点“看同一处”：旧网格该处最急，细网格该处变圆，别处仍可能急折；它不证明网格收敛。再试 `#scene=fork&compare=1&frame=5&trace=1`，跟踪同一材料段；`#scene=coil&pair=mesh&compare=1&frame=13&contact=1` 查看真实排斥。首版反例入口为 `/web/#view=ring&scenario=seeds&beta=0.00005&seed=19&g=0.18`。

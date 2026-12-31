@@ -5,16 +5,18 @@
 ## 构建与 Pages
 
 ```sh
-# Python 3.12 标准库即可；不需要 uv、git 历史、npm 或外网。
+# 正式构建使用 Python 3.12 和固定展示图编码器；无需 git 历史或 npm。
+python3 -m pip install --only-binary=:all: Pillow==13.0.0
+# 研究环境 uv sync --locked --extra plot 已包含同版本 Pillow。
 python3 tools/build_site.py --out outputs/site
 python3 tools/check_site.py outputs/site
 node tools/check_site_browser.mjs --site outputs/site --out outputs/publication-smoke
 python3 -m http.server 8000 --bind 127.0.0.1 --directory outputs/site
 ```
 
-输出目录须不存在或为空，工具不删除旧产物。`tools/site-files.json` 是发布文件的唯一白名单：应用、最终媒体、保存的显示包、页面引用的科学原档与说明。研究页跨层 import、逐帧输入、完整梯度、失败和 grow 原档回链因此可独立读取。Markdown 与求解源码作为原文件供读取/下载，不在发布时求解或改写。仅为旧 ear 的 `figures/` 目录链接生成一个图版索引；没有生成或修改科学结果。
+输出目录须不存在或为空，工具不删除旧产物。`tools/site-files.json` 是发布文件的唯一白名单：应用、最终媒体、保存的显示包、页面引用的科学原档与说明。研究页跨层 import、逐帧输入、完整梯度、失败和 grow 原档回链因此可独立读取。Markdown 与求解源码作为原文件供读取/下载，不在发布时求解或改写。为旧 ear 的 `figures/` 目录链接生成图版索引，并从 17 张展览原图自动生成去重的多宽度 WebP 展示图；没有生成或修改科学结果。
 
-不发布整个 checkout：工作流、发布测试、构建工具、环境、过程台账与未被网页引用的研究材料不进入站点。公开包字节清单随材料说明供回读，不代表科学审计。归档查看器逐项核对摘要的原始校验源码作为静态字节保留，不在发布时执行。发布包约 245 MB，主要是保留证据回链所需的科学档案；媒体、网格及档案均取本仓现有字节。没有 CDN、外站资源借用、CNAME、服务工作线程或远程运行依赖。新增资源时须显式更新白名单及公开文件清单，再检查链接；未列文件不会被悄悄上传。
+不发布整个 checkout：工作流、发布测试、构建工具、环境、过程台账与未被网页引用的研究材料不进入站点。公开包字节清单随材料说明供回读，不代表科学审计。归档查看器逐项核对摘要的原始校验源码作为静态字节保留，不在发布时执行。发布包约 250 MB，主要是保留证据回链所需的科学档案；媒体、网格及档案均取本仓现有字节。没有 CDN、外站资源借用、CNAME、服务工作线程或远程运行依赖。新增资源时须显式更新白名单及公开文件清单，再检查链接；未列文件不会被悄悄上传。
 
 `.github/workflows/pages.yml` 对 PR 构建并检查相同产物，部署 job 明确排除 PR。只有 main 的 push，或在 main 手动触发，才进入 `github-pages` 环境并使用 Pages/OIDC 写权限；其他 job 只有 contents read。维护者需在仓库 Settings → Pages 将 Source 设为 GitHub Actions，并按需要设置环境保护。正式入口使用 `https://lovedaisy.github.io/folds/`。相对路径产物也能在根路径挂载作本地检查；这不表示另一个域名已经配置。
 
@@ -44,3 +46,15 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory outputs/site
 ## 有限验证
 
 轻量静态检查扫描发布文件边界、HTML/模块/样式/文档的字面引用和 grow 的来源路径。真实浏览器抽查须对该产物分别挂在 `/` 与 `/folds/`，检查入口参数、iframe、两实验台、文章中的指定状态、媒体与证据回链，并检查 390×844 卷带两种挑战、两臂、单图/对照、有无来访标记的末帧首屏操作与回链，另抽查 320/360px 和桌面及 overfold/fork 文章直达。测量和截图保存在 `--out` 目录。该检查不替代完整浏览器/GPU 套件或科学复算。完整命令仍见 [README](../README.md)。Linux 的旧研究检查已知失败与基线逐条一致（17 项，其中 12 项注入提前拒绝），详见[核验边界](PUBLIC_SNAPSHOT.md#验证与复核)；静态站点检查不能替代研究套件，也不表示全套通过。
+
+展览展示图由 `tools/site-files.json` 的固定来源、尺寸及宽度列表限定，只写入输出目录的 `web/story/media/display/`，不提交生成物。Pillow 13.0.0 使用 Lanczos 全幅缩小、WebP quality=90 / method=6，保留 ICC，不裁剪、不升采样；原件链接及 17 张 WebP、4 段 MP4 字节保持不变。不同用途共享同一来源的候选文件，`srcset/sizes` 对应 CSS 栅格、手机宽度和 DPR。`check_site.py` 同时检查精确生成文件集、解码尺寸、颜色配置、源摘要、生成字节摘要和响应式 HTML；缺失或错误图片会拒绝发布。相同 Python/Pillow wheel 环境下可重复构建并逐字节比较；跨平台编码器的产物仍需独立核对，不声称跨版本逐位一致。
+
+本地 `python3 explore.py` 仍无需依赖或构建：接近展品时使用原图，禁用 JavaScript 时按原顺序显示所有视角。正式页面用展示图阅读，通过各展品的「高清原图」查看当前视角；开场的核桃仁和大脑名称也链接到对应俯视原图。默认视角到近视口才加载，隐藏视角在接近展品且有指针/键盘意图时预取，解码完成后才切换，快速切换保留最后一次选择。视频封面靠近视频才选择展示图；片源和原生播放控件仍保留。
+
+针对展览的独立轻量抽查（冷缓存 390@3、1440@1，双部署基址，含无 JS 与降动效）可运行：
+
+```sh
+node tools/check_story_browser.mjs --site outputs/site --out outputs/story-smoke
+```
+
+该抽查记录首次静图请求/字节、开场图片矩形、滚动/切换及原图对应、封面和播放/拖动、深链与相对路径；不运行完整浏览器或科学套件。
