@@ -57,4 +57,4 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory outputs/site
 node tools/check_story_browser.mjs --site outputs/site --out outputs/story-smoke
 ```
 
-该抽查记录首次静图请求/字节、开场图片矩形、滚动/切换及原图对应、封面和播放/拖动、深链与相对路径；不运行完整浏览器或科学套件。
+该抽查记录首次静图请求/字节、开场图片矩形、滚动/切换及原图对应、封面和播放/拖动、深链与相对路径；不运行完整浏览器或科学套件。自动播放在可见页和明确允许静音自动播放的浏览器策略下检查；默认浏览器策略仍可能要求点击播放。

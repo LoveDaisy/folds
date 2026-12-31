@@ -77,10 +77,11 @@ async function freshPage() {
   await new Promise((ok,fail)=>{ws.onopen=ok;ws.onerror=fail;});
   ws.onmessage=receive;
   await send('Page.enable');await send('Runtime.enable');await send('Network.enable');
+  await send('Page.bringToFront');
   await send('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
 }
 try {
-  chrome=spawn(browser,['--headless=new','--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader','--no-first-run','--no-default-browser-check',`--user-data-dir=${profile}`,'--remote-debugging-port=0','about:blank'],{stdio:['ignore','ignore','pipe']});
+  chrome=spawn(browser,['--headless=new','--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader','--no-first-run','--no-default-browser-check','--autoplay-policy=no-user-gesture-required',`--user-data-dir=${profile}`,'--remote-debugging-port=0','about:blank'],{stdio:['ignore','ignore','pipe']});
   let log='';
   endpoint=await new Promise((ok,fail)=>{const t=setTimeout(()=>fail(Error('Chrome startup timeout')),15000);chrome.stderr.on('data',b=>{log+=b;const m=log.match(/DevTools listening on (ws:\/\/\S+)/);if(m){clearTimeout(t);ok(m[1]);}});chrome.once('error',fail);});
   control=new WebSocket(endpoint);
@@ -157,7 +158,8 @@ try {
       await go(base+'web/story/#cortex');
       await evaluate(`document.querySelector('.brain video').scrollIntoView({block:'center',behavior:'instant'})`);
       await wait(`!document.querySelector('.brain video').paused&&document.querySelector('.brain video').currentTime>0.1`);
-      record.autoplay=true;
+      record.autoplay={started:true,visibility:await evaluate('document.visibilityState'),policy:'no-user-gesture-required (controlled muted autoplay probe)'};
+      assert.equal(record.autoplay.visibility,'visible');
       await send('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
       await wait(`document.querySelector('.brain video').paused`);
       // Root entry retains query/hash under both mounts.
