@@ -117,7 +117,7 @@ try {
       assert.equal(record.scriptedLayout.length,5);
       for(const p of record.scriptedLayout) {
         assert.ok(p.fallbacks.every(d=>d==='none'),'JS-enabled noscript must stay hidden');
-        assert.ok(!/<(?:a|img)\\b|srcset=|data-fallback-view=/.test(p.text),'no rendered fallback markup');
+        assert.ok(!/<(?:a|img)[ >]|srcset=|data-fallback-view=/.test(p.text),'no rendered fallback markup');
         assert.ok(p.height<=p.imageHeight+p.captionHeight+24,'figure only contains image and caption rows');
       }
       const ear=`document.querySelector('.ear .views')`;
