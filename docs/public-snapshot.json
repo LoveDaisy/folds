@@ -371,8 +371,8 @@
       "origin": "added",
       "source_blob": null,
       "source_sha256": null,
-      "bytes": 8421,
-      "sha256": "427bffef399da3aa7e3d8820cb29078e7b405bf724a08bdab1b2d2c37f0739ad"
+      "bytes": 8415,
+      "sha256": "0cfca6eb21dc15e3b820e69cd115fae3ee2b2552b6f5d014a4edd51fd8ab07ec"
     },
     "docs/EXPLORER.md": {
       "bytes": 2897,
@@ -9585,8 +9585,8 @@
       "origin": "added",
       "source_blob": null,
       "source_sha256": null,
-      "bytes": 16849,
-      "sha256": "b44e87bc187c81a6c8f7781d6e337e9948f5b477c1a0e9c3a0a79a7a45649822"
+      "bytes": 17497,
+      "sha256": "d628cfe8cfb88cf84cefc4bd703053f00282d609e7c32544eadde8e2d2f95f26"
     },
     "tools/site-files.json": {
       "origin": "added",
