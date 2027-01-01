@@ -239,3 +239,8 @@ footer { padding-block: 2rem 4rem }
   .arrive { animation: rise .65s ease-out backwards }
   @keyframes rise { from { opacity: .35; transform: translateY(16px) } }
 }
+
+/* Put reading links near their question, without inserting another grid cell. */
+.chamber .article-return { margin-top: 1rem }
+section > .article-return { width: min(100%, 680px); margin: 1.5rem auto 0 }
+details a { color: var(--gold); text-decoration: underline; text-underline-offset: 4px }

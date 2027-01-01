@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="三幕展览的模型、输入与边界，从菌类薄片、核桃腔室到软核皮层。查看源码，按步骤打印自己的复算命令。">
+  <title>三幕工坊 · 模型与复算</title>
+  <link rel="icon" href="../story/fold.svg">
+  <link rel="stylesheet" href="../story/story.css">
+  <link rel="stylesheet" href="workshop.css">
+  <link rel="stylesheet" href="../site.css">
+  <script type="module" src="../site.mjs"></script>
+</head>
+<body id="top">
+<header><div class="wrap bar"><a class="brand" href="../story/">← 三幕展览</a><nav aria-label="工坊目录"><a href="#free">菌类</a><a href="#cage">核桃</a><a href="#cortex">大脑</a><a href="#reproduce">复算</a></nav></div></header>
+<aside class="site-context" aria-label="作品与阅读"><a data-wonderloom-return href="https://wonderloom.space/projects/folds/" hidden>← Wonderloom 项目</a><a href="https://wonderloom.space/writing/folds/">阅读系列文章</a><a href="../#view=nature">自然观察与待检验问题</a><a href="https://github.com/LoveDaisy/folds">完整源码</a></aside>
+<main class="wrap workshop">
+  <div class="intro">
+    <h1>三幕工坊</h1>
+    <p>展览里的褶皱，怎样从规则走到影像？三幕各有独立的模型。这里先看输入与边界，再打印一份自己的复算命令。</p>
+    <p>精细标本与短片来自离线求解、渲染；两个玩具用小网格现场计算。早期圆环与后来的补片、卷带研究另有实验合同，不能把它们的 β、局部稳定性结论或静态无交证书移给三幕。</p>
+  </div>
+  <section id="free">
+    <h2>第一幕 · 菌类薄片</h2>
+    <p>从有基部固定点的薄片种子出发，指定不均匀的自然边长增长。边弹簧、二面角弯曲与动态重网格使薄片起伏；非局部顶点对软排斥让靠近的部分互相推开。</p>
+    <p>绣球菌、木耳丛与开关排斥的对照各用对应预设。自然弯曲、附着与生长场是输入；颜色、透光、视觉厚度和微纹理由渲染添加。顶点排斥不能保证三角面全程无穿透，也没有含水或真实组织标定。</p>
+    <div class="routes"><a href="../story/#free">看标本与排斥对照 →</a><a href="../toys/growth.html#canvas">在实时薄片上涂一笔 →</a></div>
+    <details><summary>源码与这一幕的命令</summary>
+      <p><a href="../../studio/src/diff_growth.cpp">薄片求解源码</a> · <a href="../../studio/src/render_specimen.py">标本渲染源码</a>。以下在仓库根目录执行，只打印命令；不会计算。</p>
+      <pre><code>python3 studio/run.py build sparassis --out outputs/studio-new --serial
+python3 studio/run.py solve sparassis --out outputs/studio-new
+python3 studio/run.py still sparassis --out outputs/studio-new --device cpu</code></pre>
+      <p>换用 <code>wood-ear</code> 得到三耳丛；排斥对照分别用 <code>collision-off</code> 与 <code>collision-on</code>，它们只导出末态。</p>
+    </details>
+  </section>
+  <section id="cage">
+    <h2>第二幕 · 核桃腔室</h2>
+    <p>双瓣子叶仍是薄片。指定卵形外腔、纵向隔膜和不完全横向肋板，使它们在近似的四个相通腔室里生长。外壳几何由程序给定，不是实测核桃内壁。</p>
+    <p>有壳与无壳对照切换腔室作用；相同的指定生长规则也会因拥挤反馈产生不同的最终增长量。先薄后厚与起点就厚的对照，同时改变抗弯刚度和顶点排斥距离，近似增厚，不是单独改变实物厚度。</p>
+    <p>记录的首次壁作用步是进入数值作用范围的采样，不是生物接触时刻。木质、玻璃与烟琥珀只是壳的呈现方式；模型不代表完整实体组织、生物定量拟合或普适接触解法。</p>
+    <div class="routes"><a href="../story/#cage">看有壳、无壳与增厚对照 →</a><a href="../#view=nature">对照 Nast 的发育观察 →</a></div>
+    <details><summary>源码与这一幕的命令</summary>
+      <p><a href="../../studio/src/walnut_growth.cpp">核桃求解源码</a> · <a href="../../studio/src/render_walnut.py">核桃渲染源码</a>。以下只打印命令。</p>
+      <pre><code>python3 studio/run.py build walnut --out outputs/studio-new --serial
+python3 studio/run.py solve walnut --out outputs/studio-new
+python3 studio/run.py still walnut --out outputs/studio-new --device cpu</code></pre>
+      <p>无壳条件用 <code>cage-off</code>；从起点就厚用 <code>thick-from-start</code>。两组只导出末态和元数据。用新输出根逐组保存，勿覆盖历史数据。</p>
+    </details>
+  </section>
+  <section id="cortex">
+    <h2>第三幕 · 软核与皮层</h2>
+    <p>这里换成三维四面体实体。外层沿切向增长，与可变形软核粘合，采用可压缩 Neo-Hookean 弹性和阻尼积分；没有外部颅骨。点到三角面的接触罚力仍不是连续防穿透证明。</p>
+    <p>双半球的大体轮廓和纵裂由解析几何预置，细小沟回由求解形成。厚度矩阵另用光滑椭球。生产说明报告主脑有 626,868 个四面体，但完整生产调用与体积档案不足，未独立回读证实这个计数；不能借配方补齐缺失记录。</p>
+    <div class="routes"><a href="../story/#cortex">拿掉颅骨，还会起皱吗？ →</a><a href="../toys/cortex.html#canvas">在二维截面改变皮层厚度 →</a></div>
+    <details><summary>源码与这一幕的命令</summary>
+      <p><a href="../../studio/src/brain_fem.cu">体积求解源码</a> · <a href="../../studio/src/render_brain.py">大脑渲染源码</a>。求解需要 NVIDIA CUDA 工具链与匹配 GPU，没有 CPU 求解分支；渲染可选 CPU。以下只打印命令，<code>sm_120</code> 需按自己的 GPU 调整。</p>
+      <pre><code>python3 studio/run.py build brain --out outputs/studio-new --cuda-arch sm_120
+python3 studio/run.py solve brain --out outputs/studio-new
+python3 studio/run.py still brain --out outputs/studio-new --device cpu</code></pre>
+      <p>厚度矩阵分别复算 <code>ell-thick</code>、<code>ell-med</code>、<code>ell-thin</code>。薄层与网格间距的关系仍需分辨率研究，不能声称网格已收敛。</p>
+    </details>
+  </section>
+  <section id="reproduce">
+    <h2>复算自己的一个样本</h2>
+    <ol>
+      <li>取得完整源码，在仓库根目录选择一个全新的输出根。前两幕需要 C++17；渲染需要 Blender 4.5 系列；编码需要 ffmpeg。</li>
+      <li>展开上面一幕的命令。先运行默认的打印模式，核对预设、输出路径与设备。<a href="../../studio/recipes.json">配方</a>列选用预设及覆盖值，其余以源码为准。</li>
+      <li>准备好计算环境后，在所需的一行末尾加 <code>--execute</code> 才执行这一步。依次 build、solve、still；入口不会自动执行下一步。序列另用 sequence，视频另用 encode。</li>
+      <li>保留完整命令、工具版本、线程数和输出记录。每一步的目标须不存在；失败后检查已有产物，再用新的输出根重来。</li>
+    </ol>
+    <p>新配方用于产生新结果，不能保证复现展览每一帧。完整生产命令、部分相机、视觉厚度和剪辑未全部恢复。三幕均未完成完整梯度、Hessian、全程接触证书与连续体收敛验收；退出成功或没有 NaN 不等于稳定性或物理正确性。</p>
+    <details><summary>完整技术文档与来源文件</summary>
+      <p>以下为可下载的 Markdown 技术原文；本页的模型概述来自这些文件，参数仍以源码与配方为准。</p>
+      <div class="routes"><a href="../../studio/MODELS.md">模型、参数和输出</a><a href="../../studio/REPRODUCE.md">环境、渲染与编码细节</a><a href="../../studio/PROVENANCE.md">生产记录与缺口</a><a href="../../studio/source-hashes.json">六份源码的字节身份</a></div>
+    </details>
+  </section>
+  <p class="credit">三幕是机制展示，未作真实生物定量拟合、唯一形态或真实时间动力学的主张。文献、自然观察、求解与视觉呈现分别报告。文章与配图由 <a href="https://github.com/LoveDaisy/folds-notes">folds-notes</a> 维护；各材料沿用原署名与许可，本页不授予新许可。</p>
+</main>
+<footer class="wrap"><a href="../story/">返回三幕展览</a><a href="../#view=ring">早期圆环与复核</a><a href="#top">回到工坊开头 ↑</a></footer>
+</body>
+</html>

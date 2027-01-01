@@ -1,0 +1,18 @@
+.workshop { max-width: 880px }
+.workshop .intro { padding-top: 64px }
+.workshop h1 { font-size: clamp(44px, 6vw, 72px) }
+.workshop h2 { font-size: clamp(30px, 4vw, 44px) }
+.workshop p, .workshop li { max-width: 42em }
+.workshop p { margin-top: 1.25rem }
+.workshop section { padding-top: 76px }
+.workshop section > * + * { margin-top: 1.25rem }
+.workshop a { color: var(--gold); text-decoration: underline; text-underline-offset: 4px }
+.workshop details { width: 100%; margin-inline: 0; padding-bottom: 12px }
+.workshop details p { padding-bottom: 0 }
+.workshop .routes { display: flex; flex-wrap: wrap; gap: 12px 28px }
+.workshop pre { overflow-x: auto; font-size: 14px; line-height: 1.9; padding: 12px 0 }
+.workshop code { font-size: .9em }
+.workshop li { color: var(--body); padding: 8px 0 8px 8px }
+.workshop ol { padding-left: 24px }
+.workshop .credit { width: 100%; margin: 64px 0 24px }
+@media(max-width:580px) { .workshop .intro { padding-top: 32px } .bar { gap: 16px } .workshop pre { white-space: pre-wrap; overflow-wrap: anywhere } footer { gap: 16px; flex-wrap: wrap } }

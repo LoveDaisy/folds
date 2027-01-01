@@ -4,7 +4,7 @@
 
 ## 打开作品
 
-在线入口：[褶皱的诞生](https://folds.wonderloom.space/)，已强制 HTTPS，路径不带 `/folds/` 前缀。根入口进入三幕展览；研究状态直达 `web/` 或 `web/grow/`。主站使用 [作品直达](https://folds.wonderloom.space/?from=wonderloom)，来访者可返回 [Wonderloom 项目](https://wonderloom.space/projects/folds/)，各幕和实验问题可继续阅读对应文章原稿。
+在线入口：[褶皱的诞生](https://folds.wonderloom.space/)，已强制 HTTPS，路径不带 `/folds/` 前缀。根入口进入三幕展览；研究状态直达 `web/` 或 `web/grow/`。主站使用 [作品直达](https://folds.wonderloom.space/?from=wonderloom)，来访者可返回 [Wonderloom 项目](https://wonderloom.space/projects/folds/)，各幕和实验问题可继续阅读对应文章。
 
 `first-edition` 保留首发快照；线上展示的是 main 最近一次成功的 Pages Actions 部署，可能晚于首发，也可能落后于 main 最新提交。旧 GitHub Pages 项目地址继续跳转到新域，去掉 `/folds/` 前缀并保留查询参数和 hash；新分享链接请使用以上正式入口，详见[发布与衔接](docs/DEPLOYMENT.md)。
 
@@ -23,6 +23,7 @@ python3 explore.py --no-open --port 0
 | `/`、`/web/grow/` | 生长、深折、同一材料区的网格挑战、自由卷带相遇 |
 | `/web/` | 首版研究浏览器：圆环、局部附着、集中生长和点名稳定性证据 |
 | `/web/story/` | 三幕展览及最终图像、无声视频 |
+| `/web/workshop/` | 三幕独立模型、源码与可阅读的复算步骤 |
 | `/web/toys/growth.html`、`/web/toys/cortex.html` | 三维薄片生长和二维皮层截面实验台 |
 | `/experiments/ruffle/viewer.html` 等 | 各研究实验自身的查看器，见对应 README |
 
