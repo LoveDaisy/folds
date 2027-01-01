@@ -3,15 +3,16 @@
 </head>
 <body>
 <header><a href="../grow/">万物成形 · 褶皱</a><nav aria-label="实验"><a href="growth.html">差异生长</a><a href="cortex.html" aria-current="page">皮层折叠</a></nav></header>
-<aside class="site-context" aria-label="作品与阅读"><a data-wonderloom-return href="https://wonderloom.space/projects/folds/" hidden>← Wonderloom 项目</a><a href="../story/">三幕展览</a><a data-article-context href="https://wonderloom.space/writing/articles/folds-2/#5-再开一条脑沟">读这一问的原稿 ↗</a></aside>
+<aside class="site-context" aria-label="作品与阅读"><a data-wonderloom-return href="https://wonderloom.space/projects/folds/" hidden>← Wonderloom 项目</a><a href="../story/#cortex-lab">返回展览这一幕</a><a data-article-context href="https://wonderloom.space/writing/articles/folds-2/#5-再开一条脑沟">读对应文章 ↗</a></aside>
 <main>
 <div class="intro"><div><h1>一层生长，牵动整个内部</h1><p>外层沿切向扩张，内核仍与它相连。改变皮层厚度，看折叠的尺度如何改变。</p></div><span class="act">第三幕 · 受约束的扩张</span></div>
+<div class="canvas-entry"><a href="../story/#cortex-lab">← 返回展览这一幕</a><p>先把皮层厚度拉到最右边，等它起伏，再拉到最左边比较。</p><a data-article-context href="https://wonderloom.space/writing/articles/folds-2/#5-再开一条脑沟">读对应文章 ↗</a></div>
 <section class="lab" aria-label="二维软核皮层实验台">
 <div class="viewport"><canvas id="canvas" tabindex="0" aria-label="实时软核与皮层二维弹性截面"></canvas><div class="stage-top"><span id="state">正在生长</span><output id="growth-count"></output></div><div class="stage-bottom"><span>自由外边界 · 无颅骨压力</span><output id="timing"></output></div><p id="error" class="error" role="alert" hidden></p></div>
 <aside class="panel" aria-label="皮层控制">
-<div class="control"><div class="row"><label for="thickness">皮层厚度 · Thickness</label><output id="thickness-value" for="thickness">16% R</output></div><input id="thickness" type="range" min="8" max="28" value="16" step="1"><p class="hint">参考半径 R = 1。薄层倾向更细密的折叠，厚层倾向更宽的起伏。改动即从平滑截面重新生长。</p></div>
-<div class="control"><div class="row"><label for="ratio">刚度比 · Stiffness ratio</label><output id="ratio-value" for="ratio">5.0×</output></div><input id="ratio" type="range" min="1" max="12" value="5" step=".5"><p class="hint">皮层 / 内核的剪切模量。两个区域共享节点，保持粘结。</p></div>
-<div class="control"><label for="overlay">看见什么</label><select id="overlay"><option value="material">材料 · Material</option><option value="mesh">网格 · Mesh</option><option value="strain">弹性畸变 · Strain</option></select><div class="legend" id="legend"><span><i class="swatch cortex"></i>皮层</span><span><i class="swatch"></i>软核</span></div><p class="hint" id="overlay-note">棕色外层沿切向增加自然长度，浅色内核随之变形。</p></div>
+<div class="control"><div class="row"><label for="thickness">皮层厚度</label><output id="thickness-value" for="thickness">16% R</output></div><input id="thickness" type="range" min="8" max="28" value="16" step="1"><p class="hint">参考半径 R = 1。薄层倾向更细密的折叠，厚层倾向更宽的起伏。改动即从平滑截面重新生长。</p></div>
+<div class="control"><div class="row"><label for="ratio">刚度比</label><output id="ratio-value" for="ratio">5.0×</output></div><input id="ratio" type="range" min="1" max="12" value="5" step=".5"><p class="hint">皮层 / 内核的剪切模量。两个区域共享节点，保持粘结。</p></div>
+<div class="control"><label for="overlay">看见什么</label><select id="overlay"><option value="material">材料</option><option value="mesh">网格</option><option value="strain">弹性畸变</option></select><div class="legend" id="legend"><span><i class="swatch cortex"></i>皮层</span><span><i class="swatch"></i>软核</span></div><p class="hint" id="overlay-note">棕色外层沿切向增加自然长度，浅色内核随之变形。</p></div>
 <div class="actions"><button class="primary" id="play">暂停</button><button id="reset">重置</button></div>
 <p class="hint">这是从平滑圆截面开始的实时计算。先看整体扩张，再等失稳出现；没有预制的脑回。</p>
 </aside></section>

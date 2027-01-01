@@ -808,7 +808,9 @@
     "web/toys/math.mjs",
     "web/toys/runtime.mjs",
     "web/toys/sheet-view.mjs",
-    "web/toys/toys.css"
+    "web/toys/toys.css",
+    "web/workshop/index.html",
+    "web/workshop/workshop.css"
   ],
   "story_media": {
     "widths": [
