@@ -45,5 +45,12 @@ pre,dt,dd{font-size:13px}
 
 /* Cross-link shares the brand row; the existing scene navigation keeps its flow. */
 #grow-entry{white-space:nowrap;font-size:13px;color:var(--text);text-underline-offset:4px}
-@media(max-width:1000px){.shell{position:relative}#grow-entry{position:absolute;top:14px;right:24px}}
-@media(max-width:600px){#grow-entry{right:18px}}
+
+/* Research destinations remain addressable; show the catalogue on request. */
+.shell { flex-direction: row; align-items: center; flex-wrap: wrap; gap: 12px 24px }
+.research-menu { position: relative; margin: 0 0 0 auto; padding: 0; background: none; border-radius: 0 }
+.research-menu summary { padding: 10px 0; min-height: 44px; font-size: 14px }
+.research-menu[open] { flex-basis: 100%; margin-left: 0 }
+.research-menu nav { justify-content: flex-start; width: auto }
+.research-menu .question-path { margin: 16px 0 4px }
+@media(max-width:600px) { .shell { min-height: 66px } .research-menu { margin-left: 0 } }

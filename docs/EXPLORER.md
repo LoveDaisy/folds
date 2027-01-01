@@ -1,10 +1,12 @@
 # 网页入口、数据与验收
 
-运行 `python3 explore.py --no-open --port 0`，按打印的实际地址打开 `/web/grow/`、首版 `/web/`、展览 `/web/story/` 或二维实验台 `/web/toys/`。服务仅监听 loopback，无构建、npm、外网或科学计算包依赖。各实验还有独立 viewer，见各自 README。
+运行 `python3 explore.py --no-open --port 0`，按打印的实际地址打开 `/web/grow/`、早期薄片研究 `/web/`、展览 `/web/story/`、工坊 `/web/workshop/` 或实时实验台 `/web/toys/`。服务仅监听 loopback，无构建、npm、外网或科学计算包依赖。各实验还有独立 viewer，见各自 README。
+
+静态站点的根入口进入三幕展览，保留查询参数与章节；本地 `explore.py` 仍沿用薄片与卷带回放为默认入口。展览的工坊链接进入可阅读的 HTML，各幕可查看模型与打印复算命令；完整技术原文和源码继续提供。实时玩具保留 `#canvas` 深链，画布旁可返回同一幕并阅读对应文章。
 
 ## 实际数据与显示合同
 
-当前 grow 显示包包含 12 条件、104 帧、135 文件；材料区与局部读数见 [RESOLUTION](../web/grow/RESOLUTION.md)。首版浏览器读取 ring / ear / attachment / edge / stability 的原证据，与新模型分账。现有 hash 深链接、各子实验路径和网页内导航保留；本次材料整理不修改网站互链。
+当前 grow 显示包包含 12 条件、104 帧、135 文件；材料区与局部读数见 [RESOLUTION](../web/grow/RESOLUTION.md)。首版浏览器读取 ring / ear / attachment / edge / stability 的原证据，与新模型分账。现有 hash 深链接、各子实验路径和网页内导航保留；研究目录默认收起，展开后可按实验或问题进入，四波/三波、近乎平坦停机与稳定性复核均保留。
 
 浏览器读取真实材料 X、原三角面 F 和已保存 XYZ，三个方向使用相同比例。滑杆和重放切换实际帧，不插动画或在线求解。缺帧留空，错误可重试；未达展示资格的诊断帧不能伪装有效平衡。
 

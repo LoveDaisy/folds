@@ -3,9 +3,9 @@ const base = new URL('../', import.meta.url);
 const fromWonderloom = new URLSearchParams(location.search).get('from') === 'wonderloom';
 const article = (number, section) => `https://wonderloom.space/writing/articles/folds-${number}/#${section}`;
 const pagePath = location.pathname.replace(/index\.html$/, '');
-const context = document.querySelector('[data-article-context]');
+const contexts = document.querySelectorAll('[data-article-context]');
 function updateArticle() {
-  if (!context) return;
+  if (!contexts.length) return;
   const state = new URLSearchParams(location.hash.slice(1));
   let target;
   if (pagePath.endsWith('/grow/')) {
@@ -14,7 +14,7 @@ function updateArticle() {
     target = {about:[4,'2-橙子皮上的圆'],nature:[3,'5-下了一天雨'],ear:[3,'3-拍木耳'],attachment:[3,'3-拍木耳'],edge:[2,'4-花边有多宽']}[state.get('view')] || [2,'3-数波浪'];
   } else if (pagePath.endsWith('growth.html')) target = [3,'3-拍木耳'];
   else target = [2,'5-再开一条脑沟'];
-  context.href = article(...target);
+  for (const context of contexts) context.href = article(...target);
 }
 updateArticle();
 addEventListener('hashchange', updateArticle);
