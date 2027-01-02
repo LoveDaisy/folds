@@ -2,19 +2,19 @@
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#000000"><link rel="icon" href="data:,"><title>生长，把平面推向空间 · 万物成形</title><link rel="stylesheet" href="./toys.css"><link rel="stylesheet" href="../site.css"><script type="module" src="../site.mjs"></script>
 </head>
 <body>
-<header><a href="../grow/">万物成形 · 褶皱</a><nav aria-label="实验"><a href="growth.html" aria-current="page">差异生长</a><a href="cortex.html">皮层折叠</a></nav></header>
+<header><a href="../story/"><svg class="brand-crest" viewBox="0 0 48 48" fill="none" stroke="#efc490" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 31C14 32 6 7 20 6S30 32 45 28"/><path d="M3 35C18 36 10 12 20 12S27 37 45 32"/><path d="M5 39C21 39 14 18 20 18S24 41 43 37"/><path d="M11 42C19 40 20 30 20 27C21 34 26 43 37 42"/></svg>万物成形 · 褶皱</a><nav aria-label="实验"><a href="../story/">三幕展览</a><a href="growth.html" aria-current="page">差异生长</a><a href="cortex.html">皮层折叠</a><a href="../grow/">生长研究</a></nav></header>
 <aside class="site-context" aria-label="作品与阅读"><a data-wonderloom-return href="https://wonderloom.space/projects/folds/" hidden>← Wonderloom 项目</a><a href="../story/#growth-lab">返回展览这一幕</a><a data-article-context href="https://wonderloom.space/writing/articles/folds-3/#3-拍木耳">读对应文章 ↗</a></aside>
 <main>
 <div class="intro"><div><h1>生长，把平面推向空间</h1><p>边缘长得比内部快，多出来的面积去哪里？在薄片上涂一笔，让它自己回答。</p></div><span class="act">第一幕 · 差异生长</span></div>
 <div class="canvas-entry"><a href="../story/#growth-lab">← 返回展览这一幕</a><p>先点「涂生长」，再在薄片上画一道弧。</p><a data-article-context href="https://wonderloom.space/writing/articles/folds-3/#3-拍木耳">读对应文章 ↗</a></div>
 <section class="lab" aria-label="三维差异生长实验台">
-<div class="viewport" id="viewport"><canvas id="canvas" tabindex="0" aria-label="实时三维薄片；旋转模式下拖动或用方向键旋转，加减键缩放"></canvas><div class="stage-top"><span id="state">正在生长</span><output id="mesh-count"></output></div><div class="stage-bottom"><span id="gesture">拖动旋转 · 滚轮缩放</span><output id="timing"></output></div><div class="brush" id="brush"></div><p id="error" class="error" role="alert" hidden></p></div>
+<div class="viewport" id="viewport"><canvas id="canvas" tabindex="0" aria-label="实时三维薄片；旋转模式下拖动或用方向键旋转，加减键缩放"></canvas><div class="stage-top"><span id="state">正在生长</span><output id="mesh-count"></output></div><div class="stage-bottom"><span id="gesture">拖动旋转 · 滚轮或双指缩放</span><output id="timing"></output></div><div class="brush" id="brush"></div><p id="error" class="error" role="alert" hidden></p></div>
 <aside class="panel" aria-label="生长控制">
 <div class="control"><label for="preset">从哪一种开始</label><select id="preset"><option value="disk">裙边圆盘</option><option value="sparassis" selected>绣球菌</option><option value="ear">碗状木耳</option></select><p class="hint">名称是形态启发；每次都从带微小扰动的薄片实时计算。</p></div>
 <div class="control"><span class="label" id="tool-label">你的手势</span><div class="segmented" role="group" aria-labelledby="tool-label"><button id="orbit" aria-pressed="true">旋转</button><button id="paint" aria-pressed="false">涂生长</button></div><p class="hint">选择「涂生长」，在薄片表面拖动。涂过的材料会持续长得更快。暂停时也能涂。</p></div>
 <div class="control"><label for="view">看见什么</label><select id="view"><option value="0">有机光照</option><option value="1">三角网格</option><option value="2">生长场</option></select><p id="view-note" class="hint">琥珀色薄片的正反面，用光照显出起伏。</p></div>
 <div class="control"><div class="row"><label for="collision">自排斥</label><input id="collision" type="checkbox" checked></div><p class="hint">邻域以外的顶点靠近时相互推开；关闭后允许穿行。</p></div>
-<div class="actions"><button class="primary" id="play">暂停</button><button id="reset">重置</button><button class="wide" id="reseed">再长一次 ↗</button></div>
+<div class="actions"><button class="primary" id="play">暂停</button><button id="reset">重置</button><button class="wide" id="reseed">换扰动再长</button></div>
 </aside></section>
 <p class="caption">实时简化模型：三角薄片的自然边长随局部生长场增加，弹性拉伸、平滑铰链弯曲与空间哈希顶点排斥共同决定形态。长边动态分裂，质量翻边保留自然长度；达到网格预算后停止添加生长，继续松弛。</p>
 <details><summary>这个实验能说明什么？</summary><p>较快生长的边缘与较慢的内部彼此连接，不能各自自由铺平，于是起伏。这是差异生长的几何机制。画笔改变的是材料的生长速率，不直接拖动顶点。</p><p>这是浏览器中的无量纲弹簧薄片近似，不是封存研究求解器，也不对应真实时间或物种拟合。顶点排斥不能保证三角面无穿透；不含体积、厚度与连续碰撞证书。预设差别来自生长分布、弯曲刚度与自然曲率，形态不是预制动画。</p></details>

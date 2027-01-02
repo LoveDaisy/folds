@@ -19,7 +19,7 @@ function updateArticle() {
 updateArticle();
 addEventListener('hashchange', updateArticle);
 addEventListener('folds:statechange', updateArticle);
-for (const link of document.querySelectorAll('[data-wonderloom-return]')) link.hidden = !fromWonderloom;
+for (const link of document.querySelectorAll('[data-wonderloom-return]')) link.hidden = false;
 if (fromWonderloom) {
   function carry(element, attribute) {
     const raw = element.getAttribute(attribute);
