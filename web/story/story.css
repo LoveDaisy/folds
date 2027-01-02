@@ -121,6 +121,7 @@ h1 + p { margin-top: clamp(24px, 2.6vw, 42px); max-width: 22em }
 .pair figcaption span { font-size: 14px; color: var(--caption) }
 
 section { padding-top: var(--space) }
+section[id], [id$="-lab"] { scroll-margin-top: calc(var(--bar) + 18px) }
 .lead, .wide p, .wide figcaption, details, .credit {
   width: min(100%, 680px);
   margin-inline: auto;
@@ -175,7 +176,7 @@ details p { padding-bottom: 1rem }
 .links span { color: var(--gold); margin-top: auto }
 .links a:hover { background: var(--hover) }
 .credit { margin-block: 4rem; color: var(--caption) }
-footer { padding-block: 2rem 4rem }
+footer { padding-block: 2rem 4rem; border-top: 1px solid rgba(255, 255, 255, .12); flex-wrap: wrap; gap: 12px 28px }
 
 @media (max-width: 1050px) {
   .wrap { width: 91% }

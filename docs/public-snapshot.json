@@ -10737,8 +10737,8 @@
       "source_sha256": "83aae7068969f8a171d31dc1f7ed61f735aa36dbd83b232fce2b3ccd92addc59"
     },
     "web/grow/index.html": {
-      "bytes": 7256,
-      "sha256": "bb4075bb7b484b3e9eb09e8b52901d295984831a13caea3a58c2a152965d352a",
+      "bytes": 7498,
+      "sha256": "2c6e0808389972e71a27cc36d1686f275db0e6167b767b98c7af10303f485d41",
       "origin": "modified",
       "source_blob": "a9938e6d3d72498d7940d52bd6b4910778653479",
       "source_sha256": "6fa28958118a3440735f8d4a3060a300c4c430f4fb190a132e2e4ecc17ea6f2e"
@@ -10765,8 +10765,8 @@
       "source_sha256": "111cb4112eeb24a34562232611cf655bcf09f924ff0d5012927e9bd8e14bb4c9"
     },
     "web/index.html": {
-      "bytes": 22307,
-      "sha256": "2bbc3d52b9bc31886f3d15e78c9febd58f91ab7e0d4ee278dd78588000b7921a",
+      "bytes": 22536,
+      "sha256": "ea9c68f7dcbf528b598b8d1eb7caba8e62c150921614da7a0f1cc128442c329b",
       "origin": "modified",
       "source_blob": "4baf978e3fac1ead77bd041a578e681fa3288822",
       "source_sha256": "42f7b4769bb742cdede007342cd72dc103e228e9c884b48e6a82d58f4ccc38c8"
@@ -10789,15 +10789,15 @@
       "origin": "added",
       "source_blob": null,
       "source_sha256": null,
-      "bytes": 543,
-      "sha256": "49159ff228c45f4ef1712670a1fd6fd284dbedc969e33bd5b448cbdf2cd1a96f"
+      "bytes": 620,
+      "sha256": "5c979083ce31a4c6f1faa9f1b52d789708cf8c968413e7408f6df97161805e64"
     },
     "web/site.mjs": {
       "origin": "added",
       "source_blob": null,
       "source_sha256": null,
-      "bytes": 2286,
-      "sha256": "43be3010d7d5ccce7e6f86e1dd5929cc915778bd2356caf83e380decc9c85c88"
+      "bytes": 2276,
+      "sha256": "a343efffaa76c8a31555766d4e55c0cbc9412e3c58eec6c885d151cca1a7477f"
     },
     "web/story/fold.svg": {
       "bytes": 343,
@@ -10807,8 +10807,8 @@
       "source_sha256": "7c61650f24c2f4d76690d78cda43064fc3b4c747fe3f7c750398d719a254e0d5"
     },
     "web/story/index.html": {
-      "bytes": 22831,
-      "sha256": "697d87cbe93749a38accf481ddb6ea237b76c4d7dc47f0392a0e9f83c001fd18",
+      "bytes": 23037,
+      "sha256": "95dbef7cc459fb353ae25cec5bed16502f5859c8ab0c4fd1de0584bc2a5b7689",
       "origin": "modified",
       "source_blob": "931aff142ef1277608e440525021314062bf8b0f",
       "source_sha256": "4fd559f5aabfa7967838a7488949b076f0ba69d64f12eba4d23713165897b15b"
@@ -10961,8 +10961,8 @@
       "source_sha256": "67c947426706d1de554b406e32ba74d68cd3d354c2fb9bab72e02112f27c6415"
     },
     "web/story/story.css": {
-      "bytes": 10142,
-      "sha256": "bf2cf704684912b09401f6f683ea72db171915a5e767a78314b7364b4c8c7363",
+      "bytes": 10296,
+      "sha256": "4273aefa1d719064b62bfa98027607fb59a4189ce9c1b23283342785c2fae13b",
       "origin": "modified",
       "source_blob": "a149bf9ea2bc5e07d4f029d0145575bbca10804f",
       "source_sha256": "cb1f3b057ce3d18bd9ffee8b1285826b05b5b01397f372c596d829e842ac899f"
@@ -10975,8 +10975,8 @@
       "source_sha256": "cbd5827403864361cfd4cc4a40bc6836a583004e9985c637949ea5c78247d01a"
     },
     "web/style.css": {
-      "bytes": 15281,
-      "sha256": "e017fa66cdbb45d3446e2b3ca5f987a65b4b0942c7d2831df55c73ddf1e08ada",
+      "bytes": 15363,
+      "sha256": "19b5ceadf4702c5795f002dd25c5761fa039cbc40168d7b2ea08af15d1fc1c3d",
       "origin": "modified",
       "source_blob": "121f3f1af2b1450d47b665c03387373c26e54932",
       "source_sha256": "98a03effb1616352e139465ff07942de488ad002e6842094d646448c0c738166"
@@ -11017,8 +11017,8 @@
       "source_sha256": "cc51e34039c9a1a5490f4acecb901d421615ccac68eed7c62a820147e10d60e4"
     },
     "web/toys/cortex.html": {
-      "bytes": 4660,
-      "sha256": "a68badf739d28aab4af6015ac30a3a45dff898bb588bfef0664536c62b4772fc",
+      "bytes": 5063,
+      "sha256": "8baa90f4f594a525b2abaa57db69c5314e5a14a3917f876500110ab301f15a5d",
       "origin": "modified",
       "source_blob": "1833d93056efb56d55008e186549d373920ef521",
       "source_sha256": "72af03a5eeda3b8c0178b45e59888cf9e2902a79f628bc9b8e7e9d9487ef2384"
@@ -11038,8 +11038,8 @@
       "source_sha256": "7c2f85f5f6bfc440e2c99791f29ae7008f3e134009292573da324da8e368ea46"
     },
     "web/toys/growth.html": {
-      "bytes": 4673,
-      "sha256": "bc22ed6a646ae01673acd09dd498a0d7a5f83635f5a14c1cf43d57d4177a3c24",
+      "bytes": 5084,
+      "sha256": "0c36d703ae3a852168b8f7a2ce48c09f8d8eac755d98acb660ac9cf79affb661",
       "origin": "modified",
       "source_blob": "27e52d9d9ecef21cec03287a1adf0df37cfdfffe",
       "source_sha256": "bddae12bb524df62f7e96cda1b5135c1031ac4f29b14059d39eb4427ad14ace1"
@@ -11066,8 +11066,8 @@
       "source_sha256": "837051b83e13e58255b84292c162a102a808b6eb2330e93befa221b84032e7a4"
     },
     "web/toys/toys.css": {
-      "bytes": 5668,
-      "sha256": "3ab0dac30be3f1112a65b83871bcb14f9ebbd8032d1e8eefbc130626c0f36588",
+      "bytes": 6095,
+      "sha256": "0ce262db4d453277f012d92269bb0068a240f88436b3f5c0528cbf1a0ce1ecbe",
       "origin": "modified",
       "source_blob": "560e6583c294ae6910490056934e6934f2ecabed",
       "source_sha256": "7aa83e112e3ccaab151a93e723f163b30df101abc01ab03175ac9a656e937b17"
@@ -11076,8 +11076,8 @@
       "origin": "added",
       "source_blob": null,
       "source_sha256": null,
-      "bytes": 8709,
-      "sha256": "78552749818d5ae44a054f83df132d56b9dcbfb969c2112a64c5b64a6c1593bb"
+      "bytes": 9088,
+      "sha256": "c85de1e5f3f644297434678644ab354a5904de99930efbc71b300078fac20536"
     },
     "web/workshop/workshop.css": {
       "origin": "added",
